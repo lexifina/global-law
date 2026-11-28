@@ -73,6 +73,9 @@ class Tree:
         (self.root / 'tools').mkdir()
         shutil.copy(HERE / 'tools' / 'law.py', self.root / 'tools' / 'law.py')
         shutil.copy(HERE / 'tools' / 'usc_cite.py', self.root / 'tools' / 'usc_cite.py')  # mcp_server.py imports it
+        # law.freshness_note imports freshness at module level; without it the fixture server answers
+        # "Internal error (ModuleNotFoundError)" instead of reading the tree.
+        shutil.copy(HERE / 'tools' / 'freshness.py', self.root / 'tools' / 'freshness.py')
         (self.root / 'manifest.json').write_text(json.dumps({'corpora': []}), encoding='utf-8')
         self.corpora: dict[str, Corpus] = {}
 

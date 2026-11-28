@@ -145,8 +145,9 @@ class Timeline(unittest.TestCase):
             if commit not in law_commits:
                 self.assertEqual(moved, {}, f'{commit[:7]} moves a pin but carries no Corpus trailer')
 
-    @out_of_date("the tree's root history has moved pins forward, not recorded one commit per law, since 2 November 2026 (REPRODUCE.md)")
     def test_commit_dates_never_go_backwards(self):
+        # The tree stopped writing one root commit per law on 2 November 2026 (REPRODUCE.md), but commit dates still
+        # move forward: the old @out_of_date marker made this an unexpected success and turned a green run red.
         stamps = [int(s) for s in law.git('log', '--first-parent', '--reverse', '--format=%at').split()]
         self.assertEqual(stamps, sorted(stamps))
 
