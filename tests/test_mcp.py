@@ -1206,7 +1206,12 @@ class Warming(unittest.TestCase):
             self.m.git_run(['git', 'rev-parse', 'HEAD'], capture_output=True)
             self.m.git_run(['git', 'cat-file', '--batch'], input=b'', capture_output=True)
         self.assertIs(popen.call_args_list[0].kwargs['stdin'], subprocess.DEVNULL)
-        self.assertIs(popen.call_args_list[1].kwargs['stdin'], subprocess.PIPE)  # input= gets a pipe of its own
+        # input= is fed from a temporary file (a pipe communicate() stops writing after a partial read times out),
+        # so the invariant is that the child never receives the server's own stdin.
+        fed = popen.call_args_list[1].kwargs['stdin']
+        self.assertIsNot(fed, sys.stdin)
+        self.assertIsNot(fed, subprocess.PIPE)
+        self.assertTrue(hasattr(fed, 'read'))
 
     def test_warming_lists_every_corpus(self):
         self.m.warm()
