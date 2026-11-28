@@ -73,6 +73,7 @@ class Tree:
         (self.root / 'tools').mkdir()
         shutil.copy(HERE / 'tools' / 'law.py', self.root / 'tools' / 'law.py')
         shutil.copy(HERE / 'tools' / 'usc_cite.py', self.root / 'tools' / 'usc_cite.py')  # mcp_server.py imports it
+        shutil.copy(HERE / 'tools' / 'freshness.py', self.root / 'tools' / 'freshness.py')  # law.freshness_note imports it
         (self.root / 'manifest.json').write_text(json.dumps({'corpora': []}), encoding='utf-8')
         self.corpora: dict[str, Corpus] = {}
 
