@@ -943,6 +943,7 @@ class ScopeRules(unittest.TestCase):
                      'a+b+c+d+e+', '(a|b)*', '((ab))+', r'(\.[0-9.]+)?', '[[:space:]]+x', '[]a]+', r'\(? ?12 ?\)?'):
             self.assertEqual(self.m.safe_regex(good), good)
 
+    @needs('china/national/acts', 'japan/national/acts')
     def test_declared_citation_rules_pass_the_regex_check(self):
         # Six corpora's own rules were refused by a count of operators (at most 4) and by checks that read \( and
         # [^...] as groups; each is linear (simple repetitions, unrepeated alternations) and finds real citations.
@@ -1206,7 +1207,12 @@ class Warming(unittest.TestCase):
             self.m.git_run(['git', 'rev-parse', 'HEAD'], capture_output=True)
             self.m.git_run(['git', 'cat-file', '--batch'], input=b'', capture_output=True)
         self.assertIs(popen.call_args_list[0].kwargs['stdin'], subprocess.DEVNULL)
-        self.assertIs(popen.call_args_list[1].kwargs['stdin'], subprocess.PIPE)  # input= gets a pipe of its own
+        # input= is fed through a temporary file of its own: a pipe that communicate() writes stalls a timed-out
+        # call that read only part of a long list. What matters is that the child never gets the server's own stdin.
+        fed = popen.call_args_list[1].kwargs['stdin']
+        self.assertNotIn(fed, (None, subprocess.DEVNULL), 'input= is fed, not inherited')
+        self.assertIsNot(fed, sys.stdin)
+        self.assertTrue(hasattr(fed, 'read'), 'the input arrives as a file of its own')
 
     def test_warming_lists_every_corpus(self):
         self.m.warm()
@@ -1399,10 +1405,13 @@ class Dating(unittest.TestCase):
         fixes = [{'commit': 'd', 'from': '2010-01-01', 'to': None, 'files': ['act/a.md'], 'act_path': 'act'},
                  {'commit': 'e', 'from': '2012-01-01', 'to': '2012-12-31', 'files': [], 'act_path': None}]
         nexts = {('act',): ['2020-01-01']}
+        # correction_end now caps a correction by its act's end (data/acts.json). This throwaway corpus has no
+        # act-end data, so the cap is None and the chain stops here instead of reaching corpus_dir().
         with mock.patch.object(self.law, 'corpus_of', lambda path: ('x/y/z', path.removeprefix('x/y/z/'))), \
                 mock.patch.object(self.law, 'history', lambda path: hist), \
                 mock.patch.object(self.law, 'corrections', lambda corpus: fixes), \
-                mock.patch.object(self.law, 'act_next', lambda corpus, paths, after: next((d for d in nexts[tuple(paths)] if d > after), None)):
+                mock.patch.object(self.law, 'act_next', lambda corpus, paths, after: next((d for d in nexts[tuple(paths)] if d > after), None)), \
+                mock.patch.object(self.law, 'correction_cap', lambda corpus, rel, start: None):
             on = lambda date: self.law.file_commit(date, 'x/y/z/act/a.md')  # noqa: E731
             self.assertIsNone(on('2004-12-31'))
             self.assertEqual(on('2007-01-01'), 'c')  # the older version, though appended after the tip
@@ -2254,12 +2263,14 @@ class RulesAndKinds(unittest.TestCase):
         return sorted(p['path'] for g in r['structuredContent']['groups'] if g['kind'] == 'cites this provision'
                       for p in g['provisions']), r
 
+    @needs(CN, JP)
     def test_chinese_articles_cited_in_numerals(self):
         cites, _ = self.citing(f'{self.CN}/xingfa/art-263.md')
         self.assertEqual(cites, [f'{self.CN}/xingfa/art-267.md'])  # not 第二百六十三条之一 or 之二, not its own heading
         cites, _ = self.citing(f'{self.CN}/xingfa/art-263-1.md')
         self.assertEqual(cites, [f'{self.CN}/xingfa/art-268.md'])
 
+    @needs(CN, JP)
     def test_japanese_articles_cited_in_kanji(self):
         cites, _ = self.citing(f'{self.JP}/minpo/art-090.md')
         self.assertEqual(cites, [f'{self.JP}/minpo/art-091.md'])  # not 商法第九十条, not 第九十条の二 or ノ二
@@ -4940,6 +4951,7 @@ class ProvisionByActAndNumber(unittest.TestCase):
         self.assertEqual(parts('Əmək Məcəlləsinin 114-cü maddəsi')[1:], ('114', 'maddəsi'))
         self.assertIsNone(parts('12-a član'))  # (a number with a letter is not an ordinal)
 
+    @needs(IE_C)
     def test_the_dutch_civil_code_by_book(self):
         self.assertEqual(self.m.NL_BW.fullmatch('artikel 6:162 BW').groups(), ('6', '162'))
         self.assertEqual(self.m.NL_BW.fullmatch('art. 7a:1576 BW').groups(), ('7a', '1576'))
