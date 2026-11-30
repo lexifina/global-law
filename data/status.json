@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T20:24:42Z",
+ "generated": "2026-11-30T20:32:05Z",
  "updates": "running",
- "last_pass": "2026-11-30T20:24:42Z",
+ "last_pass": "2026-11-30T20:32:05Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T20:24:42Z",
- "last_published": "2026-11-30T20:24:42Z",
+ "last_successful_pass": "2026-11-30T20:32:05Z",
+ "last_published": "2026-11-30T20:32:05Z",
  "published_last_24h": {
-  "commits": 62,
-  "corpora_moved": 14,
+  "commits": 76,
+  "corpora_moved": 12,
   "corpora_added": 0
  },
  "held_back": [
@@ -79,7 +79,6 @@
   "equatorial-guinea-law-caselaw",
   "estonia-law",
   "eswatini-law",
-  "ethiopia-law",
   "ethiopia-law-caselaw",
   "france-law",
   "gabon-law",
@@ -112,7 +111,6 @@
   "hong-kong-law-caselaw",
   "hungary-kuria-caselaw",
   "hungary-law",
-  "iceland-law",
   "iceland-law-caselaw",
   "indonesia-law",
   "iran-law",
@@ -192,12 +190,10 @@
   "russia-adygea-law",
   "russia-altai-krai-law",
   "russia-altai-republic-law",
-  "russia-amur-law",
   "russia-arkhangelsk-law",
   "russia-astrakhan-law",
   "russia-bashkortostan-law",
   "russia-belgorod-law",
-  "russia-bryansk-law",
   "russia-buryatia-law",
   "russia-chechnya-law",
   "russia-chelyabinsk-law",
@@ -207,8 +203,6 @@
   "russia-ingushetia-law",
   "russia-irkutsk-law",
   "russia-ivanovo-law",
-  "russia-jewish-autonomous-oblast-law",
-  "russia-kabardino-balkaria-law",
   "russia-kaliningrad-law",
   "russia-kalmykia-law",
   "russia-kaluga-law",
@@ -336,8 +330,6 @@
   "switzerland-schaffhausen-law",
   "switzerland-solothurn-city-law",
   "switzerland-solothurn-law",
-  "switzerland-st-gallen-city-law",
-  "switzerland-st-gallen-law",
   "switzerland-steinhausen-city-law",
   "switzerland-thurgau-law",
   "switzerland-uri-law",
@@ -389,11 +381,8 @@
   "united-states-indiana-regulations-law",
   "united-states-iowa-law",
   "united-states-kansas-law",
-  "united-states-kentucky-law",
   "united-states-law",
   "united-states-louisiana-law",
-  "united-states-maine-law",
-  "united-states-maryland-law",
   "united-states-massachusetts-law",
   "united-states-michigan-law",
   "united-states-missouri-law",
@@ -423,7 +412,6 @@
   "united-states-washington-law",
   "united-states-west-virginia-law",
   "united-states-wisconsin-law",
-  "united-states-wyoming-law",
   "uruguay-law",
   "uruguay-law-caselaw",
   "vatican-city-law",
@@ -771,11 +759,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "ethiopia-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "ethiopia-law-caselaw",
    "reason": "check-failed",
    "since": "2026-11-30"
@@ -936,11 +919,6 @@
    "since": "2026-11-26"
   },
   {
-   "corpus": "iceland-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "iceland-law-caselaw",
    "reason": "check-failed",
    "since": "2026-11-30"
@@ -997,7 +975,7 @@
   },
   {
    "corpus": "japan-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1202,7 +1180,7 @@
   },
   {
    "corpus": "new-zealand-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1242,7 +1220,7 @@
   },
   {
    "corpus": "north-korea-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1267,7 +1245,7 @@
   },
   {
    "corpus": "panama-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1287,7 +1265,7 @@
   },
   {
    "corpus": "philippines-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1297,7 +1275,7 @@
   },
   {
    "corpus": "poland-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1322,142 +1300,122 @@
   },
   {
    "corpus": "russia-adygea-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-altai-krai-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-altai-republic-law",
-   "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-amur-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-arkhangelsk-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-astrakhan-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-bashkortostan-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-belgorod-law",
-   "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-bryansk-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-buryatia-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-chechnya-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-chelyabinsk-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-chukotka-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-chuvashia-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-dagestan-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-ingushetia-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-irkutsk-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-ivanovo-law",
-   "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-jewish-autonomous-oblast-law",
-   "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-kabardino-balkaria-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-kaliningrad-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-kalmykia-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-kaluga-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-kamchatka-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-karachay-cherkessia-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-karelia-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-kemerovo-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-khabarovsk-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1477,12 +1435,12 @@
   },
   {
    "corpus": "russia-komi-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-kostroma-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1612,107 +1570,107 @@
   },
   {
    "corpus": "russia-ryazan-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-saint-petersburg-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-sakhalin-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-samara-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-saratov-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-stavropol-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-sverdlovsk-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-tambov-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-tatarstan-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-tomsk-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-tula-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-tver-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-udmurtia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-ulyanovsk-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-vladimir-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-volgograd-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-vologda-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-voronezh-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-yamalo-nenets-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "russia-yaroslavl-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "rwanda-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1732,7 +1690,7 @@
   },
   {
    "corpus": "saint-lucia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1747,12 +1705,12 @@
   },
   {
    "corpus": "samoa-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "san-marino-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1777,7 +1735,7 @@
   },
   {
    "corpus": "seychelles-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1787,7 +1745,7 @@
   },
   {
    "corpus": "sierra-leone-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1797,22 +1755,22 @@
   },
   {
    "corpus": "singapore-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "slovakia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "slovenia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "solomon-islands-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1832,102 +1790,102 @@
   },
   {
    "corpus": "spain-andalusia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-aragon-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-asturias-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-balearic-islands-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-basque-country-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-canary-islands-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-castile-and-leon-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-castile-la-mancha-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-catalonia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-ceuta-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-galicia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-la-rioja-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-madrid-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-melilla-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-murcia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-navarre-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "spain-valencia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "sri-lanka-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "sri-lanka-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1937,7 +1895,7 @@
   },
   {
    "corpus": "suriname-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1947,17 +1905,17 @@
   },
   {
    "corpus": "switzerland-aargau-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "switzerland-appenzell-ausserrhoden-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "switzerland-appenzell-innerrhoden-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1967,27 +1925,27 @@
   },
   {
    "corpus": "switzerland-basel-landschaft-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "switzerland-basel-stadt-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "switzerland-bern-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "switzerland-birsfelden-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "switzerland-fribourg-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1997,7 +1955,7 @@
   },
   {
    "corpus": "switzerland-ilanz-glion-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2007,7 +1965,7 @@
   },
   {
    "corpus": "switzerland-lucerne-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2017,12 +1975,12 @@
   },
   {
    "corpus": "switzerland-nidau-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "switzerland-nidwalden-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2037,12 +1995,12 @@
   },
   {
    "corpus": "switzerland-obwalden-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "switzerland-schaffhausen-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2052,17 +2010,7 @@
   },
   {
    "corpus": "switzerland-solothurn-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "switzerland-st-gallen-city-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "switzerland-st-gallen-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2232,7 +2180,7 @@
   },
   {
    "corpus": "united-states-california-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -2292,12 +2240,12 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-idaho-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2312,17 +2260,12 @@
   },
   {
    "corpus": "united-states-iowa-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-kansas-law",
-   "reason": "not-fast-forward",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "united-states-kentucky-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2336,28 +2279,18 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "united-states-maine-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "united-states-maryland-law",
-   "reason": "not-fast-forward",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "united-states-massachusetts-law",
    "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-michigan-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2422,7 +2355,7 @@
   },
   {
    "corpus": "united-states-pennsylvania-law",
-   "reason": "not-fast-forward",
+   "reason": "ancestry-unknown",
    "since": "2026-11-30"
   },
   {
@@ -2437,7 +2370,7 @@
   },
   {
    "corpus": "united-states-south-carolina-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -2477,7 +2410,7 @@
   },
   {
    "corpus": "united-states-washington-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2488,11 +2421,6 @@
   {
    "corpus": "united-states-wisconsin-law",
    "reason": "not-fast-forward",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "united-states-wyoming-law",
-   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -2542,9 +2470,9 @@
   }
  ],
  "freshness": {
-  "current": 372,
-  "pending-change": 301,
-  "stale": 309,
+  "current": 382,
+  "pending-change": 289,
+  "stale": 311,
   "unverified": 8,
   "source-unavailable": 1
  },
