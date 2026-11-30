@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T20:52:40Z",
+ "generated": "2026-11-30T21:01:14Z",
  "updates": "running",
- "last_pass": "2026-11-30T20:52:40Z",
+ "last_pass": "2026-11-30T21:01:14Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T20:52:40Z",
- "last_published": "2026-11-30T20:52:40Z",
+ "last_successful_pass": "2026-11-30T21:01:14Z",
+ "last_published": "2026-11-30T21:01:14Z",
  "published_last_24h": {
-  "commits": 119,
+  "commits": 125,
   "corpora_moved": 6,
   "corpora_added": 0
  },
@@ -80,10 +80,8 @@
   "germany-law",
   "germany-saxony-law",
   "ghana-law",
-  "gibraltar-law",
   "gibraltar-law-caselaw",
   "greece-law",
-  "greenland-law",
   "grenada-law",
   "guatemala-law",
   "guatemala-law-caselaw",
@@ -213,13 +211,11 @@
   "russia-novgorod-law",
   "russia-novosibirsk-law",
   "russia-orenburg-law",
-  "russia-oryol-law",
   "russia-penza-law",
   "russia-perm-law",
   "russia-primorsky-law",
   "russia-pskov-law",
   "russia-rostov-law",
-  "russia-ryazan-law",
   "russia-saint-petersburg-law",
   "russia-sakhalin-law",
   "russia-samara-law",
@@ -303,10 +299,8 @@
   "switzerland-uri-law",
   "switzerland-valais-law",
   "switzerland-weesen-city-law",
-  "switzerland-winterthur-city-law",
   "switzerland-zug-law",
   "syria-law",
-  "tajikistan-law",
   "tanzania-law",
   "tanzania-law-caselaw",
   "timor-leste-law-caselaw",
@@ -732,11 +726,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "gibraltar-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "gibraltar-law-caselaw",
    "reason": "check-failed",
    "since": "2026-11-30"
@@ -744,11 +733,6 @@
   {
    "corpus": "greece-law",
    "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "greenland-law",
-   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1397,11 +1381,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "russia-oryol-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "russia-penza-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1423,11 +1402,6 @@
   },
   {
    "corpus": "russia-rostov-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-ryazan-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1847,11 +1821,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "switzerland-winterthur-city-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "switzerland-zug-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1860,11 +1829,6 @@
    "corpus": "syria-law",
    "reason": "check-failed",
    "since": "2026-11-26"
-  },
-  {
-   "corpus": "tajikistan-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
   },
   {
    "corpus": "tanzania-law",
@@ -2033,12 +1997,12 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-idaho-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -2053,12 +2017,12 @@
   },
   {
    "corpus": "united-states-iowa-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-kansas-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -2093,12 +2057,12 @@
   },
   {
    "corpus": "united-states-michigan-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -2163,7 +2127,7 @@
   },
   {
    "corpus": "united-states-pennsylvania-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -2188,12 +2152,12 @@
   },
   {
    "corpus": "united-states-texas-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-utah-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -2213,12 +2177,12 @@
   },
   {
    "corpus": "united-states-virginia-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-washington-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -2278,9 +2242,9 @@
   }
  ],
  "freshness": {
-  "current": 395,
-  "pending-change": 258,
-  "stale": 324,
+  "current": 398,
+  "pending-change": 252,
+  "stale": 327,
   "unverified": 13,
   "source-unavailable": 1
  },
