@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T22:03:56Z",
+ "generated": "2026-11-30T22:08:30Z",
  "updates": "running",
- "last_pass": "2026-11-30T22:03:56Z",
+ "last_pass": "2026-11-30T22:08:30Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T22:03:56Z",
- "last_published": "2026-11-30T22:03:56Z",
+ "last_successful_pass": "2026-11-30T22:08:30Z",
+ "last_published": "2026-11-30T22:08:30Z",
  "published_last_24h": {
-  "commits": 181,
-  "corpora_moved": 11,
+  "commits": 186,
+  "corpora_moved": 10,
   "corpora_added": 1
  },
  "held_back": [
@@ -133,7 +133,6 @@
   "niger-law-caselaw",
   "nigeria-law",
   "nigeria-law-caselaw",
-  "north-korea-law",
   "oman-law",
   "palau-law-caselaw",
   "palestine-law",
@@ -150,7 +149,6 @@
   "republic-of-congo-law-caselaw",
   "russia-altai-krai-law",
   "russia-altai-republic-law",
-  "russia-arkhangelsk-law",
   "russia-astrakhan-law",
   "russia-belgorod-law",
   "russia-buryatia-law",
@@ -235,13 +233,11 @@
   "switzerland-huenenberg-city-law",
   "switzerland-ilanz-glion-city-law",
   "switzerland-kloten-city-law",
-  "switzerland-lucerne-law",
   "switzerland-menzingen-city-law",
   "switzerland-nidau-city-law",
   "switzerland-oberaegeri-city-law",
   "switzerland-oberrieden-city-law",
   "switzerland-obwalden-law",
-  "switzerland-schaffhausen-law",
   "switzerland-solothurn-city-law",
   "switzerland-solothurn-law",
   "switzerland-thurgau-law",
@@ -302,6 +298,7 @@
   "united-states-montana-law",
   "united-states-nevada-law",
   "united-states-new-hampshire-law",
+  "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-mexico-law",
   "united-states-new-york-law",
@@ -943,11 +940,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "north-korea-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "oman-law",
    "reason": "check-failed",
    "since": "2026-11-26"
@@ -1024,11 +1016,6 @@
   },
   {
    "corpus": "russia-altai-republic-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-arkhangelsk-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1453,11 +1440,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "switzerland-lucerne-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "switzerland-menzingen-city-law",
    "reason": "check-failed",
    "since": "2026-11-30"
@@ -1479,11 +1461,6 @@
   },
   {
    "corpus": "switzerland-obwalden-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "switzerland-schaffhausen-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1629,7 +1606,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1785,6 +1762,11 @@
   {
    "corpus": "united-states-new-hampshire-law",
    "reason": "not-fast-forward",
+   "since": "2026-11-30"
+  },
+  {
+   "corpus": "united-states-new-jersey-regulations-law",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1954,9 +1936,9 @@
   }
  ],
  "freshness": {
-  "current": 429,
-  "pending-change": 205,
-  "stale": 342,
+  "current": 432,
+  "pending-change": 201,
+  "stale": 343,
   "unverified": 14,
   "source-unavailable": 1
  },
