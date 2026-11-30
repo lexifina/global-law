@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T21:39:42Z",
+ "generated": "2026-11-30T21:44:27Z",
  "updates": "running",
- "last_pass": "2026-11-30T21:39:42Z",
+ "last_pass": "2026-11-30T21:44:27Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T21:39:42Z",
- "last_published": "2026-11-30T21:39:42Z",
+ "last_successful_pass": "2026-11-30T21:44:27Z",
+ "last_published": "2026-11-30T21:44:27Z",
  "published_last_24h": {
-  "commits": 157,
-  "corpora_moved": 6,
+  "commits": 163,
+  "corpora_moved": 3,
   "corpora_added": 0
  },
  "held_back": [
@@ -119,7 +119,6 @@
   "malawi-law-caselaw",
   "malaysia-law",
   "malaysia-law-caselaw",
-  "mali-law",
   "mali-law-caselaw",
   "malta-law",
   "marshall-islands-caselaw",
@@ -175,8 +174,6 @@
   "russia-kalmykia-law",
   "russia-kaluga-law",
   "russia-kamchatka-law",
-  "russia-karachay-cherkessia-law",
-  "russia-komi-law",
   "russia-kostroma-law",
   "russia-krasnodar-law",
   "russia-krasnoyarsk-law",
@@ -583,7 +580,7 @@
   },
   {
    "corpus": "dr-congo-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -892,11 +889,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "mali-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "mali-law-caselaw",
    "reason": "check-failed",
    "since": "2026-11-30"
@@ -1078,7 +1070,7 @@
   },
   {
    "corpus": "republic-of-congo-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1168,16 +1160,6 @@
   },
   {
    "corpus": "russia-kamchatka-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-karachay-cherkessia-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-komi-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1763,7 +1745,7 @@
   },
   {
    "corpus": "united-states-california-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1808,7 +1790,7 @@
   },
   {
    "corpus": "united-states-florida-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1883,12 +1865,12 @@
   },
   {
    "corpus": "united-states-michigan-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1953,7 +1935,7 @@
   },
   {
    "corpus": "united-states-pennsylvania-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1963,7 +1945,7 @@
   },
   {
    "corpus": "united-states-rhode-island-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1988,7 +1970,7 @@
   },
   {
    "corpus": "united-states-utah-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2003,7 +1985,7 @@
   },
   {
    "corpus": "united-states-virginia-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -2018,7 +2000,7 @@
   },
   {
    "corpus": "united-states-wisconsin-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -2068,9 +2050,9 @@
   }
  ],
  "freshness": {
-  "current": 416,
-  "pending-change": 224,
-  "stale": 337,
+  "current": 418,
+  "pending-change": 221,
+  "stale": 338,
   "unverified": 13,
   "source-unavailable": 1
  },
