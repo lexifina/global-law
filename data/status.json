@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T22:08:30Z",
+ "generated": "2026-11-30T22:13:19Z",
  "updates": "running",
- "last_pass": "2026-11-30T22:08:30Z",
+ "last_pass": "2026-11-30T22:13:19Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T22:08:30Z",
- "last_published": "2026-11-30T22:08:30Z",
+ "last_successful_pass": "2026-11-30T22:13:19Z",
+ "last_published": "2026-11-30T22:13:19Z",
  "published_last_24h": {
-  "commits": 186,
-  "corpora_moved": 10,
+  "commits": 190,
+  "corpora_moved": 9,
   "corpora_added": 1
  },
  "held_back": [
@@ -170,7 +170,6 @@
   "russia-law-caselaw",
   "russia-leningrad-oblast-law",
   "russia-lipetsk-law",
-  "russia-magadan-law",
   "russia-mari-el-law",
   "russia-mordovia-law",
   "russia-novgorod-law",
@@ -291,7 +290,6 @@
   "united-states-louisiana-law",
   "united-states-maine-law",
   "united-states-maryland-law",
-  "united-states-massachusetts-law",
   "united-states-michigan-law",
   "united-states-mississippi-law",
   "united-states-missouri-law",
@@ -851,7 +849,7 @@
   },
   {
    "corpus": "mauritania-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1121,11 +1119,6 @@
   },
   {
    "corpus": "russia-lipetsk-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-magadan-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1666,7 +1659,7 @@
   },
   {
    "corpus": "united-states-georgia-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1681,7 +1674,7 @@
   },
   {
    "corpus": "united-states-idaho-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1730,13 +1723,8 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "united-states-massachusetts-law",
-   "reason": "not-fast-forward",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "united-states-michigan-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1746,7 +1734,7 @@
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1766,7 +1754,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1826,7 +1814,7 @@
   },
   {
    "corpus": "united-states-pennsylvania-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1836,7 +1824,7 @@
   },
   {
    "corpus": "united-states-rhode-island-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1871,7 +1859,7 @@
   },
   {
    "corpus": "united-states-virginia-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1886,7 +1874,7 @@
   },
   {
    "corpus": "united-states-wisconsin-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1936,8 +1924,8 @@
   }
  ],
  "freshness": {
-  "current": 432,
-  "pending-change": 201,
+  "current": 435,
+  "pending-change": 198,
   "stale": 343,
   "unverified": 14,
   "source-unavailable": 1
