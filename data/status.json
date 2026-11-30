@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T21:34:17Z",
+ "generated": "2026-11-30T21:39:42Z",
  "updates": "running",
- "last_pass": "2026-11-30T21:34:17Z",
+ "last_pass": "2026-11-30T21:39:42Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T21:34:17Z",
- "last_published": "2026-11-30T21:34:17Z",
+ "last_successful_pass": "2026-11-30T21:39:42Z",
+ "last_published": "2026-11-30T21:39:42Z",
  "published_last_24h": {
-  "commits": 151,
+  "commits": 157,
   "corpora_moved": 6,
   "corpora_added": 0
  },
@@ -68,9 +68,7 @@
   "france-law",
   "gabon-law",
   "gabon-law-caselaw",
-  "gambia-law",
   "gambia-law-caselaw",
-  "germany-bavaria-law",
   "germany-bremen-law",
   "germany-law",
   "germany-saxony-law",
@@ -192,8 +190,6 @@
   "russia-mari-el-law",
   "russia-mordovia-law",
   "russia-murmansk-law",
-  "russia-nenets-law",
-  "russia-nizhny-novgorod-law",
   "russia-novgorod-law",
   "russia-novosibirsk-law",
   "russia-orenburg-law",
@@ -264,14 +260,12 @@
   "switzerland-lucerne-law",
   "switzerland-menzingen-city-law",
   "switzerland-nidau-city-law",
-  "switzerland-nidwalden-law",
   "switzerland-oberaegeri-city-law",
   "switzerland-oberrieden-city-law",
   "switzerland-obwalden-law",
   "switzerland-schaffhausen-law",
   "switzerland-solothurn-city-law",
   "switzerland-solothurn-law",
-  "switzerland-steinhausen-city-law",
   "switzerland-thurgau-law",
   "switzerland-uri-law",
   "switzerland-valais-law",
@@ -524,7 +518,7 @@
   },
   {
    "corpus": "central-african-republic-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -643,18 +637,8 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "gambia-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "gambia-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "germany-bavaria-law",
-   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1263,16 +1247,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "russia-nenets-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-nizhny-novgorod-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "russia-novgorod-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1623,11 +1597,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "switzerland-nidwalden-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "switzerland-oberaegeri-city-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1654,11 +1623,6 @@
   },
   {
    "corpus": "switzerland-solothurn-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "switzerland-steinhausen-city-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1799,7 +1763,7 @@
   },
   {
    "corpus": "united-states-california-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1839,17 +1803,17 @@
   },
   {
    "corpus": "united-states-florida-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-florida-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-georgia-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1864,7 +1828,7 @@
   },
   {
    "corpus": "united-states-idaho-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1914,7 +1878,7 @@
   },
   {
    "corpus": "united-states-massachusetts-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1964,7 +1928,7 @@
   },
   {
    "corpus": "united-states-north-carolina-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -2104,9 +2068,9 @@
   }
  ],
  "freshness": {
-  "current": 411,
-  "pending-change": 230,
-  "stale": 336,
+  "current": 416,
+  "pending-change": 224,
+  "stale": 337,
   "unverified": 13,
   "source-unavailable": 1
  },
