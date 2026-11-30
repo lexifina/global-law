@@ -4,17 +4,17 @@ Law changes after a corpus is built. Every corpus here records when it was last 
 so an answer about today's law can say how current it is.
 
 <!-- freshness-summary -->
-**422 of 991 corpora current** on 2026-11-30: 17.2% checked against their official source in the last 7 days, 79.1% in the last 30.
+**425 of 991 corpora current** on 2026-11-30: 17.2% checked against their official source in the last 7 days, 79.1% in the last 30.
 
 | | Corpora | Current | Pending a change | Stale | Unverified | Checked in 7 days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 991 | 422 | 216 | 339 | 13 | 17.2% |
-| National | 383 | 5 | 102 | 266 | 9 | 3.7% |
-| Subnational | 608 | 417 | 114 | 73 | 4 | 25.7% |
+| All | 991 | 425 | 210 | 341 | 14 | 17.2% |
+| National | 383 | 6 | 99 | 268 | 9 | 3.7% |
+| Subnational | 608 | 419 | 111 | 73 | 5 | 25.7% |
 
 National law longest since a check: `angola/national/acts` (2026-10-28), `armenia/national/acts` (2026-10-28), `azerbaijan/national/acts` (2026-10-28), `bermuda/national/acts` (2026-10-28), `china/national/acts` (2026-10-28), `fiji/national/acts` (2026-10-28).
 
-Never checked: `andorra/national/acts`, `bangladesh/national/acts`, `belarus/national/acts`, `pakistan/national/acts`, `san-marino/national/acts`, `singapore/national/acts`, `switzerland/bund/acts`, `tuvalu/national/acts` and 5 more.
+Never checked: `andorra/national/acts`, `bangladesh/national/acts`, `belarus/national/acts`, `pakistan/national/acts`, `san-marino/national/acts`, `singapore/national/acts`, `switzerland/bund/acts`, `tuvalu/national/acts` and 6 more.
 <!-- /freshness-summary -->
 
 ## Check one
