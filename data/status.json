@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T21:01:14Z",
+ "generated": "2026-11-30T21:07:18Z",
  "updates": "running",
- "last_pass": "2026-11-30T21:01:14Z",
+ "last_pass": "2026-11-30T21:07:18Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T21:01:14Z",
- "last_published": "2026-11-30T21:01:14Z",
+ "last_successful_pass": "2026-11-30T21:07:18Z",
+ "last_published": "2026-11-30T21:07:18Z",
  "published_last_24h": {
-  "commits": 125,
+  "commits": 131,
   "corpora_moved": 6,
   "corpora_added": 0
  },
@@ -33,7 +33,6 @@
   "bangladesh-law-caselaw",
   "barbados-law-caselaw",
   "benin-law-caselaw",
-  "bermuda-law",
   "bermuda-law-caselaw",
   "bolivia-law",
   "bosnia-and-herzegovina-law",
@@ -58,7 +57,6 @@
   "djibouti-law",
   "djibouti-law-caselaw",
   "dominica-law",
-  "dominica-law-caselaw",
   "dominican-republic-law",
   "dominican-republic-law-caselaw",
   "dr-congo-law",
@@ -170,12 +168,10 @@
   "qatar-law",
   "republic-of-congo-law",
   "republic-of-congo-law-caselaw",
-  "russia-adygea-law",
   "russia-altai-krai-law",
   "russia-altai-republic-law",
   "russia-arkhangelsk-law",
   "russia-astrakhan-law",
-  "russia-bashkortostan-law",
   "russia-belgorod-law",
   "russia-buryatia-law",
   "russia-chechnya-law",
@@ -224,8 +220,6 @@
   "russia-tver-law",
   "russia-ulyanovsk-law",
   "russia-vladimir-law",
-  "russia-volgograd-law",
-  "russia-vologda-law",
   "russia-yamalo-nenets-law",
   "rwanda-law",
   "rwanda-law-caselaw",
@@ -467,7 +461,7 @@
   },
   {
    "corpus": "bahamas-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -488,11 +482,6 @@
   {
    "corpus": "benin-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "bermuda-law",
-   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -612,11 +601,6 @@
   },
   {
    "corpus": "dominica-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "dominica-law-caselaw",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -977,7 +961,7 @@
   },
   {
    "corpus": "mali-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1176,11 +1160,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "russia-adygea-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "russia-altai-krai-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1197,11 +1176,6 @@
   },
   {
    "corpus": "russia-astrakhan-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-bashkortostan-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1442,16 +1416,6 @@
   },
   {
    "corpus": "russia-vladimir-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-volgograd-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-vologda-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1967,7 +1931,7 @@
   },
   {
    "corpus": "united-states-federal-register-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1997,7 +1961,7 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2012,7 +1976,7 @@
   },
   {
    "corpus": "united-states-indiana-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -2107,7 +2071,7 @@
   },
   {
    "corpus": "united-states-northern-mariana-islands-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2192,7 +2156,7 @@
   },
   {
    "corpus": "united-states-wisconsin-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2242,9 +2206,9 @@
   }
  ],
  "freshness": {
-  "current": 398,
-  "pending-change": 252,
-  "stale": 327,
+  "current": 402,
+  "pending-change": 247,
+  "stale": 328,
   "unverified": 13,
   "source-unavailable": 1
  },
