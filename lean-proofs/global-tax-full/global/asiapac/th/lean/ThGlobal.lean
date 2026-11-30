@@ -1,1 +1,0 @@
-import ThGlobal.Model

@@ -1,1 +1,0 @@
-import NaGlobal.Model
