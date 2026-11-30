@@ -1,15 +1,15 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T21:54:59Z",
+ "generated": "2026-11-30T21:59:27Z",
  "updates": "running",
- "last_pass": "2026-11-30T21:54:59Z",
+ "last_pass": "2026-11-30T21:59:27Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T21:54:59Z",
- "last_published": "2026-11-30T21:54:59Z",
+ "last_successful_pass": "2026-11-30T21:59:27Z",
+ "last_published": "2026-11-30T21:59:27Z",
  "published_last_24h": {
-  "commits": 171,
-  "corpora_moved": 6,
-  "corpora_added": 0
+  "commits": 177,
+  "corpora_moved": 10,
+  "corpora_added": 1
  },
  "held_back": [
   "afghanistan-law",
@@ -44,7 +44,6 @@
   "cambodia-law-caselaw",
   "cameroon-law-caselaw",
   "central-african-republic-law-caselaw",
-  "chad-law",
   "chad-law-caselaw",
   "comoros-law-caselaw",
   "costa-rica-law",
@@ -55,7 +54,6 @@
   "dominican-republic-law-caselaw",
   "dr-congo-law",
   "dr-congo-law-caselaw",
-  "ecuador-law",
   "egypt-law",
   "equatorial-guinea-law",
   "equatorial-guinea-law-caselaw",
@@ -180,8 +178,6 @@
   "russia-mordovia-law",
   "russia-murmansk-law",
   "russia-novgorod-law",
-  "russia-novosibirsk-law",
-  "russia-orenburg-law",
   "russia-penza-law",
   "russia-perm-law",
   "russia-pskov-law",
@@ -276,6 +272,7 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-alabama-law",
+  "united-states-alaska-law",
   "united-states-arkansas-law",
   "united-states-california-law",
   "united-states-california-regulations-law",
@@ -304,6 +301,7 @@
   "united-states-maryland-law",
   "united-states-massachusetts-law",
   "united-states-michigan-law",
+  "united-states-mississippi-law",
   "united-states-missouri-law",
   "united-states-montana-law",
   "united-states-nevada-law",
@@ -348,7 +346,7 @@
   },
   {
    "corpus": "aland-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -502,11 +500,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "chad-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "chad-law-caselaw",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -554,11 +547,6 @@
   {
    "corpus": "dr-congo-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "ecuador-law",
-   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1182,16 +1170,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "russia-novosibirsk-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-orenburg-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "russia-penza-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1662,6 +1640,11 @@
    "since": "2026-11-30"
   },
   {
+   "corpus": "united-states-alaska-law",
+   "reason": "check-running",
+   "since": "2026-11-30"
+  },
+  {
    "corpus": "united-states-arkansas-law",
    "reason": "not-fast-forward",
    "since": "2026-11-30"
@@ -1678,7 +1661,7 @@
   },
   {
    "corpus": "united-states-california-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1728,7 +1711,7 @@
   },
   {
    "corpus": "united-states-georgia-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1743,7 +1726,7 @@
   },
   {
    "corpus": "united-states-idaho-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1793,17 +1776,22 @@
   },
   {
    "corpus": "united-states-massachusetts-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-michigan-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
+   "since": "2026-11-30"
+  },
+  {
+   "corpus": "united-states-mississippi-law",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1973,14 +1961,14 @@
   },
   {
    "corpus": "zimbabwe-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   }
  ],
  "freshness": {
   "current": 425,
-  "pending-change": 210,
-  "stale": 341,
+  "pending-change": 208,
+  "stale": 343,
   "unverified": 14,
   "source-unavailable": 1
  },
