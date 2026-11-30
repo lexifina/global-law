@@ -1863,10 +1863,13 @@ def in_order(corpus: str) -> bool:
 
 
 def _unquote(path: str) -> str:
-    """A path git printed in C quotes (non-ASCII, when core.quotepath is on) back to the name itself."""
+    """A path git printed in C quotes (non-ASCII, when core.quotepath is on) back to the name itself. With quotePath
+    off, a name with a control character (China's 广州市规划和自然资源局\\177广州市农业农村局….md) is quoted too, with
+    its other characters left as they are: the escapes are read on the UTF-8 bytes, which keeps both."""
     if not path.startswith('"'):
         return path
-    return path[1:-1].encode('latin-1', 'backslashreplace').decode('unicode_escape').encode('latin-1').decode('utf-8')
+    import codecs
+    return codecs.escape_decode(path[1:-1].encode('utf-8'))[0].decode('utf-8')
 
 
 def _overlays(corpus: str, ix: dict, touched: dict) -> list:

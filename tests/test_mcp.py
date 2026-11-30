@@ -967,7 +967,7 @@ class ScopeRules(unittest.TestCase):
         # China and Japan write the number in words; their rules (a description and a lookahead until audit row 55)
         # are usable, and find the citations in the laws' own words (Criminal Law art. 267; Civil Code art. 91).
         from unittest import mock
-        real = {'china/national/acts': ('xingfa/art-263.md', '携带凶器抢夺的，依照本法第二百六十三条的规定定罪处罚。',
+        real = {'china/national/acts': ('法律/刑法/第263条.md','携带凶器抢夺的，依照本法第二百六十三条的规定定罪处罚。',
                                         '依照本法第二百六十三条之一的规定'),
                 'japan/national/acts': ('minpo/art-090.md', '第九十条の規定により無効とされた', '第九十条の二')}
         for corpus, (rel, hit, miss) in real.items():
@@ -976,7 +976,7 @@ class ScopeRules(unittest.TestCase):
             with mock.patch.object(self.m.law, 'manifest', lambda: {'corpora': [{'path': corpus, 'citation': rules[corpus]}]}):
                 folder, pattern = self.m.citation_pattern(rel, corpus)
                 check = self.m.citation_line_check(corpus, rel)
-            self.assertEqual(folder, rel.split('/')[0])
+            self.assertEqual(folder, rel.rpartition('/')[0])
             self.assertTrue(re.search(pattern, hit) and check.search(hit), (corpus, hit))
             self.assertFalse(check.search(miss), (corpus, miss))
 
@@ -2217,8 +2217,14 @@ class RulesAndKinds(unittest.TestCase):
                     'xingfa/art-267.md': '# 第二百六十七条\n\n携带凶器抢夺的，依照本法第二百六十三条的规定定罪处罚。\n',
                     'xingfa/art-268.md': '# 第二百六十八条\n\n依照本法第二百六十三条之一的规定处罚。\n',
                     'xingfa/art-1010.md': '# 第一千零一十条\n\n依照本法第二百六十三条之二的规定。\n'}
-        for path in (cls.CN, cls.OLD):
-            t.corpus(path).commit('中华人民共和国刑法', criminal, In_force='2021-03-01', Kind='law')
+        t.corpus(cls.OLD).commit('中华人民共和国刑法', criminal, In_force='2021-03-01', Kind='law')
+        # China's own layout since its rule moved to Chinese names (法律/刑法/第263条之一.md for art-263-1.md)
+        def chinese(rel):
+            number = rel.split('/art-')[1].removesuffix('.md').split('-')
+            branch = '之' + '一二三四五六七八九'[int(number[1]) - 1] if len(number) > 1 else ''
+            return f'法律/刑法/第{int(number[0])}条{branch}.md'
+        t.corpus(cls.CN).commit('中华人民共和国刑法', {chinese(rel): text for rel, text in criminal.items()},
+                                In_force='2021-03-01', Kind='law')
         t.corpus(cls.JP).commit('民法', {
             'minpo/art-090.md': '# 第九十条\n\n公の秩序又は善良の風俗に反する法律行為は、無効とする。\n',
             'minpo/art-090-2.md': '# 第九十条の二\n\n枝番号の条。\n',
@@ -2263,14 +2269,12 @@ class RulesAndKinds(unittest.TestCase):
         return sorted(p['path'] for g in r['structuredContent']['groups'] if g['kind'] == 'cites this provision'
                       for p in g['provisions']), r
 
-    @needs(CN, JP)
     def test_chinese_articles_cited_in_numerals(self):
-        cites, _ = self.citing(f'{self.CN}/xingfa/art-263.md')
-        self.assertEqual(cites, [f'{self.CN}/xingfa/art-267.md'])  # not 第二百六十三条之一 or 之二, not its own heading
-        cites, _ = self.citing(f'{self.CN}/xingfa/art-263-1.md')
-        self.assertEqual(cites, [f'{self.CN}/xingfa/art-268.md'])
+        cites, _ = self.citing(f'{self.CN}/法律/刑法/第263条.md')
+        self.assertEqual(cites, [f'{self.CN}/法律/刑法/第267条.md'])  # not 第二百六十三条之一 or 之二, not its own heading
+        cites, _ = self.citing(f'{self.CN}/法律/刑法/第263条之一.md')
+        self.assertEqual(cites, [f'{self.CN}/法律/刑法/第268条.md'])
 
-    @needs(CN, JP)
     def test_japanese_articles_cited_in_kanji(self):
         cites, _ = self.citing(f'{self.JP}/minpo/art-090.md')
         self.assertEqual(cites, [f'{self.JP}/minpo/art-091.md'])  # not 商法第九十条, not 第九十条の二 or ノ二

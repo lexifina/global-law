@@ -8715,6 +8715,14 @@ def _declared_rule(corpus: str, rel: str) -> tuple[str, str, re.Pattern | None] 
         style = 'zh' if numerals.startswith('zh') else 'ja' if numerals.startswith('ja') else None
         if not style:
             raise UnusableCitationRule(f'its numerals ({numerals!r}) are not "zh" or "ja"')
+        # A layout that names a branch in the file (China: 法律/刑法/第263条之一.md) gives it as group 3, in digits or
+        # in numerals: art. 263-1, not art. 263, whose citations are another article's.
+        branch = m.group(3) if 'n' not in m.re.groupindex and len(m.groups()) >= 3 else None
+        if branch:
+            branch = branch if branch.isdigit() else kanji_number(branch)
+            if not branch:
+                return None
+            number = f'{number}-{branch}'
         number = cjk_article(number, style)
         if not number:
             return None

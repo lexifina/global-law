@@ -11491,9 +11491,12 @@
       "history": "in-force",
       "tool": "tools/jiten.py",
       "citation": {
-        "file": "([a-z-]+)/art-0*([0-9]+(?:-[0-9]+)*)\\.md",
-        "cites": "第{n}(?![のノ][一二三四五六七八九十])",
-        "n_format": "kanji-article: {n} is the article number in kanji with 条 and any branch numbers, as the text writes it: 16 -> 十六条, 16-2 -> 十六条の二, 100 -> 百条, 123 -> 百二十三条"
+        "file": "([0-9A-Za-z-]+)/art-0*([0-9]+(?:-[0-9]+)*)\\.md",
+        "cites": "第{n}",
+        "numerals": "ja",
+        "not_followed_by": "[のノ][一二三四五六七八九十]",
+        "not_preceded_by": "[法令則）]",
+        "n_format": "kanji-article: {n} is the article number in kanji with 条 and any branch numbers, as the text writes it: 16 -> 十六条, 16-2 -> 十六条の二, 100 -> 百条, 123 -> 百二十三条; not_followed_by keeps 第十六条の二 from counting as a citation of art. 16, and not_preceded_by one naming another law (民法第九十条, 同法第三条, …号）第三条) or the supplementary provisions (附則第二条)"
       },
       "scope": {
         "trailer": "Applies",
