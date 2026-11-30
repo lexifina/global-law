@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T20:38:15Z",
+ "generated": "2026-11-30T20:43:20Z",
  "updates": "running",
- "last_pass": "2026-11-30T20:38:15Z",
+ "last_pass": "2026-11-30T20:43:20Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T20:38:15Z",
- "last_published": "2026-11-30T20:38:15Z",
+ "last_successful_pass": "2026-11-30T20:43:20Z",
+ "last_published": "2026-11-30T20:43:20Z",
  "published_last_24h": {
-  "commits": 88,
-  "corpora_moved": 17,
+  "commits": 105,
+  "corpora_moved": 6,
   "corpora_added": 0
  },
  "held_back": [
@@ -17,7 +17,6 @@
   "algeria-law-caselaw",
   "andorra-law",
   "andorra-law-caselaw",
-  "angola-law",
   "angola-law-caselaw",
   "antigua-and-barbuda-law",
   "antigua-and-barbuda-law-caselaw",
@@ -42,7 +41,6 @@
   "bermuda-law-caselaw",
   "bolivia-law",
   "bosnia-and-herzegovina-law",
-  "botswana-law",
   "brazil-law",
   "british-virgin-islands-law",
   "british-virgin-islands-law-caselaw",
@@ -235,9 +233,7 @@
   "russia-samara-law",
   "russia-saratov-law",
   "russia-stavropol-law",
-  "russia-sverdlovsk-law",
   "russia-tambov-law",
-  "russia-tatarstan-law",
   "russia-tomsk-law",
   "russia-tula-law",
   "russia-tver-law",
@@ -324,11 +320,9 @@
   "switzerland-winterthur-city-law",
   "switzerland-zug-law",
   "syria-law",
-  "tajikistan-caselaw",
   "tajikistan-law",
   "tanzania-law",
   "tanzania-law-caselaw",
-  "thailand-law",
   "timor-leste-law-caselaw",
   "togo-law",
   "togo-law-caselaw",
@@ -345,6 +339,7 @@
   "united-arab-emirates-law",
   "united-states-alabama-law",
   "united-states-arizona-law",
+  "united-states-arkansas-law",
   "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -433,11 +428,6 @@
   {
    "corpus": "andorra-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "angola-law",
-   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -557,11 +547,6 @@
   },
   {
    "corpus": "bosnia-and-herzegovina-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "botswana-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1526,17 +1511,7 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "russia-sverdlovsk-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "russia-tambov-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-tatarstan-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1971,11 +1946,6 @@
    "since": "2026-11-26"
   },
   {
-   "corpus": "tajikistan-caselaw",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "tajikistan-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1987,11 +1957,6 @@
   },
   {
    "corpus": "tanzania-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "thailand-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -2076,6 +2041,11 @@
    "since": "2026-11-30"
   },
   {
+   "corpus": "united-states-arkansas-law",
+   "reason": "not-fast-forward",
+   "since": "2026-11-30"
+  },
+  {
    "corpus": "united-states-california-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -2087,7 +2057,7 @@
   },
   {
    "corpus": "united-states-california-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -2162,7 +2132,7 @@
   },
   {
    "corpus": "united-states-indiana-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -2292,7 +2262,7 @@
   },
   {
    "corpus": "united-states-south-carolina-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -2327,7 +2297,7 @@
   },
   {
    "corpus": "united-states-virginia-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -2392,9 +2362,9 @@
   }
  ],
  "freshness": {
-  "current": 389,
-  "pending-change": 276,
-  "stale": 316,
+  "current": 391,
+  "pending-change": 272,
+  "stale": 318,
   "unverified": 9,
   "source-unavailable": 1
  },
