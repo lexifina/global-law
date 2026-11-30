@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T23:35:14Z",
+ "generated": "2026-11-30T23:39:48Z",
  "updates": "running",
- "last_pass": "2026-11-30T23:35:14Z",
+ "last_pass": "2026-11-30T23:39:48Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T23:35:14Z",
- "last_published": "2026-11-30T23:35:14Z",
+ "last_successful_pass": "2026-11-30T23:39:48Z",
+ "last_published": "2026-11-30T23:39:48Z",
  "published_last_24h": {
-  "commits": 266,
-  "corpora_moved": 8,
+  "commits": 268,
+  "corpora_moved": 9,
   "corpora_added": 1
  },
  "held_back": [
@@ -144,7 +144,6 @@
   "russia-lipetsk-law",
   "russia-mari-el-law",
   "russia-mordovia-law",
-  "russia-novgorod-law",
   "russia-penza-law",
   "russia-pskov-law",
   "russia-rostov-law",
@@ -179,9 +178,7 @@
   "switzerland-huenenberg-city-law",
   "switzerland-kloten-city-law",
   "switzerland-menzingen-city-law",
-  "switzerland-nidau-city-law",
   "switzerland-oberrieden-city-law",
-  "switzerland-solothurn-city-law",
   "switzerland-thurgau-law",
   "syria-law",
   "tanzania-law-caselaw",
@@ -933,11 +930,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "russia-novgorod-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "russia-penza-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1108,17 +1100,7 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "switzerland-nidau-city-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "switzerland-oberrieden-city-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "switzerland-solothurn-city-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1364,7 +1346,7 @@
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1449,7 +1431,7 @@
   },
   {
    "corpus": "united-states-puerto-rico-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1564,8 +1546,8 @@
   }
  ],
  "freshness": {
-  "current": 478,
-  "pending-change": 137,
+  "current": 481,
+  "pending-change": 134,
   "stale": 362,
   "unverified": 13,
   "source-unavailable": 1
