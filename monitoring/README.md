@@ -9,15 +9,15 @@ change as a commit dated the day it takes effect. Then, every 15 minutes, a pass
 and publishes the result below.
 
 <!-- status-summary -->
-**Updates: running**: last published 2026-11-30 22:35 UTC; status refreshed 2026-11-30 22:35 UTC.
+**Updates: running**: last published 2026-11-30 22:40 UTC; status refreshed 2026-11-30 22:40 UTC.
 
 | | |
 | --- | --- |
-| Last 24 hours | 213 commits: 10 corpus updates, 1 corpora added |
-| Last successful pass | 2026-11-30 22:35 UTC |
-| Not pinned yet | `austria-bundesverwaltungsgericht-caselaw` (held by the maintainers, since 2026-11-07), `austria-justiz-caselaw` (held by the maintainers, since 2026-11-07), `austria-landesverwaltungsgerichte-caselaw` (held by the maintainers, since 2026-11-07), `austria-oberster-gerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verfassungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verwaltungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `bahrain-law` (it failed a check, since 2026-11-26), `costa-rica-law` (its history was rewritten: the new commit does not follow the pinned one, since 2026-11-26) and 291 more |
+| Last 24 hours | 217 commits: 10 corpus updates, 1 corpora added |
+| Last successful pass | 2026-11-30 22:40 UTC |
+| Not pinned yet | `austria-bundesverwaltungsgericht-caselaw` (held by the maintainers, since 2026-11-07), `austria-justiz-caselaw` (held by the maintainers, since 2026-11-07), `austria-landesverwaltungsgerichte-caselaw` (held by the maintainers, since 2026-11-07), `austria-oberster-gerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verfassungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verwaltungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `bahrain-law` (it failed a check, since 2026-11-26), `costa-rica-law` (its history was rewritten: the new commit does not follow the pinned one, since 2026-11-26) and 289 more |
 | Official sources not answering | Portalul legislativ (legislatie.just.ro), Ministerul Justiției (`romania/national/acts`, since 2026-11-08) |
-| Freshness | 448 of 991 corpora current, 352 stale, 12 unverified ([FRESHNESS.md](../FRESHNESS.md)) |
+| Freshness | 448 of 991 corpora current, 354 stale, 12 unverified ([FRESHNESS.md](../FRESHNESS.md)) |
 <!-- /status-summary -->
 
 ## What each pass does
