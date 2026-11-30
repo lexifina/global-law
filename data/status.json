@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T22:25:04Z",
+ "generated": "2026-11-30T22:28:23Z",
  "updates": "running",
- "last_pass": "2026-11-30T22:25:04Z",
+ "last_pass": "2026-11-30T22:28:23Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T22:25:04Z",
- "last_published": "2026-11-30T22:25:04Z",
+ "last_successful_pass": "2026-11-30T22:28:23Z",
+ "last_published": "2026-11-30T22:28:23Z",
  "published_last_24h": {
-  "commits": 203,
+  "commits": 206,
   "corpora_moved": 9,
   "corpora_added": 1
  },
@@ -68,7 +68,6 @@
   "ghana-law",
   "gibraltar-law-caselaw",
   "greece-law",
-  "grenada-law",
   "guatemala-law-caselaw",
   "guernsey-law",
   "guernsey-law-caselaw",
@@ -151,7 +150,6 @@
   "russia-chechnya-law",
   "russia-chelyabinsk-law",
   "russia-chukotka-law",
-  "russia-chuvashia-law",
   "russia-ingushetia-law",
   "russia-irkutsk-law",
   "russia-ivanovo-law",
@@ -217,7 +215,6 @@
   "suriname-law",
   "suriname-law-caselaw",
   "switzerland-aargau-law",
-  "switzerland-appenzell-ausserrhoden-law",
   "switzerland-appenzell-innerrhoden-law",
   "switzerland-basel-landschaft-law",
   "switzerland-bern-law",
@@ -603,11 +600,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "grenada-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "guatemala-law-caselaw",
    "reason": "check-failed",
    "since": "2026-11-30"
@@ -824,7 +816,7 @@
   },
   {
    "corpus": "marshall-islands-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1014,11 +1006,6 @@
   },
   {
    "corpus": "russia-chukotka-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-chuvashia-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1348,11 +1335,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "switzerland-appenzell-ausserrhoden-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "switzerland-appenzell-innerrhoden-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1444,7 +1426,7 @@
   },
   {
    "corpus": "tanzania-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1594,7 +1576,7 @@
   },
   {
    "corpus": "united-states-georgia-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1604,7 +1586,7 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1694,12 +1676,12 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-new-jersey-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1729,7 +1711,7 @@
   },
   {
    "corpus": "united-states-northern-mariana-islands-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1779,7 +1761,7 @@
   },
   {
    "corpus": "united-states-utah-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1864,9 +1846,9 @@
   }
  ],
  "freshness": {
-  "current": 441,
-  "pending-change": 187,
-  "stale": 349,
+  "current": 443,
+  "pending-change": 184,
+  "stale": 350,
   "unverified": 13,
   "source-unavailable": 1
  },
