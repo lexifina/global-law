@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T22:13:19Z",
+ "generated": "2026-11-30T22:17:45Z",
  "updates": "running",
- "last_pass": "2026-11-30T22:13:19Z",
+ "last_pass": "2026-11-30T22:17:45Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T22:13:19Z",
- "last_published": "2026-11-30T22:13:19Z",
+ "last_successful_pass": "2026-11-30T22:17:45Z",
+ "last_published": "2026-11-30T22:17:45Z",
  "published_last_24h": {
-  "commits": 190,
+  "commits": 193,
   "corpora_moved": 9,
   "corpora_added": 1
  },
@@ -57,7 +57,6 @@
   "egypt-law",
   "equatorial-guinea-law",
   "equatorial-guinea-law-caselaw",
-  "estonia-law",
   "eswatini-law",
   "ethiopia-law-caselaw",
   "france-law",
@@ -163,7 +162,6 @@
   "russia-kalmykia-law",
   "russia-kamchatka-law",
   "russia-kostroma-law",
-  "russia-krasnodar-law",
   "russia-krasnoyarsk-law",
   "russia-kursk-law",
   "russia-law",
@@ -208,8 +206,6 @@
   "south-korea-law-caselaw",
   "spain-andalusia-law",
   "spain-balearic-islands-law",
-  "spain-basque-country-law",
-  "spain-canary-islands-law",
   "spain-castile-and-leon-law",
   "spain-castile-la-mancha-law",
   "spain-catalonia-law",
@@ -263,6 +259,7 @@
   "united-arab-emirates-law",
   "united-states-alabama-law",
   "united-states-alaska-law",
+  "united-states-arizona-law",
   "united-states-arkansas-law",
   "united-states-california-law",
   "united-states-california-regulations-law",
@@ -555,11 +552,6 @@
   {
    "corpus": "equatorial-guinea-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "estonia-law",
-   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1088,11 +1080,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "russia-krasnodar-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "russia-krasnoyarsk-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1309,16 +1296,6 @@
   },
   {
    "corpus": "spain-balearic-islands-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "spain-basque-country-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "spain-canary-islands-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1588,6 +1565,11 @@
    "since": "2026-11-30"
   },
   {
+   "corpus": "united-states-arizona-law",
+   "reason": "not-fast-forward",
+   "since": "2026-11-30"
+  },
+  {
    "corpus": "united-states-arkansas-law",
    "reason": "not-fast-forward",
    "since": "2026-11-30"
@@ -1599,7 +1581,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1659,7 +1641,7 @@
   },
   {
    "corpus": "united-states-georgia-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1724,7 +1706,7 @@
   },
   {
    "corpus": "united-states-michigan-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1734,7 +1716,7 @@
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1789,7 +1771,7 @@
   },
   {
    "corpus": "united-states-northern-mariana-islands-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1819,7 +1801,7 @@
   },
   {
    "corpus": "united-states-puerto-rico-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1839,12 +1821,12 @@
   },
   {
    "corpus": "united-states-utah-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
    "corpus": "united-states-utah-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1859,7 +1841,7 @@
   },
   {
    "corpus": "united-states-virginia-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -1924,10 +1906,10 @@
   }
  ],
  "freshness": {
-  "current": 435,
-  "pending-change": 198,
+  "current": 438,
+  "pending-change": 196,
   "stale": 343,
-  "unverified": 14,
+  "unverified": 13,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
