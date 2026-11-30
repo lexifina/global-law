@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T23:05:07Z",
+ "generated": "2026-11-30T23:07:19Z",
  "updates": "running",
- "last_pass": "2026-11-30T23:05:07Z",
+ "last_pass": "2026-11-30T23:07:19Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T23:05:07Z",
- "last_published": "2026-11-30T23:05:07Z",
+ "last_successful_pass": "2026-11-30T23:07:19Z",
+ "last_published": "2026-11-30T23:07:19Z",
  "published_last_24h": {
-  "commits": 242,
-  "corpora_moved": 9,
+  "commits": 245,
+  "corpora_moved": 8,
   "corpora_added": 1
  },
  "held_back": [
@@ -194,8 +194,6 @@
   "suriname-law-caselaw",
   "switzerland-aargau-law",
   "switzerland-appenzell-innerrhoden-law",
-  "switzerland-basel-landschaft-law",
-  "switzerland-bern-law",
   "switzerland-huenenberg-city-law",
   "switzerland-kloten-city-law",
   "switzerland-menzingen-city-law",
@@ -1204,16 +1202,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "switzerland-basel-landschaft-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "switzerland-bern-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
    "corpus": "switzerland-huenenberg-city-law",
    "reason": "check-running",
    "since": "2026-11-30"
@@ -1415,7 +1403,7 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-11-30"
   },
   {
@@ -1690,8 +1678,8 @@
   }
  ],
  "freshness": {
-  "current": 459,
-  "pending-change": 158,
+  "current": 461,
+  "pending-change": 156,
   "stale": 360,
   "unverified": 13,
   "source-unavailable": 1
