@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-11-30T22:43:23Z",
+ "generated": "2026-11-30T22:46:12Z",
  "updates": "running",
- "last_pass": "2026-11-30T22:43:23Z",
+ "last_pass": "2026-11-30T22:46:12Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-11-30T22:43:23Z",
- "last_published": "2026-11-30T22:43:23Z",
+ "last_successful_pass": "2026-11-30T22:46:12Z",
+ "last_published": "2026-11-30T22:46:12Z",
  "published_last_24h": {
-  "commits": 221,
-  "corpora_moved": 10,
+  "commits": 225,
+  "corpora_moved": 9,
   "corpora_added": 1
  },
  "held_back": [
@@ -144,8 +144,6 @@
   "russia-belgorod-law",
   "russia-buryatia-law",
   "russia-chechnya-law",
-  "russia-chelyabinsk-law",
-  "russia-chukotka-law",
   "russia-irkutsk-law",
   "russia-kaliningrad-law",
   "russia-kalmykia-law",
@@ -845,7 +843,7 @@
   },
   {
    "corpus": "new-zealand-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-11-30"
   },
   {
@@ -965,16 +963,6 @@
   },
   {
    "corpus": "russia-chechnya-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-chelyabinsk-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "russia-chukotka-law",
    "reason": "check-running",
    "since": "2026-11-30"
   },
@@ -1435,7 +1423,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1670,7 +1658,7 @@
   },
   {
    "corpus": "united-states-puerto-rico-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-11-30"
   },
   {
@@ -1780,9 +1768,9 @@
   }
  ],
  "freshness": {
-  "current": 451,
-  "pending-change": 173,
-  "stale": 354,
+  "current": 453,
+  "pending-change": 170,
+  "stale": 355,
   "unverified": 12,
   "source-unavailable": 1
  },
