@@ -3,13 +3,13 @@
 This page moved to [monitoring/](monitoring/), with a short film of how it works.
 
 <!-- status-summary -->
-**Updates: running**: last published 2026-12-01 23:51 UTC; status refreshed 2026-12-01 23:51 UTC.
+**Updates: running**: last published 2026-12-01 23:53 UTC; status refreshed 2026-12-01 23:53 UTC.
 
 | | |
 | --- | --- |
-| Last 24 hours | 556 commits: 13 corpus updates, 7 corpora added |
-| Last successful pass | 2026-12-01 23:51 UTC |
-| Not pinned yet | `austria-bundesverwaltungsgericht-caselaw` (held by the maintainers, since 2026-11-07), `austria-justiz-caselaw` (held by the maintainers, since 2026-11-07), `austria-landesverwaltungsgerichte-caselaw` (held by the maintainers, since 2026-11-07), `austria-oberster-gerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verfassungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verwaltungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26) and 191 more |
+| Last 24 hours | 555 commits: 15 corpus updates, 7 corpora added |
+| Last successful pass | 2026-12-01 23:53 UTC |
+| Not pinned yet | `austria-bundesverwaltungsgericht-caselaw` (held by the maintainers, since 2026-11-07), `austria-justiz-caselaw` (held by the maintainers, since 2026-11-07), `austria-landesverwaltungsgerichte-caselaw` (held by the maintainers, since 2026-11-07), `austria-oberster-gerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verfassungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verwaltungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26) and 188 more |
 | Official sources not answering | Portalul legislativ (legislatie.just.ro), Ministerul Justiției (`romania/national/acts`, since 2026-11-08) |
-| Freshness | 490 of 1005 corpora current, 379 stale, 14 unverified ([FRESHNESS.md](FRESHNESS.md)) |
+| Freshness | 491 of 1005 corpora current, 381 stale, 14 unverified ([FRESHNESS.md](FRESHNESS.md)) |
 <!-- /status-summary -->

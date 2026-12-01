@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T23:51:15Z",
+ "generated": "2026-12-01T23:53:51Z",
  "updates": "running",
- "last_pass": "2026-12-01T23:51:15Z",
+ "last_pass": "2026-12-01T23:53:51Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T23:51:15Z",
- "last_published": "2026-12-01T23:51:15Z",
+ "last_successful_pass": "2026-12-01T23:53:51Z",
+ "last_published": "2026-12-01T23:53:51Z",
  "published_last_24h": {
-  "commits": 556,
-  "corpora_moved": 13,
+  "commits": 555,
+  "corpora_moved": 15,
   "corpora_added": 7
  },
  "held_back": [
@@ -128,7 +128,6 @@
   "united-states-alaska-law",
   "united-states-american-samoa-law",
   "united-states-bankruptcy-caselaw",
-  "united-states-ca5-caselaw",
   "united-states-ca9-caselaw",
   "united-states-ca9-district-caselaw",
   "united-states-cadc-caselaw",
@@ -137,8 +136,6 @@
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
-  "united-states-colorado-caselaw",
-  "united-states-connecticut-appellate-caselaw",
   "united-states-connecticut-caselaw",
   "united-states-connecticut-law",
   "united-states-dakota-territory-caselaw",
@@ -794,11 +791,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-ca5-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-ca9-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -836,16 +828,6 @@
   {
    "corpus": "united-states-california-session-laws-law",
    "reason": "held-by-maintainers",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-colorado-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-connecticut-appellate-caselaw",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1210,9 +1192,9 @@
   }
  ],
  "freshness": {
-  "current": 490,
-  "pending-change": 121,
-  "stale": 379,
+  "current": 491,
+  "pending-change": 118,
+  "stale": 381,
   "unverified": 14,
   "source-unavailable": 1
  },
