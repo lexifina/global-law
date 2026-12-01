@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T00:21:51Z",
+ "generated": "2026-12-01T00:25:07Z",
  "updates": "running",
- "last_pass": "2026-12-01T00:21:51Z",
+ "last_pass": "2026-12-01T00:25:07Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T00:21:51Z",
- "last_published": "2026-12-01T00:21:51Z",
+ "last_successful_pass": "2026-12-01T00:25:07Z",
+ "last_published": "2026-12-01T00:25:07Z",
  "published_last_24h": {
-  "commits": 291,
+  "commits": 292,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -160,7 +160,6 @@
   "switzerland-appenzell-innerrhoden-law",
   "switzerland-menzingen-city-law",
   "switzerland-oberrieden-city-law",
-  "switzerland-thurgau-law",
   "syria-law",
   "tanzania-law-caselaw",
   "timor-leste-law-caselaw",
@@ -236,6 +235,7 @@
   "united-states-south-dakota-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
+  "united-states-utah-constitution-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
   "united-states-vermont-law",
@@ -532,7 +532,7 @@
   },
   {
    "corpus": "guatemala-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -957,7 +957,7 @@
   },
   {
    "corpus": "sri-lanka-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -992,11 +992,6 @@
   },
   {
    "corpus": "switzerland-oberrieden-city-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "switzerland-thurgau-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1037,7 +1032,7 @@
   },
   {
    "corpus": "turkmenistan-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1192,7 +1187,7 @@
   },
   {
    "corpus": "united-states-indiana-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1367,12 +1362,17 @@
   },
   {
    "corpus": "united-states-texas-regulations-law",
-   "reason": "check-running",
-   "since": "2026-11-30"
+   "reason": "check-failed",
+   "since": "2026-12-01"
   },
   {
    "corpus": "united-states-texas-session-laws-law",
    "reason": "check-failed",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-utah-constitution-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1462,8 +1462,8 @@
   }
  ],
  "freshness": {
-  "current": 453,
-  "pending-change": 116,
+  "current": 454,
+  "pending-change": 115,
   "stale": 408,
   "unverified": 13,
   "source-unavailable": 1
