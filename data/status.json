@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T06:53:04Z",
+ "generated": "2026-12-01T06:55:04Z",
  "updates": "running",
- "last_pass": "2026-12-01T06:53:04Z",
+ "last_pass": "2026-12-01T06:55:04Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T06:53:04Z",
- "last_published": "2026-12-01T06:53:04Z",
+ "last_successful_pass": "2026-12-01T06:55:04Z",
+ "last_published": "2026-12-01T06:55:04Z",
  "published_last_24h": {
-  "commits": 407,
-  "corpora_moved": 10,
+  "commits": 411,
+  "corpora_moved": 8,
   "corpora_added": 1
  },
  "held_back": [
@@ -165,8 +165,6 @@
   "russia-tyumen-law",
   "russia-vladimir-law",
   "russia-voronezh-law",
-  "russia-yaroslavl-law",
-  "russia-zabaykalsky-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
   "saint-kitts-and-nevis-law-caselaw",
@@ -1054,16 +1052,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-yaroslavl-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-zabaykalsky-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "rwanda-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -1660,8 +1648,8 @@
   }
  ],
  "freshness": {
-  "current": 415,
-  "pending-change": 148,
+  "current": 417,
+  "pending-change": 146,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
