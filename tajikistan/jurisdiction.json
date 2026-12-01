@@ -7,14 +7,20 @@
   "iso_path": "tj",
   "path": "tajikistan",
   "jurisdictions": [
+    "tajikistan/caselaw",
     "tajikistan/national"
   ],
   "corpora": [],
   "histories": [
-    "current-only"
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/tajikistan",
   "repos": [
+    {
+      "path": "tajikistan/caselaw/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/tajikistan-caselaw"
+    },
     {
       "path": "tajikistan/national/acts",
       "kind": "legislation, whole country",

@@ -7,12 +7,18 @@
   "iso_path": "by",
   "path": "belarus",
   "jurisdictions": [
+    "belarus/caselaw",
     "belarus/national"
   ],
   "corpora": [],
   "histories": [],
   "page": "https://github.com/lexifina/global-law/tree/main/belarus",
   "repos": [
+    {
+      "path": "belarus/caselaw/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/belarus-caselaw"
+    },
     {
       "path": "belarus/national/acts",
       "kind": "legislation, whole country",

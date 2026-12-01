@@ -7,6 +7,7 @@
   "iso_path": "sl",
   "path": "sierra-leone",
   "jurisdictions": [
+    "sierra-leone/law-caselaw",
     "sierra-leone/national"
   ],
   "corpora": [],
@@ -15,6 +16,11 @@
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/sierra-leone",
   "repos": [
+    {
+      "path": "sierra-leone/law-caselaw/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/sierra-leone-law-caselaw"
+    },
     {
       "path": "sierra-leone/national/acts",
       "kind": "legislation, whole country",

@@ -7,6 +7,7 @@
   "iso_path": "sg",
   "path": "singapore",
   "jurisdictions": [
+    "singapore/caselaw",
     "singapore/national"
   ],
   "corpora": [],
@@ -15,6 +16,11 @@
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/singapore",
   "repos": [
+    {
+      "path": "singapore/caselaw/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/singapore-caselaw"
+    },
     {
       "path": "singapore/national/acts",
       "kind": "legislation, whole country",
