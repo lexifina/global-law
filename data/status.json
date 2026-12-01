@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T23:21:40Z",
+ "generated": "2026-12-01T23:24:10Z",
  "updates": "running",
- "last_pass": "2026-12-01T23:21:40Z",
+ "last_pass": "2026-12-01T23:24:10Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T23:21:40Z",
- "last_published": "2026-12-01T23:21:40Z",
+ "last_successful_pass": "2026-12-01T23:24:10Z",
+ "last_published": "2026-12-01T23:24:10Z",
  "published_last_24h": {
   "commits": 523,
-  "corpora_moved": 14,
+  "corpora_moved": 25,
   "corpora_added": 7
  },
  "held_back": [
@@ -149,8 +149,6 @@
   "united-states-delaware-other-courts-caselaw",
   "united-states-delaware-regulations-law",
   "united-states-delaware-session-laws-law",
-  "united-states-district-of-columbia-appellate-caselaw",
-  "united-states-district-of-columbia-other-courts-caselaw",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
   "united-states-florida-appellate-caselaw",
@@ -158,11 +156,13 @@
   "united-states-florida-other-courts-caselaw",
   "united-states-florida-regulations-law",
   "united-states-florida-session-laws-law",
+  "united-states-georgia-appellate-caselaw",
   "united-states-georgia-law",
   "united-states-guam-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
-  "united-states-illinois-law",
+  "united-states-hawaii-caselaw",
+  "united-states-idaho-appellate-caselaw",
   "united-states-indiana-constitution-law",
   "united-states-indiana-law",
   "united-states-indiana-regulations-law",
@@ -172,8 +172,10 @@
   "united-states-michigan-law",
   "united-states-minnesota-law",
   "united-states-mississippi-law",
-  "united-states-new-hampshire-law",
-  "united-states-new-jersey-appellate-caselaw",
+  "united-states-missouri-caselaw",
+  "united-states-montana-caselaw",
+  "united-states-nebraska-caselaw",
+  "united-states-new-hampshire-caselaw",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
@@ -212,7 +214,6 @@
   "united-states-virgin-islands-law",
   "united-states-virginia-law",
   "united-states-virginia-other-courts-caselaw",
-  "united-states-washington-law",
   "united-states-west-virginia-law",
   "united-states-wisconsin-law",
   "united-states-wyoming-caselaw",
@@ -909,16 +910,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-district-of-columbia-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-district-of-columbia-other-courts-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-district-of-columbia-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -954,6 +945,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-georgia-appellate-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-georgia-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -974,7 +970,12 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-illinois-law",
+   "corpus": "united-states-hawaii-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-idaho-appellate-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1024,12 +1025,22 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-hampshire-law",
+   "corpus": "united-states-missouri-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-jersey-appellate-caselaw",
+   "corpus": "united-states-montana-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-nebraska-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-hampshire-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1224,11 +1235,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-washington-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-west-virginia-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1270,8 +1276,8 @@
   }
  ],
  "freshness": {
-  "current": 479,
-  "pending-change": 131,
+  "current": 478,
+  "pending-change": 132,
   "stale": 380,
   "unverified": 14,
   "source-unavailable": 1
