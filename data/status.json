@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T02:50:24Z",
+ "generated": "2026-12-01T03:04:36Z",
  "updates": "running",
- "last_pass": "2026-12-01T02:50:24Z",
+ "last_pass": "2026-12-01T03:04:36Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T02:50:24Z",
- "last_published": "2026-12-01T02:50:24Z",
+ "last_successful_pass": "2026-12-01T03:04:36Z",
+ "last_published": "2026-12-01T03:04:36Z",
  "published_last_24h": {
-  "commits": 304,
+  "commits": 305,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -240,7 +240,6 @@
   "uruguay-law",
   "uruguay-law-caselaw",
   "yemen-law",
-  "zambia-law",
   "zambia-law-caselaw",
   "zimbabwe-law",
   "zimbabwe-law-caselaw"
@@ -388,12 +387,12 @@
   },
   {
    "corpus": "cambodia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
    "corpus": "cameroon-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -448,7 +447,7 @@
   },
   {
    "corpus": "dr-congo-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -748,7 +747,7 @@
   },
   {
    "corpus": "nepal-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -868,7 +867,7 @@
   },
   {
    "corpus": "saint-lucia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -888,7 +887,7 @@
   },
   {
    "corpus": "senegal-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -968,7 +967,7 @@
   },
   {
    "corpus": "tonga-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1068,7 +1067,7 @@
   },
   {
    "corpus": "united-states-district-of-columbia-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1093,7 +1092,7 @@
   },
   {
    "corpus": "united-states-florida-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1108,7 +1107,7 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1228,7 +1227,7 @@
   },
   {
    "corpus": "united-states-new-jersey-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1293,7 +1292,7 @@
   },
   {
    "corpus": "united-states-puerto-rico-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1323,12 +1322,12 @@
   },
   {
    "corpus": "united-states-utah-constitution-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-utah-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1387,13 +1386,8 @@
    "since": "2026-11-26"
   },
   {
-   "corpus": "zambia-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "zambia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1409,8 +1403,8 @@
  ],
  "freshness": {
   "current": 459,
-  "pending-change": 106,
-  "stale": 412,
+  "pending-change": 105,
+  "stale": 413,
   "unverified": 13,
   "source-unavailable": 1
  },
