@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T08:12:25Z",
+ "generated": "2026-12-01T08:15:12Z",
  "updates": "running",
- "last_pass": "2026-12-01T08:12:25Z",
+ "last_pass": "2026-12-01T08:15:12Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T08:12:25Z",
- "last_published": "2026-12-01T08:12:25Z",
+ "last_successful_pass": "2026-12-01T08:15:12Z",
+ "last_published": "2026-12-01T08:15:12Z",
  "published_last_24h": {
-  "commits": 486,
-  "corpora_moved": 8,
+  "commits": 488,
+  "corpora_moved": 7,
   "corpora_added": 1
  },
  "held_back": [
@@ -63,7 +63,6 @@
   "gabon-law",
   "gabon-law-caselaw",
   "gambia-law-caselaw",
-  "germany-brandenburg-law",
   "germany-bremen-law",
   "germany-law",
   "germany-north-rhine-westphalia-law",
@@ -513,11 +512,6 @@
   {
    "corpus": "gambia-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "germany-brandenburg-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1492,8 +1486,8 @@
   }
  ],
  "freshness": {
-  "current": 443,
-  "pending-change": 120,
+  "current": 444,
+  "pending-change": 119,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
