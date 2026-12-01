@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T07:22:29Z",
+ "generated": "2026-12-01T07:24:38Z",
  "updates": "running",
- "last_pass": "2026-12-01T07:22:29Z",
+ "last_pass": "2026-12-01T07:24:38Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T07:22:29Z",
- "last_published": "2026-12-01T07:22:29Z",
+ "last_successful_pass": "2026-12-01T07:24:38Z",
+ "last_published": "2026-12-01T07:24:38Z",
  "published_last_24h": {
-  "commits": 447,
+  "commits": 448,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -177,7 +177,6 @@
   "switzerland-baar-city-law",
   "switzerland-ettingen-city-law",
   "switzerland-fribourg-law",
-  "switzerland-glarus-law",
   "switzerland-graubunden-law",
   "switzerland-huenenberg-city-law",
   "switzerland-ilanz-glion-city-law",
@@ -1121,11 +1120,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "switzerland-glarus-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "switzerland-graubunden-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1522,7 +1516,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1702,8 +1696,8 @@
   }
  ],
  "freshness": {
-  "current": 408,
-  "pending-change": 155,
+  "current": 409,
+  "pending-change": 154,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
