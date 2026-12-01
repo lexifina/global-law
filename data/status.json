@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T07:20:39Z",
+ "generated": "2026-12-01T07:22:29Z",
  "updates": "running",
- "last_pass": "2026-12-01T07:20:39Z",
+ "last_pass": "2026-12-01T07:22:29Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T07:20:39Z",
- "last_published": "2026-12-01T07:20:39Z",
+ "last_successful_pass": "2026-12-01T07:22:29Z",
+ "last_published": "2026-12-01T07:22:29Z",
  "published_last_24h": {
-  "commits": 446,
+  "commits": 447,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -175,7 +175,6 @@
   "suriname-law-caselaw",
   "switzerland-appenzell-ausserrhoden-law",
   "switzerland-baar-city-law",
-  "switzerland-bern-law",
   "switzerland-ettingen-city-law",
   "switzerland-fribourg-law",
   "switzerland-glarus-law",
@@ -1112,11 +1111,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "switzerland-bern-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "switzerland-ettingen-city-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1618,7 +1612,7 @@
   },
   {
    "corpus": "united-states-texas-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1708,8 +1702,8 @@
   }
  ],
  "freshness": {
-  "current": 407,
-  "pending-change": 156,
+  "current": 408,
+  "pending-change": 155,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
