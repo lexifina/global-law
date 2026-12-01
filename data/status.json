@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T05:54:45Z",
+ "generated": "2026-12-01T05:56:21Z",
  "updates": "running",
- "last_pass": "2026-12-01T05:54:45Z",
+ "last_pass": "2026-12-01T05:56:21Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T05:54:45Z",
- "last_published": "2026-12-01T05:54:45Z",
+ "last_successful_pass": "2026-12-01T05:56:21Z",
+ "last_published": "2026-12-01T05:56:21Z",
  "published_last_24h": {
-  "commits": 338,
-  "corpora_moved": 8,
+  "commits": 340,
+  "corpora_moved": 7,
   "corpora_added": 1
  },
  "held_back": [
@@ -149,6 +149,7 @@
   "sri-lanka-law-caselaw",
   "sudan-law",
   "suriname-law-caselaw",
+  "switzerland-basel-stadt-law",
   "switzerland-menzingen-city-law",
   "syria-law",
   "tanzania-law-caselaw",
@@ -929,6 +930,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "switzerland-basel-stadt-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "switzerland-menzingen-city-law",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -1020,7 +1026,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1095,7 +1101,7 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1390,8 +1396,8 @@
   }
  ],
  "freshness": {
-  "current": 460,
-  "pending-change": 103,
+  "current": 459,
+  "pending-change": 104,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
