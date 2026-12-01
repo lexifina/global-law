@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T03:33:39Z",
+ "generated": "2026-12-01T03:35:47Z",
  "updates": "running",
- "last_pass": "2026-12-01T03:33:39Z",
+ "last_pass": "2026-12-01T03:35:47Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T03:33:39Z",
- "last_published": "2026-12-01T03:33:39Z",
+ "last_successful_pass": "2026-12-01T03:35:47Z",
+ "last_published": "2026-12-01T03:35:47Z",
  "published_last_24h": {
-  "commits": 307,
+  "commits": 308,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -155,7 +155,6 @@
   "togo-law",
   "togo-law-caselaw",
   "tonga-law-caselaw",
-  "trinidad-and-tobago-law",
   "turkmenistan-law",
   "uae-abu-dhabi-law",
   "uae-dubai-law",
@@ -959,11 +958,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "trinidad-and-tobago-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "turkmenistan-law",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -990,7 +984,7 @@
   },
   {
    "corpus": "ukraine-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1020,7 +1014,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1210,12 +1204,12 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-new-jersey-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1391,8 +1385,8 @@
  ],
  "freshness": {
   "current": 461,
-  "pending-change": 103,
-  "stale": 413,
+  "pending-change": 102,
+  "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
  },
