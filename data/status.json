@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T23:26:22Z",
+ "generated": "2026-12-01T23:28:32Z",
  "updates": "running",
- "last_pass": "2026-12-01T23:26:22Z",
+ "last_pass": "2026-12-01T23:28:32Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T23:26:22Z",
- "last_published": "2026-12-01T23:26:22Z",
+ "last_successful_pass": "2026-12-01T23:28:32Z",
+ "last_published": "2026-12-01T23:28:32Z",
  "published_last_24h": {
-  "commits": 537,
-  "corpora_moved": 13,
+  "commits": 534,
+  "corpora_moved": 14,
   "corpora_added": 7
  },
  "held_back": [
@@ -180,10 +180,8 @@
   "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
-  "united-states-new-mexico-caselaw",
   "united-states-new-york-appellate-1714-1933-caselaw",
   "united-states-new-york-appellate-1934-1991-caselaw",
-  "united-states-new-york-appellate-1992-2018-caselaw",
   "united-states-new-york-city-law",
   "united-states-north-carolina-appellate-caselaw",
   "united-states-north-carolina-law",
@@ -1063,22 +1061,12 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-mexico-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-new-york-appellate-1714-1933-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-new-york-appellate-1934-1991-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-new-york-appellate-1992-2018-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1265,8 +1253,8 @@
  ],
  "freshness": {
   "current": 480,
-  "pending-change": 130,
-  "stale": 380,
+  "pending-change": 128,
+  "stale": 382,
   "unverified": 14,
   "source-unavailable": 1
  },
