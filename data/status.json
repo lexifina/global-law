@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T07:02:42Z",
+ "generated": "2026-12-01T07:04:42Z",
  "updates": "running",
- "last_pass": "2026-12-01T07:02:42Z",
+ "last_pass": "2026-12-01T07:04:42Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T07:02:42Z",
- "last_published": "2026-12-01T07:02:42Z",
+ "last_successful_pass": "2026-12-01T07:04:42Z",
+ "last_published": "2026-12-01T07:04:42Z",
  "published_last_24h": {
-  "commits": 421,
-  "corpora_moved": 10,
+  "commits": 425,
+  "corpora_moved": 12,
   "corpora_added": 1
  },
  "held_back": [
@@ -133,9 +133,7 @@
   "republic-of-congo-law-caselaw",
   "russia-altai-krai-law",
   "russia-altai-republic-law",
-  "russia-buryatia-law",
   "russia-chelyabinsk-law",
-  "russia-chuvashia-law",
   "russia-kalmykia-law",
   "russia-kemerovo-law",
   "russia-khabarovsk-law",
@@ -186,10 +184,21 @@
   "switzerland-aargau-law",
   "switzerland-appenzell-ausserrhoden-law",
   "switzerland-baar-city-law",
-  "switzerland-bad-ragaz-city-law",
   "switzerland-basel-landschaft-law",
   "switzerland-basel-stadt-law",
+  "switzerland-bern-law",
+  "switzerland-ettingen-city-law",
+  "switzerland-fribourg-law",
+  "switzerland-glarus-law",
+  "switzerland-graubunden-law",
+  "switzerland-huenenberg-city-law",
+  "switzerland-ilanz-glion-city-law",
+  "switzerland-kloten-city-law",
+  "switzerland-lucerne-law",
   "switzerland-menzingen-city-law",
+  "switzerland-muttenz-city-law",
+  "switzerland-nidau-city-law",
+  "switzerland-nidwalden-law",
   "syria-law",
   "tanzania-law-caselaw",
   "timor-leste-law-caselaw",
@@ -889,17 +898,7 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-buryatia-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-chelyabinsk-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-chuvashia-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1154,11 +1153,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "switzerland-bad-ragaz-city-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "switzerland-basel-landschaft-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1169,8 +1163,68 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "switzerland-bern-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-ettingen-city-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-fribourg-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-glarus-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-graubunden-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-huenenberg-city-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-ilanz-glion-city-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-kloten-city-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-lucerne-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "switzerland-menzingen-city-law",
-   "reason": "check-failed",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-muttenz-city-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-nidau-city-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-nidwalden-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1260,7 +1314,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1450,7 +1504,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1630,8 +1684,8 @@
   }
  ],
  "freshness": {
-  "current": 420,
-  "pending-change": 143,
+  "current": 411,
+  "pending-change": 152,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
