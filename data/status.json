@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T05:22:13Z",
+ "generated": "2026-12-01T05:24:29Z",
  "updates": "running",
- "last_pass": "2026-12-01T05:22:13Z",
+ "last_pass": "2026-12-01T05:24:29Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T05:22:13Z",
- "last_published": "2026-12-01T05:22:13Z",
+ "last_successful_pass": "2026-12-01T05:24:29Z",
+ "last_published": "2026-12-01T05:24:29Z",
  "published_last_24h": {
-  "commits": 317,
-  "corpora_moved": 7,
+  "commits": 318,
+  "corpora_moved": 8,
   "corpora_added": 1
  },
  "held_back": [
@@ -96,6 +96,7 @@
   "lebanon-law",
   "liberia-law-caselaw",
   "libya-law-caselaw",
+  "luxembourg-law",
   "macau-law",
   "madagascar-law-caselaw",
   "malawi-law-caselaw",
@@ -129,8 +130,6 @@
   "qatar-law",
   "republic-of-congo-law",
   "republic-of-congo-law-caselaw",
-  "russia-belgorod-law",
-  "russia-bryansk-law",
   "russia-law",
   "russia-law-caselaw",
   "rwanda-law-caselaw",
@@ -665,6 +664,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "luxembourg-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "macau-law",
    "reason": "not-fast-forward",
    "since": "2026-11-30"
@@ -827,16 +831,6 @@
   {
    "corpus": "republic-of-congo-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-belgorod-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-bryansk-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1126,7 +1120,7 @@
   },
   {
    "corpus": "united-states-indiana-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1396,8 +1390,8 @@
   }
  ],
  "freshness": {
-  "current": 459,
-  "pending-change": 104,
+  "current": 460,
+  "pending-change": 103,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
