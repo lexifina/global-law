@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T03:04:36Z",
+ "generated": "2026-12-01T03:13:54Z",
  "updates": "running",
- "last_pass": "2026-12-01T03:04:36Z",
+ "last_pass": "2026-12-01T03:13:54Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T03:04:36Z",
- "last_published": "2026-12-01T03:04:36Z",
+ "last_successful_pass": "2026-12-01T03:13:54Z",
+ "last_published": "2026-12-01T03:13:54Z",
  "published_last_24h": {
-  "commits": 305,
+  "commits": 306,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -132,7 +132,6 @@
   "republic-of-congo-law-caselaw",
   "russia-law",
   "russia-law-caselaw",
-  "russia-pskov-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
   "saint-kitts-and-nevis-law-caselaw",
@@ -677,7 +676,7 @@
   },
   {
    "corpus": "madagascar-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -722,7 +721,7 @@
   },
   {
    "corpus": "micronesia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -846,13 +845,8 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-pskov-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "rwanda-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1072,7 +1066,7 @@
   },
   {
    "corpus": "united-states-district-of-columbia-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1092,7 +1086,7 @@
   },
   {
    "corpus": "united-states-florida-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1107,7 +1101,7 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1132,7 +1126,7 @@
   },
   {
    "corpus": "united-states-indiana-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1222,7 +1216,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1292,7 +1286,7 @@
   },
   {
    "corpus": "united-states-puerto-rico-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1312,7 +1306,7 @@
   },
   {
    "corpus": "united-states-texas-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1327,12 +1321,12 @@
   },
   {
    "corpus": "united-states-utah-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-utah-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1402,8 +1396,8 @@
   }
  ],
  "freshness": {
-  "current": 459,
-  "pending-change": 105,
+  "current": 460,
+  "pending-change": 104,
   "stale": 413,
   "unverified": 13,
   "source-unavailable": 1
