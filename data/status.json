@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T21:51:44Z",
+ "generated": "2026-12-01T21:52:22Z",
  "updates": "running",
- "last_pass": "2026-12-01T21:51:44Z",
+ "last_pass": "2026-12-01T21:52:22Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T21:51:44Z",
- "last_published": "2026-12-01T21:51:44Z",
+ "last_successful_pass": "2026-12-01T21:52:22Z",
+ "last_published": "2026-12-01T21:52:22Z",
  "published_last_24h": {
-  "commits": 441,
-  "corpora_moved": 17,
+  "commits": 443,
+  "corpora_moved": 16,
   "corpora_added": 5
  },
  "held_back": [
@@ -134,7 +134,6 @@
   "united-states-delaware-session-laws-law",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
-  "united-states-federal-rules-law",
   "united-states-florida-law",
   "united-states-florida-regulations-law",
   "united-states-florida-session-laws-law",
@@ -151,7 +150,6 @@
   "united-states-iowa-law",
   "united-states-kansas-law",
   "united-states-louisiana-law",
-  "united-states-missouri-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
@@ -796,11 +794,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-federal-rules-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-florida-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -877,11 +870,6 @@
   },
   {
    "corpus": "united-states-louisiana-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-missouri-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1042,8 +1030,8 @@
   }
  ],
  "freshness": {
-  "current": 484,
-  "pending-change": 90,
+  "current": 485,
+  "pending-change": 89,
   "stale": 408,
   "unverified": 16,
   "source-unavailable": 1
