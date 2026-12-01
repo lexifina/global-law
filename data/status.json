@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:43:31Z",
+ "generated": "2026-12-01T22:44:18Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:43:31Z",
+ "last_pass": "2026-12-01T22:44:18Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:43:31Z",
- "last_published": "2026-12-01T22:43:31Z",
+ "last_successful_pass": "2026-12-01T22:44:18Z",
+ "last_published": "2026-12-01T22:44:18Z",
  "published_last_24h": {
-  "commits": 452,
-  "corpora_moved": 25,
+  "commits": 465,
+  "corpora_moved": 14,
   "corpora_added": 7
  },
  "held_back": [
@@ -148,11 +148,9 @@
   "united-states-guam-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
-  "united-states-illinois-law",
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
-  "united-states-maine-law",
   "united-states-maryland-law",
   "united-states-massachusetts-law",
   "united-states-michigan-law",
@@ -884,11 +882,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-illinois-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-indiana-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -901,11 +894,6 @@
   {
    "corpus": "united-states-indiana-session-laws-law",
    "reason": "held-by-maintainers",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-maine-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1150,8 +1138,8 @@
   }
  ],
  "freshness": {
-  "current": 481,
-  "pending-change": 111,
+  "current": 483,
+  "pending-change": 109,
   "stale": 398,
   "unverified": 14,
   "source-unavailable": 1
