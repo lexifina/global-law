@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T18:18:34Z",
+ "generated": "2026-12-01T18:31:12Z",
  "updates": "running",
- "last_pass": "2026-12-01T18:18:34Z",
+ "last_pass": "2026-12-01T18:31:12Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T18:18:34Z",
- "last_published": "2026-12-01T18:18:34Z",
+ "last_successful_pass": "2026-12-01T18:31:12Z",
+ "last_published": "2026-12-01T18:31:12Z",
  "published_last_24h": {
-  "commits": 532,
+  "commits": 533,
   "corpora_moved": 9,
   "corpora_added": 2
  },
@@ -228,6 +228,7 @@
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
+  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
   "united-states-vermont-law",
@@ -1326,6 +1327,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-utah-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-utah-regulations-law",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -1403,9 +1409,9 @@
  ],
  "freshness": {
   "current": 466,
-  "pending-change": 106,
+  "pending-change": 107,
   "stale": 408,
-  "unverified": 18,
+  "unverified": 17,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
