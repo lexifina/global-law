@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T08:00:46Z",
+ "generated": "2026-12-01T08:02:37Z",
  "updates": "running",
- "last_pass": "2026-12-01T08:00:46Z",
+ "last_pass": "2026-12-01T08:02:37Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T08:00:46Z",
- "last_published": "2026-12-01T08:00:46Z",
+ "last_successful_pass": "2026-12-01T08:02:37Z",
+ "last_published": "2026-12-01T08:02:37Z",
  "published_last_24h": {
-  "commits": 474,
+  "commits": 476,
   "corpora_moved": 8,
   "corpora_added": 1
  },
@@ -167,10 +167,8 @@
   "switzerland-baar-city-law",
   "switzerland-huenenberg-city-law",
   "switzerland-menzingen-city-law",
-  "switzerland-obwalden-law",
   "switzerland-rapperswil-jona-city-law",
   "switzerland-rheinfelden-city-law",
-  "switzerland-schaffhausen-law",
   "switzerland-solothurn-city-law",
   "switzerland-solothurn-law",
   "switzerland-steinhausen-city-law",
@@ -1047,22 +1045,12 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "switzerland-obwalden-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "switzerland-rapperswil-jona-city-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
    "corpus": "switzerland-rheinfelden-city-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "switzerland-schaffhausen-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1558,8 +1546,8 @@
   }
  ],
  "freshness": {
-  "current": 432,
-  "pending-change": 131,
+  "current": 434,
+  "pending-change": 129,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
