@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T05:20:30Z",
+ "generated": "2026-12-01T05:22:13Z",
  "updates": "running",
- "last_pass": "2026-12-01T05:20:30Z",
+ "last_pass": "2026-12-01T05:22:13Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T05:20:30Z",
- "last_published": "2026-12-01T05:20:30Z",
+ "last_successful_pass": "2026-12-01T05:22:13Z",
+ "last_published": "2026-12-01T05:22:13Z",
  "published_last_24h": {
-  "commits": 316,
+  "commits": 317,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -129,7 +129,8 @@
   "qatar-law",
   "republic-of-congo-law",
   "republic-of-congo-law-caselaw",
-  "russia-astrakhan-law",
+  "russia-belgorod-law",
+  "russia-bryansk-law",
   "russia-law",
   "russia-law-caselaw",
   "rwanda-law-caselaw",
@@ -829,7 +830,12 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-astrakhan-law",
+   "corpus": "russia-belgorod-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-bryansk-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1080,7 +1086,7 @@
   },
   {
    "corpus": "united-states-florida-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1390,8 +1396,8 @@
   }
  ],
  "freshness": {
-  "current": 460,
-  "pending-change": 103,
+  "current": 459,
+  "pending-change": 104,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
