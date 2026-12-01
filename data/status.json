@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T06:38:59Z",
+ "generated": "2026-12-01T06:41:07Z",
  "updates": "running",
- "last_pass": "2026-12-01T06:38:59Z",
+ "last_pass": "2026-12-01T06:41:07Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T06:38:59Z",
- "last_published": "2026-12-01T06:38:59Z",
+ "last_successful_pass": "2026-12-01T06:41:07Z",
+ "last_published": "2026-12-01T06:41:07Z",
  "published_last_24h": {
-  "commits": 377,
-  "corpora_moved": 13,
+  "commits": 384,
+  "corpora_moved": 11,
   "corpora_added": 1
  },
  "held_back": [
@@ -131,12 +131,10 @@
   "republic-of-congo-law-caselaw",
   "russia-altai-krai-law",
   "russia-altai-republic-law",
-  "russia-arkhangelsk-law",
   "russia-astrakhan-law",
   "russia-buryatia-law",
   "russia-chechnya-law",
   "russia-chelyabinsk-law",
-  "russia-chukotka-law",
   "russia-chuvashia-law",
   "russia-dagestan-law",
   "russia-ivanovo-law",
@@ -205,16 +203,19 @@
   "spain-andalusia-law",
   "spain-aragon-law",
   "spain-asturias-law",
-  "spain-balearic-islands-law",
-  "spain-cantabria-law",
-  "spain-castile-and-leon-law",
   "spain-ceuta-law",
   "spain-galicia-law",
   "spain-la-rioja-law",
+  "spain-law",
+  "spain-madrid-law",
+  "spain-melilla-law",
+  "spain-murcia-law",
+  "spain-navarre-law",
   "sri-lanka-law-caselaw",
   "sudan-law",
   "suriname-law-caselaw",
   "switzerland-menzingen-city-law",
+  "switzerland-obwalden-law",
   "syria-law",
   "tanzania-law-caselaw",
   "timor-leste-law-caselaw",
@@ -904,11 +905,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-arkhangelsk-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-astrakhan-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -925,11 +921,6 @@
   },
   {
    "corpus": "russia-chelyabinsk-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-chukotka-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1274,21 +1265,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "spain-balearic-islands-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "spain-cantabria-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "spain-castile-and-leon-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "spain-ceuta-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1300,6 +1276,31 @@
   },
   {
    "corpus": "spain-la-rioja-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "spain-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "spain-madrid-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "spain-melilla-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "spain-murcia-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "spain-navarre-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1321,6 +1322,11 @@
   {
    "corpus": "switzerland-menzingen-city-law",
    "reason": "check-failed",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "switzerland-obwalden-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1690,7 +1696,7 @@
   },
   {
    "corpus": "united-states-texas-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1780,8 +1786,8 @@
   }
  ],
  "freshness": {
-  "current": 395,
-  "pending-change": 168,
+  "current": 394,
+  "pending-change": 169,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
