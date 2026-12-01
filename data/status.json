@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T06:17:40Z",
+ "generated": "2026-12-01T06:19:30Z",
  "updates": "running",
- "last_pass": "2026-12-01T06:17:40Z",
+ "last_pass": "2026-12-01T06:19:30Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T06:17:40Z",
- "last_published": "2026-12-01T06:17:40Z",
+ "last_successful_pass": "2026-12-01T06:19:30Z",
+ "last_published": "2026-12-01T06:19:30Z",
  "published_last_24h": {
-  "commits": 350,
+  "commits": 351,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -131,6 +131,7 @@
   "republic-of-congo-law-caselaw",
   "russia-law",
   "russia-law-caselaw",
+  "russia-tver-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
   "saint-kitts-and-nevis-law-caselaw",
@@ -838,6 +839,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "russia-tver-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "rwanda-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -1294,7 +1300,7 @@
   },
   {
    "corpus": "united-states-texas-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1384,8 +1390,8 @@
   }
  ],
  "freshness": {
-  "current": 461,
-  "pending-change": 102,
+  "current": 460,
+  "pending-change": 103,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
