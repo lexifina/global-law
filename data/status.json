@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T21:45:05Z",
+ "generated": "2026-12-01T21:45:53Z",
  "updates": "running",
- "last_pass": "2026-12-01T21:45:05Z",
+ "last_pass": "2026-12-01T21:45:53Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T21:45:05Z",
- "last_published": "2026-12-01T21:45:05Z",
+ "last_successful_pass": "2026-12-01T21:45:53Z",
+ "last_published": "2026-12-01T21:45:53Z",
  "published_last_24h": {
-  "commits": 430,
-  "corpora_moved": 22,
+  "commits": 437,
+  "corpora_moved": 17,
   "corpora_added": 3
  },
  "held_back": [
@@ -155,10 +155,8 @@
   "united-states-kansas-law",
   "united-states-louisiana-law",
   "united-states-maine-law",
-  "united-states-massachusetts-law",
   "united-states-missouri-law",
   "united-states-nebraska-law",
-  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
@@ -913,22 +911,12 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-massachusetts-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-missouri-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-nebraska-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-new-hampshire-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1114,8 +1102,8 @@
   }
  ],
  "freshness": {
-  "current": 476,
-  "pending-change": 100,
+  "current": 478,
+  "pending-change": 98,
   "stale": 407,
   "unverified": 15,
   "source-unavailable": 1
