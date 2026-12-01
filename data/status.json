@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:21:56Z",
+ "generated": "2026-12-01T22:31:46Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:21:56Z",
+ "last_pass": "2026-12-01T22:31:46Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:21:56Z",
- "last_published": "2026-12-01T22:21:56Z",
+ "last_successful_pass": "2026-12-01T22:31:46Z",
+ "last_published": "2026-12-01T22:31:46Z",
  "published_last_24h": {
-  "commits": 443,
-  "corpora_moved": 19,
+  "commits": 438,
+  "corpora_moved": 22,
   "corpora_added": 7
  },
  "held_back": [
@@ -125,14 +125,27 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-alabama-caselaw",
+  "united-states-alabama-law",
+  "united-states-alaska-law",
+  "united-states-american-samoa-law",
+  "united-states-arkansas-law",
   "united-states-bankruptcy-caselaw",
+  "united-states-ca1-caselaw",
+  "united-states-ca1-district-caselaw",
+  "united-states-ca10-district-caselaw",
+  "united-states-ca11-district-caselaw",
   "united-states-california-constitution-law",
+  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
+  "united-states-colorado-law",
+  "united-states-connecticut-law",
+  "united-states-delaware-law",
   "united-states-delaware-regulations-law",
   "united-states-delaware-session-laws-law",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
+  "united-states-florida-law",
   "united-states-florida-regulations-law",
   "united-states-florida-session-laws-law",
   "united-states-guam-regulations-law",
@@ -154,6 +167,14 @@
   "united-states-utah-constitution-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
+  "united-states-virgin-islands-other-courts-caselaw",
+  "united-states-virginia-appellate-caselaw",
+  "united-states-virginia-other-courts-caselaw",
+  "united-states-washington-caselaw",
+  "united-states-west-virginia-caselaw",
+  "united-states-west-virginia-other-courts-caselaw",
+  "united-states-wisconsin-appellate-caselaw",
+  "united-states-wyoming-caselaw",
   "uruguay-law-caselaw",
   "yemen-law",
   "zambia-law-caselaw",
@@ -726,13 +747,58 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-alabama-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-alaska-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-american-samoa-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-arkansas-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-bankruptcy-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-ca1-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-ca1-district-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-ca10-district-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-ca11-district-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-california-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -743,6 +809,21 @@
   {
    "corpus": "united-states-california-session-laws-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-colorado-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-connecticut-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-delaware-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -763,6 +844,11 @@
   {
    "corpus": "united-states-district-of-columbia-session-laws-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-florida-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -871,6 +957,46 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-virgin-islands-other-courts-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-virginia-appellate-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-virginia-other-courts-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-washington-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-west-virginia-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-west-virginia-other-courts-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-wisconsin-appellate-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-wyoming-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "uruguay-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -892,10 +1018,10 @@
   }
  ],
  "freshness": {
-  "current": 502,
-  "pending-change": 68,
-  "stale": 409,
-  "unverified": 19,
+  "current": 505,
+  "pending-change": 89,
+  "stale": 396,
+  "unverified": 14,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
