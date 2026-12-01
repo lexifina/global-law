@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:16:17Z",
+ "generated": "2026-12-01T22:21:56Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:16:17Z",
+ "last_pass": "2026-12-01T22:21:56Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:16:17Z",
- "last_published": "2026-12-01T22:16:17Z",
+ "last_successful_pass": "2026-12-01T22:21:56Z",
+ "last_published": "2026-12-01T22:21:56Z",
  "published_last_24h": {
-  "commits": 445,
-  "corpora_moved": 13,
+  "commits": 443,
+  "corpora_moved": 19,
   "corpora_added": 7
  },
  "held_back": [
@@ -124,6 +124,8 @@
   "ukraine-law",
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
+  "united-states-alabama-caselaw",
+  "united-states-bankruptcy-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -719,6 +721,16 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "united-states-alabama-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-bankruptcy-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -880,9 +892,9 @@
   }
  ],
  "freshness": {
-  "current": 503,
-  "pending-change": 66,
-  "stale": 410,
+  "current": 502,
+  "pending-change": 68,
+  "stale": 409,
   "unverified": 19,
   "source-unavailable": 1
  },
