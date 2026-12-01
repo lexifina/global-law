@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T21:14:53Z",
+ "generated": "2026-12-01T21:16:39Z",
  "updates": "running",
- "last_pass": "2026-12-01T21:14:53Z",
+ "last_pass": "2026-12-01T21:16:39Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T21:14:53Z",
- "last_published": "2026-12-01T21:14:53Z",
+ "last_successful_pass": "2026-12-01T21:16:39Z",
+ "last_published": "2026-12-01T21:16:39Z",
  "published_last_24h": {
-  "commits": 407,
+  "commits": 409,
   "corpora_moved": 10,
   "corpora_added": 2
  },
@@ -162,7 +162,6 @@
   "united-states-montana-law",
   "united-states-nebraska-law",
   "united-states-nevada-law",
-  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
@@ -170,7 +169,6 @@
   "united-states-new-york-city-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
-  "united-states-north-dakota-law",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
@@ -952,11 +950,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-hampshire-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -989,11 +982,6 @@
   {
    "corpus": "united-states-north-carolina-session-laws-law",
    "reason": "held-by-maintainers",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-north-dakota-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1138,8 +1126,8 @@
   }
  ],
  "freshness": {
-  "current": 468,
-  "pending-change": 103,
+  "current": 470,
+  "pending-change": 101,
   "stale": 409,
   "unverified": 18,
   "source-unavailable": 1
