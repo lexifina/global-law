@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T00:16:19Z",
+ "generated": "2026-12-01T00:21:51Z",
  "updates": "running",
- "last_pass": "2026-12-01T00:16:19Z",
+ "last_pass": "2026-12-01T00:21:51Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T00:16:19Z",
- "last_published": "2026-12-01T00:16:19Z",
+ "last_successful_pass": "2026-12-01T00:21:51Z",
+ "last_published": "2026-12-01T00:21:51Z",
  "published_last_24h": {
-  "commits": 290,
+  "commits": 291,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -137,7 +137,6 @@
   "russia-leningrad-oblast-law",
   "russia-mordovia-law",
   "russia-pskov-law",
-  "russia-stavropol-law",
   "russia-yamalo-nenets-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
@@ -224,6 +223,7 @@
   "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
+  "united-states-north-dakota-law",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
@@ -272,13 +272,13 @@
   },
   {
    "corpus": "andorra-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
    "corpus": "angola-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-11-30"
+   "reason": "check-failed",
+   "since": "2026-12-01"
   },
   {
    "corpus": "antigua-and-barbuda-law",
@@ -327,7 +327,7 @@
   },
   {
    "corpus": "azerbaijan-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -347,7 +347,7 @@
   },
   {
    "corpus": "bangladesh-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -747,7 +747,7 @@
   },
   {
    "corpus": "morocco-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -792,7 +792,7 @@
   },
   {
    "corpus": "nigeria-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -862,7 +862,7 @@
   },
   {
    "corpus": "russia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -877,11 +877,6 @@
   },
   {
    "corpus": "russia-pskov-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-stavropol-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -902,7 +897,7 @@
   },
   {
    "corpus": "saint-kitts-and-nevis-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1017,7 +1012,7 @@
   },
   {
    "corpus": "timor-leste-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1092,7 +1087,7 @@
   },
   {
    "corpus": "united-states-california-constitution-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1102,7 +1097,7 @@
   },
   {
    "corpus": "united-states-california-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1287,7 +1282,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1297,7 +1292,7 @@
   },
   {
    "corpus": "united-states-new-mexico-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1313,6 +1308,11 @@
   {
    "corpus": "united-states-north-carolina-session-laws-law",
    "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-north-dakota-law",
+   "reason": "not-fast-forward",
    "since": "2026-12-01"
   },
   {
