@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T00:49:36Z",
+ "generated": "2026-12-01T01:02:07Z",
  "updates": "running",
- "last_pass": "2026-12-01T00:49:36Z",
+ "last_pass": "2026-12-01T01:02:07Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T00:49:36Z",
- "last_published": "2026-12-01T00:49:36Z",
+ "last_successful_pass": "2026-12-01T01:02:07Z",
+ "last_published": "2026-12-01T01:02:07Z",
  "published_last_24h": {
-  "commits": 299,
+  "commits": 300,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -217,7 +217,6 @@
   "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
-  "united-states-north-dakota-law",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
@@ -353,7 +352,7 @@
   },
   {
    "corpus": "benin-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -373,7 +372,7 @@
   },
   {
    "corpus": "british-virgin-islands-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -383,12 +382,12 @@
   },
   {
    "corpus": "burkina-faso-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
    "corpus": "burundi-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -498,7 +497,7 @@
   },
   {
    "corpus": "gabon-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -613,8 +612,8 @@
   },
   {
    "corpus": "ireland-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-11-30"
+   "reason": "check-failed",
+   "since": "2026-12-01"
   },
   {
    "corpus": "isle-of-man-law",
@@ -623,8 +622,8 @@
   },
   {
    "corpus": "isle-of-man-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-11-30"
+   "reason": "check-failed",
+   "since": "2026-12-01"
   },
   {
    "corpus": "israel-law",
@@ -848,7 +847,7 @@
   },
   {
    "corpus": "republic-of-congo-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1018,7 +1017,7 @@
   },
   {
    "corpus": "ukraine-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1083,7 +1082,7 @@
   },
   {
    "corpus": "united-states-delaware-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1103,7 +1102,7 @@
   },
   {
    "corpus": "united-states-federal-register-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1128,7 +1127,7 @@
   },
   {
    "corpus": "united-states-guam-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1243,7 +1242,7 @@
   },
   {
    "corpus": "united-states-new-jersey-constitution-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1273,12 +1272,7 @@
   },
   {
    "corpus": "united-states-north-carolina-session-laws-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-north-dakota-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1318,7 +1312,7 @@
   },
   {
    "corpus": "united-states-puerto-rico-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1333,7 +1327,7 @@
   },
   {
    "corpus": "united-states-tennessee-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1358,7 +1352,7 @@
   },
   {
    "corpus": "united-states-utah-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1368,7 +1362,7 @@
   },
   {
    "corpus": "united-states-virgin-islands-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1438,8 +1432,8 @@
   }
  ],
  "freshness": {
-  "current": 457,
-  "pending-change": 111,
+  "current": 458,
+  "pending-change": 110,
   "stale": 409,
   "unverified": 13,
   "source-unavailable": 1
