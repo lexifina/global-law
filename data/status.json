@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T06:34:05Z",
+ "generated": "2026-12-01T06:36:33Z",
  "updates": "running",
- "last_pass": "2026-12-01T06:34:05Z",
+ "last_pass": "2026-12-01T06:36:33Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T06:34:05Z",
- "last_published": "2026-12-01T06:34:05Z",
+ "last_successful_pass": "2026-12-01T06:36:33Z",
+ "last_published": "2026-12-01T06:36:33Z",
  "published_last_24h": {
-  "commits": 360,
-  "corpora_moved": 17,
+  "commits": 371,
+  "corpora_moved": 12,
   "corpora_added": 1
  },
  "held_back": [
@@ -151,12 +151,36 @@
   "russia-khabarovsk-law",
   "russia-khakassia-law",
   "russia-khanty-mansi-law",
-  "russia-kirov-law",
   "russia-krasnodar-law",
   "russia-kurgan-law",
   "russia-kursk-law",
   "russia-law",
   "russia-law-caselaw",
+  "russia-lipetsk-law",
+  "russia-magadan-law",
+  "russia-mari-el-law",
+  "russia-mordovia-law",
+  "russia-murmansk-law",
+  "russia-nenets-law",
+  "russia-nizhny-novgorod-law",
+  "russia-novgorod-law",
+  "russia-novosibirsk-law",
+  "russia-omsk-law",
+  "russia-oryol-law",
+  "russia-perm-law",
+  "russia-primorsky-law",
+  "russia-pskov-law",
+  "russia-rostov-law",
+  "russia-ryazan-law",
+  "russia-saint-petersburg-law",
+  "russia-sakha-law",
+  "russia-sakhalin-law",
+  "russia-samara-law",
+  "russia-saratov-law",
+  "russia-smolensk-law",
+  "russia-sverdlovsk-law",
+  "russia-tambov-law",
+  "russia-tatarstan-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
   "saint-kitts-and-nevis-law-caselaw",
@@ -964,11 +988,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-kirov-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-krasnodar-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -991,6 +1010,131 @@
   {
    "corpus": "russia-law-caselaw",
    "reason": "check-failed",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-lipetsk-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-magadan-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-mari-el-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-mordovia-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-murmansk-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-nenets-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-nizhny-novgorod-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-novgorod-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-novosibirsk-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-omsk-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-oryol-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-perm-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-primorsky-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-pskov-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-rostov-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-ryazan-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-saint-petersburg-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-sakha-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-sakhalin-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-samara-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-saratov-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-smolensk-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-sverdlovsk-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-tambov-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-tatarstan-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1170,7 +1314,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1415,7 +1559,7 @@
   },
   {
    "corpus": "united-states-oklahoma-law",
-   "reason": "ancestry-unknown",
+   "reason": "not-fast-forward",
    "since": "2026-12-01"
   },
   {
@@ -1470,7 +1614,7 @@
   },
   {
    "corpus": "united-states-utah-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1540,8 +1684,8 @@
   }
  ],
  "freshness": {
-  "current": 435,
-  "pending-change": 128,
+  "current": 411,
+  "pending-change": 152,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
