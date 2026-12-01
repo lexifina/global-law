@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T07:37:37Z",
+ "generated": "2026-12-01T07:39:44Z",
  "updates": "running",
- "last_pass": "2026-12-01T07:37:37Z",
+ "last_pass": "2026-12-01T07:39:44Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T07:37:37Z",
- "last_published": "2026-12-01T07:37:37Z",
+ "last_successful_pass": "2026-12-01T07:39:44Z",
+ "last_published": "2026-12-01T07:39:44Z",
  "published_last_24h": {
-  "commits": 456,
+  "commits": 457,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -133,7 +133,6 @@
   "republic-of-congo-law",
   "republic-of-congo-law-caselaw",
   "russia-kemerovo-law",
-  "russia-khabarovsk-law",
   "russia-khakassia-law",
   "russia-kurgan-law",
   "russia-law",
@@ -892,11 +891,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-khabarovsk-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-khakassia-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1378,7 +1372,7 @@
   },
   {
    "corpus": "united-states-indiana-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1648,8 +1642,8 @@
   }
  ],
  "freshness": {
-  "current": 417,
-  "pending-change": 146,
+  "current": 418,
+  "pending-change": 145,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
