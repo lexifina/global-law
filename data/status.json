@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T08:25:12Z",
+ "generated": "2026-12-01T08:27:17Z",
  "updates": "running",
- "last_pass": "2026-12-01T08:25:12Z",
+ "last_pass": "2026-12-01T08:27:17Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T08:25:12Z",
- "last_published": "2026-12-01T08:25:12Z",
+ "last_successful_pass": "2026-12-01T08:27:17Z",
+ "last_published": "2026-12-01T08:27:17Z",
  "published_last_24h": {
-  "commits": 496,
+  "commits": 497,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -157,7 +157,6 @@
   "switzerland-baar-city-law",
   "switzerland-menzingen-city-law",
   "switzerland-valais-law",
-  "switzerland-weesen-city-law",
   "syria-law",
   "tanzania-law-caselaw",
   "timor-leste-law-caselaw",
@@ -977,11 +976,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "switzerland-weesen-city-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "syria-law",
    "reason": "check-failed",
    "since": "2026-11-26"
@@ -1068,7 +1062,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1258,7 +1252,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1438,8 +1432,8 @@
   }
  ],
  "freshness": {
-  "current": 452,
-  "pending-change": 111,
+  "current": 453,
+  "pending-change": 110,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
