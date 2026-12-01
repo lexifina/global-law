@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T07:18:56Z",
+ "generated": "2026-12-01T07:20:39Z",
  "updates": "running",
- "last_pass": "2026-12-01T07:18:56Z",
+ "last_pass": "2026-12-01T07:20:39Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T07:18:56Z",
- "last_published": "2026-12-01T07:18:56Z",
+ "last_successful_pass": "2026-12-01T07:20:39Z",
+ "last_published": "2026-12-01T07:20:39Z",
  "published_last_24h": {
-  "commits": 445,
+  "commits": 446,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -63,6 +63,7 @@
   "gabon-law",
   "gabon-law-caselaw",
   "gambia-law-caselaw",
+  "germany-bavaria-law",
   "germany-law",
   "ghana-law",
   "gibraltar-law-caselaw",
@@ -174,7 +175,6 @@
   "suriname-law-caselaw",
   "switzerland-appenzell-ausserrhoden-law",
   "switzerland-baar-city-law",
-  "switzerland-basel-stadt-law",
   "switzerland-bern-law",
   "switzerland-ettingen-city-law",
   "switzerland-fribourg-law",
@@ -549,6 +549,11 @@
   {
    "corpus": "gambia-law-caselaw",
    "reason": "check-failed",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "germany-bavaria-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1104,11 +1109,6 @@
   {
    "corpus": "switzerland-baar-city-law",
    "reason": "check-failed",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "switzerland-basel-stadt-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
