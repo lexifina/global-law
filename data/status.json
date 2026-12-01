@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:31:46Z",
+ "generated": "2026-12-01T22:32:26Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:31:46Z",
+ "last_pass": "2026-12-01T22:32:26Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:31:46Z",
- "last_published": "2026-12-01T22:31:46Z",
+ "last_successful_pass": "2026-12-01T22:32:26Z",
+ "last_published": "2026-12-01T22:32:26Z",
  "published_last_24h": {
-  "commits": 438,
-  "corpora_moved": 22,
+  "commits": 444,
+  "corpora_moved": 14,
   "corpora_added": 7
  },
  "held_back": [
@@ -132,8 +132,6 @@
   "united-states-bankruptcy-caselaw",
   "united-states-ca1-caselaw",
   "united-states-ca1-district-caselaw",
-  "united-states-ca10-district-caselaw",
-  "united-states-ca11-district-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-law",
   "united-states-california-regulations-law",
@@ -782,16 +780,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-ca10-district-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-ca11-district-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -1019,8 +1007,8 @@
  ],
  "freshness": {
   "current": 505,
-  "pending-change": 89,
-  "stale": 396,
+  "pending-change": 87,
+  "stale": 398,
   "unverified": 14,
   "source-unavailable": 1
  },
