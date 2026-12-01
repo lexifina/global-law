@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [haiti-law](https://github.com/lexifina/haiti-law/tree/main) | 3 acts, 4 dated versions from 1987-03-29 to 2015-10-26 | in-force | 2026-11-06 | current |
+| `acts` | [haiti-law](https://github.com/lexifina/haiti-law/tree/main) | 3 acts, 4 dated versions from 1987-03-29 to 2015-10-26 | in-force | 2026-11-06 | pending-change |

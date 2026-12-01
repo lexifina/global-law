@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [liechtenstein-law](https://github.com/lexifina/liechtenstein-law/tree/main) | from 1921-10-24 | in-force | 2026-11-04 | current |
+| `national/acts` | [liechtenstein-law](https://github.com/lexifina/liechtenstein-law/tree/main) | from 1921-10-24 | in-force | 2026-11-04 | stale |
 
 ## Jurisdictions in this folder
 

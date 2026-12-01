@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-prince-edward-island-law](https://github.com/lexifina/canada-prince-edward-island-law/tree/main) | Prince Edward Island: legal-system facts from Wikidata (metadata only, no law text) | as-enacted | 2026-09-18 | current |
+| `acts` | [canada-prince-edward-island-law](https://github.com/lexifina/canada-prince-edward-island-law/tree/main) | Prince Edward Island: legal-system facts from Wikidata (metadata only, no law text) | as-enacted | 2026-09-18 | stale |

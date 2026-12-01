@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-adygea-law](https://github.com/lexifina/russia-adygea-law/tree/main) | 13 acts, 210 dated versions from 2014-11-06 to 2026-10-26; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-adygea-law](https://github.com/lexifina/russia-adygea-law/tree/main) | 13 acts of Republic of Adygea with every dated version the source gives (211 versions), in force from 2014-11-06 to 2026-10-30 | in-force | 2026-10-30 | current |

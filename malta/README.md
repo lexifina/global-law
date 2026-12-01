@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [malta-law](https://github.com/lexifina/malta-law/tree/main) | from 1834-06-28 | in-force | 2026-10-06 | stale |
+| `national/acts` | [malta-law](https://github.com/lexifina/malta-law/tree/main) | from 1834-06-28 | in-force | 2026-10-06 | pending-change |
 
 ## Jurisdictions in this folder
 

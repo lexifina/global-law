@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-novosibirsk-law](https://github.com/lexifina/russia-novosibirsk-law/tree/main) | 13 acts, 195 dated versions from 2014-12-22 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-novosibirsk-law](https://github.com/lexifina/russia-novosibirsk-law/tree/main) | 13 acts of Novosibirsk Oblast with every dated version the source gives (198 versions), in force from 2014-12-22 to 2026-10-30 | in-force | 2026-10-30 | current |

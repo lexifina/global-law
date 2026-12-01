@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [portugal-madeira-law](https://github.com/lexifina/portugal-madeira-law/tree/main) | 117 acts, 312 dated versions from 1984-03-31 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [portugal-madeira-law](https://github.com/lexifina/portugal-madeira-law/tree/main) | 117 acts, 312 dated versions from 1984-03-31 to 2026-10-30 | in-force | 2026-10-30 | stale |

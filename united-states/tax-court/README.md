@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-tax-court-caselaw](https://github.com/lexifina/united-states-tax-court-caselaw/tree/main) | 13888 decisions, one file and one commit each, dated the day filed: 340 T.C. opinions, 8,899 memorandum opinions (T.C. Memo.), 2,788 summary opinions, 1,861 bench opinions; 43456 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-09 | current |
+| `caselaw` | [united-states-tax-court-caselaw](https://github.com/lexifina/united-states-tax-court-caselaw/tree/main) | 13888 decisions, one file and one commit each, dated the day filed: 340 T.C. opinions, 8,899 memorandum opinions (T.C. Memo.), 2,788 summary opinions, 1,861 bench opinions; 43456 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-09 | stale |

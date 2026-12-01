@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-thurgau-law](https://github.com/lexifina/switzerland-thurgau-law/tree/main) | 460 acts, 949 dated versions from 1826-05-13 to 2026-11-01 | in-force | 2026-11-05 | current |
+| `acts` | [switzerland-thurgau-law](https://github.com/lexifina/switzerland-thurgau-law/tree/main) | 596 acts of Thurgau with every dated version the source gives (1243 versions), in force from 1826-05-13 to 2026-11-05 | in-force | 2026-11-05 | current |
 
 ## Case law (1)
 

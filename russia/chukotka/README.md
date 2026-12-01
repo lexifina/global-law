@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-chukotka-law](https://github.com/lexifina/russia-chukotka-law/tree/main) | 12 acts, 229 dated versions from 2015-12-21 to 2026-10-15; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-chukotka-law](https://github.com/lexifina/russia-chukotka-law/tree/main) | 12 acts of Chukotka Autonomous Okrug with every dated version the source gives (231 versions), in force from 2015-12-21 to 2026-10-30 | in-force | 2026-10-30 | current |

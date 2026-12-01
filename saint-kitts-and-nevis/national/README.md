@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [saint-kitts-and-nevis-law](https://github.com/lexifina/saint-kitts-and-nevis-law/tree/main) | 2 acts, 2 dated versions from 1983-06-23 to 1983-09-19; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |
+| `acts` | [saint-kitts-and-nevis-law](https://github.com/lexifina/saint-kitts-and-nevis-law/tree/main) | 2 acts, 2 dated versions from 1983-06-23 to 1983-09-19; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | pending-change |

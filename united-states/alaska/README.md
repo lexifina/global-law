@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-alaska-law](https://github.com/lexifina/united-states-alaska-law/tree/main) | 47 acts, 47 dated versions from 2024-11-08 to 2025-12-31; current text only, as the publisher gave it | current-only | 2026-11-10 | current |
+| `acts` | [united-states-alaska-law](https://github.com/lexifina/united-states-alaska-law/tree/main) | 3,366 dated versions of 24,616 files from 1986-06-15 to 2026-12-01: constitution 219 files; code 21,078 files; session laws 3,025 files, 1995-2026; administrative code 277 files; court rules 17 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-alaska-caselaw](https://github.com/lexifina/united-states-alaska-caselaw/tree/main) | 7586 published decisions, one file each, dated the day decided: 7586 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 159 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-alaska-caselaw](https://github.com/lexifina/united-states-alaska-caselaw/tree/main) | 7586 published decisions, one file each, dated the day decided: 7586 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 159 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

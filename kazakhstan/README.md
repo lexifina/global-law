@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [kazakhstan-law](https://github.com/lexifina/kazakhstan-law/tree/main) | 7 acts, 7 dated versions from 2026-07-01 to 2026-09-09; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+| `national/acts` | [kazakhstan-law](https://github.com/lexifina/kazakhstan-law/tree/main) | 7 acts, 7 dated versions from 2026-07-01 to 2026-09-09; current text only, as the publisher gave it | current-only | 2026-10-21 | stale |
 
 ## Jurisdictions in this folder
 

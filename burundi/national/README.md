@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [burundi-law](https://github.com/lexifina/burundi-law/tree/main) | 4 acts, 234 dated versions from 1962-10-22 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
+| `acts` | [burundi-law](https://github.com/lexifina/burundi-law/tree/main) | 4 acts, 234 dated versions from 1962-10-22 to 2026-10-30 | in-force | 2026-10-30 | stale |

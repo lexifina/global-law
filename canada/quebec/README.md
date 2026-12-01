@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-quebec-law](https://github.com/lexifina/canada-quebec-law/tree/main) | Quebec: catalogue of bills given assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-06-12 | current |
+| `acts` | [canada-quebec-law](https://github.com/lexifina/canada-quebec-law/tree/main) | Quebec: catalogue of bills given assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-06-12 | stale |

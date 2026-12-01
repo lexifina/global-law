@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [marshall-islands-law](https://github.com/lexifina/marshall-islands-law/tree/main) | 3 acts, 33 dated versions from 1970-01-01 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
+| `acts` | [marshall-islands-law](https://github.com/lexifina/marshall-islands-law/tree/main) | published-versions | metadata-only | 2026-11-26 | current |

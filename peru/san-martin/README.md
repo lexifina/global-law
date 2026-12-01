@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-san-martin-law](https://github.com/lexifina/peru-san-martin-law/tree/main) | 293 acts, 293 dated versions from 2009-05-03 to 2026-08-23; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-san-martin-law](https://github.com/lexifina/peru-san-martin-law/tree/main) | 293 acts, 293 dated versions from 2009-05-03 to 2026-08-23; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

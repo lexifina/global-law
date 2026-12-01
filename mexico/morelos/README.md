@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-morelos-law](https://github.com/lexifina/mexico-morelos-law/tree/main) | 123 acts, 998 dated versions from 1930-11-19 to 2026-10-11 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-morelos-law](https://github.com/lexifina/mexico-morelos-law/tree/main) | 123 acts, 998 dated versions from 1930-11-19 to 2026-10-11 | in-force | 2026-10-30 | stale |

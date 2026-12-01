@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [poland-law](https://github.com/lexifina/poland-law/tree/main) | from 1997-10-17 | in-force | 2025-11-24 | stale |
+| `acts` | [poland-law](https://github.com/lexifina/poland-law/tree/main) | from 1997-10-17 | in-force | 2025-11-24 | current |

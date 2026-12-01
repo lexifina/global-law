@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `statutes` | [united-states-new-jersey-law](https://github.com/lexifina/united-states-new-jersey-law/tree/main) | from 2021-09-22 | in-force | 2026-10-25 | unverified |
+| `statutes` | [united-states-new-jersey-law](https://github.com/lexifina/united-states-new-jersey-law/tree/main) | 9,664 dated versions of 65,081 files from 1948-01-01 to 2026-11-30: constitution 13 files; code 56,605 files; session laws 8,131 files, 1996-2026; administrative code 332 files | in-force | 2026-11-30 | unverified |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [nauru-law](https://github.com/lexifina/nauru-law/tree/main) | Laws of the Republic of Nauru (Constitution, Public Service Act, 187 other Acts and 145 subsidiary instruments) | in-force | 2026-10-08 | current |
+| `acts` | [nauru-law](https://github.com/lexifina/nauru-law/tree/main) | Laws of the Republic of Nauru (Constitution, Public Service Act, 187 other Acts and 145 subsidiary instruments) | in-force | 2026-10-08 | stale |

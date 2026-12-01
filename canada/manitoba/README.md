@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-manitoba-law](https://github.com/lexifina/canada-manitoba-law/tree/main) | Manitoba: catalogue of the C.C.S.M. Acts' legislative history (metadata only, no law text) and legal-system facts | as-enacted | 2026-10-26 | current |
+| `acts` | [canada-manitoba-law](https://github.com/lexifina/canada-manitoba-law/tree/main) | Manitoba: catalogue of the C.C.S.M. Acts' legislative history (metadata only, no law text) and legal-system facts | as-enacted | 2026-10-26 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-tabasco-law](https://github.com/lexifina/mexico-tabasco-law/tree/main) | 121 acts, 633 dated versions from 1919-04-05 to 2026-10-25 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-tabasco-law](https://github.com/lexifina/mexico-tabasco-law/tree/main) | 121 acts, 633 dated versions from 1919-04-05 to 2026-10-25 | in-force | 2026-10-30 | stale |

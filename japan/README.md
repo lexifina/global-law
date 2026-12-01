@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [japan-law](https://github.com/lexifina/japan-law/tree/main) | from 1947-05-03 | in-force | 2026-11-02 | current |
+| `national/acts` | [japan-law](https://github.com/lexifina/japan-law/tree/main) | from 1947-05-03 | in-force | 2026-11-02 | stale |
 
 ## Jurisdictions in this folder
 

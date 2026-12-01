@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-saskatchewan-law](https://github.com/lexifina/canada-saskatchewan-law/tree/main) | 2 acts, 68 dated versions from 2006-12-06 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [canada-saskatchewan-law](https://github.com/lexifina/canada-saskatchewan-law/tree/main) | 2 acts, 68 dated versions from 2006-12-06 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |

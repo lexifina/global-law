@@ -9,8 +9,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-bern-law](https://github.com/lexifina/switzerland-bern-law/tree/main) | 502 acts, 1234 dated versions from 1837-05-06 to 2026-10-01 | in-force | 2026-10-30 | current |
-| `nidau/acts` | [switzerland-nidau-city-law](https://github.com/lexifina/switzerland-nidau-city-law/tree/main) | 39 acts, 53 dated versions from 1969-02-25 to 2026-01-01 | in-force | 2026-11-03 | current |
+| `acts` | [switzerland-bern-law](https://github.com/lexifina/switzerland-bern-law/tree/main) | 710 acts of Bern with every dated version the source gives (2192 versions), in force from 1828-03-26 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `nidau/acts` | [switzerland-nidau-city-law](https://github.com/lexifina/switzerland-nidau-city-law/tree/main) | 58 acts of Nidau (city) with every dated version the source gives (86 versions), in force from 1969-02-25 to 2026-11-03 | in-force | 2026-11-03 | current |
 
 ## Case law (1)
 

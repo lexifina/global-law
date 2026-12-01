@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-buryatia-law](https://github.com/lexifina/russia-buryatia-law/tree/main) | 13 acts, 191 dated versions from 2014-12-18 to 2026-10-13; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-buryatia-law](https://github.com/lexifina/russia-buryatia-law/tree/main) | 13 acts of Republic of Buryatia with every dated version the source gives (193 versions), in force from 2014-12-18 to 2026-10-30 | in-force | 2026-10-30 | current |

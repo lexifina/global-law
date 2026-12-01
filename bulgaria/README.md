@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [bulgaria-law](https://github.com/lexifina/bulgaria-law/tree/main) | 17368 acts, 17377 dated versions from 2000-01-01 to 2026-11-09 | in-force | 2026-11-11 | current |
+| `national/acts` | [bulgaria-law](https://github.com/lexifina/bulgaria-law/tree/main) | 17368 acts, 17377 dated versions from 2000-01-01 to 2026-11-09 | in-force | 2026-11-11 | stale |
 
 ## Jurisdictions in this folder
 

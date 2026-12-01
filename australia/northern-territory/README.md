@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [australia-northern-territory-law](https://github.com/lexifina/australia-northern-territory-law/tree/main) | Northern Territory (Australia) law: the Acts in force, reprint by reprint | in-force | 2026-10-12 | current |
+| `acts` | [australia-northern-territory-law](https://github.com/lexifina/australia-northern-territory-law/tree/main) | Northern Territory (Australia) law: the Acts in force, reprint by reprint | in-force | 2026-10-12 | stale |

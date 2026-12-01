@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-irkutsk-law](https://github.com/lexifina/russia-irkutsk-law/tree/main) | 12 acts, 429 dated versions from 2015-03-10 to 2026-10-27; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-irkutsk-law](https://github.com/lexifina/russia-irkutsk-law/tree/main) | 12 acts of Irkutsk Oblast with every dated version the source gives (433 versions), in force from 2015-03-10 to 2026-10-30 | in-force | 2026-10-30 | current |

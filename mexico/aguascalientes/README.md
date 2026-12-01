@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-aguascalientes-law](https://github.com/lexifina/mexico-aguascalientes-law/tree/main) | 164 acts, 1398 dated versions from 1917-09-10 to 2026-10-13 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-aguascalientes-law](https://github.com/lexifina/mexico-aguascalientes-law/tree/main) | 164 acts, 1398 dated versions from 1917-09-10 to 2026-10-13 | in-force | 2026-10-30 | stale |

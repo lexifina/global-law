@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [rwanda-law](https://github.com/lexifina/rwanda-law/tree/main) | from 2015-12-24 | replayed | 2026-04-24 | stale |
+| `acts` | [rwanda-law](https://github.com/lexifina/rwanda-law/tree/main) | from 2015-12-24 | replayed | 2026-11-13 | stale |

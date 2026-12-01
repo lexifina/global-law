@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [macau-law](https://github.com/lexifina/macau-law/tree/main) | 64 acts, 64 dated versions from 1999-12-20 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `national/acts` | [macau-law](https://github.com/lexifina/macau-law/tree/main) | 64 acts, 64 dated versions from 1999-12-20 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |
 
 ## Jurisdictions in this folder
 

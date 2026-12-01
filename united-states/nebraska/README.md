@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-nebraska-law](https://github.com/lexifina/united-states-nebraska-law/tree/main) | 6 acts, 6 dated versions from 2024-12-02 to 2026-10-29; current text only, as the publisher gave it | current-only | 2026-11-10 | current |
+| `acts` | [united-states-nebraska-law](https://github.com/lexifina/united-states-nebraska-law/tree/main) | 10,282 dated versions of 15,585 files from 1857-02-02 to 2026-12-01: constitution 208 files; code 5,185 files; session laws 2,808 files, 1999-2026; administrative code 1,821 files; court rules 6 files; city codes (2 cities) 5,557 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

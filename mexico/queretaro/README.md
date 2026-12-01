@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-queretaro-law](https://github.com/lexifina/mexico-queretaro-law/tree/main) | 152 acts, 683 dated versions from 1917-09-25 to 2026-07-16 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-queretaro-law](https://github.com/lexifina/mexico-queretaro-law/tree/main) | 152 acts, 683 dated versions from 1917-09-25 to 2026-07-16 | in-force | 2026-10-30 | stale |

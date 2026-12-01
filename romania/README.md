@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [romania-law](https://github.com/lexifina/romania-law/tree/main) | 31674 acts, 50158 dated versions from 1865-12-01 to 2026-11-03 | in-force | 2026-11-04 | pending-change |
+| `national/acts` | [romania-law](https://github.com/lexifina/romania-law/tree/main) | 539414 acts, 602287 dated versions from 1002-02-02 to 2026-11-06 | in-force | 2026-11-08 | source-unavailable |
 
 ## Jurisdictions in this folder
 

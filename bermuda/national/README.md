@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bermuda-law](https://github.com/lexifina/bermuda-law/tree/main) | Laws of Bermuda (six consolidated laws from Bermuda Laws Online) | current-only | 2026-10-19 | stale |
+| `acts` | [bermuda-law](https://github.com/lexifina/bermuda-law/tree/main) | Laws of Bermuda (consolidated laws from Bermuda Laws Online) | current-only | 2026-11-26 | stale |

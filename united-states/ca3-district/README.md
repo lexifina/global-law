@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-ca3-district-caselaw](https://github.com/lexifina/united-states-ca3-district-caselaw/tree/main) | 53049 published decisions, one file each, dated the day decided: 52896 with their opinion text and 153 with CAP head matter only (CAP holds no opinion text for them); 10289 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-ca3-district-caselaw](https://github.com/lexifina/united-states-ca3-district-caselaw/tree/main) | 53049 published decisions, one file each, dated the day decided: 52896 with their opinion text and 153 with CAP head matter only (CAP holds no opinion text for them); 10289 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

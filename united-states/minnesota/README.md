@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-minnesota-law](https://github.com/lexifina/united-states-minnesota-law/tree/main) | 916 acts, 1188 dated versions from 1997-12-31 to 2026-11-03 | in-force | 2026-11-03 | current |
+| `acts` | [united-states-minnesota-law](https://github.com/lexifina/united-states-minnesota-law/tree/main) | 35,344 dated versions of 59,094 files from 1930-07-10 to 2026-12-01: constitution 138 files; code 48,804 files; session laws 4,766 files, 1930-2026; administrative code 832 files; register 2,103 files, 1995-2026; court rules 1,128 files; city codes (4 cities) 1,323 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-missouri-law](https://github.com/lexifina/united-states-missouri-law/tree/main) | 473 acts, 1687 dated versions from 1939-08-28 to 2026-11-02 | in-force | 2026-11-03 | pending-change |
+| `acts` | [united-states-missouri-law](https://github.com/lexifina/united-states-missouri-law/tree/main) | 22,652 dated versions of 42,228 files from 1872-01-08 to 2026-12-01: constitution 418 files; code 37,768 files; session laws 1,095 files, 1994-2026; administrative code 992 files; register 23 files; court rules 1 file; city codes (1 city) 1,931 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

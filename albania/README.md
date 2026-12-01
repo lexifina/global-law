@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [albania-law](https://github.com/lexifina/albania-law/tree/main) | 19284 acts, 24017 dated versions from 1998-11-28 to 2026-11-10 | in-force | 2026-11-11 | current |
+| `national/acts` | [albania-law](https://github.com/lexifina/albania-law/tree/main) | 19284 acts, 24017 dated versions from 1998-11-28 to 2026-11-10 | in-force | 2026-11-11 | stale |
 
 ## Jurisdictions in this folder
 

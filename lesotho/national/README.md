@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [lesotho-law](https://github.com/lexifina/lesotho-law/tree/main) | 6 acts, 11 dated versions from 1981-10-01 to 2024-04-02 | in-force | 2026-11-05 | current |
+| `acts` | [lesotho-law](https://github.com/lexifina/lesotho-law/tree/main) | 6 acts, 11 dated versions from 1981-10-01 to 2024-04-02 | in-force | 2026-11-05 | stale |

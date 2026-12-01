@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-khabarovsk-law](https://github.com/lexifina/russia-khabarovsk-law/tree/main) | 13 acts, 224 dated versions from 2014-11-05 to 2026-10-05; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-khabarovsk-law](https://github.com/lexifina/russia-khabarovsk-law/tree/main) | 13 acts of Khabarovsk Krai with every dated version the source gives (227 versions), in force from 2014-11-05 to 2026-10-30 | in-force | 2026-10-30 | current |

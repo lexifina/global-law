@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [paraguay-law](https://github.com/lexifina/paraguay-law/tree/main) | 92 acts, 357 dated versions from 1974-01-01 to 2026-07-21 | in-force | 2026-10-28 | stale |
+| `acts` | [paraguay-law](https://github.com/lexifina/paraguay-law/tree/main) | 92 acts, 357 dated versions from 1974-01-01 to 2026-07-21 | in-force | 2026-10-28 | pending-change |

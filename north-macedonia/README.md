@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [north-macedonia-law](https://github.com/lexifina/north-macedonia-law/tree/main) | 20064 acts, 22870 dated versions from 1952-04-23 to 2026-11-10 | in-force | 2026-11-11 | current |
+| `national/acts` | [north-macedonia-law](https://github.com/lexifina/north-macedonia-law/tree/main) | 20064 acts, 22870 dated versions from 1952-04-23 to 2026-11-10 | in-force | 2026-11-11 | stale |
 
 ## Jurisdictions in this folder
 

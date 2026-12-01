@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [guernsey-law](https://github.com/lexifina/guernsey-law/tree/main) | 109 acts, 259 dated versions from 1949-08-22 to 2026-10-30 | in-force | 2026-10-30 | stale |
+| `national/acts` | [guernsey-law](https://github.com/lexifina/guernsey-law/tree/main) | 109 acts, 259 dated versions from 1949-08-22 to 2026-10-30 | in-force | 2026-10-30 | pending-change |
 
 ## Jurisdictions in this folder
 

@@ -3,4 +3,14 @@
 
 [global-law](../) / Uzbekistan
 
-No repository under this folder yet: see SOURCES.md for the official sources and why nothing is built.
+1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+
+## Legislation, whole country (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/acts` | [uzbekistan-law](https://github.com/lexifina/uzbekistan-law/tree/main) | Uzbekistan | – | – | unverified |
+
+## Jurisdictions in this folder
+
+- [Uzbekistan](national/) (1 repository)

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-cafc-caselaw](https://github.com/lexifina/united-states-cafc-caselaw/tree/main) | 33581 published decisions, one file each, dated the day decided: 33571 with their opinion text and 18 with CAP head matter only (CAP holds no opinion text for them); 11686 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-06 | current |
+| `caselaw` | [united-states-cafc-caselaw](https://github.com/lexifina/united-states-cafc-caselaw/tree/main) | 33581 published decisions, one file each, dated the day decided: 33571 with their opinion text and 18 with CAP head matter only (CAP holds no opinion text for them); 11686 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-06 | stale |

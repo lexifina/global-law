@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-tacna-law](https://github.com/lexifina/peru-tacna-law/tree/main) | 286 acts, 286 dated versions from 2009-05-01 to 2026-10-01; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-tacna-law](https://github.com/lexifina/peru-tacna-law/tree/main) | 286 acts, 286 dated versions from 2009-05-01 to 2026-10-01; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

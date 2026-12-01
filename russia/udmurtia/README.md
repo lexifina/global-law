@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-udmurtia-law](https://github.com/lexifina/russia-udmurtia-law/tree/main) | 13 acts, 326 dated versions from 2014-11-28 to 2026-10-27; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-udmurtia-law](https://github.com/lexifina/russia-udmurtia-law/tree/main) | 13 acts of Udmurt Republic with every dated version the source gives (329 versions), in force from 2014-11-28 to 2026-10-30 | in-force | 2026-10-30 | current |

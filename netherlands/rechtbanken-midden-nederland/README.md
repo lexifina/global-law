@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [netherlands-rechtbanken-midden-nederland-caselaw](https://github.com/lexifina/netherlands-rechtbanken-midden-nederland-caselaw/tree/main) | 47710 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 2715 citations of law linked to netherlands-law. | in-force | 2026-11-10 | current |
+| `caselaw` | [netherlands-rechtbanken-midden-nederland-caselaw](https://github.com/lexifina/netherlands-rechtbanken-midden-nederland-caselaw/tree/main) | 47710 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 2715 citations of law linked to netherlands-law. | in-force | 2026-11-10 | stale |

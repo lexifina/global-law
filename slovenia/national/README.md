@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [slovenia-law](https://github.com/lexifina/slovenia-law/tree/main) | from 1991-12-23 | in-force | 2025-12-01 | stale |
+| `acts` | [slovenia-law](https://github.com/lexifina/slovenia-law/tree/main) | from 1991-12-23 | in-force | 2025-12-01 | current |

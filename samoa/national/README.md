@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [samoa-law](https://github.com/lexifina/samoa-law/tree/main) | 8 acts, 8 dated versions from 2024-12-31 to 2024-12-31; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+| `acts` | [samoa-law](https://github.com/lexifina/samoa-law/tree/main) | 8 acts, 8 dated versions from 2024-12-31 to 2024-12-31; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |

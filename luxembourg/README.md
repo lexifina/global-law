@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [luxembourg-law](https://github.com/lexifina/luxembourg-law/tree/main) | from 1868-10-25 | in-force | 2026-08-29 | stale |
+| `national/acts` | [luxembourg-law](https://github.com/lexifina/luxembourg-law/tree/main) | from 1868-10-25 | in-force | 2026-08-29 | current |
 
 ## Jurisdictions in this folder
 

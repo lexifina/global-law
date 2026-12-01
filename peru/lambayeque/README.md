@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-lambayeque-law](https://github.com/lexifina/peru-lambayeque-law/tree/main) | 216 acts, 216 dated versions from 2007-09-25 to 2026-09-11; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-lambayeque-law](https://github.com/lexifina/peru-lambayeque-law/tree/main) | 216 acts, 216 dated versions from 2007-09-25 to 2026-09-11; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

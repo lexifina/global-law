@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [uruguay-law](https://github.com/lexifina/uruguay-law/tree/main) | 1030 acts, 1445 dated versions from 1866-01-24 to 2026-10-11 | in-force | 2026-11-02 | stale |
+| `acts` | [uruguay-law](https://github.com/lexifina/uruguay-law/tree/main) | 1030 acts, 1445 dated versions from 1866-01-24 to 2026-10-11 | in-force | 2026-11-02 | pending-change |

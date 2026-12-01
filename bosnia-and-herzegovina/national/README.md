@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bosnia-and-herzegovina-law](https://github.com/lexifina/bosnia-and-herzegovina-law/tree/main) | 1881 acts, 1939 dated versions from 1995-12-14 to 2026-11-03 | in-force | 2026-11-11 | current |
+| `acts` | [bosnia-and-herzegovina-law](https://github.com/lexifina/bosnia-and-herzegovina-law/tree/main) | 1881 acts, 1939 dated versions from 1995-12-14 to 2026-11-03 | in-force | 2026-11-11 | stale |

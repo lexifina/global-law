@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-federal-district-law](https://github.com/lexifina/brazil-federal-district-law/tree/main) | 648 acts, 648 dated versions from 1994-08-01 to 2026-09-29; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [brazil-federal-district-law](https://github.com/lexifina/brazil-federal-district-law/tree/main) | 648 acts, 648 dated versions from 1994-08-01 to 2026-09-29; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-veracruz-law](https://github.com/lexifina/mexico-veracruz-law/tree/main) | 95 acts, 749 dated versions from 1917-09-28 to 2026-08-29 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-veracruz-law](https://github.com/lexifina/mexico-veracruz-law/tree/main) | 95 acts, 749 dated versions from 1917-09-28 to 2026-08-29 | in-force | 2026-10-30 | stale |

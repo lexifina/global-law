@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-puebla-city-law](https://github.com/lexifina/mexico-puebla-city-law/tree/main) | 2 acts, 2 dated versions from 2021-12-07 to 2024-09-04; current text only, as the publisher gave it | current-only | 2026-10-31 | current |
+| `acts` | [mexico-puebla-city-law](https://github.com/lexifina/mexico-puebla-city-law/tree/main) | 2 acts, 2 dated versions from 2021-12-07 to 2024-09-04; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |

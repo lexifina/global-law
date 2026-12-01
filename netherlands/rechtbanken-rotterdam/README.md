@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [netherlands-rechtbanken-rotterdam-caselaw](https://github.com/lexifina/netherlands-rechtbanken-rotterdam-caselaw/tree/main) | 51493 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 6968 citations of law linked to netherlands-law. | in-force | 2026-11-09 | current |
+| `caselaw` | [netherlands-rechtbanken-rotterdam-caselaw](https://github.com/lexifina/netherlands-rechtbanken-rotterdam-caselaw/tree/main) | 51493 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 6968 citations of law linked to netherlands-law. | in-force | 2026-11-09 | stale |

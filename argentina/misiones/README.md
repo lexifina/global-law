@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-misiones-law](https://github.com/lexifina/argentina-misiones-law/tree/main) | 1 acts, 1 dated versions from 2022-03-11 to 2022-03-11; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [argentina-misiones-law](https://github.com/lexifina/argentina-misiones-law/tree/main) | 1 acts, 1 dated versions from 2022-03-11 to 2022-03-11; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

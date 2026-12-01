@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-schaffhausen-law](https://github.com/lexifina/switzerland-schaffhausen-law/tree/main) | 282 acts, 387 dated versions from 1939-09-22 to 2026-10-23 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-schaffhausen-law](https://github.com/lexifina/switzerland-schaffhausen-law/tree/main) | 424 acts of Schaffhausen with every dated version the source gives (547 versions), in force from 1828-03-26 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 

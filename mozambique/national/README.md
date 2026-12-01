@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mozambique-law](https://github.com/lexifina/mozambique-law/tree/main) | 3 acts, 6 dated versions from 2005-01-21 to 2024-02-21 | in-force | 2026-11-06 | current |
+| `acts` | [mozambique-law](https://github.com/lexifina/mozambique-law/tree/main) | 3 acts, 6 dated versions from 2005-01-21 to 2024-02-21 | in-force | 2026-11-06 | pending-change |

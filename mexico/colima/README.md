@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-colima-law](https://github.com/lexifina/mexico-colima-law/tree/main) | 102 acts, 659 dated versions from 1917-10-23 to 2026-10-11 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-colima-law](https://github.com/lexifina/mexico-colima-law/tree/main) | 102 acts, 659 dated versions from 1917-10-23 to 2026-10-11 | in-force | 2026-10-30 | stale |

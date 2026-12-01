@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-menzingen-city-law](https://github.com/lexifina/switzerland-menzingen-city-law/tree/main) | 41 acts, 41 dated versions from 1972-06-29 to 2026-08-01; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [switzerland-menzingen-city-law](https://github.com/lexifina/switzerland-menzingen-city-law/tree/main) | 42 acts of Menzingen (city) with every dated version the source gives (43 versions), in force from 1972-06-29 to 2026-11-01 | in-force | 2026-11-01 | pending-change |

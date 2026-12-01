@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [sudan-law](https://github.com/lexifina/sudan-law/tree/main) | 1 acts, 1 dated versions from 2015-03-30 to 2015-03-30; current text only, as the publisher gave it | current-only | 2026-10-28 | stale |
+| `acts` | [sudan-law](https://github.com/lexifina/sudan-law/tree/main) | 1 acts, 1 dated versions from 2015-03-30 to 2015-03-30; current text only, as the publisher gave it | current-only | 2026-10-28 | pending-change |

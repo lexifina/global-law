@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-chelyabinsk-law](https://github.com/lexifina/russia-chelyabinsk-law/tree/main) | 12 acts, 395 dated versions from 2015-04-14 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-chelyabinsk-law](https://github.com/lexifina/russia-chelyabinsk-law/tree/main) | 12 acts of Chelyabinsk Oblast with every dated version the source gives (402 versions), in force from 2015-04-14 to 2026-10-30 | in-force | 2026-10-30 | current |

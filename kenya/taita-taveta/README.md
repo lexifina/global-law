@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [kenya-taita-taveta-law](https://github.com/lexifina/kenya-taita-taveta-law/tree/main) | 4 acts, 4 dated versions from 2024-03-22 to 2024-03-22; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [kenya-taita-taveta-law](https://github.com/lexifina/kenya-taita-taveta-law/tree/main) | 4 acts, 4 dated versions from 2024-03-22 to 2024-03-22; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

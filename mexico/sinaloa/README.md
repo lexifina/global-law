@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-sinaloa-law](https://github.com/lexifina/mexico-sinaloa-law/tree/main) | 153 acts, 877 dated versions from 1922-06-23 to 2026-10-10 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-sinaloa-law](https://github.com/lexifina/mexico-sinaloa-law/tree/main) | 153 acts, 877 dated versions from 1922-06-23 to 2026-10-10 | in-force | 2026-10-30 | stale |

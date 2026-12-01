@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [kosovo-law](https://github.com/lexifina/kosovo-law/tree/main) | Legislation of Kosovo, as enacted (Official Gazette, gzk.rks-gov.net) | as-enacted | 2026-10-21 | current |
+| `acts` | [kosovo-law](https://github.com/lexifina/kosovo-law/tree/main) | Legislation of Kosovo, as enacted (Official Gazette, gzk.rks-gov.net) | as-enacted | 2026-10-21 | stale |

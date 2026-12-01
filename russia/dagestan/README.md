@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-dagestan-law](https://github.com/lexifina/russia-dagestan-law/tree/main) | 11 acts, 200 dated versions from 2016-03-14 to 2026-06-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-dagestan-law](https://github.com/lexifina/russia-dagestan-law/tree/main) | 11 acts of Republic of Dagestan with every dated version the source gives (202 versions), in force from 2016-03-14 to 2026-10-30 | in-force | 2026-10-30 | current |

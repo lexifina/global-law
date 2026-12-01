@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [germany-bverfg-caselaw](https://github.com/lexifina/germany-bverfg-caselaw/tree/main) | 9301 published decisions of the Bundesverfassungsgericht, one file and one commit each, dated the day decided; 78498 citations of federal law linked to germany-law (35787 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-09-22 | current |
+| `caselaw` | [germany-bverfg-caselaw](https://github.com/lexifina/germany-bverfg-caselaw/tree/main) | 9301 published decisions of the Bundesverfassungsgericht, one file and one commit each, dated the day decided; 78498 citations of federal law linked to germany-law (35787 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-09-22 | stale |

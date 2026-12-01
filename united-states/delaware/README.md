@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-delaware-law](https://github.com/lexifina/united-states-delaware-law/tree/main) | 1320 acts, 1320 dated versions from 2025-07-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-03 | current |
+| `acts` | [united-states-delaware-law](https://github.com/lexifina/united-states-delaware-law/tree/main) | 9,818 dated versions of 33,749 files from 1967-02-02 to 2026-12-01: constitution 226 files; code 24,843 files; session laws 7,152 files, 1995-2026; administrative code 961 files; register 500 files, 2004-2026; court rules 12 files; city codes (55 cities) 55 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

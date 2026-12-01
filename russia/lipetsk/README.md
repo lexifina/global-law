@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-lipetsk-law](https://github.com/lexifina/russia-lipetsk-law/tree/main) | 13 acts, 307 dated versions from 2014-12-10 to 2026-10-23; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-lipetsk-law](https://github.com/lexifina/russia-lipetsk-law/tree/main) | 13 acts of Lipetsk Oblast with every dated version the source gives (314 versions), in force from 2014-12-10 to 2026-10-30 | in-force | 2026-10-30 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-kursk-law](https://github.com/lexifina/russia-kursk-law/tree/main) | 13 acts, 265 dated versions from 2014-11-24 to 2026-09-24; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-kursk-law](https://github.com/lexifina/russia-kursk-law/tree/main) | 13 acts of Kursk Oblast with every dated version the source gives (267 versions), in force from 2014-11-24 to 2026-10-30 | in-force | 2026-10-30 | current |

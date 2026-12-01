@@ -26,7 +26,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `flanders/acts` | [belgium-flanders-law](https://github.com/lexifina/belgium-flanders-law/tree/main) | 148 acts, 265 dated versions from 2006-06-01 to 2026-09-01 | in-force | 2026-11-05 | current |
-| `german-speaking-community/acts` | [belgium-german-speaking-community-law](https://github.com/lexifina/belgium-german-speaking-community-law/tree/main) | 9 acts, 9 dated versions from 2014-07-01 to 2026-01-01; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `german-speaking-community/acts` | [belgium-german-speaking-community-law](https://github.com/lexifina/belgium-german-speaking-community-law/tree/main) | 9 acts, 9 dated versions from 2014-07-01 to 2026-01-01; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-jewish-autonomous-oblast-law](https://github.com/lexifina/russia-jewish-autonomous-oblast-law/tree/main) | 12 acts, 378 dated versions from 2015-05-07 to 2026-10-19; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-jewish-autonomous-oblast-law](https://github.com/lexifina/russia-jewish-autonomous-oblast-law/tree/main) | 12 acts of Jewish Autonomous Oblast with every dated version the source gives (383 versions), in force from 2015-05-07 to 2026-10-30 | in-force | 2026-10-30 | current |

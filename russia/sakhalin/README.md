@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-sakhalin-law](https://github.com/lexifina/russia-sakhalin-law/tree/main) | 11 acts, 442 dated versions from 2016-01-15 to 2026-10-29; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-sakhalin-law](https://github.com/lexifina/russia-sakhalin-law/tree/main) | 11 acts of Sakhalin Oblast with every dated version the source gives (445 versions), in force from 2016-01-15 to 2026-10-30 | in-force | 2026-10-30 | current |

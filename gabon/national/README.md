@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [gabon-law](https://github.com/lexifina/gabon-law/tree/main) | 3 acts, 5 dated versions from 2017-08-03 to 2021-09-16 | in-force | 2026-10-30 | stale |
+| `acts` | [gabon-law](https://github.com/lexifina/gabon-law/tree/main) | 3 acts, 5 dated versions from 2017-08-03 to 2021-09-16 | in-force | 2026-10-30 | pending-change |

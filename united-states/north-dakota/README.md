@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-north-dakota-law](https://github.com/lexifina/united-states-north-dakota-law/tree/main) | 2160 acts of United States (North Dakota), the current text of each as of 2026-11-11 | current-only | 2026-11-11 | current |
+| `acts` | [united-states-north-dakota-law](https://github.com/lexifina/united-states-north-dakota-law/tree/main) | 26,673 dated versions of 56,037 files from 1885-03-04 to 2026-11-30: constitution 214 files; code 30,967 files; session laws 22,082 files, 1885-2026; administrative code 1,863 files; register 185 files, 1979-2026; court rules 710 files; city codes (1 city) 16 files | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 

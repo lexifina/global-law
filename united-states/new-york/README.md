@@ -9,14 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-new-york-law](https://github.com/lexifina/united-states-new-york-law/tree/main) | 3 acts, 5 dated versions from 2022-01-01 to 2026-01-01 | in-force | 2026-01-01 | current |
+| `acts` | [united-states-new-york-law](https://github.com/lexifina/united-states-new-york-law/tree/main) | 20,732 dated versions of 70,152 files from 1985-07-01 to 2026-12-01: constitution 207 files; code 43,763 files; session laws 14,873 files, 1999-2026; administrative code 323 files; register 648 files, 2015-2026; court rules 307 files; city codes (11 cities) 10,031 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `caselaw` | [united-states-new-york-caselaw](https://github.com/lexifina/united-states-new-york-caselaw/tree/main) | 111440 published decisions, one file each, dated the day decided: 110403 with their opinion text and 1037 with CAP head matter only (CAP holds no opinion text for them); 115 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-
-## Jurisdictions in this folder
-
-- [New York City](new-york-city/) (0 repositories)

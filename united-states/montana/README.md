@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-montana-law](https://github.com/lexifina/united-states-montana-law/tree/main) | 55 acts, 146 dated versions from 2015-10-01 to 2026-10-28 | in-force | 2026-11-11 | current |
+| `acts` | [united-states-montana-law](https://github.com/lexifina/united-states-montana-law/tree/main) | 20,982 dated versions of 67,578 files from 1972-12-13 to 2026-12-01: constitution 170 files; code 48,230 files; session laws 4,856 files, 2007-2026; administrative code 13,900 files; register 337 files, 2025-2026; court rules 48 files; city codes (2 cities) 37 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

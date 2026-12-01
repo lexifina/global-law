@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brunei-law](https://github.com/lexifina/brunei-law/tree/main) | 2 acts, 31 dated versions from 1984-12-05 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
+| `acts` | [brunei-law](https://github.com/lexifina/brunei-law/tree/main) | 2 acts, 31 dated versions from 1984-12-05 to 2026-10-30 | in-force | 2026-10-30 | stale |

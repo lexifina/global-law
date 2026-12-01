@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [tuvalu-law](https://github.com/lexifina/tuvalu-law/tree/main) | Tuvalu | metadata-only | – | unverified |
+| `national/acts` | [tuvalu-law](https://github.com/lexifina/tuvalu-law/tree/main) | Tuvalu: the Constitution, Revised Edition chapters, Acts and subsidiary legislation (secondary copies from FAOLEX and WIPO Lex) | metadata-only | – | unverified |
 
 ## Jurisdictions in this folder
 

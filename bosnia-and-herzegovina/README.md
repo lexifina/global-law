@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [bosnia-and-herzegovina-law](https://github.com/lexifina/bosnia-and-herzegovina-law/tree/main) | 1881 acts, 1939 dated versions from 1995-12-14 to 2026-11-03 | in-force | 2026-11-11 | current |
+| `national/acts` | [bosnia-and-herzegovina-law](https://github.com/lexifina/bosnia-and-herzegovina-law/tree/main) | 1881 acts, 1939 dated versions from 1995-12-14 to 2026-11-03 | in-force | 2026-11-11 | stale |
 
 ## Legislation, subdivisions (8)
 

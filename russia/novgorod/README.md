@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-novgorod-law](https://github.com/lexifina/russia-novgorod-law/tree/main) | 12 acts, 279 dated versions from 2015-02-11 to 2026-10-28; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-novgorod-law](https://github.com/lexifina/russia-novgorod-law/tree/main) | 12 acts of Novgorod Oblast with every dated version the source gives (280 versions), in force from 2015-02-11 to 2026-10-30 | in-force | 2026-10-30 | current |

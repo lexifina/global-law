@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [ukraine-law](https://github.com/lexifina/ukraine-law/tree/main) | 5 acts, 5 dated versions from 2020-01-01 to 2026-09-18; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+| `national/acts` | [ukraine-law](https://github.com/lexifina/ukraine-law/tree/main) | 5 acts, 5 dated versions from 2020-01-01 to 2026-09-18; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
 
 ## Jurisdictions in this folder
 

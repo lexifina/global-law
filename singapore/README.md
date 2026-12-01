@@ -3,4 +3,21 @@
 
 [global-law](../) / Singapore
 
-No repository under this folder yet: see SOURCES.md for the official sources and why nothing is built.
+2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+
+## Legislation, whole country (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/acts` | [singapore-law](https://github.com/lexifina/singapore-law/tree/main) | Singapore law: Acts from the Government Gazette | metadata-only | – | unverified |
+
+## Legislation, subdivisions (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw/acts` | [singapore-caselaw](https://github.com/lexifina/singapore-caselaw/tree/main) | – | – | – | pending-change |
+
+## Jurisdictions in this folder
+
+- [Caselaw](caselaw/) (1 repository)
+- [National](national/) (1 repository)

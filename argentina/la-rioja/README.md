@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-la-rioja-law](https://github.com/lexifina/argentina-la-rioja-law/tree/main) | 1 acts, 1 dated versions from 2024-07-19 to 2024-07-19; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [argentina-la-rioja-law](https://github.com/lexifina/argentina-la-rioja-law/tree/main) | 1 acts, 1 dated versions from 2024-07-19 to 2024-07-19; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

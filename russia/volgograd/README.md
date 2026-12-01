@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-volgograd-law](https://github.com/lexifina/russia-volgograd-law/tree/main) | 12 acts, 441 dated versions from 2015-09-07 to 2026-10-26; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-volgograd-law](https://github.com/lexifina/russia-volgograd-law/tree/main) | 12 acts of Volgograd Oblast with every dated version the source gives (445 versions), in force from 2015-09-07 to 2026-10-30 | in-force | 2026-10-30 | current |

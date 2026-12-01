@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-georgia-law](https://github.com/lexifina/united-states-georgia-law/tree/main) | 54 acts, 54 dated versions from 2025-12-31 to 2025-12-31; current text only, as the publisher gave it | current-only | 2026-11-03 | current |
+| `acts` | [united-states-georgia-law](https://github.com/lexifina/united-states-georgia-law/tree/main) | 13,168 dated versions of 41,806 files from 1920-11-02 to 2026-12-01: constitution 290 files; code 28,403 files; session laws 5,418 files, 2011-2026; administrative code 2,189 files; court rules 38 files; city codes (1 city) 5,468 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

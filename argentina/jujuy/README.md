@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-jujuy-law](https://github.com/lexifina/argentina-jujuy-law/tree/main) | 1 acts, 1 dated versions from 2023-06-21 to 2023-06-21; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [argentina-jujuy-law](https://github.com/lexifina/argentina-jujuy-law/tree/main) | 1 acts, 1 dated versions from 2023-06-21 to 2023-06-21; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

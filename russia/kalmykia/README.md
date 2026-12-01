@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-kalmykia-law](https://github.com/lexifina/russia-kalmykia-law/tree/main) | 13 acts, 99 dated versions from 2014-11-27 to 2026-10-17; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-kalmykia-law](https://github.com/lexifina/russia-kalmykia-law/tree/main) | 13 acts of Republic of Kalmykia with every dated version the source gives (100 versions), in force from 2014-11-27 to 2026-10-30 | in-force | 2026-10-30 | current |

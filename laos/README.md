@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [laos-law](https://github.com/lexifina/laos-law/tree/main) | 5 acts, 235 dated versions from 1950-05-17 to 2026-10-20; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
+| `national/acts` | [laos-law](https://github.com/lexifina/laos-law/tree/main) | 5 acts, 235 dated versions from 1950-05-17 to 2026-10-20; catalogue entries only, no law text | metadata-only | 2026-10-28 | stale |
 
 ## Jurisdictions in this folder
 

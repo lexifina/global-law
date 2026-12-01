@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-cantabria-law](https://github.com/lexifina/spain-cantabria-law/tree/main) | 151 acts, 317 dated versions from 1982-01-31 to 2026-10-17 | in-force | 2026-10-30 | current |
+| `acts` | [spain-cantabria-law](https://github.com/lexifina/spain-cantabria-law/tree/main) | 152 acts, 318 dated versions from 1982-01-31 to 2026-11-17 | in-force | 2026-10-30 | current |

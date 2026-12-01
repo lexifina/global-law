@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [zimbabwe-law](https://github.com/lexifina/zimbabwe-law/tree/main) | 23 acts, 38 dated versions from 2013-05-22 to 2026-07-28 | in-force | 2026-10-29 | stale |
+| `national/acts` | [zimbabwe-law](https://github.com/lexifina/zimbabwe-law/tree/main) | 23 acts, 38 dated versions from 2013-05-22 to 2026-07-28 | in-force | 2026-10-29 | pending-change |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [monaco-law](https://github.com/lexifina/monaco-law/tree/main) | from 1962-12-17 | in-force | 2025-11-22 | stale |
+| `acts` | [monaco-law](https://github.com/lexifina/monaco-law/tree/main) | from 1962-12-17 | in-force | 2026-11-21 | stale |

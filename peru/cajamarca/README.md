@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-cajamarca-law](https://github.com/lexifina/peru-cajamarca-law/tree/main) | 212 acts, 212 dated versions from 2007-04-29 to 2026-10-10; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-cajamarca-law](https://github.com/lexifina/peru-cajamarca-law/tree/main) | 212 acts, 212 dated versions from 2007-04-29 to 2026-10-10; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

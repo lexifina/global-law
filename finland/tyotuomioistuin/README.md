@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [finland-tyotuomioistuin-caselaw](https://github.com/lexifina/finland-tyotuomioistuin-caselaw/tree/main) | 6732 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 8119 citations of law linked to finland-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [finland-tyotuomioistuin-caselaw](https://github.com/lexifina/finland-tyotuomioistuin-caselaw/tree/main) | 6732 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 8119 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |

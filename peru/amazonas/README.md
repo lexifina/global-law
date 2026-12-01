@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-amazonas-law](https://github.com/lexifina/peru-amazonas-law/tree/main) | 238 acts, 238 dated versions from 2007-03-19 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-amazonas-law](https://github.com/lexifina/peru-amazonas-law/tree/main) | 238 acts, 238 dated versions from 2007-03-19 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

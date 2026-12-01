@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-ivanovo-law](https://github.com/lexifina/russia-ivanovo-law/tree/main) | 13 acts, 303 dated versions from 2014-11-25 to 2026-10-02; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-ivanovo-law](https://github.com/lexifina/russia-ivanovo-law/tree/main) | 13 acts of Ivanovo Oblast with every dated version the source gives (306 versions), in force from 2014-11-25 to 2026-10-30 | in-force | 2026-10-30 | current |

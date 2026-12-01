@@ -3,7 +3,7 @@
 
 [global-law](../) / Austria
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -19,9 +19,15 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `bund/acts` | [austria-law](https://github.com/lexifina/austria-law/tree/main) | from 1930-01-03 | in-force | 2026-06-12 | stale |
+| `bund/acts` | [austria-law](https://github.com/lexifina/austria-law/tree/main) | from 1930-01-03 | in-force | 2026-11-02 | stale |
+
+## Legislation, subdivisions (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `burgenland/acts` | [austria-burgenland-law](https://github.com/lexifina/austria-burgenland-law/tree/main) | Burgenland provincial law (Landesrecht Burgenland konsolidiert): 1,429 acts and ordinances | in-force | 2026-11-05 | current |
 
 ## Jurisdictions in this folder
 
 - [Austria: bund law](bund/) (1 repository)
-- [Burgenland](burgenland/) (0 repositories)
+- [Burgenland](burgenland/) (1 repository)

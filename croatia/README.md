@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [croatia-law](https://github.com/lexifina/croatia-law/tree/main) | from 1990-12-22 | in-force | 2013-12-01 | current |
+| `national/acts` | [croatia-law](https://github.com/lexifina/croatia-law/tree/main) | from 1990-12-22 | in-force | 2013-12-01 | stale |
 
 ## Jurisdictions in this folder
 

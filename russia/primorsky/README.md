@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-primorsky-law](https://github.com/lexifina/russia-primorsky-law/tree/main) | 12 acts, 400 dated versions from 2015-02-09 to 2026-10-22; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-primorsky-law](https://github.com/lexifina/russia-primorsky-law/tree/main) | 12 acts of Primorsky Krai with every dated version the source gives (402 versions), in force from 2015-02-09 to 2026-10-30 | in-force | 2026-10-30 | current |

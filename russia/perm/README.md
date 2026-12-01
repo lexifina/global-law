@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-perm-law](https://github.com/lexifina/russia-perm-law/tree/main) | 13 acts, 357 dated versions from 2014-12-15 to 2026-09-15; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-perm-law](https://github.com/lexifina/russia-perm-law/tree/main) | 13 acts of Perm Krai with every dated version the source gives (361 versions), in force from 2014-12-15 to 2026-10-30 | in-force | 2026-10-30 | current |

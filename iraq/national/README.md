@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [iraq-law](https://github.com/lexifina/iraq-law/tree/main) | 1 acts, 1 dated versions from 2005-12-28 to 2005-12-28; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |
+| `acts` | [iraq-law](https://github.com/lexifina/iraq-law/tree/main) | 1 acts, 1 dated versions from 2005-12-28 to 2005-12-28; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | pending-change |

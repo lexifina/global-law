@@ -4,6 +4,7 @@
   "path": "united-states/puerto-rico",
   "jurisdictions": [],
   "corpora": [
+    "united-states/puerto-rico/acts",
     "united-states/puerto-rico/caselaw"
   ],
   "histories": [
@@ -11,6 +12,11 @@
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/united-states/puerto-rico",
   "repos": [
+    {
+      "path": "united-states/puerto-rico/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/united-states-puerto-rico-law"
+    },
     {
       "path": "united-states/puerto-rico/caselaw",
       "kind": "case law",

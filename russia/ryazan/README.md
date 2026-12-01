@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-ryazan-law](https://github.com/lexifina/russia-ryazan-law/tree/main) | 13 acts, 404 dated versions from 2014-10-10 to 2026-10-27; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-ryazan-law](https://github.com/lexifina/russia-ryazan-law/tree/main) | 13 acts of Ryazan Oblast with every dated version the source gives (407 versions), in force from 2014-10-10 to 2026-10-30 | in-force | 2026-10-30 | current |

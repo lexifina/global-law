@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-central-java-law](https://github.com/lexifina/indonesia-central-java-law/tree/main) | 116 acts, 116 dated versions from 2001-04-04 to 2025-12-31; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [indonesia-central-java-law](https://github.com/lexifina/indonesia-central-java-law/tree/main) | 116 acts, 116 dated versions from 2001-04-04 to 2025-12-31; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

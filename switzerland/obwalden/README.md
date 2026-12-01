@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-obwalden-law](https://github.com/lexifina/switzerland-obwalden-law/tree/main) | 255 acts, 527 dated versions from 1971-06-09 to 2026-08-01 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-obwalden-law](https://github.com/lexifina/switzerland-obwalden-law/tree/main) | 379 acts of Obwalden with every dated version the source gives (912 versions), in force from 1953-01-17 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 

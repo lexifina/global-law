@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [republic-of-congo-law](https://github.com/lexifina/republic-of-congo-law/tree/main) | 2 acts, 3 dated versions from 2015-11-06 to 2022-01-10 | in-force | 2026-10-30 | stale |
+| `acts` | [republic-of-congo-law](https://github.com/lexifina/republic-of-congo-law/tree/main) | 2 acts, 3 dated versions from 2015-11-06 to 2022-01-10 | in-force | 2026-10-30 | pending-change |

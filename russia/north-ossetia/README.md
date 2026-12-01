@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-north-ossetia-law](https://github.com/lexifina/russia-north-ossetia-law/tree/main) | 12 acts, 229 dated versions from 2015-10-05 to 2026-10-14; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-north-ossetia-law](https://github.com/lexifina/russia-north-ossetia-law/tree/main) | 12 acts of Republic of North Ossetia-Alania with every dated version the source gives (230 versions), in force from 2015-10-05 to 2026-10-30 | in-force | 2026-10-30 | current |

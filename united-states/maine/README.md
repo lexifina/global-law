@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-maine-law](https://github.com/lexifina/united-states-maine-law/tree/main) | 54 acts, 91 dated versions from 2024-01-16 to 2026-10-01 | in-force | 2026-11-10 | current |
+| `acts` | [united-states-maine-law](https://github.com/lexifina/united-states-maine-law/tree/main) | 13,575 dated versions of 58,853 files from 1978-10-27 to 2026-12-01: constitution 154 files; code 44,819 files; session laws 13,784 files, 1993-2026; administrative code 59 files; court rules 2 files; city codes (1 city) 35 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-bengkulu-law](https://github.com/lexifina/indonesia-bengkulu-law/tree/main) | 12 acts, 12 dated versions from 2014-08-14 to 2025-10-23; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [indonesia-bengkulu-law](https://github.com/lexifina/indonesia-bengkulu-law/tree/main) | 12 acts, 12 dated versions from 2014-08-14 to 2025-10-23; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

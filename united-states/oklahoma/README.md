@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-oklahoma-law](https://github.com/lexifina/united-states-oklahoma-law/tree/main) | 87 acts, 87 dated versions from 2019-12-22 to 2025-12-31; current text only, as the publisher gave it | current-only | 2026-11-10 | current |
+| `acts` | [united-states-oklahoma-law](https://github.com/lexifina/united-states-oklahoma-law/tree/main) | 33,602 dated versions of 66,921 files from 1927-02-08 to 2026-12-01: constitution 405 files; code 33,019 files; session laws 22,808 files, 1949-2026; administrative code 509 files; register 2,663 files, 2003-2015; court rules 84 files; city codes (2 cities) 7,433 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

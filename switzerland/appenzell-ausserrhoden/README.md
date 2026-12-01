@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-appenzell-ausserrhoden-law](https://github.com/lexifina/switzerland-appenzell-ausserrhoden-law/tree/main) | 231 acts, 440 dated versions from 1913-04-27 to 2026-07-01 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-appenzell-ausserrhoden-law](https://github.com/lexifina/switzerland-appenzell-ausserrhoden-law/tree/main) | 258 acts of Appenzell Ausserrhoden with every dated version the source gives (663 versions), in force from 1913-04-27 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-karelia-law](https://github.com/lexifina/russia-karelia-law/tree/main) | 13 acts, 350 dated versions from 2014-09-29 to 2026-10-26; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-karelia-law](https://github.com/lexifina/russia-karelia-law/tree/main) | 13 acts of Republic of Karelia with every dated version the source gives (355 versions), in force from 2014-09-29 to 2026-10-30 | in-force | 2026-10-30 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-ucayali-law](https://github.com/lexifina/peru-ucayali-law/tree/main) | 218 acts, 218 dated versions from 2009-04-30 to 2026-08-30; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-ucayali-law](https://github.com/lexifina/peru-ucayali-law/tree/main) | 218 acts, 218 dated versions from 2009-04-30 to 2026-08-30; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

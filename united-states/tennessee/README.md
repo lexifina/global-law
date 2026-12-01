@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-tennessee-law](https://github.com/lexifina/united-states-tennessee-law/tree/main) | 1246 acts, 1689 dated versions from 2020-09-01 to 2021-05-21 | in-force | 2026-11-10 | current |
+| `acts` | [united-states-tennessee-law](https://github.com/lexifina/united-states-tennessee-law/tree/main) | 14,833 dated versions of 48,554 files from 1921-04-09 to 2026-12-01: constitution 171 files; code 35,245 files; session laws 6 files, 2015-2024; administrative code 430 files; register 1 file; court rules 3 files; city codes (208 cities) 12,698 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

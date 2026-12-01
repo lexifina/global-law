@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [poland-sady-powszechne-gdansk-caselaw](https://github.com/lexifina/poland-sady-powszechne-gdansk-caselaw/tree/main) | 51725 judgments with text from SAOS, one file and one commit each, dated the day given; 458311 citations of law linked to poland-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [poland-sady-powszechne-gdansk-caselaw](https://github.com/lexifina/poland-sady-powszechne-gdansk-caselaw/tree/main) | 51725 judgments with text from SAOS, one file and one commit each, dated the day given; 458311 citations of law linked to poland-law. | in-force | 2026-11-07 | stale |

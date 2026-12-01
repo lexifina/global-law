@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-madre-de-dios-law](https://github.com/lexifina/peru-madre-de-dios-law/tree/main) | 207 acts, 207 dated versions from 2008-03-11 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-madre-de-dios-law](https://github.com/lexifina/peru-madre-de-dios-law/tree/main) | 207 acts, 207 dated versions from 2008-03-11 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-ca6-caselaw](https://github.com/lexifina/united-states-ca6-caselaw/tree/main) | 59864 published decisions, one file each, dated the day decided: 59863 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 7101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-06 | current |
+| `caselaw` | [united-states-ca6-caselaw](https://github.com/lexifina/united-states-ca6-caselaw/tree/main) | 59864 published decisions, one file each, dated the day decided: 59863 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 7101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-06 | stale |

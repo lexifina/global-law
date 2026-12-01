@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [france-cour-de-cassation-caselaw](https://github.com/lexifina/france-cour-de-cassation-caselaw/tree/main) | 530372 decisions with text from the DILA base(s) CASS (decisions published in the Bulletin) and INCA (unpublished decisions), one file and one commit each, dated the day decided; 1222610 citations of law linked to france-law. | in-force | 2026-11-05 | current |
+| `caselaw` | [france-cour-de-cassation-caselaw](https://github.com/lexifina/france-cour-de-cassation-caselaw/tree/main) | 530372 decisions with text from the DILA base(s) CASS (decisions published in the Bulletin) and INCA (unpublished decisions), one file and one commit each, dated the day decided; 1222610 citations of law linked to france-law. | in-force | 2026-11-05 | stale |

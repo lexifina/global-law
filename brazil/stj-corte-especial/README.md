@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [brazil-stj-corte-especial-caselaw](https://github.com/lexifina/brazil-stj-corte-especial-caselaw/tree/main) | 30469 acórdãos of the STJ published in the Diário da Justiça from 2021-02-01 with their full text, one file and one commit each, dated the day decided (6432 by the day published, where the text gives no date); 121836 citations of law linked to brazil-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [brazil-stj-corte-especial-caselaw](https://github.com/lexifina/brazil-stj-corte-especial-caselaw/tree/main) | 30469 acórdãos of the STJ published in the Diário da Justiça from 2021-02-01 with their full text, one file and one commit each, dated the day decided (6432 by the day published, where the text gives no date); 121836 citations of law linked to brazil-law. | in-force | 2026-11-07 | stale |

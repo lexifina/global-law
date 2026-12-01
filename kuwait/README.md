@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [kuwait-law](https://github.com/lexifina/kuwait-law/tree/main) | 1 acts, 1 dated versions from 2015-07-07 to 2015-07-07; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |
+| `national/acts` | [kuwait-law](https://github.com/lexifina/kuwait-law/tree/main) | 1 acts, 1 dated versions from 2015-07-07 to 2015-07-07; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |
 
 ## Jurisdictions in this folder
 

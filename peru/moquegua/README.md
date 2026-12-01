@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-moquegua-law](https://github.com/lexifina/peru-moquegua-law/tree/main) | 191 acts, 191 dated versions from 2009-09-16 to 2026-10-18; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-moquegua-law](https://github.com/lexifina/peru-moquegua-law/tree/main) | 191 acts, 191 dated versions from 2009-09-16 to 2026-10-18; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

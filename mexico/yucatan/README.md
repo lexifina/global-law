@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-yucatan-law](https://github.com/lexifina/mexico-yucatan-law/tree/main) | 104 acts, 538 dated versions from 1917-05-03 to 2026-10-20 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-yucatan-law](https://github.com/lexifina/mexico-yucatan-law/tree/main) | 104 acts, 538 dated versions from 1917-05-03 to 2026-10-20 | in-force | 2026-10-30 | stale |

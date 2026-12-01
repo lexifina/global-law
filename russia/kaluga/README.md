@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-kaluga-law](https://github.com/lexifina/russia-kaluga-law/tree/main) | 13 acts, 202 dated versions from 2014-12-31 to 2026-10-20; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-kaluga-law](https://github.com/lexifina/russia-kaluga-law/tree/main) | 13 acts of Kaluga Oblast with every dated version the source gives (203 versions), in force from 2014-12-31 to 2026-10-30 | in-force | 2026-10-30 | current |

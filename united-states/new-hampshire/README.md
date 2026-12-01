@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-new-hampshire-law](https://github.com/lexifina/united-states-new-hampshire-law/tree/main) | 1111 acts, 1111 dated versions from 2020-10-19 to 2026-11-08; current text only, as the publisher gave it | current-only | 2026-11-10 | current |
+| `acts` | [united-states-new-hampshire-law](https://github.com/lexifina/united-states-new-hampshire-law/tree/main) | 6,151 dated versions of 32,174 files from 1943-05-05 to 2026-12-01: constitution 169 files; code 28,571 files; session laws 2,693 files, 2016-2026; administrative code 741 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-new-hampshire-caselaw](https://github.com/lexifina/united-states-new-hampshire-caselaw/tree/main) | 18195 published decisions, one file each, dated the day decided: 18177 with their opinion text and 18 with CAP head matter only (CAP holds no opinion text for them); 101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-new-hampshire-caselaw](https://github.com/lexifina/united-states-new-hampshire-caselaw/tree/main) | 18195 published decisions, one file each, dated the day decided: 18177 with their opinion text and 18 with CAP head matter only (CAP holds no opinion text for them); 101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

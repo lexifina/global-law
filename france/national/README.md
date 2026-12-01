@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [france-law](https://github.com/lexifina/france-law/tree/main) | from 0881-10-09 | in-force | 2026-10-28 | stale |
+| `acts` | [france-law](https://github.com/lexifina/france-law/tree/main) | from 0881-10-09 | in-force | 2026-11-17 | pending-change |

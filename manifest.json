@@ -465,38 +465,7 @@
     "ukraine/national/acts",
     "united-arab-emirates/dubai/acts",
     "united-arab-emirates/national/acts",
-    "united-states/alaska/acts",
-    "united-states/arkansas/acts",
-    "united-states/connecticut/acts",
     "united-states/federal/cfr",
-    "united-states/florida/acts",
-    "united-states/georgia/acts",
-    "united-states/hawaii/acts",
-    "united-states/idaho/acts",
-    "united-states/illinois/acts",
-    "united-states/kansas/acts",
-    "united-states/kentucky/acts",
-    "united-states/louisiana/acts",
-    "united-states/michigan/acts",
-    "united-states/minnesota/acts",
-    "united-states/mississippi/acts",
-    "united-states/montana/acts",
-    "united-states/nebraska/acts",
-    "united-states/nevada/acts",
-    "united-states/new-hampshire/acts",
-    "united-states/new-york/acts",
-    "united-states/oklahoma/acts",
-    "united-states/oregon/acts",
-    "united-states/pennsylvania/acts",
-    "united-states/rhode-island/acts",
-    "united-states/south-carolina/acts",
-    "united-states/south-dakota/acts",
-    "united-states/tennessee/acts",
-    "united-states/texas/acts",
-    "united-states/vermont/acts",
-    "united-states/virginia/acts",
-    "united-states/washington/acts",
-    "united-states/wisconsin/acts",
     "uruguay/national/acts",
     "uzbekistan/national/acts",
     "vietnam/national/acts",
@@ -22048,14 +22017,14 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 200,
           "by_status": {
-            "current": 199,
+            "current": 0,
             "pending-change": 1,
-            "stale": 0,
+            "stale": 200,
             "unverified": 0,
             "source-unavailable": 0
           }
@@ -22099,14 +22068,14 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 198,
           "by_status": {
-            "current": 177,
+            "current": 0,
             "pending-change": 21,
-            "stale": 0,
+            "stale": 198,
             "unverified": 0,
             "source-unavailable": 0
           }
@@ -22249,14 +22218,14 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 161,
           "by_status": {
-            "current": 138,
+            "current": 0,
             "pending-change": 23,
-            "stale": 0,
+            "stale": 161,
             "unverified": 0,
             "source-unavailable": 0
           }
@@ -22299,14 +22268,14 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 378,
           "by_status": {
-            "current": 266,
+            "current": 0,
             "pending-change": 112,
-            "stale": 0,
+            "stale": 378,
             "unverified": 0,
             "source-unavailable": 0
           }
@@ -22399,14 +22368,14 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 184,
           "by_status": {
-            "current": 179,
+            "current": 0,
             "pending-change": 5,
-            "stale": 0,
+            "stale": 184,
             "unverified": 0,
             "source-unavailable": 0
           }
@@ -22810,14 +22779,14 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 263,
           "by_status": {
-            "current": 256,
+            "current": 0,
             "pending-change": 7,
-            "stale": 0,
+            "stale": 263,
             "unverified": 0,
             "source-unavailable": 0
           }
@@ -27127,19 +27096,19 @@
     {
       "path": "united-states/alabama/acts",
       "url": "https://github.com/lexifina/united-states-alabama-law.git",
-      "name": "Code and Constitution of Alabama",
-      "record_note": "47 act folders; 40 earlier omitted sections restored and 26 section wording corrections staged. Table and date-bearing discrepancies remain; complete source-text coverage is not claimed.",
+      "name": "Alabama law: the constitution, the code, session laws, the administrative code, the register and court rules",
+      "record_note": "47 act folders; 40 earlier omitted sections restored and 26 section wording corrections staged. Table and date-bearing discrepancies remain; complete source-text coverage is not claimed. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Alabama Legislature",
       "code": "US-AL",
       "iso_path": "us/alabama/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 47,
-      "history_from": "2026-10-30",
+      "history_from": "1914-05-08",
       "history": "current-only",
-      "coverage": "47 acts, 47 dated versions from 2026-10-30 to 2026-11-03; current text only, as the publisher gave it",
-      "record_to": "2026-11-03",
-      "checked_on": "2026-11-11",
+      "coverage": "20,883 dated versions of 70,519 files from 1914-05-08 to 2026-11-30: constitution 1,168 files; code 48,565 files; session laws 15,374 files, 1914-2026; administrative code 2,174 files; register 2,502 files, 2023-2026; court rules 736 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -27150,7 +27119,8 @@
       ],
       "language": "en",
       "selection": "all-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Alabama law"
     },
     {
       "path": "united-states/alabama/caselaw",
@@ -27242,15 +27212,15 @@
     {
       "path": "united-states/alaska/acts",
       "url": "https://github.com/lexifina/united-states-alaska-law.git",
-      "name": "United States (Alaska)",
-      "record_note": "Publisher: Alaska State Legislature (Legislative Affairs Agency).",
+      "name": "Alaska law: the constitution, the code, session laws, the administrative code and court rules",
+      "record_note": "Publisher: Alaska State Legislature (Legislative Affairs Agency). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 206 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Alaska State Legislature (Legislative Affairs Agency)",
       "acts": 47,
-      "history_from": "2024-11-08",
+      "history_from": "1986-06-15",
       "history": "current-only",
-      "coverage": "47 acts, 47 dated versions from 2024-11-08 to 2025-12-31; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "3,366 dated versions of 24,616 files from 1986-06-15 to 2026-12-01: constitution 219 files; code 21,078 files; session laws 3,025 files, 1995-2026; administrative code 277 files; court rules 17 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -27260,10 +27230,12 @@
         "record_to"
       ],
       "code": "US-AK",
-      "iso_path": "us-ak/acts",
+      "iso_path": "us/alaska/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "kind": "legislation"
+      "described_by": "corpus.json",
+      "kind": "legislation",
+      "label": "Alaska law",
+      "language": "en"
     },
     {
       "path": "united-states/alaska/caselaw",
@@ -27311,19 +27283,19 @@
     {
       "path": "united-states/american-samoa/acts",
       "url": "https://github.com/lexifina/united-states-american-samoa-law.git",
-      "name": "American Samoa",
-      "record_note": "Texts from American Samoa Government.",
+      "name": "American Samoa law: the constitution, the code, the administrative code and court rules",
+      "record_note": "Texts from American Samoa Government. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "American Samoa Government",
       "code": "US-AS",
-      "iso_path": "as/national/acts",
+      "iso_path": "us/american-samoa/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 2,
       "history_from": "2022-09-06",
       "history": "current-only",
-      "coverage": "2 acts of American Samoa, the current text of each as of 2026-11-11",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "353 dated versions of 430 files from 2022-09-06 to 2026-11-30: constitution 75 files; code 333 files; administrative code 12 files; court rules 10 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -27334,7 +27306,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "American Samoa law"
     },
     {
       "path": "united-states/american-samoa/caselaw",
@@ -27426,12 +27399,12 @@
     {
       "path": "united-states/arizona/acts",
       "url": "https://github.com/lexifina/united-states-arizona-law.git",
-      "name": "Constitution of the State of Arizona and the Arizona Revised Statutes",
-      "label": "Arizona statutes",
+      "name": "Arizona law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "label": "Arizona law",
       "language": "en",
       "history": "current-only",
-      "history_from": "2026-10-30",
-      "record_to": "2026-11-10",
+      "history_from": "1971-02-01",
+      "record_to": "2026-12-01",
       "in_force_trailer": "In-force",
       "citation": {
         "file": "(title-[0-9]+-chapter-[0-9a-z-]+)/([0-9]+-[0-9]+)\\.md",
@@ -27447,11 +27420,14 @@
           "decided_here": false
         }
       },
-      "record_note": "The Arizona Legislature publishes only the current text of each section, with no earlier versions or history notes, so each act has one version here: the text as retrieved on the day given in the table of README.md. The online compilation includes the 2026 session and reflects the law effective on January 1 following the most recent session.",
+      "record_note": "The Arizona Legislature publishes only the current text of each section, with no earlier versions or history notes, so each act has one version here: the text as retrieved on the day given in the table of README.md. The online compilation includes the 2026 session and reflects the law effective on January 1 following the most recent session. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 3,009 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "iso_path": "us/arizona/acts",
       "code": "US-AZ",
       "described_by": "corpus.json",
-      "kind": "legislation"
+      "kind": "legislation",
+      "coverage": "9,676 dated versions of 35,153 files from 1971-02-01 to 2026-12-01: constitution 353 files; code 25,911 files; session laws 2,574 files, 2018-2026; administrative code 355 files; register 2 files, 2007-2010; court rules 609 files; city codes (2 cities) 5,349 files",
+      "checked_on": "2026-12-01",
+      "publisher": "Arizona Legislature"
     },
     {
       "path": "united-states/arizona/caselaw",
@@ -27543,19 +27519,19 @@
     {
       "path": "united-states/arkansas/acts",
       "url": "https://github.com/lexifina/united-states-arkansas-law.git",
-      "name": "United States (Arkansas)",
-      "record_note": "Publisher: Arkansas State Legislature, Bureau of Legislative Research.",
+      "name": "Arkansas law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Arkansas State Legislature, Bureau of Legislative Research. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 1,276 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Arkansas State Legislature, Bureau of Legislative Research",
       "code": "US-AR",
-      "iso_path": "us/ar/acts",
+      "iso_path": "us/arkansas/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "history": "metadata-only",
+      "described_by": "corpus.json",
+      "history": "current-only",
       "acts": 1,
-      "history_from": "2025-01-16",
-      "coverage": "1 acts, 16 dated versions from 2025-01-16 to 2025-03-18; catalogue entries only, no law text",
-      "record_to": "2026-10-30",
-      "checked_on": "2026-10-30",
+      "history_from": "1874-10-30",
+      "coverage": "25,740 dated versions of 26,025 files from 1874-10-30 to 2026-11-30: constitution 21 files; code 1,255 files; session laws 23,377 files, 1991-2026; administrative code 1,026 files; register 10 files, 2025-2026; court rules 23 files; city codes (1 city) 12 files; catalogue 301 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -27564,7 +27540,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Arkansas law",
+      "language": "en"
     },
     {
       "path": "united-states/arkansas/caselaw",
@@ -28848,15 +28826,15 @@
     {
       "path": "united-states/california/statutes",
       "url": "https://github.com/lexifina/united-states-california-law.git",
-      "name": "California Codes",
+      "name": "California law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
       "label": "California law",
       "language": "en",
-      "coverage": "from 2016",
+      "coverage": "68,301 dated versions of 246,626 files from 1879-03-03 to 2026-12-01: constitution 405 files; code 165,193 files; session laws 48,539 files, 1996-2026; administrative code 407 files; register 369 files, 2018-2026; court rules 21 files; city codes (7 cities) 31,692 files",
       "in_force_trailer": "In-force",
       "baseline_trailer": "Consolidated",
-      "history_from": "2016-11-27",
-      "record_to": "2026-11-01",
-      "record_note": "The 29 California Codes and the Constitution from the Legislative Counsel's database of 2016-11-27 to that of 2026-11-01, via its session archives; built 2026-10-28, extended and corrected by pubinfo-runner on 2026-11-05.",
+      "history_from": "1879-03-03",
+      "record_to": "2026-12-01",
+      "record_note": "The 29 California Codes and the Constitution from the Legislative Counsel's database of 2016-11-27 to that of 2026-11-01, via its session archives; built 2026-10-28, extended and corrected by pubinfo-runner on 2026-11-05. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-california-constitution-law, lexifina/united-states-california-regulations-law, lexifina/united-states-california-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-california-law-pre-2026-12. 28,221 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "tool": "tools/ca.py",
       "scope": {
         "when_absent": "the codes record no case-by-case scope; a statute's application is in its own text and uncodified sections",
@@ -28877,7 +28855,7 @@
         "history",
         "history_from"
       ],
-      "checked_on": "2026-11-05",
+      "checked_on": "2026-12-01",
       "kind": "legislation"
     },
     {
@@ -28926,19 +28904,19 @@
     {
       "path": "united-states/colorado/acts",
       "url": "https://github.com/lexifina/united-states-colorado-law.git",
-      "name": "Colorado",
-      "record_note": "Texts from Colorado General Assembly, Office of Legislative Legal Services.",
+      "name": "Colorado law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Texts from Colorado General Assembly, Office of Legislative Legal Services. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 7,116 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Colorado General Assembly, Office of Legislative Legal Services",
       "code": "US-CO",
       "iso_path": "us/colorado/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 928,
-      "history_from": "2021-01-20",
+      "history_from": "1902-11-04",
       "history": "in-force",
-      "coverage": "928 acts of Colorado with every dated version the source gives (929 versions), in force from 2021-01-20 to 2026-11-13",
-      "record_to": "2026-11-13",
-      "checked_on": "2026-11-13",
+      "coverage": "10,838 dated versions of 44,049 files from 1902-11-04 to 2026-12-01: constitution 355 files; code 30,107 files; session laws 6,532 files, 2019-2026; administrative code 905 files; register 1,419 files, 2014-2026; court rules 23 files; city codes (2 cities) 4,708 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -28949,7 +28927,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Colorado law"
     },
     {
       "path": "united-states/colorado/caselaw",
@@ -29084,19 +29063,19 @@
     {
       "path": "united-states/connecticut/acts",
       "url": "https://github.com/lexifina/united-states-connecticut-law.git",
-      "name": "United States (Connecticut)",
-      "record_note": "Publisher: Connecticut Legislative Commissioners' Office.",
+      "name": "Connecticut law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Connecticut Legislative Commissioners' Office. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Connecticut Legislative Commissioners' Office",
       "code": "US-CT",
-      "iso_path": "us-ct/acts",
+      "iso_path": "us/connecticut/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 72,
-      "history_from": "2019-01-01",
+      "history_from": "1858-06-07",
       "history": "in-force",
-      "coverage": "72 acts, 318 dated versions from 2019-01-01 to 2026-07-01",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "25,875 dated versions of 54,414 files from 1858-06-07 to 2026-11-30: constitution 16 files; code 28,651 files; session laws 7,722 files, 1858-2026; administrative code 17,672 files; register 246 files, 2015-2026; court rules 93 files; city codes (1 city) 14 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -29105,7 +29084,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Connecticut law",
+      "language": "en"
     },
     {
       "path": "united-states/connecticut/caselaw",
@@ -29240,19 +29221,19 @@
     {
       "path": "united-states/delaware/acts",
       "url": "https://github.com/lexifina/united-states-delaware-law.git",
-      "name": "United States (Delaware)",
-      "record_note": "Texts from The Delaware Code Online (Delaware General Assembly).",
+      "name": "Delaware law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Texts from The Delaware Code Online (Delaware General Assembly). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-delaware-regulations-law, lexifina/united-states-delaware-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-delaware-law-pre-2026-12.",
       "publisher": "The Delaware Code Online (Delaware General Assembly)",
       "code": "US-DE",
       "iso_path": "us/delaware/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 1517,
-      "history_from": "2025-02-07",
+      "history_from": "1967-02-02",
       "history": "current-only",
-      "coverage": "1517 acts of United States (Delaware), the current text of each as of 2026-11-13",
-      "record_to": "2026-11-13",
-      "checked_on": "2026-11-13",
+      "coverage": "9,818 dated versions of 33,749 files from 1967-02-02 to 2026-12-01: constitution 226 files; code 24,843 files; session laws 7,152 files, 1995-2026; administrative code 961 files; register 500 files, 2004-2026; court rules 12 files; city codes (55 cities) 55 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -29267,7 +29248,8 @@
         "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
       },
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Delaware law"
     },
     {
       "path": "united-states/delaware/caselaw",
@@ -29446,15 +29428,15 @@
     {
       "path": "united-states/district-of-columbia/statutes",
       "url": "https://github.com/lexifina/united-states-district-of-columbia-law.git",
-      "name": "Code of the District of Columbia",
-      "label": "D.C. Code",
+      "name": "District of Columbia law: the code, session laws, the administrative code, the register and court rules",
+      "label": "District of Columbia law",
       "language": "en",
-      "coverage": "from 2021-10-18",
+      "coverage": "7,505 dated versions of 30,049 files from 1981-10-09 to 2026-12-01: code 24,401 files; session laws 2,604 files, 2015-2026; administrative code 1,926 files; register 1,062 files, 2017-2026; court rules 56 files",
       "in_force_trailer": "In-force",
       "baseline_trailer": "Consolidated",
-      "history_from": "2021-10-18",
-      "record_to": "2026-11-04",
-      "record_note": "The D.C. Code at each of the DC Council's 399 dated publications from 2021-10-18 to 2026-11-04, via DCCouncil/law-xml-codified; built 2026-10-28.",
+      "history_from": "1981-10-09",
+      "record_to": "2026-12-01",
+      "record_note": "The D.C. Code at each of the DC Council's 399 dated publications from 2021-10-18 to 2026-11-04, via DCCouncil/law-xml-codified; built 2026-10-28. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-district-of-columbia-regulations-law, lexifina/united-states-district-of-columbia-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-district-of-columbia-law-pre-2026-12.",
       "tool": "tools/dc.py",
       "citation": {
         "file": "(title-[0-9A-Z]+)/([0-9][0-9A-Za-z.-]*)\\.md",
@@ -29475,7 +29457,8 @@
       "derived": [
         "history"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "checked_on": "2026-12-01"
     },
     {
       "path": "united-states/federal-special/caselaw",
@@ -29547,6 +29530,42 @@
       "kind": "legislation"
     },
     {
+      "path": "united-states/federal/court-rules",
+      "url": "https://github.com/lexifina/united-states-federal-rules-law.git",
+      "name": "The federal rules of court",
+      "label": "The federal rules of court",
+      "language": "en",
+      "coverage": "491 dated versions of 491 files dated 2025-12-01: court rules 491 files",
+      "history": "current-only",
+      "history_from": "2025-12-01",
+      "record_to": "2025-12-01",
+      "checked_on": "2026-12-01",
+      "in_force_trailer": "In-force",
+      "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)').",
+      "iso_path": "us/federal/court-rules",
+      "described_by": "corpus.json",
+      "kind": "legislation",
+      "code": "US"
+    },
+    {
+      "path": "united-states/federal/federal-register",
+      "url": "https://github.com/lexifina/united-states-federal-register-law.git",
+      "name": "The Federal Register: final rules and presidential documents",
+      "label": "The Federal Register",
+      "language": "en",
+      "coverage": "128,452 dated versions of 128,422 files from 1955-03-13 to 2026-12-01: register 119,255 files, 1955-2026; executive orders 9,167 files",
+      "history": "in-force",
+      "history_from": "1955-03-13",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
+      "in_force_trailer": "In-force",
+      "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)').",
+      "iso_path": "us/federal/federal-register",
+      "described_by": "corpus.json",
+      "kind": "legislation",
+      "code": "US"
+    },
+    {
       "path": "united-states/federal/irs-guidance",
       "url": "https://github.com/lexifina/united-states-irs-guidance-law.git",
       "name": "United States: IRS guidance (Internal Revenue Bulletin)",
@@ -29566,6 +29585,24 @@
       },
       "iso_path": "us/federal/irs-guidance",
       "described_by": "corpus.json",
+      "code": "US"
+    },
+    {
+      "path": "united-states/federal/statutes-at-large",
+      "url": "https://github.com/lexifina/united-states-congress-law.git",
+      "name": "Acts of Congress: the Statutes at Large, public and private laws",
+      "label": "Acts of Congress",
+      "language": "en",
+      "coverage": "102,767 dated versions of 86,884 files from 1789-06-01 to 2026-11-10: session laws 86,884 files, 1789-2026",
+      "history": "in-force",
+      "history_from": "1789-06-01",
+      "record_to": "2026-11-10",
+      "checked_on": "2026-12-01",
+      "in_force_trailer": "In-force",
+      "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)').",
+      "iso_path": "us/federal/statutes-at-large",
+      "described_by": "corpus.json",
+      "kind": "legislation",
       "code": "US"
     },
     {
@@ -29699,19 +29736,19 @@
     {
       "path": "united-states/florida/acts",
       "url": "https://github.com/lexifina/united-states-florida-law.git",
-      "name": "Florida",
-      "record_note": "Publisher: Florida Legislature (Online Sunshine).",
+      "name": "Florida law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "record_note": "Publisher: Florida Legislature (Online Sunshine). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-florida-regulations-law, lexifina/united-states-florida-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-florida-law-pre-2026-12. 5,805 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Florida Legislature (Online Sunshine)",
       "code": "US-FL",
-      "iso_path": "us-fl/acts",
+      "iso_path": "us/florida/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 50,
-      "history_from": "2026-10-29",
+      "history_from": "1888-08-07",
       "history": "in-force",
-      "coverage": "50 acts, 140 dated versions from 2026-10-29 to 2026-11-03",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "16,138 dated versions of 41,345 files from 1888-08-07 to 2026-11-30: constitution 215 files; code 25,680 files; session laws 7,243 files, 1989-2026; administrative code 2,391 files; court rules 10 files; city codes (1 city) 5,806 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -29720,7 +29757,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Florida law",
+      "language": "en"
     },
     {
       "path": "united-states/florida/caselaw",
@@ -29812,19 +29851,19 @@
     {
       "path": "united-states/georgia/acts",
       "url": "https://github.com/lexifina/united-states-georgia-law.git",
-      "name": "Georgia",
-      "record_note": "Publisher: Georgia General Assembly, Code Revision Commission (Official Code of Georgia Annotated).",
+      "name": "Georgia law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "record_note": "Publisher: Georgia General Assembly, Code Revision Commission (Official Code of Georgia Annotated). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 5,468 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Georgia General Assembly, Code Revision Commission (Official Code of Georgia Annotated)",
       "code": "US-GA",
-      "iso_path": "us-ga/acts",
+      "iso_path": "us/georgia/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 54,
-      "history_from": "2025-12-31",
+      "history_from": "1920-11-02",
       "history": "current-only",
-      "coverage": "54 acts, 54 dated versions from 2025-12-31 to 2025-12-31; current text only, as the publisher gave it",
-      "record_to": "2026-11-03",
-      "checked_on": "2026-11-03",
+      "coverage": "13,168 dated versions of 41,806 files from 1920-11-02 to 2026-12-01: constitution 290 files; code 28,403 files; session laws 5,418 files, 2011-2026; administrative code 2,189 files; court rules 38 files; city codes (1 city) 5,468 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -29833,7 +29872,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Georgia law",
+      "language": "en"
     },
     {
       "path": "united-states/georgia/caselaw",
@@ -29882,13 +29923,13 @@
     {
       "path": "united-states/guam/acts",
       "url": "https://github.com/lexifina/united-states-guam-law.git",
-      "name": "Guam Code Annotated (the laws of Guam, as compiled by the Office of the Compiler of Laws)",
-      "label": "Guam",
+      "name": "Guam law: the code, session laws, the administrative code, court rules and executive orders",
+      "label": "Guam law",
       "language": "en",
       "history": "current-only",
-      "history_from": "2006-06-30",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-10-28",
+      "history_from": "1967-12-14",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "in_force_trailer": "In-force",
       "baseline_trailer": "Consolidated",
       "citation": {
@@ -29906,11 +29947,12 @@
           "decided_here": false
         }
       },
-      "record_note": "The Compiler of Laws publishes only the current text of each chapter of the Guam Code Annotated and keeps no earlier versions, so each chapter has one version here: the text as compiled on the day stamped on its pages. The index says \"Updated through P.L. 38-143 (Oct. 13, 2026)\". There is no line-by-line history before that. The SOURCE notes naming each public law are kept as text and listed in data/amendments.csv. Four Title 3 chapters (5, 8, 12, 16) have the source compilation date 2013-07-31, corrected append-only. The cover seal in the Rules of Evidence is unrepresented. An inline image in 9 GCA section 67.801(c)(9) is also unrepresented and its meaning remains unresolved; this chapter is not certified image-complete.",
+      "record_note": "The Compiler of Laws publishes only the current text of each chapter of the Guam Code Annotated and keeps no earlier versions, so each chapter has one version here: the text as compiled on the day stamped on its pages. The index says \"Updated through P.L. 38-143 (Oct. 13, 2026)\". There is no line-by-line history before that. The SOURCE notes naming each public law are kept as text and listed in data/amendments.csv. Four Title 3 chapters (5, 8, 12, 16) have the source compilation date 2013-07-31, corrected append-only. The cover seal in the Rules of Evidence is unrepresented. An inline image in 9 GCA section 67.801(c)(9) is also unrepresented and its meaning remains unresolved; this chapter is not certified image-complete. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-guam-regulations-law, lexifina/united-states-guam-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-guam-law-pre-2026-12.",
       "iso_path": "us/guam/acts",
       "described_by": "corpus.json",
       "code": "US-GU",
-      "kind": "legislation"
+      "kind": "legislation",
+      "coverage": "1,863 dated versions of 19,723 files from 1967-12-14 to 2026-12-01: code 18,663 files; session laws 751 files, 2018-2026; administrative code 275 files; court rules 18 files; executive orders 16 files"
     },
     {
       "path": "united-states/guam/caselaw",
@@ -30002,19 +30044,19 @@
     {
       "path": "united-states/hawaii/acts",
       "url": "https://github.com/lexifina/united-states-hawaii-law.git",
-      "name": "United States (Hawaii)",
-      "record_note": "Publisher: Hawaii Legislative Reference Bureau (lrb.hawaii.gov).",
+      "name": "Hawaii law: the constitution, the administrative code and court rules",
+      "record_note": "Publisher: Hawaii Legislative Reference Bureau (lrb.hawaii.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 27 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Hawaii Legislative Reference Bureau (lrb.hawaii.gov)",
       "code": "US-HI",
-      "iso_path": "united-states/hawaii/acts",
+      "iso_path": "us/hawaii/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 1,
-      "history_from": "2026-10-30",
+      "history_from": "1959-08-21",
       "history": "current-only",
-      "coverage": "1 acts, 1 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it",
-      "record_to": "2026-10-30",
-      "checked_on": "2026-10-30",
+      "coverage": "227 dated versions of 394 files from 1959-08-21 to 2026-12-01: constitution 336 files; administrative code 28 files; court rules 30 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -30023,7 +30065,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Hawaii law",
+      "language": "en"
     },
     {
       "path": "united-states/hawaii/caselaw",
@@ -30115,19 +30159,19 @@
     {
       "path": "united-states/idaho/acts",
       "url": "https://github.com/lexifina/united-states-idaho-law.git",
-      "name": "Idaho",
-      "record_note": "Publisher: Idaho Legislature (Legislative Services Office).",
+      "name": "Idaho law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Idaho Legislature (Legislative Services Office). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Idaho Legislature (Legislative Services Office)",
       "code": "US-ID",
-      "iso_path": "us-id/acts",
+      "iso_path": "us/idaho/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 415,
-      "history_from": "2026-03-15",
+      "history_from": "1977-07-01",
       "history": "current-only",
-      "coverage": "415 acts, 415 dated versions from 2026-03-15 to 2026-10-23; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "14,770 dated versions of 20,053 files from 1977-07-01 to 2026-11-30: constitution 229 files; code 6,948 files; session laws 11,763 files, 1995-2026; administrative code 370 files; register 11 files; court rules 731 files; city codes (1 city) 1 file",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -30136,7 +30180,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Idaho law",
+      "language": "en"
     },
     {
       "path": "united-states/idaho/caselaw",
@@ -30271,19 +30317,19 @@
     {
       "path": "united-states/illinois/acts",
       "url": "https://github.com/lexifina/united-states-illinois-law.git",
-      "name": "United States (Illinois)",
-      "record_note": "Publisher: Illinois General Assembly (ilga.gov).",
+      "name": "Illinois law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "record_note": "Publisher: Illinois General Assembly (ilga.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 8,787 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Illinois General Assembly (ilga.gov)",
       "code": "US-IL",
-      "iso_path": "us/il/acts",
+      "iso_path": "us/illinois/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 3460,
-      "history_from": "1994-07-01",
+      "history_from": "1919-07-21",
       "history": "in-force",
-      "coverage": "3460 acts, 3606 dated versions from 1994-07-01 to 2026-11-12",
-      "record_to": "2026-11-12",
-      "checked_on": "2026-11-10",
+      "coverage": "36,757 dated versions of 102,595 files from 1919-07-21 to 2026-11-30: constitution 155 files; code 69,230 files; session laws 13,076 files, 2003-2026; administrative code 2,748 files; court rules 417 files; city codes (1 city) 16,969 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "coverage",
@@ -30291,7 +30337,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Illinois law",
+      "language": "en"
     },
     {
       "path": "united-states/illinois/caselaw",
@@ -30470,15 +30518,15 @@
     {
       "path": "united-states/indiana/statutes",
       "url": "https://github.com/lexifina/united-states-indiana-law.git",
-      "name": "Indiana Code",
-      "label": "Indiana statutes",
+      "name": "Indiana law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "label": "Indiana law",
       "language": "en",
-      "coverage": "from 2017",
+      "coverage": "11,838 dated versions of 98,608 files from 1851-11-01 to 2026-11-16: constitution 18 files; code 88,915 files; session laws 1,056 files, 2017-2025; administrative code 355 files; court rules 735 files; city codes (1 city) 7,529 files",
       "in_force_trailer": "In-force",
       "baseline_trailer": "Consolidated",
-      "history_from": "2017-07-01",
-      "record_to": "2026-10-01",
-      "record_note": "Every title of the Indiana Code from the 2017 edition to the 2026 edition, from the Indiana General Assembly's yearly title PDFs; built 2026-10-28.",
+      "history_from": "1851-11-01",
+      "record_to": "2026-11-16",
+      "record_note": "Every title of the Indiana Code from the 2017 edition to the 2026 edition, from the Indiana General Assembly's yearly title PDFs; built 2026-10-28. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-indiana-constitution-law, lexifina/united-states-indiana-regulations-law, lexifina/united-states-indiana-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-indiana-law-pre-2026-12. 4,504 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "tool": "tools/in_.py",
       "scope": {
         "when_absent": "the code records no case-by-case scope; an act's application provisions are in the act",
@@ -30499,7 +30547,8 @@
         "history",
         "history_from"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "checked_on": "2026-12-01"
     },
     {
       "path": "united-states/iowa-appellate/caselaw",
@@ -30547,19 +30596,19 @@
     {
       "path": "united-states/iowa/acts",
       "url": "https://github.com/lexifina/united-states-iowa-law.git",
-      "name": "United States (Iowa)",
-      "record_note": "Texts from Iowa Legislative Services Agency.",
+      "name": "Iowa law: the constitution, the code, session laws, the administrative code, the register, court rules, executive orders and city codes",
+      "record_note": "Texts from Iowa Legislative Services Agency. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Iowa Legislative Services Agency",
       "code": "US-IA",
-      "iso_path": "ia/national/acts",
+      "iso_path": "us/iowa/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 1283,
-      "history_from": "2024-12-09",
+      "history_from": "1845-03-03",
       "history": "in-force",
-      "coverage": "1283 acts of United States (Iowa) with every dated version the source gives (2327 versions), in force from 2024-12-09 to 2026-11-11",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "16,711 dated versions of 23,080 files from 1845-03-03 to 2026-12-01: constitution 193 files; code 8,520 files; session laws 5,830 files, 1845-2026; administrative code 1,772 files; register 6,448 files, 2008-2026; court rules 49 files; executive orders 236 files; city codes (1 city) 32 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -30570,7 +30619,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Iowa law"
     },
     {
       "path": "united-states/iowa/caselaw",
@@ -30662,19 +30712,19 @@
     {
       "path": "united-states/kansas/acts",
       "url": "https://github.com/lexifina/united-states-kansas-law.git",
-      "name": "United States (Kansas)",
-      "record_note": "Publisher: Kansas Office of Revisor of Statutes.",
+      "name": "Kansas law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Kansas Office of Revisor of Statutes. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 3,900 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Kansas Office of Revisor of Statutes",
       "code": "US-KS",
-      "iso_path": "us-ks/acts",
+      "iso_path": "us/kansas/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 178,
-      "history_from": "2023-03-16",
+      "history_from": "1941-01-27",
       "history": "current-only",
-      "coverage": "178 acts, 178 dated versions from 2023-03-16 to 2026-07-01; current text only, as the publisher gave it",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "15,541 dated versions of 63,042 files from 1941-01-27 to 2026-12-01: constitution 153 files; code 47,370 files; session laws 648 files, 2018-2026; administrative code 9,953 files; register 1,057 files, 2021-2026; court rules 112 files; city codes (3 cities) 3,749 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -30683,7 +30733,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Kansas law",
+      "language": "en"
     },
     {
       "path": "united-states/kansas/caselaw",
@@ -30775,19 +30827,19 @@
     {
       "path": "united-states/kentucky/acts",
       "url": "https://github.com/lexifina/united-states-kentucky-law.git",
-      "name": "United States (Kentucky)",
-      "record_note": "Publisher: Kentucky Legislative Research Commission.",
+      "name": "Kentucky law: the constitution, the code, session laws, the administrative code, the register and city codes",
+      "record_note": "Publisher: Kentucky Legislative Research Commission. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 1,992 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Kentucky Legislative Research Commission",
       "code": "US-KY",
-      "iso_path": "us/ky/acts",
+      "iso_path": "us/kentucky/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 482,
       "history_from": "1942-10-01",
       "history": "current-only",
-      "coverage": "482 acts, 482 dated versions from 1942-10-01 to 2026-10-29; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "21,190 dated versions of 58,169 files from 1942-10-01 to 2026-11-30: constitution 299 files; code 37,163 files; session laws 5,827 files, 1998-2026; administrative code 10,714 files; register 175 files, 2010-2026; city codes (1 city) 3,991 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -30796,7 +30848,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Kentucky law",
+      "language": "en"
     },
     {
       "path": "united-states/kentucky/caselaw",
@@ -30888,19 +30942,19 @@
     {
       "path": "united-states/louisiana/acts",
       "url": "https://github.com/lexifina/united-states-louisiana-law.git",
-      "name": "Louisiana",
-      "record_note": "Publisher: Louisiana State Legislature.",
+      "name": "Louisiana law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Louisiana State Legislature. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Louisiana State Legislature",
       "code": "US-LA",
-      "iso_path": "us-la/acts",
+      "iso_path": "us/louisiana/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 937,
-      "history_from": "1997-05-01",
+      "history_from": "1984-02-27",
       "history": "current-only",
-      "coverage": "937 acts, 937 dated versions from 1997-05-01 to 2026-11-10; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "17,036 dated versions of 69,685 files from 1984-02-27 to 2026-12-01: constitution 393 files; code 52,431 files; session laws 16,310 files, 2006-2026; administrative code 154 files; register 339 files, 1998-2026; court rules 30 files; city codes (1 city) 28 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -30909,7 +30963,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Louisiana law",
+      "language": "en"
     },
     {
       "path": "united-states/louisiana/caselaw",
@@ -30958,19 +31014,19 @@
     {
       "path": "united-states/maine/acts",
       "url": "https://github.com/lexifina/united-states-maine-law.git",
-      "name": "Maine",
-      "record_note": "Texts from Maine Legislature, Office of the Revisor of Statutes.",
+      "name": "Maine law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "record_note": "Texts from Maine Legislature, Office of the Revisor of Statutes. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 59 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Maine Legislature, Office of the Revisor of Statutes",
       "code": "US-ME",
       "iso_path": "us/maine/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 525,
-      "history_from": "2024-01-16",
+      "history_from": "1978-10-27",
       "history": "current-only",
-      "coverage": "525 acts of Maine, the current text of each as of 2026-11-06",
-      "record_to": "2026-11-06",
-      "checked_on": "2026-11-13",
+      "coverage": "13,575 dated versions of 58,853 files from 1978-10-27 to 2026-12-01: constitution 154 files; code 44,819 files; session laws 13,784 files, 1993-2026; administrative code 59 files; court rules 2 files; city codes (1 city) 35 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -30981,7 +31037,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Maine law"
     },
     {
       "path": "united-states/maine/caselaw",
@@ -31116,19 +31173,19 @@
     {
       "path": "united-states/maryland/acts",
       "url": "https://github.com/lexifina/united-states-maryland-law.git",
-      "name": "Maryland Constitution and consolidated Code",
-      "record_note": "All 36 current Code articles and the Constitution in the official Statutes listing; uncodified session laws are outside this scope. Baseline capture dates are not whole-article commencement dates.",
+      "name": "Maryland law: the constitution, the code, session laws, the administrative code, the register and city codes",
+      "record_note": "All 36 current Code articles and the Constitution in the official Statutes listing; uncodified session laws are outside this scope. Baseline capture dates are not whole-article commencement dates. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Maryland General Assembly, Department of Legislative Services (mgaleg.maryland.gov)",
       "code": "US-MD",
       "iso_path": "us/maryland/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 37,
-      "history_from": "2026-10-30",
+      "history_from": "1945-10-10",
       "history": "current-only",
-      "coverage": "37 acts, 37 dated versions from 2026-10-30 to 2026-11-03; current text only, as the publisher gave it",
-      "record_to": "2026-11-03",
-      "checked_on": "2026-11-03",
+      "coverage": "17,929 dated versions of 57,698 files from 1945-10-10 to 2026-12-01: constitution 301 files; code 39,505 files; session laws 14,181 files, 1992-2026; administrative code 3,549 files; register 93 files; city codes (1 city) 69 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -31139,7 +31196,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Maryland law"
     },
     {
       "path": "united-states/maryland/caselaw",
@@ -31274,19 +31332,19 @@
     {
       "path": "united-states/massachusetts/acts",
       "url": "https://github.com/lexifina/united-states-massachusetts-law.git",
-      "name": "Massachusetts",
-      "record_note": "Texts from General Court of the Commonwealth of Massachusetts.",
+      "name": "Massachusetts law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Texts from General Court of the Commonwealth of Massachusetts. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 57 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "General Court of the Commonwealth of Massachusetts",
       "code": "US-MA",
-      "iso_path": "ma/national/acts",
+      "iso_path": "us/massachusetts/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 506,
-      "history_from": "2010-09-21",
+      "history_from": "1950-05-25",
       "history": "in-force",
-      "coverage": "506 acts of Massachusetts with every dated version the source gives (507 versions), in force from 2010-09-21 to 2026-11-13",
-      "record_to": "2026-11-13",
-      "checked_on": "2026-11-13",
+      "coverage": "11,720 dated versions of 27,622 files from 1950-05-25 to 2026-12-01: constitution 230 files; code 16,433 files; session laws 9,770 files, 1950-2026; administrative code 57 files; register 1,115 files, 1976-2026; court rules 4 files; city codes (1 city) 13 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -31301,7 +31359,8 @@
         "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
       },
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Massachusetts law"
     },
     {
       "path": "united-states/massachusetts/caselaw",
@@ -31393,19 +31452,19 @@
     {
       "path": "united-states/michigan/acts",
       "url": "https://github.com/lexifina/united-states-michigan-law.git",
-      "name": "United States (Michigan)",
-      "record_note": "Publisher: Michigan Legislative Council (legislature.mi.gov).",
+      "name": "Michigan law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Michigan Legislative Council (legislature.mi.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 8,527 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Michigan Legislative Council (legislature.mi.gov)",
       "code": "US-MI",
-      "iso_path": "us/mi/acts",
+      "iso_path": "us/michigan/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 2372,
-      "history_from": "1957-06-06",
+      "history_from": "1915-12-28",
       "history": "in-force",
-      "coverage": "2372 acts, 2403 dated versions from 1957-06-06 to 2026-10-30",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "23,025 dated versions of 66,700 files from 1915-12-28 to 2026-11-30: constitution 14 files; code 46,087 files; session laws 11,158 files, 1991-2026; administrative code 769 files; register 113 files, 2024-2026; court rules 11 files; city codes (2 cities) 8,548 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -31414,7 +31473,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Michigan law",
+      "language": "en"
     },
     {
       "path": "united-states/michigan/caselaw",
@@ -31506,19 +31567,19 @@
     {
       "path": "united-states/minnesota/acts",
       "url": "https://github.com/lexifina/united-states-minnesota-law.git",
-      "name": "United States (Minnesota)",
-      "record_note": "Publisher: Office of the Revisor of Statutes, State of Minnesota.",
+      "name": "Minnesota law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Office of the Revisor of Statutes, State of Minnesota. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 1,223 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Office of the Revisor of Statutes, State of Minnesota",
       "code": "US-MN",
-      "iso_path": "us-mn/acts",
+      "iso_path": "us/minnesota/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 916,
-      "history_from": "1997-12-31",
+      "history_from": "1930-07-10",
       "history": "in-force",
-      "coverage": "916 acts, 1574 dated versions from 1997-12-31 to 2026-11-03",
-      "record_to": "2026-11-03",
-      "checked_on": "2026-11-03",
+      "coverage": "35,344 dated versions of 59,094 files from 1930-07-10 to 2026-12-01: constitution 138 files; code 48,804 files; session laws 4,766 files, 1930-2026; administrative code 832 files; register 2,103 files, 1995-2026; court rules 1,128 files; city codes (4 cities) 1,323 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "coverage",
@@ -31526,7 +31587,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Minnesota law",
+      "language": "en"
     },
     {
       "path": "united-states/minnesota/caselaw",
@@ -31618,19 +31681,19 @@
     {
       "path": "united-states/mississippi/acts",
       "url": "https://github.com/lexifina/united-states-mississippi-law.git",
-      "name": "United States (Mississippi)",
-      "record_note": "Publisher: Mississippi Secretary of State.",
+      "name": "Mississippi law: the constitution, the code, session laws, the administrative code and court rules",
+      "record_note": "Publisher: Mississippi Secretary of State. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Mississippi Secretary of State",
       "code": "US-MS",
-      "iso_path": "us-ms/acts",
+      "iso_path": "us/mississippi/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 9,
-      "history_from": "2022-05-01",
+      "history_from": "1931-05-13",
       "history": "current-only",
-      "coverage": "9 acts, 9 dated versions from 2022-05-01 to 2026-07-01; current text only, as the publisher gave it",
-      "record_to": "2026-11-05",
-      "checked_on": "2026-11-05",
+      "coverage": "16,260 dated versions of 19,582 files from 1931-05-13 to 2026-11-30: constitution 315 files; code 5,378 files; session laws 13,022 files, 1984-2026; administrative code 809 files; court rules 58 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -31639,7 +31702,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Mississippi law",
+      "language": "en"
     },
     {
       "path": "united-states/mississippi/caselaw",
@@ -31731,19 +31796,19 @@
     {
       "path": "united-states/missouri/acts",
       "url": "https://github.com/lexifina/united-states-missouri-law.git",
-      "name": "United States (Missouri)",
-      "record_note": "Current-only Revisor chapters plus earlier regular-session legislative prints. Bracketed matter in session-law prints is not enacted. Special commencement, extraction disagreements and unselected historical categories remain gaps. 113 further regular-session prints without an identified special commencement clause are added. 20 further source-checked regular-session prints are included. 2 additional 2009 source-checked session-law prints are included. 1 additional 2010 source-checked session-law prints are included. 1 additional 2011 source-checked session-law prints are included. 1 additional 2012 source-checked session-law prints are included. 2 additional 2013 source-checked session-law prints are included. 1 additional 2014 source-checked session-law prints are included. 3 additional 2015 source-checked session-law prints are included. 2 additional 2016 source-checked session-law prints are included. 4 additional 2009 source-checked session-law prints are included. 1 additional 2011 source-checked session-law prints are included. 1 additional 2012 source-checked session-law prints are included. 1 additional 2013 source-checked session-law prints are included. 3 additional 2014 source-checked session-law prints are included. 3 additional 2016 source-checked session-law prints are included. 2 additional 2017 source-checked session-law prints are included. 26 additional 2009 source-checked session-law prints are included. 7 additional 2010 source-checked session-law prints are included. 12 additional 2011 source-checked session-law prints are included. 19 additional 2012 source-checked session-law prints are included. 1 additional 2015 source-checked session-law prints are included. 6 additional 2009 source-checked session-law prints are included. 21 additional 2010 source-checked session-law prints are included. 36 additional 2011 source-checked session-law prints are included. 5 additional 2012 source-checked session-law prints are included. 1 additional 2009 source-checked session-law prints are included. 3 additional 2010 source-checked session-law prints are included. 4 additional 2011 source-checked session-law prints are included. 1 additional 2012 source-checked session-law prints are included. 3 additional 2013 source-checked session-law prints are included. 1 additional 2014 source-checked session-law prints are included. 1 additional 2016 source-checked session-law prints are included. 1 additional 2017 source-checked session-law prints are included. 6 additional 2009 source-checked session-law prints are included.",
+      "name": "Missouri law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Current-only Revisor chapters plus earlier regular-session legislative prints. Bracketed matter in session-law prints is not enacted. Special commencement, extraction disagreements and unselected historical categories remain gaps. 113 further regular-session prints without an identified special commencement clause are added. 20 further source-checked regular-session prints are included. 2 additional 2009 source-checked session-law prints are included. 1 additional 2010 source-checked session-law prints are included. 1 additional 2011 source-checked session-law prints are included. 1 additional 2012 source-checked session-law prints are included. 2 additional 2013 source-checked session-law prints are included. 1 additional 2014 source-checked session-law prints are included. 3 additional 2015 source-checked session-law prints are included. 2 additional 2016 source-checked session-law prints are included. 4 additional 2009 source-checked session-law prints are included. 1 additional 2011 source-checked session-law prints are included. 1 additional 2012 source-checked session-law prints are included. 1 additional 2013 source-checked session-law prints are included. 3 additional 2014 source-checked session-law prints are included. 3 additional 2016 source-checked session-law prints are included. 2 additional 2017 source-checked session-law prints are included. 26 additional 2009 source-checked session-law prints are included. 7 additional 2010 source-checked session-law prints are included. 12 additional 2011 source-checked session-law prints are included. 19 additional 2012 source-checked session-law prints are included. 1 additional 2015 source-checked session-law prints are included. 6 additional 2009 source-checked session-law prints are included. 21 additional 2010 source-checked session-law prints are included. 36 additional 2011 source-checked session-law prints are included. 5 additional 2012 source-checked session-law prints are included. 1 additional 2009 source-checked session-law prints are included. 3 additional 2010 source-checked session-law prints are included. 4 additional 2011 source-checked session-law prints are included. 1 additional 2012 source-checked session-law prints are included. 3 additional 2013 source-checked session-law prints are included. 1 additional 2014 source-checked session-law prints are included. 1 additional 2016 source-checked session-law prints are included. 1 additional 2017 source-checked session-law prints are included. 6 additional 2009 source-checked session-law prints are included. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Missouri Revisor of Statutes",
       "code": "US-MO",
-      "iso_path": "united-states/missouri/acts",
+      "iso_path": "us/missouri/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 473,
-      "history_from": "1939-08-28",
+      "history_from": "1872-01-08",
       "history": "in-force",
-      "coverage": "current-only chapters and session laws as printed",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "22,652 dated versions of 42,228 files from 1872-01-08 to 2026-12-01: constitution 418 files; code 37,768 files; session laws 1,095 files, 1994-2026; administrative code 992 files; register 23 files; court rules 1 file; city codes (1 city) 1,931 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -31752,7 +31817,7 @@
         "history_from",
         "record_to"
       ],
-      "label": "Missouri",
+      "label": "Missouri law",
       "language": "en",
       "correction_trailer": "Corrects",
       "kind": "legislation"
@@ -31804,19 +31869,19 @@
     {
       "path": "united-states/montana/acts",
       "url": "https://github.com/lexifina/united-states-montana-law.git",
-      "name": "Montana",
-      "record_note": "Publisher: Montana Legislative Services Division.",
+      "name": "Montana law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Montana Legislative Services Division. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Montana Legislative Services Division",
       "code": "US-MT",
-      "iso_path": "us-mt/acts",
+      "iso_path": "us/montana/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 55,
-      "history_from": "2015-10-01",
+      "history_from": "1972-12-13",
       "history": "in-force",
-      "coverage": "55 acts, 146 dated versions from 2015-10-01 to 2026-10-28",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "20,982 dated versions of 67,578 files from 1972-12-13 to 2026-12-01: constitution 170 files; code 48,230 files; session laws 4,856 files, 2007-2026; administrative code 13,900 files; register 337 files, 2025-2026; court rules 48 files; city codes (2 cities) 37 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -31825,7 +31890,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Montana law",
+      "language": "en"
     },
     {
       "path": "united-states/montana/caselaw",
@@ -31917,19 +31984,19 @@
     {
       "path": "united-states/nebraska/acts",
       "url": "https://github.com/lexifina/united-states-nebraska-law.git",
-      "name": "Nebraska",
-      "record_note": "Publisher: Nebraska Legislature, Clerk of the Legislature and Revisor of Statutes.",
+      "name": "Nebraska law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "record_note": "Publisher: Nebraska Legislature, Clerk of the Legislature and Revisor of Statutes. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 5,240 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Nebraska Legislature, Clerk of the Legislature and Revisor of Statutes",
       "code": "US-NE",
-      "iso_path": "us-ne/acts",
+      "iso_path": "us/nebraska/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 6,
-      "history_from": "2024-12-02",
+      "history_from": "1857-02-02",
       "history": "current-only",
-      "coverage": "6 acts, 6 dated versions from 2024-12-02 to 2026-10-29; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "10,282 dated versions of 15,585 files from 1857-02-02 to 2026-12-01: constitution 208 files; code 5,185 files; session laws 2,808 files, 1999-2026; administrative code 1,821 files; court rules 6 files; city codes (2 cities) 5,557 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -31938,7 +32005,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Nebraska law",
+      "language": "en"
     },
     {
       "path": "united-states/nebraska/caselaw",
@@ -31987,19 +32056,19 @@
     {
       "path": "united-states/nevada/acts",
       "url": "https://github.com/lexifina/united-states-nevada-law.git",
-      "name": "United States (Nevada)",
-      "record_note": "Publisher: Nevada Legislature, Legislative Counsel Bureau (leg.state.nv.us), via the Internet Archive.",
+      "name": "Nevada law: the constitution, the code, session laws, the administrative code, the register, court rules, executive orders and city codes",
+      "record_note": "Publisher: Nevada Legislature, Legislative Counsel Bureau (leg.state.nv.us), via the Internet Archive. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Nevada Legislature, Legislative Counsel Bureau (leg.state.nv.us), via the Internet Archive",
       "code": "US-NV",
-      "iso_path": "united-states/nevada/acts",
+      "iso_path": "us/nevada/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 825,
-      "history_from": "2022-05-01",
+      "history_from": "1953-01-01",
       "history": "in-force",
-      "coverage": "825 acts, 899 dated versions from 2022-05-01 to 2026-10-23",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "12,819 dated versions of 60,686 files from 1953-01-01 to 2026-12-01: constitution 220 files; code 49,183 files; session laws 9,369 files, 1977-2026; administrative code 413 files; register 1,378 files, 1998-2026; court rules 41 files; executive orders 29 files; city codes (2 cities) 53 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -32008,7 +32077,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Nevada law",
+      "language": "en"
     },
     {
       "path": "united-states/nevada/caselaw",
@@ -32100,15 +32171,15 @@
     {
       "path": "united-states/new-hampshire/acts",
       "url": "https://github.com/lexifina/united-states-new-hampshire-law.git",
-      "name": "United States (New Hampshire)",
-      "record_note": "Publisher: New Hampshire General Court, Office of Legislative Services (gc.nh.gov).",
+      "name": "New Hampshire law: the constitution, the code, session laws and the administrative code",
+      "record_note": "Publisher: New Hampshire General Court, Office of Legislative Services (gc.nh.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 1 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "New Hampshire General Court, Office of Legislative Services (gc.nh.gov)",
       "acts": 1111,
-      "history_from": "2020-10-19",
+      "history_from": "1943-05-05",
       "history": "current-only",
-      "coverage": "1111 acts, 1111 dated versions from 2020-10-19 to 2026-11-08; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "6,151 dated versions of 32,174 files from 1943-05-05 to 2026-12-01: constitution 169 files; code 28,571 files; session laws 2,693 files, 2016-2026; administrative code 741 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -32118,10 +32189,12 @@
         "record_to"
       ],
       "code": "US-NH",
-      "iso_path": "us/nh/acts",
+      "iso_path": "us/new-hampshire/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "kind": "legislation"
+      "described_by": "corpus.json",
+      "kind": "legislation",
+      "label": "New Hampshire law",
+      "language": "en"
     },
     {
       "path": "united-states/new-hampshire/caselaw",
@@ -32299,15 +32372,15 @@
     {
       "path": "united-states/new-jersey/statutes",
       "url": "https://github.com/lexifina/united-states-new-jersey-law.git",
-      "name": "New Jersey Statutes",
-      "label": "New Jersey statutes",
+      "name": "New Jersey law: the constitution, the code, session laws and the administrative code",
+      "label": "New Jersey law",
       "language": "en",
-      "coverage": "from 2021-09-22",
+      "coverage": "9,664 dated versions of 65,081 files from 1948-01-01 to 2026-11-30: constitution 13 files; code 56,605 files; session laws 8,131 files, 1996-2026; administrative code 332 files",
       "in_force_trailer": "In-force",
       "baseline_trailer": "Consolidated",
-      "history_from": "2021-09-22",
-      "record_to": "2026-10-25",
-      "record_note": "The official STATUTES-TEXT.zip as archived by the Internet Archive on 10 days from 2021-09-22 to 2026-10-25; commits are dated by capture, not by effective date.",
+      "history_from": "1948-01-01",
+      "record_to": "2026-11-30",
+      "record_note": "The official STATUTES-TEXT.zip as archived by the Internet Archive on 10 days from 2021-09-22 to 2026-10-25; commits are dated by capture, not by effective date. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-new-jersey-constitution-law, lexifina/united-states-new-jersey-regulations-law, lexifina/united-states-new-jersey-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-new-jersey-law-pre-2026-12. 332 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "tool": "tools/nj.py",
       "scope": {
         "when_absent": "the file records no case-by-case scope; a law's effective date and application are in the chapter law",
@@ -32327,7 +32400,8 @@
       "derived": [
         "history"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "checked_on": "2026-12-01"
     },
     {
       "path": "united-states/new-mexico-appellate/caselaw",
@@ -32371,6 +32445,23 @@
       },
       "iso_path": "us/new-mexico-appellate/caselaw",
       "described_by": "corpus.json"
+    },
+    {
+      "path": "united-states/new-mexico/acts",
+      "url": "https://github.com/lexifina/united-states-new-mexico-law.git",
+      "name": "New Mexico law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "label": "New Mexico law",
+      "language": "en",
+      "coverage": "9,002 dated versions of 8,881 files from 1911-01-21 to 2026-11-30: constitution 268 files; code 81 files; session laws 5,751 files, 1990-2026; administrative code 464 files; register 1,148 files, 2002-2026; court rules 42 files; city codes (1 city) 1,127 files",
+      "history": "in-force",
+      "history_from": "1911-01-21",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
+      "in_force_trailer": "In-force",
+      "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)').",
+      "iso_path": "us/new-mexico/acts",
+      "described_by": "corpus.json",
+      "kind": "legislation"
     },
     {
       "path": "united-states/new-mexico/caselaw",
@@ -32590,15 +32681,15 @@
     {
       "path": "united-states/new-york/acts",
       "url": "https://github.com/lexifina/united-states-new-york-law.git",
-      "name": "United States (New York)",
-      "record_note": "Publisher: New York Department of State.",
+      "name": "New York law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: New York Department of State. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. The New York City code (local/new-york-city/) was merged in on 2026-12-01 from lexifina/united-states-new-york-city-law (archived), by in-force date. 630 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "New York Department of State",
       "acts": 3,
-      "history_from": "2022-01-01",
+      "history_from": "1985-07-01",
       "history": "in-force",
-      "coverage": "3 acts, 5 dated versions from 2022-01-01 to 2026-01-01",
-      "record_to": "2026-01-01",
-      "checked_on": "2026-11-11",
+      "coverage": "20,732 dated versions of 70,152 files from 1985-07-01 to 2026-12-01: constitution 207 files; code 43,763 files; session laws 14,873 files, 1999-2026; administrative code 323 files; register 648 files, 2015-2026; court rules 307 files; city codes (11 cities) 10,031 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "coverage",
@@ -32607,10 +32698,12 @@
         "record_to"
       ],
       "code": "US-NY",
-      "iso_path": "us/ny/acts",
+      "iso_path": "us/new-york/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "kind": "legislation"
+      "described_by": "corpus.json",
+      "kind": "legislation",
+      "label": "New York law",
+      "language": "en"
     },
     {
       "path": "united-states/new-york/caselaw",
@@ -32745,19 +32838,19 @@
     {
       "path": "united-states/north-carolina/acts",
       "url": "https://github.com/lexifina/united-states-north-carolina-law.git",
-      "name": "United States (North Carolina)",
-      "record_note": "Texts from North Carolina General Assembly.",
+      "name": "North Carolina law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Texts from North Carolina General Assembly. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-north-carolina-regulations-law, lexifina/united-states-north-carolina-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-north-carolina-law-pre-2026-12.",
       "publisher": "North Carolina General Assembly",
       "code": "US-NC",
       "iso_path": "us/north-carolina/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 398,
-      "history_from": "2019-02-24",
+      "history_from": "1917-03-05",
       "history": "in-force",
-      "coverage": "398 acts of United States (North Carolina) with every dated version the source gives (421 versions), in force from 2019-02-24 to 2026-11-11",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-13",
+      "coverage": "30,102 dated versions of 71,771 files from 1917-03-05 to 2026-12-01: constitution 155 files; code 41,942 files; session laws 8,742 files, 1917-2026; administrative code 490 files; register 19,319 files, 1977-2026; court rules 3 files; city codes (3 cities) 1,120 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -32768,7 +32861,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "North Carolina law"
     },
     {
       "path": "united-states/north-carolina/caselaw",
@@ -32817,19 +32911,19 @@
     {
       "path": "united-states/north-dakota/acts",
       "url": "https://github.com/lexifina/united-states-north-dakota-law.git",
-      "name": "United States (North Dakota)",
-      "record_note": "Texts from North Dakota Legislative Council.",
+      "name": "North Dakota law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Texts from North Dakota Legislative Council. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 2,207 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "North Dakota Legislative Council",
       "code": "US-ND",
       "iso_path": "us/north-dakota/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 3198,
-      "history_from": "1997-01-31",
+      "history_from": "1885-03-04",
       "history": "current-only",
-      "coverage": "3198 acts of United States (North Dakota), the current text of each as of 2026-11-13",
-      "record_to": "2026-11-13",
-      "checked_on": "2026-11-13",
+      "coverage": "26,673 dated versions of 56,037 files from 1885-03-04 to 2026-11-30: constitution 214 files; code 30,967 files; session laws 22,082 files, 1885-2026; administrative code 1,863 files; register 185 files, 1979-2026; court rules 710 files; city codes (1 city) 16 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -32840,7 +32934,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "North Dakota law"
     },
     {
       "path": "united-states/north-dakota/caselaw",
@@ -32889,13 +32984,13 @@
     {
       "path": "united-states/northern-mariana-islands/acts",
       "url": "https://github.com/lexifina/united-states-northern-mariana-islands-law.git",
-      "name": "Commonwealth Code of the Northern Mariana Islands (as published by the CNMI Law Revision Commission)",
-      "label": "Northern Mariana Islands",
+      "name": "Northern Mariana Islands law: the constitution, the code, session laws, the administrative code, the register and court rules",
+      "label": "Northern Mariana Islands law",
       "language": "en",
       "history": "current-only",
-      "history_from": "1979-01-12",
-      "record_to": "2026-10-29",
-      "checked_on": "2026-10-29",
+      "history_from": "1974-07-15",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "in_force_trailer": "In-force",
       "baseline_trailer": "Consolidated",
       "citation": {
@@ -32913,11 +33008,12 @@
           "decided_here": false
         }
       },
-      "record_note": "The Law Revision Commission publishes only the current text of each section of the Commonwealth Code, one PDF per section, and keeps no dated earlier versions, so each section has one version here (except 23 sections whose earlier PDF is still online at its old address: those have that earlier text first and the current text after it), dated by when the Commission made its PDF (the upload time for sections it amended or added, otherwise the PDF's modification date). That is a compilation date, not the day a law took effect. The Source notes naming each public law are kept as text and listed in data/amendments.csv. A labelled metadata-only correction set records 48 source-supported commencement dates within a conservative subset of simple, unqualified commencement statements. Complex commentary and additional or qualified amendment scope remain held; 3 CMC 4532 executive-order suspensions and 6 CMC 3501 contradictory act-year provenance remain unresolved; 10 CMC § 2933 is not dated to PL 14-41 because its current wording explicitly reflects PL 15-2, § 4. Law text is unchanged. Other sections retain compilation-based dates pending source-supported commencement evidence.",
+      "record_note": "The Law Revision Commission publishes only the current text of each section of the Commonwealth Code, one PDF per section, and keeps no dated earlier versions, so each section has one version here (except 23 sections whose earlier PDF is still online at its old address: those have that earlier text first and the current text after it), dated by when the Commission made its PDF (the upload time for sections it amended or added, otherwise the PDF's modification date). That is a compilation date, not the day a law took effect. The Source notes naming each public law are kept as text and listed in data/amendments.csv. A labelled metadata-only correction set records 48 source-supported commencement dates within a conservative subset of simple, unqualified commencement statements. Complex commentary and additional or qualified amendment scope remain held; 3 CMC 4532 executive-order suspensions and 6 CMC 3501 contradictory act-year provenance remain unresolved; 10 CMC § 2933 is not dated to PL 14-41 because its current wording explicitly reflects PL 15-2, § 4. Law text is unchanged. Other sections retain compilation-based dates pending source-supported commencement evidence. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-northern-mariana-islands-constitution-law, lexifina/united-states-northern-mariana-islands-regulations-law, lexifina/united-states-northern-mariana-islands-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-northern-mariana-islands-law-pre-2026-12.",
       "iso_path": "us/northern-mariana-islands/acts",
       "described_by": "corpus.json",
       "code": "US-MP",
-      "kind": "legislation"
+      "kind": "legislation",
+      "coverage": "3,407 dated versions of 9,514 files from 1974-07-15 to 2026-11-30: constitution 26 files; code 7,195 files; session laws 1,825 files, 1995-2026; administrative code 292 files; register 136 files, 2013-2026; court rules 40 files"
     },
     {
       "path": "united-states/northern-mariana-islands/caselaw",
@@ -33052,19 +33148,19 @@
     {
       "path": "united-states/ohio/acts",
       "url": "https://github.com/lexifina/united-states-ohio-law.git",
-      "name": "United States (Ohio)",
-      "record_note": "Texts from Ohio Legislative Service Commission (codes.ohio.gov).",
+      "name": "Ohio law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "record_note": "Texts from Ohio Legislative Service Commission (codes.ohio.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 3,085 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Ohio Legislative Service Commission (codes.ohio.gov)",
       "code": "US-OH",
       "iso_path": "us/ohio/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 5044,
-      "history_from": "1974-06-07",
+      "history_from": "1912-10-29",
       "history": "current-only",
-      "coverage": "5044 acts of United States (Ohio), the current text of each as of 2026-11-13",
-      "record_to": "2026-11-13",
-      "checked_on": "2026-11-13",
+      "coverage": "29,887 dated versions of 71,403 files from 1912-10-29 to 2026-11-30: constitution 245 files; code 46,315 files; session laws 451 files, 2019-2026; administrative code 19,359 files; court rules 18 files; city codes (1 city) 5,015 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -33075,7 +33171,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Ohio law"
     },
     {
       "path": "united-states/ohio/caselaw",
@@ -33167,19 +33264,19 @@
     {
       "path": "united-states/oklahoma/acts",
       "url": "https://github.com/lexifina/united-states-oklahoma-law.git",
-      "name": "Oklahoma",
-      "record_note": "Publisher: Oklahoma State Senate (Legislative Service Bureau).",
+      "name": "Oklahoma law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Oklahoma State Senate (Legislative Service Bureau). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 6,389 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Oklahoma State Senate (Legislative Service Bureau)",
       "code": "US-OK",
-      "iso_path": "us-ok/acts",
+      "iso_path": "us/oklahoma/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 87,
-      "history_from": "2019-12-22",
+      "history_from": "1927-02-08",
       "history": "current-only",
-      "coverage": "87 acts, 87 dated versions from 2019-12-22 to 2025-12-31; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "33,602 dated versions of 66,921 files from 1927-02-08 to 2026-12-01: constitution 405 files; code 33,019 files; session laws 22,808 files, 1949-2026; administrative code 509 files; register 2,663 files, 2003-2015; court rules 84 files; city codes (2 cities) 7,433 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -33188,7 +33285,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Oklahoma law",
+      "language": "en"
     },
     {
       "path": "united-states/oklahoma/caselaw",
@@ -33323,19 +33422,19 @@
     {
       "path": "united-states/oregon/acts",
       "url": "https://github.com/lexifina/united-states-oregon-law.git",
-      "name": "United States (Oregon)",
-      "record_note": "Publisher: Oregon Legislature, Legislative Counsel Committee (oregonlegislature.gov), via the Internet Archive.",
+      "name": "Oregon law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "record_note": "Publisher: Oregon Legislature, Legislative Counsel Committee (oregonlegislature.gov), via the Internet Archive. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Oregon Legislature, Legislative Counsel Committee (oregonlegislature.gov), via the Internet Archive",
       "code": "US-OR",
-      "iso_path": "united-states/oregon/acts",
+      "iso_path": "us/oregon/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 581,
-      "history_from": "2019-08-25",
+      "history_from": "1971-06-21",
       "history": "current-only",
-      "coverage": "581 acts, 581 dated versions from 2019-08-25 to 2026-10-31; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "16,283 dated versions of 57,739 files from 1971-06-21 to 2026-11-30: constitution 378 files; code 41,659 files; session laws 12,074 files, 1971-2026; administrative code 3,151 files; court rules 99 files; city codes (1 city) 378 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -33344,7 +33443,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Oregon law",
+      "language": "en"
     },
     {
       "path": "united-states/oregon/caselaw",
@@ -33479,19 +33580,19 @@
     {
       "path": "united-states/pennsylvania/acts",
       "url": "https://github.com/lexifina/united-states-pennsylvania-law.git",
-      "name": "Pennsylvania",
-      "record_note": "Publisher: Pennsylvania General Assembly (Legislative Data Processing Center).",
+      "name": "Pennsylvania law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Pennsylvania General Assembly (Legislative Data Processing Center). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 2,607 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Pennsylvania General Assembly (Legislative Data Processing Center)",
       "code": "US-PA",
-      "iso_path": "us-pa/acts",
+      "iso_path": "us/pennsylvania/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 3510,
       "history_from": "1859-03-30",
       "history": "in-force",
-      "coverage": "3510 acts, 3514 dated versions from 1859-03-30 to 2026-11-10",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "24,507 dated versions of 79,184 files from 1859-03-30 to 2026-11-30: constitution 238 files; code 31,074 files; session laws 33,106 files, 1903-2026; administrative code 2,546 files; register 2,845 files, 1962-2026; court rules 33 files; city codes (1 city) 9,342 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -33500,7 +33601,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Pennsylvania law",
+      "language": "en"
     },
     {
       "path": "united-states/pennsylvania/caselaw",
@@ -33588,6 +33691,23 @@
       },
       "iso_path": "us/puerto-rico-appellate/caselaw",
       "described_by": "corpus.json"
+    },
+    {
+      "path": "united-states/puerto-rico/acts",
+      "url": "https://github.com/lexifina/united-states-puerto-rico-law.git",
+      "name": "Puerto Rico law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "label": "Puerto Rico law",
+      "language": "en",
+      "coverage": "14,300 dated versions of 14,276 files from 1895-05-10 to 2026-12-01: constitution 11 files; code 3 files; session laws 6,726 files, 1895-2026; administrative code 706 files; register 248 files, 1957-2026; court rules 23 files; city codes (1 city) 6,559 files",
+      "history": "in-force",
+      "history_from": "1895-05-10",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
+      "in_force_trailer": "In-force",
+      "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)'). 6,635 versions are secondary copies (official source blocked or without a free copy), each labelled.",
+      "iso_path": "us/puerto-rico/acts",
+      "described_by": "corpus.json",
+      "kind": "legislation"
     },
     {
       "path": "united-states/puerto-rico/caselaw",
@@ -33678,15 +33798,15 @@
     {
       "path": "united-states/rhode-island/acts",
       "url": "https://github.com/lexifina/united-states-rhode-island-law.git",
-      "name": "United States (Rhode Island)",
-      "record_note": "Publisher: Rhode Island General Assembly (webserver.rilegislature.gov).",
+      "name": "Rhode Island law: the constitution, the code, session laws, the administrative code and court rules",
+      "record_note": "Publisher: Rhode Island General Assembly (webserver.rilegislature.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 28 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Rhode Island General Assembly (webserver.rilegislature.gov)",
       "acts": 160,
-      "history_from": "2024-06-17",
+      "history_from": "1955-07-01",
       "history": "current-only",
-      "coverage": "160 acts, 160 dated versions from 2024-06-17 to 2026-10-31; current text only, as the publisher gave it",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "13,953 dated versions of 15,912 files from 1955-07-01 to 2026-12-01: constitution 135 files; code 4,824 files; session laws 10,824 files, 1989-2026; administrative code 101 files; court rules 28 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -33696,10 +33816,12 @@
         "record_to"
       ],
       "code": "US-RI",
-      "iso_path": "us/ri/acts",
+      "iso_path": "us/rhode-island/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "kind": "legislation"
+      "described_by": "corpus.json",
+      "kind": "legislation",
+      "label": "Rhode Island law",
+      "language": "en"
     },
     {
       "path": "united-states/rhode-island/caselaw",
@@ -33833,19 +33955,19 @@
     {
       "path": "united-states/south-carolina/acts",
       "url": "https://github.com/lexifina/united-states-south-carolina-law.git",
-      "name": "United States (South Carolina)",
-      "record_note": "Publisher: South Carolina Legislative Council.",
+      "name": "South Carolina law: the constitution, the code, session laws, the administrative code, the register and court rules",
+      "record_note": "Publisher: South Carolina Legislative Council. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "South Carolina Legislative Council",
       "code": "US-SC",
-      "iso_path": "us-sc/acts",
+      "iso_path": "us/south-carolina/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 1398,
       "history_from": "1979-04-13",
       "history": "current-only",
-      "coverage": "1398 acts, 1398 dated versions from 1979-04-13 to 2026-11-02; current text only, as the publisher gave it",
-      "record_to": "2026-11-11",
-      "checked_on": "2026-11-11",
+      "coverage": "7,585 dated versions of 39,132 files from 1979-04-13 to 2026-11-27: constitution 229 files; code 32,529 files; session laws 5,723 files, 1995-2026; administrative code 313 files; register 329 files, 1999-2026; court rules 9 files",
+      "record_to": "2026-11-27",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -33854,7 +33976,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "South Carolina law",
+      "language": "en"
     },
     {
       "path": "united-states/south-carolina/caselaw",
@@ -33903,19 +34027,19 @@
     {
       "path": "united-states/south-dakota/acts",
       "url": "https://github.com/lexifina/united-states-south-dakota-law.git",
-      "name": "United States (South Dakota)",
-      "record_note": "Publisher: South Dakota Legislative Research Council.",
+      "name": "South Dakota law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: South Dakota Legislative Research Council. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "South Dakota Legislative Research Council",
       "code": "US-SD",
-      "iso_path": "us-sd/acts",
+      "iso_path": "us/south-dakota/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 71,
-      "history_from": "2026-09-03",
+      "history_from": "1836-06-14",
       "history": "current-only",
-      "coverage": "71 acts, 71 dated versions from 2026-09-03 to 2026-09-03; current text only, as the publisher gave it",
-      "record_to": "2026-11-03",
-      "checked_on": "2026-11-03",
+      "coverage": "10,194 dated versions of 58,212 files from 1836-06-14 to 2026-11-30: constitution 267 files; code 47,822 files; session laws 8,250 files, 1836-2026; administrative code 350 files; register 1,333 files, 2001-2026; court rules 45 files; city codes (2 cities) 145 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -33924,7 +34048,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "South Dakota law",
+      "language": "en"
     },
     {
       "path": "united-states/south-dakota/caselaw",
@@ -34143,19 +34269,19 @@
     {
       "path": "united-states/tennessee/acts",
       "url": "https://github.com/lexifina/united-states-tennessee-law.git",
-      "name": "United States (Tennessee)",
-      "record_note": "Publisher: Tennessee Code Commission (bulk releases posted by Public.Resource.Org).",
+      "name": "Tennessee law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Tennessee Code Commission (bulk releases posted by Public.Resource.Org). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 7,964 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Tennessee Code Commission (bulk releases posted by Public.Resource.Org)",
       "code": "US-TN",
-      "iso_path": "us/tn/acts",
+      "iso_path": "us/tennessee/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 1246,
-      "history_from": "2020-09-01",
+      "history_from": "1921-04-09",
       "history": "in-force",
-      "coverage": "1246 acts, 1689 dated versions from 2020-09-01 to 2021-05-21",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "14,833 dated versions of 48,554 files from 1921-04-09 to 2026-12-01: constitution 171 files; code 35,245 files; session laws 6 files, 2015-2024; administrative code 430 files; register 1 file; court rules 3 files; city codes (208 cities) 12,698 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -34164,7 +34290,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Tennessee law",
+      "language": "en"
     },
     {
       "path": "united-states/tennessee/caselaw",
@@ -34256,19 +34384,19 @@
     {
       "path": "united-states/texas/acts",
       "url": "https://github.com/lexifina/united-states-texas-law.git",
-      "name": "Texas",
-      "record_note": "Publisher: Texas Legislative Council.",
+      "name": "Texas law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Texas Legislative Council. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-texas-regulations-law, lexifina/united-states-texas-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-texas-law-pre-2026-12. 11,949 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Texas Legislative Council",
       "code": "US-TX",
-      "iso_path": "us-tx/acts",
+      "iso_path": "us/texas/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 31,
-      "history_from": "1989-09-01",
+      "history_from": "1905-04-13",
       "history": "in-force",
-      "coverage": "31 acts, 92 dated versions from 1989-09-01 to 2026-10-01",
-      "record_to": "2026-10-01",
-      "checked_on": "2026-11-03",
+      "coverage": "34,014 dated versions of 158,027 files from 1905-04-13 to 2026-11-30: constitution 517 files; code 123,536 files; session laws 21,273 files, 1995-2026; administrative code 361 files; register 275 files, 2025-2026; court rules 18 files; city codes (6 cities) 12,047 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "coverage",
@@ -34276,7 +34404,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Texas law",
+      "language": "en"
     },
     {
       "path": "united-states/texas/caselaw",
@@ -34455,15 +34585,15 @@
     {
       "path": "united-states/utah/statutes",
       "url": "https://github.com/lexifina/united-states-utah-law.git",
-      "name": "Utah Code",
-      "label": "Utah statutes",
+      "name": "Utah law: the constitution, the code, session laws, the administrative code, the register and court rules",
+      "label": "Utah law",
       "language": "en",
-      "coverage": "from 2026",
+      "coverage": "8,332 dated versions of 36,221 files from 1986-12-31 to 2026-11-30: constitution 208 files; code 28,391 files; session laws 4,037 files, 2014-2026; administrative code 2,332 files; register 772 files, 2000-2026; court rules 481 files",
       "in_force_trailer": "In-force",
       "baseline_trailer": "Consolidated",
-      "history_from": "2026-05-12",
-      "record_to": "2026-10-28",
-      "record_note": "The Utah Code from the Legislature's archive of 2026-05-12 to the current code of 2026-10-28, via le.utah.gov; built 2026-10-28.",
+      "history_from": "1986-12-31",
+      "record_to": "2026-11-30",
+      "record_note": "The Utah Code from the Legislature's archive of 2026-05-12 to the current code of 2026-10-28, via le.utah.gov; built 2026-10-28. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-utah-constitution-law, lexifina/united-states-utah-regulations-law, lexifina/united-states-utah-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-utah-law-pre-2026-12.",
       "tool": "tools/ut.py",
       "scope": {
         "when_absent": "the code records no case-by-case scope; a chapter's application is in the Laws of Utah",
@@ -34484,24 +34614,25 @@
         "history",
         "history_from"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "checked_on": "2026-12-01"
     },
     {
       "path": "united-states/vermont/acts",
       "url": "https://github.com/lexifina/united-states-vermont-law.git",
-      "name": "Vermont",
-      "record_note": "Publisher: Vermont General Assembly (Vermont Statutes Online).",
+      "name": "Vermont law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+      "record_note": "Publisher: Vermont General Assembly (Vermont Statutes Online). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 264 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Vermont General Assembly (Vermont Statutes Online)",
       "code": "US-VT",
-      "iso_path": "us-vt/acts",
+      "iso_path": "us/vermont/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 47,
-      "history_from": "2009-07-01",
+      "history_from": "1961-05-09",
       "history": "in-force",
-      "coverage": "47 acts, 130 dated versions from 2009-07-01 to 2026-11-02",
-      "record_to": "2026-11-13",
-      "checked_on": "2026-11-13",
+      "coverage": "5,849 dated versions of 29,110 files from 1961-05-09 to 2026-12-01: constitution 99 files; code 23,227 files; session laws 5,434 files, 2000-2026; administrative code 264 files; court rules 51 files; city codes (1 city) 35 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -34510,7 +34641,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Vermont law",
+      "language": "en"
     },
     {
       "path": "united-states/vermont/caselaw",
@@ -34598,6 +34731,23 @@
       },
       "iso_path": "us/virgin-islands-other-courts/caselaw",
       "described_by": "corpus.json"
+    },
+    {
+      "path": "united-states/virgin-islands/acts",
+      "url": "https://github.com/lexifina/united-states-virgin-islands-law.git",
+      "name": "U.S. Virgin Islands law: the administrative code, court rules and executive orders",
+      "label": "U.S. Virgin Islands law",
+      "language": "en",
+      "coverage": "7 dated versions of 7 files from 2024-05-04 to 2026-11-30: administrative code 4 files; court rules 1 file; executive orders 2 files",
+      "history": "current-only",
+      "history_from": "2024-05-04",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
+      "in_force_trailer": "In-force",
+      "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)').",
+      "iso_path": "us/virgin-islands/acts",
+      "described_by": "corpus.json",
+      "kind": "legislation"
     },
     {
       "path": "united-states/virgin-islands/caselaw",
@@ -34731,19 +34881,19 @@
     {
       "path": "united-states/virginia/acts",
       "url": "https://github.com/lexifina/united-states-virginia-law.git",
-      "name": "United States (Virginia)",
-      "record_note": "Publisher: Virginia Division of Legislative Services (law.lis.virginia.gov).",
+      "name": "Virginia law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Virginia Division of Legislative Services (law.lis.virginia.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 2,381 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Virginia Division of Legislative Services (law.lis.virginia.gov)",
       "code": "US-VA",
-      "iso_path": "united-states/virginia/acts",
+      "iso_path": "us/virginia/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 2636,
       "history_from": "1786-01-03",
       "history": "in-force",
-      "coverage": "2636 acts, 2691 dated versions from 1786-01-03 to 2026-11-02",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "32,122 dated versions of 68,307 files from 1786-01-03 to 2026-12-01: constitution 142 files; code 38,693 files; session laws 23,884 files, 1954-2026; administrative code 1,997 files; register 1,095 files, 1984-2026; court rules 23 files; city codes (2 cities) 2,473 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -34752,7 +34902,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Virginia law",
+      "language": "en"
     },
     {
       "path": "united-states/virginia/caselaw",
@@ -34844,19 +34996,19 @@
     {
       "path": "united-states/washington/acts",
       "url": "https://github.com/lexifina/united-states-washington-law.git",
-      "name": "Washington",
-      "record_note": "Publisher: Washington Office of the Code Reviser (Statute Law Committee).",
+      "name": "Washington law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Washington Office of the Code Reviser (Statute Law Committee). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 8,113 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Washington Office of the Code Reviser (Statute Law Committee)",
       "code": "US-WA",
-      "iso_path": "us-wa/acts",
+      "iso_path": "us/washington/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 102,
-      "history_from": "2024-07-13",
+      "history_from": "1898-06-20",
       "history": "current-only",
-      "coverage": "102 acts, 102 dated versions from 2024-07-13 to 2026-10-26; current text only, as the publisher gave it",
-      "record_to": "2026-11-03",
-      "checked_on": "2026-11-03",
+      "coverage": "35,777 dated versions of 87,651 files from 1898-06-20 to 2026-11-30: constitution 271 files; code 51,999 files; session laws 6,388 files, 2007-2026; administrative code 2,857 files; register 14,906 files, 1965-2026; court rules 1,143 files; city codes (2 cities) 10,087 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -34865,7 +35017,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Washington law",
+      "language": "en"
     },
     {
       "path": "united-states/washington/caselaw",
@@ -34957,19 +35111,19 @@
     {
       "path": "united-states/west-virginia/acts",
       "url": "https://github.com/lexifina/united-states-west-virginia-law.git",
-      "name": "United States (West Virginia)",
-      "record_note": "Texts from West Virginia Code (West Virginia Legislature).",
+      "name": "West Virginia law: the constitution, the code, session laws, the administrative code and court rules",
+      "record_note": "Texts from West Virginia Code (West Virginia Legislature). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 43 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "West Virginia Code (West Virginia Legislature)",
       "code": "US-WV",
       "iso_path": "us/west-virginia/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 2371,
-      "history_from": "2012-03-10",
+      "history_from": "1987-11-25",
       "history": "in-force",
-      "coverage": "2371 acts of United States (West Virginia) with every dated version the source gives (2496 versions), in force from 2012-03-10 to 2026-11-13",
-      "record_to": "2026-11-13",
-      "checked_on": "2026-11-13",
+      "coverage": "9,689 dated versions of 40,969 files from 1987-11-25 to 2026-11-30: constitution 238 files; code 33,694 files; session laws 6,972 files, 1995-2026; administrative code 43 files; court rules 22 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -34980,7 +35134,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "West Virginia law"
     },
     {
       "path": "united-states/west-virginia/caselaw",
@@ -35072,15 +35227,15 @@
     {
       "path": "united-states/wisconsin/acts",
       "url": "https://github.com/lexifina/united-states-wisconsin-law.git",
-      "name": "United States (Wisconsin)",
-      "record_note": "Publisher: Wisconsin Legislative Reference Bureau (docs.legis.wisconsin.gov).",
+      "name": "Wisconsin law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Publisher: Wisconsin Legislative Reference Bureau (docs.legis.wisconsin.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 4,407 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "publisher": "Wisconsin Legislative Reference Bureau (docs.legis.wisconsin.gov)",
       "acts": 485,
-      "history_from": "2025-03-07",
+      "history_from": "1914-12-21",
       "history": "in-force",
-      "coverage": "485 acts, 489 dated versions from 2025-03-07 to 2026-10-01",
-      "record_to": "2026-11-10",
-      "checked_on": "2026-11-10",
+      "coverage": "17,326 dated versions of 35,668 files from 1914-12-21 to 2026-12-01: constitution 190 files; code 18,637 files; session laws 4,978 files, 1995-2026; administrative code 785 files; register 4,622 files, 1995-2026; court rules 34 files; city codes (2 cities) 6,422 files",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -35090,10 +35245,12 @@
         "record_to"
       ],
       "code": "US-WI",
-      "iso_path": "us/wi/acts",
+      "iso_path": "us/wisconsin/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "kind": "legislation"
+      "described_by": "corpus.json",
+      "kind": "legislation",
+      "label": "Wisconsin law",
+      "language": "en"
     },
     {
       "path": "united-states/wisconsin/caselaw",
@@ -35141,19 +35298,19 @@
     {
       "path": "united-states/wyoming/acts",
       "url": "https://github.com/lexifina/united-states-wyoming-law.git",
-      "name": "United States (Wyoming)",
-      "record_note": "Texts from Wyoming Legislative Service Office.",
+      "name": "Wyoming law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+      "record_note": "Texts from Wyoming Legislative Service Office. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
       "publisher": "Wyoming Legislative Service Office",
       "code": "US-WY",
       "iso_path": "us/wyoming/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 1567,
-      "history_from": "2011-02-15",
+      "history_from": "1971-05-03",
       "history": "as-enacted",
-      "coverage": "1567 acts of United States (Wyoming) as enacted, in force from 2011-02-15 to 2026-11-13",
-      "record_to": "2026-11-13",
-      "checked_on": "2026-11-13",
+      "coverage": "8,187 dated versions of 30,161 files from 1971-05-03 to 2026-11-30: constitution 317 files; code 20,183 files; session laws 6,025 files, 2001-2026; administrative code 1,786 files; register 1,789 files, 1971-2026; court rules 45 files; city codes (2 cities) 16 files",
+      "record_to": "2026-11-30",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -35164,7 +35321,8 @@
       ],
       "language": "en",
       "selection": "selected-acts",
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Wyoming law"
     },
     {
       "path": "united-states/wyoming/caselaw",

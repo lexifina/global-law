@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-vologda-law](https://github.com/lexifina/russia-vologda-law/tree/main) | 12 acts, 379 dated versions from 2015-03-02 to 2026-07-02; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-vologda-law](https://github.com/lexifina/russia-vologda-law/tree/main) | 12 acts of Vologda Oblast with every dated version the source gives (386 versions), in force from 2015-03-02 to 2026-10-30 | in-force | 2026-10-30 | current |

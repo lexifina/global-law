@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-guam-law](https://github.com/lexifina/united-states-guam-law/tree/main) | Guam Code Annotated (the laws of Guam, as compiled by the Office of the Compiler of Laws) | current-only | 2026-11-11 | current |
+| `acts` | [united-states-guam-law](https://github.com/lexifina/united-states-guam-law/tree/main) | 1,863 dated versions of 19,723 files from 1967-12-14 to 2026-12-01: code 18,663 files; session laws 751 files, 2018-2026; administrative code 275 files; court rules 18 files; executive orders 16 files | current-only | 2026-12-01 | stale |
 
 ## Case law (1)
 

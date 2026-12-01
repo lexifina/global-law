@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-huanuco-law](https://github.com/lexifina/peru-huanuco-law/tree/main) | 306 acts, 306 dated versions from 2009-05-09 to 2026-07-17; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-huanuco-law](https://github.com/lexifina/peru-huanuco-law/tree/main) | 306 acts, 306 dated versions from 2009-05-09 to 2026-07-17; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

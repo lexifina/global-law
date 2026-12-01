@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [thailand-law](https://github.com/lexifina/thailand-law/tree/main) | from 1998-08-19 | in-force | 2026-09-29 | stale |
+| `acts` | [thailand-law](https://github.com/lexifina/thailand-law/tree/main) | from 1998-08-19 | in-force | 2026-09-29 | current |

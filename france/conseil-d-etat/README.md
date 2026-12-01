@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [france-conseil-d-etat-caselaw](https://github.com/lexifina/france-conseil-d-etat-caselaw/tree/main) | 169656 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 259439 citations of law linked to france-law. | in-force | 2026-11-10 | current |
+| `caselaw` | [france-conseil-d-etat-caselaw](https://github.com/lexifina/france-conseil-d-etat-caselaw/tree/main) | 169656 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 259439 citations of law linked to france-law. | in-force | 2026-11-10 | stale |

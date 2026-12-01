@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [papua-new-guinea-law](https://github.com/lexifina/papua-new-guinea-law/tree/main) | 4 acts, 4 dated versions from 2009-10-09 to 2026-06-09; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+| `acts` | [papua-new-guinea-law](https://github.com/lexifina/papua-new-guinea-law/tree/main) | 4 acts, 4 dated versions from 2009-10-09 to 2026-06-09; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |

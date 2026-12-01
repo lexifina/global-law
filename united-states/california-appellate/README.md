@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-california-appellate-caselaw](https://github.com/lexifina/united-states-california-appellate-caselaw/tree/main) | 101047 published decisions, one file each, dated the day decided: 101035 with their opinion text and 12 with CAP head matter only (CAP holds no opinion text for them); 1331 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-california-appellate-caselaw](https://github.com/lexifina/united-states-california-appellate-caselaw/tree/main) | 101047 published decisions, one file each, dated the day decided: 101035 with their opinion text and 12 with CAP head matter only (CAP holds no opinion text for them); 1331 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

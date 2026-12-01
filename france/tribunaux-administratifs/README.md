@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [france-tribunaux-administratifs-caselaw](https://github.com/lexifina/france-tribunaux-administratifs-caselaw/tree/main) | 175843 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 675632 citations of law linked to france-law. | in-force | 2026-11-10 | current |
+| `caselaw` | [france-tribunaux-administratifs-caselaw](https://github.com/lexifina/france-tribunaux-administratifs-caselaw/tree/main) | 175843 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 675632 citations of law linked to france-law. | in-force | 2026-11-10 | stale |

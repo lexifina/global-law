@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [pakistan-sindh-law](https://github.com/lexifina/pakistan-sindh-law/tree/main) | 34 acts, 34 dated versions from 2026-07-09 to 2026-10-23; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [pakistan-sindh-law](https://github.com/lexifina/pakistan-sindh-law/tree/main) | 34 acts, 34 dated versions from 2026-07-09 to 2026-10-23; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

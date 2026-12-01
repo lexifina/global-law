@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [kosovo-law](https://github.com/lexifina/kosovo-law/tree/main) | Legislation of Kosovo, as enacted (Official Gazette, gzk.rks-gov.net) | as-enacted | 2026-10-21 | current |
+| `national/acts` | [kosovo-law](https://github.com/lexifina/kosovo-law/tree/main) | Legislation of Kosovo, as enacted (Official Gazette, gzk.rks-gov.net) | as-enacted | 2026-10-21 | stale |
 
 ## Jurisdictions in this folder
 

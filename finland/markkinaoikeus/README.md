@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [finland-markkinaoikeus-caselaw](https://github.com/lexifina/finland-markkinaoikeus-caselaw/tree/main) | 7467 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 7017 citations of law linked to finland-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [finland-markkinaoikeus-caselaw](https://github.com/lexifina/finland-markkinaoikeus-caselaw/tree/main) | 7467 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 7017 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |

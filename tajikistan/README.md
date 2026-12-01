@@ -3,14 +3,21 @@
 
 [global-law](../) / Tajikistan
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [tajikistan-law](https://github.com/lexifina/tajikistan-law/tree/main) | 1 acts, 1 dated versions from 2003-06-22 to 2003-06-22; current text only, as the publisher gave it | current-only | 2026-10-28 | stale |
+| `national/acts` | [tajikistan-law](https://github.com/lexifina/tajikistan-law/tree/main) | 19231 acts, 20714 dated versions from 1945-06-26 to 2026-02-16 | in-force | 2026-11-27 | current |
+
+## Legislation, subdivisions (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw/acts` | [tajikistan-caselaw](https://github.com/lexifina/tajikistan-caselaw/tree/main) | – | – | – | unverified |
 
 ## Jurisdictions in this folder
 
+- [Caselaw](caselaw/) (1 repository)
 - [Tajikistan](national/) (1 repository)

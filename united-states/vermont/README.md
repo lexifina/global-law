@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-vermont-law](https://github.com/lexifina/united-states-vermont-law/tree/main) | 47 acts, 65 dated versions from 2009-07-01 to 2026-11-02 | in-force | 2026-11-11 | current |
+| `acts` | [united-states-vermont-law](https://github.com/lexifina/united-states-vermont-law/tree/main) | 5,849 dated versions of 29,110 files from 1961-05-09 to 2026-12-01: constitution 99 files; code 23,227 files; session laws 5,434 files, 2000-2026; administrative code 264 files; court rules 51 files; city codes (1 city) 35 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

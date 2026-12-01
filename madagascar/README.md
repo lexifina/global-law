@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [madagascar-law](https://github.com/lexifina/madagascar-law/tree/main) | 6 acts, 11 dated versions from 1969-01-04 to 2024-11-06 | in-force | 2026-11-06 | current |
+| `national/acts` | [madagascar-law](https://github.com/lexifina/madagascar-law/tree/main) | 6 acts, 11 dated versions from 1969-01-04 to 2024-11-06 | in-force | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

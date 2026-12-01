@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-salta-law](https://github.com/lexifina/argentina-salta-law/tree/main) | 1496 acts, 1496 dated versions from 1855-10-25 to 2026-10-25; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [argentina-salta-law](https://github.com/lexifina/argentina-salta-law/tree/main) | 1496 acts, 1496 dated versions from 1855-10-25 to 2026-10-25; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

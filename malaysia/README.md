@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [malaysia-law](https://github.com/lexifina/malaysia-law/tree/main) | 3 acts, 11 dated versions from 2013-11-15 to 2025-11-30 | in-force | 2026-11-03 | stale |
+| `national/acts` | [malaysia-law](https://github.com/lexifina/malaysia-law/tree/main) | 3 acts, 11 dated versions from 2013-11-15 to 2025-11-30 | in-force | 2026-11-03 | pending-change |
 
 ## Legislation, subdivisions (2)
 

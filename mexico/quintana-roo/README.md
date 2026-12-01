@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-quintana-roo-law](https://github.com/lexifina/mexico-quintana-roo-law/tree/main) | 140 acts, 830 dated versions from 1975-01-12 to 2026-07-23 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-quintana-roo-law](https://github.com/lexifina/mexico-quintana-roo-law/tree/main) | 140 acts, 830 dated versions from 1975-01-12 to 2026-07-23 | in-force | 2026-10-30 | stale |

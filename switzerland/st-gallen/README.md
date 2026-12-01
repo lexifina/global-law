@@ -12,7 +12,7 @@
 | `acts` | [switzerland-st-gallen-law](https://github.com/lexifina/switzerland-st-gallen-law/tree/main) | 344 acts, 945 dated versions from 1954-12-20 to 2026-10-01 | in-force | 2026-11-05 | current |
 | `bad-ragaz/acts` | [switzerland-bad-ragaz-city-law](https://github.com/lexifina/switzerland-bad-ragaz-city-law/tree/main) | 70 acts, 70 dated versions from 1979-05-14 to 2025-01-01; current text only, as the publisher gave it | current-only | 2026-11-01 | current |
 | `rapperswil-jona/acts` | [switzerland-rapperswil-jona-city-law](https://github.com/lexifina/switzerland-rapperswil-jona-city-law/tree/main) | 90 acts, 109 dated versions from 1973-03-01 to 2026-09-01 | in-force | 2026-11-02 | current |
-| `st-gallen/acts` | [switzerland-st-gallen-city-law](https://github.com/lexifina/switzerland-st-gallen-city-law/tree/main) | 101 acts, 189 dated versions from 1992-12-31 to 2026-09-01 | in-force | 2026-11-03 | current |
+| `st-gallen/acts` | [switzerland-st-gallen-city-law](https://github.com/lexifina/switzerland-st-gallen-city-law/tree/main) | 247 acts of St. Gallen (city) with every dated version the source gives (431 versions), in force from 1980-02-12 to 2026-11-04 | in-force | 2026-11-04 | current |
 | `weesen/acts` | [switzerland-weesen-city-law](https://github.com/lexifina/switzerland-weesen-city-law/tree/main) | 65 acts, 66 dated versions from 1987-08-10 to 2026-10-01 | in-force | 2026-11-01 | current |
 
 ## Case law (1)

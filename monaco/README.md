@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [monaco-law](https://github.com/lexifina/monaco-law/tree/main) | from 1962-12-17 | in-force | 2025-11-22 | stale |
+| `national/acts` | [monaco-law](https://github.com/lexifina/monaco-law/tree/main) | from 1962-12-17 | in-force | 2026-11-21 | stale |
 
 ## Jurisdictions in this folder
 

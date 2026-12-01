@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-nayarit-law](https://github.com/lexifina/mexico-nayarit-law/tree/main) | 155 acts, 988 dated versions from 1918-02-17 to 2026-10-03 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-nayarit-law](https://github.com/lexifina/mexico-nayarit-law/tree/main) | 155 acts, 988 dated versions from 1918-02-17 to 2026-10-03 | in-force | 2026-10-30 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-salvador-city-law](https://github.com/lexifina/brazil-salvador-city-law/tree/main) | 1 acts, 1 dated versions from 2024-02-22 to 2024-02-22; current text only, as the publisher gave it | current-only | 2026-10-31 | current |
+| `acts` | [brazil-salvador-city-law](https://github.com/lexifina/brazil-salvador-city-law/tree/main) | 1 acts, 1 dated versions from 2024-02-22 to 2024-02-22; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |

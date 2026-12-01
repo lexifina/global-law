@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-iowa-law](https://github.com/lexifina/united-states-iowa-law/tree/main) | 1283 acts of United States (Iowa) with every dated version the source gives (2327 versions), in force from 2024-12-09 to 2026-11-11 | in-force | 2026-11-11 | current |
+| `acts` | [united-states-iowa-law](https://github.com/lexifina/united-states-iowa-law/tree/main) | 16,711 dated versions of 23,080 files from 1845-03-03 to 2026-12-01: constitution 193 files; code 8,520 files; session laws 5,830 files, 1845-2026; administrative code 1,772 files; register 6,448 files, 2008-2026; court rules 49 files; executive orders 236 files; city codes (1 city) 32 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

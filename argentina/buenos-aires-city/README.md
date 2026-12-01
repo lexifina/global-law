@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-buenos-aires-city-law](https://github.com/lexifina/argentina-buenos-aires-city-law/tree/main) | 119 acts, 119 dated versions from 1996-10-01 to 2026-10-05; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [argentina-buenos-aires-city-law](https://github.com/lexifina/argentina-buenos-aires-city-law/tree/main) | 119 acts, 119 dated versions from 1996-10-01 to 2026-10-05; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [guyana-law](https://github.com/lexifina/guyana-law/tree/main) | 38 acts, 51 dated versions from 1996-12-31 to 2022-12-31 | in-force | 2026-11-03 | stale |
+| `national/acts` | [guyana-law](https://github.com/lexifina/guyana-law/tree/main) | 38 acts, 51 dated versions from 1996-12-31 to 2022-12-31 | in-force | 2026-11-03 | pending-change |
 
 ## Jurisdictions in this folder
 

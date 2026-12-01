@@ -3,7 +3,7 @@
 
 [global-law](../) / Germany
 
-12 repositories under this folder (1 legislation, whole country, 5 legislation, subdivisions, 6 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+14 repositories under this folder (1 legislation, whole country, 6 legislation, subdivisions, 7 case law): see [REPOSITORIES.md](REPOSITORIES.md).
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -15,33 +15,7 @@ Federal law is well covered for its current text: germany-law holds 6,147 acts a
 
 Shares are of what exists, not of what each repository says it holds; estimates are marked, with their method in [data/completeness.json](../data/completeness.json).
 
-## Legislation, whole country (1)
-
-| Corpus | Repository | Coverage | History | Record to | Freshness |
-| --- | --- | --- | --- | --- | --- |
-| `bund/acts` | [germany-law](https://github.com/lexifina/germany-law/tree/main) | from 1949-05-24 | in-force | 2026-10-28 | unverified |
-
-## Legislation, subdivisions (5)
-
-| Corpus | Repository | Coverage | History | Record to | Freshness |
-| --- | --- | --- | --- | --- | --- |
-| `bavaria/acts` | [germany-bavaria-law](https://github.com/lexifina/germany-bavaria-law/tree/main) | 768 acts, 768 dated versions from 1919-10-01 to 2026-10-27; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
-| `brandenburg/acts` | [germany-brandenburg-law](https://github.com/lexifina/germany-brandenburg-law/tree/main) | 1123 acts, 1991 dated versions from 2001-09-15 to 2026-10-20 | in-force | 2026-11-05 | current |
-| `bremen/acts` | [germany-bremen-law](https://github.com/lexifina/germany-bremen-law/tree/main) | 681 acts, 3412 dated versions from 1945-09-19 to 2026-10-23 | in-force | 2026-10-30 | current |
-| `north-rhine-westphalia/acts` | [germany-north-rhine-westphalia-law](https://github.com/lexifina/germany-north-rhine-westphalia-law/tree/main) | 873 acts, 1037 dated versions from 1961-10-26 to 2026-10-30 | in-force | 2026-10-31 | current |
-| `saxony/acts` | [germany-saxony-law](https://github.com/lexifina/germany-saxony-law/tree/main) | 792 acts, 4898 dated versions from 1990-10-27 to 2026-10-17 | in-force | 2026-10-30 | current |
-
-## Case law (6)
-
-| Corpus | Repository | Coverage | History | Record to | Freshness |
-| --- | --- | --- | --- | --- | --- |
-| `bag/caselaw` | [germany-bag-caselaw](https://github.com/lexifina/germany-bag-caselaw/tree/main) | 5624 published decisions of the Bundesarbeitsgericht, one file and one commit each, dated the day decided; 52302 citations of federal law linked to germany-law (6940 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2020-08-28 | current |
-| `bfh/caselaw` | [germany-bfh-caselaw](https://github.com/lexifina/germany-bfh-caselaw/tree/main) | 10885 published decisions of the Bundesfinanzhof, one file and one commit each, dated the day decided; 76530 citations of federal law linked to germany-law (25424 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-01-14 | current |
-| `bgh/caselaw` | [germany-bgh-caselaw](https://github.com/lexifina/germany-bgh-caselaw/tree/main) | 113604 published decisions of the Bundesgerichtshof, one file and one commit each, dated the day decided; 527538 citations of federal law linked to germany-law (134291 inside its record). | in-force | 2026-11-11 | current |
-| `bpatg/caselaw` | [germany-bpatg-caselaw](https://github.com/lexifina/germany-bpatg-caselaw/tree/main) | 31203 published decisions of the Bundespatentgericht, one file and one commit each, dated the day decided; 92410 citations of federal law linked to germany-law (19865 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-07-08 | current |
-| `bverfg/caselaw` | [germany-bverfg-caselaw](https://github.com/lexifina/germany-bverfg-caselaw/tree/main) | 9301 published decisions of the Bundesverfassungsgericht, one file and one commit each, dated the day decided; 78498 citations of federal law linked to germany-law (35787 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-09-22 | current |
-| `bverwg/caselaw` | [germany-bverwg-caselaw](https://github.com/lexifina/germany-bverwg-caselaw/tree/main) | 27200 published decisions of the Bundesverwaltungsgericht, one file and one commit each, dated the day decided; 237740 citations of federal law linked to germany-law (54973 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2024-03-13 | current |
-
 ## More
 
+- [REPOSITORIES.md](REPOSITORIES.md): all 14 repositories by kind (1 legislation, whole country, 6 legislation, subdivisions, 7 case law), with coverage, history, how far each record runs, freshness and a link to its `main`
 - [JURISDICTIONS.md](JURISDICTIONS.md): the 13 jurisdictions in this folder, each with its own page

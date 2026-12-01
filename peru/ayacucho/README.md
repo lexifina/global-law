@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-ayacucho-law](https://github.com/lexifina/peru-ayacucho-law/tree/main) | 189 acts, 189 dated versions from 2007-02-22 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-ayacucho-law](https://github.com/lexifina/peru-ayacucho-law/tree/main) | 189 acts, 189 dated versions from 2007-02-22 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

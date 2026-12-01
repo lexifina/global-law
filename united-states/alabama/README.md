@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-alabama-law](https://github.com/lexifina/united-states-alabama-law/tree/main) | 47 acts, 47 dated versions from 2026-10-30 to 2026-11-03; current text only, as the publisher gave it | current-only | 2026-11-03 | current |
+| `acts` | [united-states-alabama-law](https://github.com/lexifina/united-states-alabama-law/tree/main) | 20,883 dated versions of 70,519 files from 1914-05-08 to 2026-11-30: constitution 1,168 files; code 48,565 files; session laws 15,374 files, 1914-2026; administrative code 2,174 files; register 2,502 files, 2023-2026; court rules 736 files | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 

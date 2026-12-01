@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-rhode-island-law](https://github.com/lexifina/united-states-rhode-island-law/tree/main) | 160 acts, 160 dated versions from 2024-06-17 to 2026-10-31; current text only, as the publisher gave it | current-only | 2026-11-10 | current |
+| `acts` | [united-states-rhode-island-law](https://github.com/lexifina/united-states-rhode-island-law/tree/main) | 13,953 dated versions of 15,912 files from 1955-07-01 to 2026-12-01: constitution 135 files; code 4,824 files; session laws 10,824 files, 1989-2026; administrative code 101 files; court rules 28 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-rhode-island-caselaw](https://github.com/lexifina/united-states-rhode-island-caselaw/tree/main) | 24376 published decisions, one file each, dated the day decided: 24375 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 85 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-rhode-island-caselaw](https://github.com/lexifina/united-states-rhode-island-caselaw/tree/main) | 24376 published decisions, one file each, dated the day decided: 24375 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 85 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

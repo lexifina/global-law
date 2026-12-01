@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [dominican-republic-law](https://github.com/lexifina/dominican-republic-law/tree/main) | from 2010-01-26 | in-force | 2026-10-28 | stale |
+| `national/acts` | [dominican-republic-law](https://github.com/lexifina/dominican-republic-law/tree/main) | from 2010-01-26 | in-force | 2026-10-28 | pending-change |
 
 ## Jurisdictions in this folder
 

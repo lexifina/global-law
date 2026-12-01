@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [australia-western-australia-law](https://github.com/lexifina/australia-western-australia-law/tree/main) | Western Australian law: every Act and instrument of subsidiary legislation with a consolidated version, version by version | in-force | 2026-10-29 | current |
+| `acts` | [australia-western-australia-law](https://github.com/lexifina/australia-western-australia-law/tree/main) | Western Australian law: every Act and instrument of subsidiary legislation with a consolidated version, version by version | in-force | 2026-10-29 | stale |

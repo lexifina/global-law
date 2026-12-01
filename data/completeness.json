@@ -1008,28 +1008,28 @@
       "kind": "federation",
       "chart": "completeness",
       "plan": {
-        "updated": "2026-11-13",
-        "pct": 56.0,
-        "collected_pct": 56.1,
-        "low_confidence_weight": 9.0,
+        "updated": "2026-12-01",
+        "pct": 71.1,
+        "collected_pct": 71.1,
+        "low_confidence_weight": 19.0,
         "groups": [
           {
             "group": "Federal legislation",
             "weight": 20,
-            "pct": 75.0,
-            "collected_pct": 75.0
+            "pct": 97.4,
+            "collected_pct": 97.4
           },
           {
             "group": "State legislation",
             "weight": 21,
-            "pct": 71.9,
-            "collected_pct": 71.9
+            "pct": 80.1,
+            "collected_pct": 80.1
           },
           {
             "group": "Regulations and guidance",
             "weight": 21.5,
-            "pct": 44.5,
-            "collected_pct": 44.5
+            "pct": 77.7,
+            "collected_pct": 77.7
           },
           {
             "group": "Case law",
@@ -1040,14 +1040,14 @@
           {
             "group": "Court rules",
             "weight": 3,
-            "pct": 0.1,
-            "collected_pct": 0.1
+            "pct": 54.1,
+            "collected_pct": 54.1
           },
           {
             "group": "Local law",
             "weight": 6,
-            "pct": 0.0,
-            "collected_pct": 1.6
+            "pct": 3.3,
+            "collected_pct": 3.3
           },
           {
             "group": "Tribal law",
@@ -1078,17 +1078,17 @@
           {
             "group": "Federal legislation",
             "part": "Constitution of the United States",
-            "where": "none yet",
+            "where": "united-states/federal/usc",
             "weight": 3,
-            "pct": 0,
+            "pct": 100.0,
             "collected_pct": null,
-            "progress": "0 of 28 texts (the Constitution and 27 amendments)",
+            "progress": "the Constitution and its 27 amendments (28 texts) in constitution/ of the US Code record",
             "how": "constitution.congress.gov / GovInfo CONAN",
-            "status": "not started",
+            "status": "done",
             "confidence": "high",
             "target_known": true,
             "gap": {
-              "missing_points": 3.0,
+              "missing_points": 0.0,
               "rows": 1,
               "missing": "28 texts (Constitution + 27 amendments)",
               "words": 7600.0,
@@ -1097,9 +1097,9 @@
               "access_mix": {
                 "reachable": 1.0
               },
-              "build_days": 0.5,
-              "fetch_hours": 0.2,
-              "reachable_build_days": 0.5,
+              "build_days": 0.0,
+              "fetch_hours": 0.0,
+              "reachable_build_days": 0.0,
               "blockers": [],
               "sources": [
                 "National Archives transcription / GovInfo CDOC 'The Constitution of the United States' (House/Senate document)",
@@ -1189,17 +1189,17 @@
           {
             "group": "Federal legislation",
             "part": "Statutes at Large (public and private laws)",
-            "where": "none yet",
+            "where": "united-states/federal/statutes-at-large",
             "weight": 2,
-            "pct": 0,
+            "pct": 74.1,
             "collected_pct": null,
-            "progress": "0 of about 47,000 public laws and 45,000 private laws (138 volumes)",
+            "progress": "86,884 of 117,217 GovInfo granules (80,899 Statutes at Large items, 5,925 public and 60 private laws)",
             "how": "GovInfo Statutes at Large and public-law XML",
-            "status": "not started",
+            "status": "collecting",
             "confidence": "medium",
             "target_known": true,
             "gap": {
-              "missing_points": 2.0,
+              "missing_points": 0.52,
               "rows": 1,
               "missing": "117.2k granules (laws, resolutions, treaties, proclamations) in 138 volumes",
               "words": null,
@@ -1208,9 +1208,9 @@
               "access_mix": {
                 "reachable": 1.0
               },
-              "build_days": 8.0,
-              "fetch_hours": 2.0,
-              "reachable_build_days": 8.0,
+              "build_days": 2.1,
+              "fetch_hours": 0.5,
+              "reachable_build_days": 2.1,
               "blockers": [
                 "api.govinfo.gov package/granule metadata needs a real api.data.gov key (DEMO_KEY rate-limited)",
                 "vols 1-64 are vendor-digitized: expect OCR errors in the XML"
@@ -1243,15 +1243,15 @@
             "part": "State and territorial constitutions",
             "where": "united-states/<state>/acts",
             "weight": 3,
-            "pct": 90.6,
+            "pct": 100.0,
             "collected_pct": null,
-            "progress": "45 of 53 (D.C., Guam and the Virgin Islands have none: their charters are held), weighted by population",
+            "progress": "53 of 53 (D.C., Guam and the Virgin Islands have none: their charters are held), weighted by population",
             "how": "each state's official text",
-            "status": "collecting",
+            "status": "done",
             "confidence": "high",
             "target_known": true,
             "gap": {
-              "missing_points": 0.28,
+              "missing_points": 0.0,
               "rows": 8,
               "missing": "8 jurisdictions or sub-parts",
               "words": 467500.0,
@@ -1261,9 +1261,9 @@
                 "reachable": 0.722,
                 "permission": 0.278
               },
-              "build_days": 2.4,
-              "fetch_hours": 0.8,
-              "reachable_build_days": 2.1,
+              "build_days": 0.0,
+              "fetch_hours": 0.0,
+              "reachable_build_days": 0.0,
               "blockers": [
                 "state copyright claim (Arkansas)",
                 "nmonesource 403"
@@ -2163,17 +2163,17 @@
           {
             "group": "State legislation",
             "part": "Session laws, 1995-2026",
-            "where": "united-states/<state>/acts (session-law folders)",
+            "where": "united-states/<state>/acts (session-laws/)",
             "weight": 2,
-            "pct": 3.3,
+            "pct": 75.7,
             "collected_pct": null,
-            "progress": "20,170 of about 603,000 laws enacted (10 states hold some)",
+            "progress": "456,255 of about 603,000 laws enacted (53 jurisdictions hold some)",
             "how": "each legislature's chaptered acts as enacted",
             "status": "collecting",
             "confidence": "low",
             "target_known": true,
             "gap": {
-              "missing_points": 1.93,
+              "missing_points": 0.49,
               "rows": 56,
               "missing": "56 jurisdictions or sub-parts",
               "words": 1456775000.0,
@@ -2183,9 +2183,9 @@
                 "reachable": 0.998,
                 "no source": 0.002
               },
-              "build_days": 228.5,
-              "fetch_hours": 323.4,
-              "reachable_build_days": 226.3,
+              "build_days": 57.4,
+              "fetch_hours": 81.3,
+              "reachable_build_days": 56.9,
               "blockers": [
                 "Cloudflare 403",
                 "site did not answer from this machine",
@@ -2765,17 +2765,17 @@
           {
             "group": "Regulations and guidance",
             "part": "Federal Register (rules, proposed rules, notices)",
-            "where": "none yet",
+            "where": "united-states/federal/federal-register",
             "weight": 2,
-            "pct": 0,
+            "pct": 12.2,
             "collected_pct": null,
-            "progress": "0 of 976,037 documents since 1994",
+            "progress": "119,255 final rules of 976,037 documents since 1994 (proposed rules and notices not held)",
             "how": "FederalRegister.gov API",
-            "status": "not started",
+            "status": "collecting",
             "confidence": "high",
             "target_known": true,
             "gap": {
-              "missing_points": 2.0,
+              "missing_points": 1.76,
               "rows": 1,
               "missing": "976k documents since 1994 (plus about 14,600 un-indexed scanned issues 1936-1993)",
               "words": null,
@@ -2784,9 +2784,9 @@
               "access_mix": {
                 "reachable": 1.0
               },
-              "build_days": 25.0,
-              "fetch_hours": 40.0,
-              "reachable_build_days": 25.0,
+              "build_days": 21.9,
+              "fetch_hours": 35.1,
+              "reachable_build_days": 21.9,
               "blockers": [
                 "1936-1993: issue-level PDFs only, so documents must be split out from OCR text (headings, FR Doc. numbers)",
                 "FR statistics page is captcha-gated, so pre-1994 page counts are secondary-source estimates"
@@ -2816,17 +2816,17 @@
           {
             "group": "Regulations and guidance",
             "part": "Executive orders and proclamations",
-            "where": "none yet",
+            "where": "united-states/federal/federal-register",
             "weight": 1,
-            "pct": 0,
+            "pct": 6.2,
             "collected_pct": null,
-            "progress": "0 of 14,438 executive orders and 11,080 proclamations",
+            "progress": "908 of 14,438 executive orders and 669 of 11,080 proclamations (and 7,590 other presidential documents)",
             "how": "Federal Register presidential documents; earlier ones from the National Archives",
-            "status": "not started",
+            "status": "collecting",
             "confidence": "high",
             "target_known": true,
             "gap": {
-              "missing_points": 1.0,
+              "missing_points": 0.94,
               "rows": 1,
               "missing": "25.5k numbered EOs (14,438) + numbered proclamations (11,080)",
               "words": null,
@@ -2835,9 +2835,9 @@
               "access_mix": {
                 "reachable": 1.0
               },
-              "build_days": 10.0,
-              "fetch_hours": 4.0,
-              "reachable_build_days": 10.0,
+              "build_days": 9.4,
+              "fetch_hours": 3.8,
+              "reachable_build_days": 9.4,
               "blockers": [
                 "pre-1936 EOs: no official full-text bulk source; the main compilations are commercial (CIS microfiche, HeinOnline) or UCSB (terms bar republication)",
                 "1936-1993 texts must be cut from scanned FR PDFs"
@@ -2951,17 +2951,17 @@
           {
             "group": "Regulations and guidance",
             "part": "State administrative codes",
-            "where": "united-states/ohio, south-carolina, guam",
+            "where": "united-states/<state>/acts (administrative-code/)",
             "weight": 7,
-            "pct": 1.3,
+            "pct": 89.3,
             "collected_pct": null,
-            "progress": "Ohio 4,051 of about 21,000 rules; South Carolina 94 of 108 chapters (41% of its words); Guam some; none for 53 others; by words, weighted by population",
+            "progress": "50 of 56 jurisdictions hold 100 or more rule files (121,989 files in all); completeness against each official code not yet checked",
             "how": "each state's official administrative code",
             "status": "collecting",
-            "confidence": "medium",
+            "confidence": "low",
             "target_known": true,
             "gap": {
-              "missing_points": 6.91,
+              "missing_points": 0.75,
               "rows": 55,
               "missing": "55 jurisdictions or sub-parts",
               "words": 491863292.0,
@@ -2973,9 +2973,9 @@
                 "fee": 0.024,
                 "blocked": 0.228
               },
-              "build_days": 163.5,
-              "fetch_hours": 240.1,
-              "reachable_build_days": 102.5,
+              "build_days": 17.7,
+              "fetch_hours": 26.0,
+              "reachable_build_days": 11.1,
               "blockers": [
                 "asbar.org and new.asbar.org return 403 to scripted clients (not worked around)",
                 "azsos.gov returned 403 to both curl and WebFetch (WAF; not worked around)",
@@ -3499,17 +3499,17 @@
           {
             "group": "Regulations and guidance",
             "part": "State registers",
-            "where": "none yet",
+            "where": "united-states/<state>/acts (register/)",
             "weight": 1,
-            "pct": 0,
+            "pct": 66.1,
             "collected_pct": null,
-            "progress": "0 of 56 registers",
+            "progress": "37 of 56 jurisdictions hold adopted rules from their register as dated changes",
             "how": "each state's official register",
-            "status": "not started",
-            "confidence": "high",
+            "status": "collecting",
+            "confidence": "low",
             "target_known": true,
             "gap": {
-              "missing_points": 1.0,
+              "missing_points": 0.34,
               "rows": 56,
               "missing": "56 jurisdictions or sub-parts",
               "words": 491863292.0,
@@ -3521,9 +3521,9 @@
                 "fee": 0.024,
                 "blocked": 0.228
               },
-              "build_days": 28.0,
-              "fetch_hours": 56.0,
-              "reachable_build_days": 18.5,
+              "build_days": 9.5,
+              "fetch_hours": 19.0,
+              "reachable_build_days": 6.3,
               "blockers": [
                 "asbar.org and new.asbar.org return 403 to scripted clients (not worked around)",
                 "azsos.gov returned 403 to both curl and WebFetch (WAF; not worked around)",
@@ -4315,17 +4315,17 @@
           {
             "group": "Court rules",
             "part": "Federal rules (civil, criminal, appellate, evidence, bankruptcy) and local rules",
-            "where": "none yet",
+            "where": "united-states/federal/court-rules",
             "weight": 1,
-            "pct": 0,
+            "pct": 5.1,
             "collected_pct": null,
-            "progress": "0 of 5 national rule sets and 94 districts' local rules",
+            "progress": "5 of 5 national rule sets (491 rules); local rules of the 94 districts not held",
             "how": "uscourts.gov and each court",
-            "status": "not started",
+            "status": "collecting",
             "confidence": "high",
             "target_known": true,
             "gap": {
-              "missing_points": 1.0,
+              "missing_points": 0.95,
               "rows": 2,
               "missing": "2 jurisdictions or sub-parts",
               "words": 10900000.0,
@@ -4334,9 +4334,9 @@
               "access_mix": {
                 "reachable": 1.0
               },
-              "build_days": 7.0,
-              "fetch_hours": 2.1,
-              "reachable_build_days": 7.0,
+              "build_days": 6.6,
+              "fetch_hours": 2.0,
+              "reachable_build_days": 6.6,
               "blockers": [
                 "no central index; each court's page differs",
                 "past versions rarely kept"
@@ -4377,17 +4377,17 @@
           {
             "group": "Court rules",
             "part": "State rules of court",
-            "where": "united-states/guam, kentucky",
+            "where": "united-states/<state>/acts (court-rules/)",
             "weight": 2,
-            "pct": 0.2,
+            "pct": 78.6,
             "collected_pct": null,
-            "progress": "Guam 6 rule sets, Kentucky Rules of Evidence; none for 54 others",
+            "progress": "44 of 56 jurisdictions hold 10 or more court rules; completeness not yet checked",
             "how": "each state judiciary",
             "status": "collecting",
-            "confidence": "medium",
+            "confidence": "low",
             "target_known": true,
             "gap": {
-              "missing_points": 2.0,
+              "missing_points": 0.43,
               "rows": 1,
               "missing": "54 jurisdictions (of 56; Guam and part of Kentucky held)",
               "words": 25000000.0,
@@ -4396,9 +4396,9 @@
               "access_mix": {
                 "reachable": 1.0
               },
-              "build_days": 45.0,
-              "fetch_hours": 15.0,
-              "reachable_build_days": 45.0,
+              "build_days": 9.6,
+              "fetch_hours": 3.2,
+              "reachable_build_days": 9.6,
               "blockers": [
                 "Westlaw-hosted official rules (AZ, MD, NY 22 NYCRR) under vendor terms barring scraping",
                 "rule sets as amendment-order PDFs in some states, no consolidated text",
@@ -4428,17 +4428,17 @@
           {
             "group": "Local law",
             "part": "County, city and township codes",
-            "where": "none in global-law (united-states-new-york-city-law collected)",
+            "where": "united-states/<state>/acts (local/)",
             "weight": 6,
-            "pct": 0,
-            "collected_pct": 1.6,
-            "progress": "0 of 38,736 counties, municipalities and townships (about 10,500 codes online); New York City collected",
+            "pct": 3.3,
+            "collected_pct": null,
+            "progress": "342 of about 10,500 codes online, held as code text or as dated ordinances (44 of the 50 largest cities)",
             "how": "each code's official or codifier's publication",
             "status": "collecting",
             "confidence": "medium",
             "target_known": true,
             "gap": {
-              "missing_points": 6.0,
+              "missing_points": 5.8,
               "rows": 2,
               "missing": "2 jurisdictions or sub-parts",
               "words": 3500000000.0,
@@ -4448,9 +4448,9 @@
                 "permission": 0.996,
                 "blocked": 0.004
               },
-              "build_days": 63.0,
-              "fetch_hours": 2.0,
-              "reachable_build_days": 0,
+              "build_days": 60.9,
+              "fetch_hours": 1.9,
+              "reachable_build_days": 0.0,
               "blockers": [
                 "All three big codifiers (Municode, American Legal, eCode360) plus municipal.codes return 403 to automated clients; together they host about 82% of codes",
                 "Municode ToS bars copying/reproducing/republishing the site except as permitted; robots.txt Content-Signal ai-train=no, use=reference and named-bot Disallow",
@@ -4864,27 +4864,21 @@
           }
         ],
         "gaps": {
-          "missing_points": 44.0,
+          "missing_points": 28.9,
           "by_access": {
-            "reachable": 31.4,
-            "permission": 8.6,
-            "fee": 0.2,
-            "blocked": 3.9,
+            "reachable": 20.6,
+            "permission": 5.6,
+            "fee": 0.1,
+            "blocked": 2.6,
             "no source": 0.0
           },
-          "ceiling_open_pct": 87.4,
-          "build_days_reachable": 1129,
-          "build_days_all": 1449,
-          "fetch_hours_reachable": 2482,
+          "ceiling_open_pct": 91.7,
+          "build_days_reachable": 808,
+          "build_days_all": 1064,
+          "fetch_hours_reachable": 2340,
           "builders": 8,
-          "eta_weeks_reachable": 28.2,
+          "eta_weeks_reachable": 20.2,
           "next": [
-            {
-              "part": "Constitution of the United States",
-              "points": 3.0,
-              "build_days": 0.5,
-              "points_per_day": 6.0
-            },
             {
               "part": "Published decisions since 2018",
               "points": 5.0,
@@ -4893,27 +4887,21 @@
             },
             {
               "part": "Statutes at Large (public and private laws)",
-              "points": 2.0,
-              "build_days": 8.0,
-              "points_per_day": 0.25
+              "points": 0.52,
+              "build_days": 2.1,
+              "points_per_day": 0.248
             },
             {
               "part": "Federal rules (civil, criminal, appellate, evidence, bankruptcy) and local rules",
-              "points": 1.0,
-              "build_days": 7.0,
-              "points_per_day": 0.143
+              "points": 0.95,
+              "build_days": 6.6,
+              "points_per_day": 0.144
             },
             {
               "part": "Executive orders and proclamations",
-              "points": 1.0,
-              "build_days": 10.0,
+              "points": 0.94,
+              "build_days": 9.4,
               "points_per_day": 0.1
-            },
-            {
-              "part": "State and territorial constitutions",
-              "points": 0.2,
-              "build_days": 2.1,
-              "points_per_day": 0.097
             },
             {
               "part": "Congressional bills, reports and Record",
@@ -4923,8 +4911,8 @@
             },
             {
               "part": "Federal Register (rules, proposed rules, notices)",
-              "points": 2.0,
-              "build_days": 25.0,
+              "points": 1.76,
+              "build_days": 21.9,
               "points_per_day": 0.08
             },
             {
@@ -4941,15 +4929,15 @@
             },
             {
               "part": "State rules of court",
-              "points": 2.0,
-              "build_days": 45.0,
-              "points_per_day": 0.044
+              "points": 0.43,
+              "build_days": 9.6,
+              "points_per_day": 0.045
             },
             {
               "part": "State administrative codes",
-              "points": 4.44,
-              "build_days": 102.5,
-              "points_per_day": 0.043
+              "points": 0.75,
+              "build_days": 17.7,
+              "points_per_day": 0.042
             }
           ],
           "unmatched_rows": []
@@ -4958,7 +4946,7 @@
       "headline": [
         [
           "The plan, weighted",
-          56.0,
+          71.1,
           "high"
         ],
         [
@@ -4983,18 +4971,23 @@
         ],
         [
           "County and city law",
-          0.0,
+          3.3,
           "high"
+        ],
+        [
+          "Session laws 1995-2026",
+          75.7,
+          "low"
         ]
       ],
-      "verdict": "56.0% of the plan (every source a US lawyer or citizen needs, 31 parts weighted by how binding each is and how often it is used) is in global-law. Strong: the US Code, the CFR, the state codes and the published case law to 2018. Missing: the Constitution's own text, session laws and the Statutes at Large, state administrative codes (two states), decisions since 2018, court rules, all county and city law (New York City collected, not yet in global-law), tribal codes, treaties and legislative history. Federal: the US Code is whole as current text (53 titles, release point 119-138; history 99.7% since 1995, 33.4% since 1926), the CFR holds 8,241 of the eCFR's 8,317 parts in force, and the Constitution, the Statutes at Large and the Federal Register are not held. States: 41 of 56 hold 90% or more of their code and 6 hold none; 88.4% weighted by population (79.6% unweighted). Case law: 98.4% of the 6,920,596 published decisions in the Caselaw Access Project are held (6,931,555 decisions in all, 98.6% of them with their opinion text); decisions after CAP's end (2018) are not held. No county or city law is held.",
+      "verdict": "71.1% of the plan (every source a US lawyer or citizen needs, 31 parts weighted by how binding each is and how often it is used) is in global-law, measured 2026-12-01 after the US acquisition run and the consolidation of each state's law into one repository (the chart above shows the check of 2026-11-13). Strong: the US Constitution and Code, the CFR, the state codes and constitutions, the Statutes at Large (74.1%), session laws 1995-2026 (75.7%) and the published case law to 2018. Partly held: state administrative codes (50 jurisdictions substantially), registers (37), court rules, the Federal Register's final rules and city law (342 codes, 44 of the 50 largest cities). Missing: proposed rules and notices, decisions since 2018, district courts' local rules, county law, tribal codes, treaties and legislative history.",
       "method": "Each state's code: the units of the official table of contents (chapters, or the code's own unit) read from the publisher on the date shown, against the units with law text in the repository's tree (us/verified in eu-law-charts; one reviewer per state, spot checks against the official text). CFR: parts in force in the eCFR structure of each title against the part folders held. Case law: decisions held per jurisdiction against CAP's own case counts. Population: 2020 census.",
       "federal": [
         {
           "part": "Constitution of the United States",
-          "share": 0,
+          "share": 100,
           "confidence": "high",
-          "basis": "not held: no corpus holds its text"
+          "basis": "the Constitution and its 27 amendments in united-states/federal/usc (constitution/)"
         },
         {
           "part": "United States Code, current text",
@@ -5022,9 +5015,9 @@
         },
         {
           "part": "Statutes at Large and Federal Register",
-          "share": 0,
+          "share": 74.1,
           "confidence": "high",
-          "basis": "not held as text"
+          "basis": "86,884 of 117,217 GovInfo granules in united-states/federal/statutes-at-large"
         },
         {
           "part": "Federal court decisions (of CAP)",
@@ -5071,7 +5064,7 @@
           "share": 0.0,
           "confidence": "medium",
           "basis": "0 of 28 titles of the Arkansas Code of 1987 Annotated",
-          "constitution": false,
+          "constitution": true,
           "case_law": 99.7
         },
         {
@@ -5095,7 +5088,7 @@
           "share": 100.0,
           "confidence": "high",
           "basis": "72 of 72 titles of the General Statutes of Connecticut",
-          "constitution": false,
+          "constitution": true,
           "case_law": 99.4
         },
         {
@@ -5111,7 +5104,7 @@
           "share": 100.0,
           "confidence": "high",
           "basis": "1,151 of 1,151 chapters of the Code of the District of Columbia",
-          "constitution": false,
+          "constitution": true,
           "case_law": 65.0
         },
         {
@@ -5135,7 +5128,7 @@
           "share": 100.0,
           "confidence": "high",
           "basis": "787 of 787 chapters of the Guam Code Annotated",
-          "constitution": false,
+          "constitution": true,
           "case_law": 100.0
         },
         {
@@ -5167,7 +5160,7 @@
           "share": 100.0,
           "confidence": "low",
           "basis": "7,368 of 7,368 chapters of the Indiana Code",
-          "constitution": false,
+          "constitution": true,
           "case_law": 99.0
         },
         {
@@ -5295,7 +5288,7 @@
           "share": 99.9,
           "confidence": "high",
           "basis": "1,898 of 1,900 chapters of the New Jersey Statutes (Revised Statutes, N.J.S. and Appendix A, the Legislature's general and permanent statutes file)",
-          "constitution": false,
+          "constitution": true,
           "case_law": 98.9
         },
         {
@@ -5303,7 +5296,7 @@
           "share": 0.0,
           "confidence": "high",
           "basis": "global-law holds no New Mexico statute law and no constitution (only case law); the official NMSA 1978 table of contents on NMOneSource refused automated access (403), so the official unit count is not established.",
-          "constitution": false,
+          "constitution": true,
           "case_law": 100.0
         },
         {
@@ -5335,7 +5328,7 @@
           "share": 100.0,
           "confidence": "medium",
           "basis": "10 of 10 titles of the Commonwealth Code of the Northern Mariana Islands (CMC)",
-          "constitution": false,
+          "constitution": true,
           "case_law": 91.6
         },
         {
@@ -5375,7 +5368,7 @@
           "share": 0.0,
           "confidence": "low",
           "basis": "0 of 34 titles of the Leyes de Puerto Rico Anotadas (L.P.R.A.)",
-          "constitution": false,
+          "constitution": true,
           "case_law": 92.2
         },
         {
@@ -5423,7 +5416,7 @@
           "share": 100.0,
           "confidence": "high",
           "basis": "96 of 96 titles of the Utah Code",
-          "constitution": false,
+          "constitution": true,
           "case_law": 99.7
         },
         {
@@ -5439,7 +5432,7 @@
           "share": 0.0,
           "confidence": "medium",
           "basis": "global-law holds no Virgin Islands Code legislation and no Revised Organic Act (0%); only case law is held. The official size of the code could not be established because the Legislature's site did not answer.",
-          "constitution": false,
+          "constitution": true,
           "case_law": 99.8
         },
         {

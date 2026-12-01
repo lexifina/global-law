@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [guinea-law](https://github.com/lexifina/guinea-law/tree/main) | 3 acts, 3 dated versions from 2019-07-26 to 2025-09-26; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | stale |
+| `national/acts` | [guinea-law](https://github.com/lexifina/guinea-law/tree/main) | 3 acts, 3 dated versions from 2019-07-26 to 2025-09-26; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | pending-change |
 
 ## Jurisdictions in this folder
 

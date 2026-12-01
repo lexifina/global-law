@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-la-libertad-law](https://github.com/lexifina/peru-la-libertad-law/tree/main) | 311 acts, 311 dated versions from 2008-01-12 to 2026-10-30; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-la-libertad-law](https://github.com/lexifina/peru-la-libertad-law/tree/main) | 311 acts, 311 dated versions from 2008-01-12 to 2026-10-30; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

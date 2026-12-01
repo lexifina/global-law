@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [cote-divoire-law](https://github.com/lexifina/cote-divoire-law/tree/main) | 3 acts, 4 dated versions from 2016-11-08 to 2020-03-19 | in-force | 2026-10-30 | stale |
+| `acts` | [cote-divoire-law](https://github.com/lexifina/cote-divoire-law/tree/main) | 3 acts, 4 dated versions from 2016-11-08 to 2020-03-19 | in-force | 2026-10-30 | pending-change |

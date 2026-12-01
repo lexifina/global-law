@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-puno-law](https://github.com/lexifina/peru-puno-law/tree/main) | 167 acts, 167 dated versions from 2009-04-17 to 2026-10-19; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-puno-law](https://github.com/lexifina/peru-puno-law/tree/main) | 167 acts, 167 dated versions from 2009-04-17 to 2026-10-19; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [bahamas-law](https://github.com/lexifina/bahamas-law/tree/main) | 3 acts, 10 dated versions from 1973-07-10 to 2016-12-31 | in-force | 2026-10-29 | stale |
+| `national/acts` | [bahamas-law](https://github.com/lexifina/bahamas-law/tree/main) | 3 acts, 10 dated versions from 1973-07-10 to 2016-12-31 | in-force | 2026-10-29 | pending-change |
 
 ## Jurisdictions in this folder
 

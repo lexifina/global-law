@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-vladimir-law](https://github.com/lexifina/russia-vladimir-law/tree/main) | 13 acts, 455 dated versions from 2014-10-16 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-vladimir-law](https://github.com/lexifina/russia-vladimir-law/tree/main) | 13 acts of Vladimir Oblast with every dated version the source gives (458 versions), in force from 2014-10-16 to 2026-10-30 | in-force | 2026-10-30 | current |

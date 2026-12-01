@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [niger-law](https://github.com/lexifina/niger-law/tree/main) | 6 acts, 6 dated versions from 2004-05-16 to 2019-07-18; each act as enacted, later changes not applied | as-enacted | 2026-11-03 | stale |
+| `acts` | [niger-law](https://github.com/lexifina/niger-law/tree/main) | 6 acts, 6 dated versions from 2004-05-16 to 2019-07-18; current text only, as the publisher gave it | current-only | 2026-11-03 | stale |

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `maharashtra/acts` | [india-maharashtra-law](https://github.com/lexifina/india-maharashtra-law/tree/main) | 50 acts, 50 dated versions from 2012-06-15 to 2024-06-07; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `maharashtra/acts` | [india-maharashtra-law](https://github.com/lexifina/india-maharashtra-law/tree/main) | 50 acts, 50 dated versions from 2012-06-15 to 2024-06-07; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Jurisdictions in this folder
 

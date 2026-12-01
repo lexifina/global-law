@@ -25,8 +25,8 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `azores/acts` | [portugal-azores-law](https://github.com/lexifina/portugal-azores-law/tree/main) | 134 acts, 366 dated versions from 1984-01-23 to 2026-10-30 | in-force | 2026-10-30 | current |
-| `madeira/acts` | [portugal-madeira-law](https://github.com/lexifina/portugal-madeira-law/tree/main) | 117 acts, 312 dated versions from 1984-03-31 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `azores/acts` | [portugal-azores-law](https://github.com/lexifina/portugal-azores-law/tree/main) | 134 acts, 366 dated versions from 1984-01-23 to 2026-10-30 | in-force | 2026-10-30 | stale |
+| `madeira/acts` | [portugal-madeira-law](https://github.com/lexifina/portugal-madeira-law/tree/main) | 117 acts, 312 dated versions from 1984-03-31 to 2026-10-30 | in-force | 2026-10-30 | stale |
 
 ## Jurisdictions in this folder
 

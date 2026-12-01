@@ -3,8 +3,14 @@
 
 [global-law](../) / Eurasian Economic Union
 
-No repository under this folder yet: see SOURCES.md for the official sources and why nothing is built.
+1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+
+## Legislation, whole country (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `union/acts` | [eurasian-economic-union-law](https://github.com/lexifina/eurasian-economic-union-law/tree/main) | 326 selected supplied text records and 1 editorial withdrawal; 215 Board decisions are as-published HTML, including 158 partial records with separate PDF attachments outside the corpus. Most older records are as-signed/as-adopted; one source consolidation is a labelled publisher baseline. Current consolidation and complete breadth are not claimed. | as-enacted | 2021-04-05 | stale |
 
 ## Jurisdictions in this folder
 
-- [Union law](union/) (0 repositories)
+- [Union law](union/) (1 repository)

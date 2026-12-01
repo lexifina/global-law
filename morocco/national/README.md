@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [morocco-law](https://github.com/lexifina/morocco-law/tree/main) | 2 acts, 2 dated versions from 2011-07-30 to 2019-03-11; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |
+| `acts` | [morocco-law](https://github.com/lexifina/morocco-law/tree/main) | 2 acts, 2 dated versions from 2011-07-30 to 2019-03-11; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

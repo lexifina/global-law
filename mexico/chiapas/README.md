@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-chiapas-law](https://github.com/lexifina/mexico-chiapas-law/tree/main) | 86 acts, 529 dated versions from 1921-02-06 to 2026-09-15 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-chiapas-law](https://github.com/lexifina/mexico-chiapas-law/tree/main) | 86 acts, 529 dated versions from 1921-02-06 to 2026-09-15 | in-force | 2026-10-30 | stale |

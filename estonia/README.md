@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [estonia-law](https://github.com/lexifina/estonia-law/tree/main) | from 1992-07-03 | in-force | 2026-10-01 | stale |
+| `national/acts` | [estonia-law](https://github.com/lexifina/estonia-law/tree/main) | from 1992-07-03 | in-force | 2026-10-01 | current |
 
 ## Jurisdictions in this folder
 

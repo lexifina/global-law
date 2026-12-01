@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [lithuania-law](https://github.com/lexifina/lithuania-law/tree/main) | 1 acts, 16 dated versions from 1992-11-02 to 2022-05-22 | in-force | 2026-10-29 | stale |
+| `national/acts` | [lithuania-law](https://github.com/lexifina/lithuania-law/tree/main) | 1 acts, 16 dated versions from 1992-11-02 to 2022-05-22 | in-force | 2026-10-29 | current |
 
 ## Jurisdictions in this folder
 

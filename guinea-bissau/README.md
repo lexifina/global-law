@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [guinea-bissau-law](https://github.com/lexifina/guinea-bissau-law/tree/main) | 4 acts, 125 dated versions from 1966-04-27 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
+| `national/acts` | [guinea-bissau-law](https://github.com/lexifina/guinea-bissau-law/tree/main) | 4 acts, 125 dated versions from 1966-04-27 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | pending-change |
 
 ## Jurisdictions in this folder
 

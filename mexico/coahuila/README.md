@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-coahuila-law](https://github.com/lexifina/mexico-coahuila-law/tree/main) | 192 acts, 873 dated versions from 1918-02-22 to 2026-09-02 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-coahuila-law](https://github.com/lexifina/mexico-coahuila-law/tree/main) | 192 acts, 873 dated versions from 1918-02-22 to 2026-09-02 | in-force | 2026-10-30 | stale |

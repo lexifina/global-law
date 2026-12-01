@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-new-brunswick-law](https://github.com/lexifina/canada-new-brunswick-law/tree/main) | New Brunswick: catalogue of bills given Royal Assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-06-12 | current |
+| `acts` | [canada-new-brunswick-law](https://github.com/lexifina/canada-new-brunswick-law/tree/main) | New Brunswick: catalogue of bills given Royal Assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-06-12 | stale |

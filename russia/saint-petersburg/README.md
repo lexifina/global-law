@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-saint-petersburg-law](https://github.com/lexifina/russia-saint-petersburg-law/tree/main) | 12 acts, 467 dated versions from 2015-04-13 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-saint-petersburg-law](https://github.com/lexifina/russia-saint-petersburg-law/tree/main) | 12 acts of Saint Petersburg with every dated version the source gives (473 versions), in force from 2015-04-13 to 2026-10-30 | in-force | 2026-10-30 | current |

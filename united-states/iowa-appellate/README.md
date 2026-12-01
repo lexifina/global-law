@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-iowa-appellate-caselaw](https://github.com/lexifina/united-states-iowa-appellate-caselaw/tree/main) | 5903 published decisions, one file each, dated the day decided: 5853 with their opinion text and 50 with CAP head matter only (CAP holds no opinion text for them); 26 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-iowa-appellate-caselaw](https://github.com/lexifina/united-states-iowa-appellate-caselaw/tree/main) | 5903 published decisions, one file each, dated the day decided: 5853 with their opinion text and 50 with CAP head matter only (CAP holds no opinion text for them); 26 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-jura-law](https://github.com/lexifina/switzerland-jura-law/tree/main) | 420 acts, 420 dated versions from 1979-01-01 to 2026-08-01; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [switzerland-jura-law](https://github.com/lexifina/switzerland-jura-law/tree/main) | 420 acts, 420 dated versions from 1979-01-01 to 2026-08-01; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Case law (1)
 

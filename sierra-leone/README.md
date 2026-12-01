@@ -3,7 +3,7 @@
 
 [global-law](../) / Sierra Leone
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [sierra-leone-law](https://github.com/lexifina/sierra-leone-law/tree/main) | 7 acts, 7 dated versions from 2019-06-27 to 2023-05-11; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | stale |
 
+## Legislation, subdivisions (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `law-caselaw/acts` | [sierra-leone-law-caselaw](https://github.com/lexifina/sierra-leone-law-caselaw/tree/main) | – | – | – | unverified |
+
 ## Jurisdictions in this folder
 
+- [Law Caselaw](law-caselaw/) (1 repository)
 - [Sierra Leone: national law](national/) (1 repository)

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-kansas-law](https://github.com/lexifina/united-states-kansas-law/tree/main) | 178 acts, 178 dated versions from 2023-03-16 to 2026-07-01; current text only, as the publisher gave it | current-only | 2026-11-11 | current |
+| `acts` | [united-states-kansas-law](https://github.com/lexifina/united-states-kansas-law/tree/main) | 15,541 dated versions of 63,042 files from 1941-01-27 to 2026-12-01: constitution 153 files; code 47,370 files; session laws 648 files, 2018-2026; administrative code 9,953 files; register 1,057 files, 2021-2026; court rules 112 files; city codes (3 cities) 3,749 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-new-york-other-courts-caselaw](https://github.com/lexifina/united-states-new-york-other-courts-caselaw/tree/main) | 207417 published decisions, one file each, dated the day decided: 207196 with their opinion text and 221 with CAP head matter only (CAP holds no opinion text for them); 453 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-new-york-other-courts-caselaw](https://github.com/lexifina/united-states-new-york-other-courts-caselaw/tree/main) | 207417 published decisions, one file each, dated the day decided: 207196 with their opinion text and 221 with CAP head matter only (CAP holds no opinion text for them); 453 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [tunisia-law](https://github.com/lexifina/tunisia-law/tree/main) | 31 acts, 31 dated versions from 2009-05-18 to 2021-03-01; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [tunisia-law](https://github.com/lexifina/tunisia-law/tree/main) | 31 acts, 31 dated versions from 2009-05-18 to 2021-03-01; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |

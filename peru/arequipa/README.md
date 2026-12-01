@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-arequipa-law](https://github.com/lexifina/peru-arequipa-law/tree/main) | 374 acts, 374 dated versions from 2009-05-14 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-arequipa-law](https://github.com/lexifina/peru-arequipa-law/tree/main) | 374 acts, 374 dated versions from 2009-05-14 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

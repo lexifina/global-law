@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-bali-law](https://github.com/lexifina/indonesia-bali-law/tree/main) | 92 acts, 92 dated versions from 2000-08-15 to 2025-12-29; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [indonesia-bali-law](https://github.com/lexifina/indonesia-bali-law/tree/main) | 92 acts, 92 dated versions from 2000-08-15 to 2025-12-29; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [estonia-law](https://github.com/lexifina/estonia-law/tree/main) | from 1992-07-03 | in-force | 2026-10-01 | stale |
+| `acts` | [estonia-law](https://github.com/lexifina/estonia-law/tree/main) | from 1992-07-03 | in-force | 2026-10-01 | current |

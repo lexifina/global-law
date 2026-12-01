@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [togo-law](https://github.com/lexifina/togo-law/tree/main) | 3 acts, 4 dated versions from 2019-10-30 to 2024-05-06 | in-force | 2026-10-29 | stale |
+| `acts` | [togo-law](https://github.com/lexifina/togo-law/tree/main) | 3 acts, 4 dated versions from 2019-10-30 to 2024-05-06 | in-force | 2026-10-29 | pending-change |

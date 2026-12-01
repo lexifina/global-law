@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [malta-law](https://github.com/lexifina/malta-law/tree/main) | from 1834-06-28 | in-force | 2026-10-06 | stale |
+| `acts` | [malta-law](https://github.com/lexifina/malta-law/tree/main) | from 1834-06-28 | in-force | 2026-10-06 | pending-change |

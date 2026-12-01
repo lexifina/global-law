@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-tyumen-law](https://github.com/lexifina/russia-tyumen-law/tree/main) | 13 acts, 181 dated versions from 2014-10-28 to 2026-10-27; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-tyumen-law](https://github.com/lexifina/russia-tyumen-law/tree/main) | 13 acts of Tyumen Oblast with every dated version the source gives (184 versions), in force from 2014-10-28 to 2026-10-30 | in-force | 2026-10-30 | current |

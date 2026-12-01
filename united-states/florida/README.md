@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-florida-law](https://github.com/lexifina/united-states-florida-law/tree/main) | 50 acts, 101 dated versions from 2026-10-29 to 2026-11-03 | in-force | 2026-11-11 | current |
+| `acts` | [united-states-florida-law](https://github.com/lexifina/united-states-florida-law/tree/main) | 16,138 dated versions of 41,345 files from 1888-08-07 to 2026-11-30: constitution 215 files; code 25,680 files; session laws 7,243 files, 1989-2026; administrative code 2,391 files; court rules 10 files; city codes (1 city) 5,806 files | in-force | 2026-11-30 | current |
 
 ## Case law (1)
 

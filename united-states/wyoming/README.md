@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-wyoming-law](https://github.com/lexifina/united-states-wyoming-law/tree/main) | 718 acts, 718 dated versions from 2020-05-20 to 2026-10-14; each act as enacted, later changes not applied | as-enacted | 2026-11-11 | current |
+| `acts` | [united-states-wyoming-law](https://github.com/lexifina/united-states-wyoming-law/tree/main) | 8,187 dated versions of 30,161 files from 1971-05-03 to 2026-11-30: constitution 317 files; code 20,183 files; session laws 6,025 files, 2001-2026; administrative code 1,786 files; register 1,789 files, 1971-2026; court rules 45 files; city codes (2 cities) 16 files | as-enacted | 2026-11-30 | current |
 
 ## Case law (1)
 

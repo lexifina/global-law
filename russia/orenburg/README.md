@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-orenburg-law](https://github.com/lexifina/russia-orenburg-law/tree/main) | 12 acts, 216 dated versions from 2015-01-22 to 2026-10-21; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-orenburg-law](https://github.com/lexifina/russia-orenburg-law/tree/main) | 12 acts of Orenburg Oblast with every dated version the source gives (220 versions), in force from 2015-01-22 to 2026-10-30 | in-force | 2026-10-30 | current |

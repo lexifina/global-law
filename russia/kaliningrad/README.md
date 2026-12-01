@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-kaliningrad-law](https://github.com/lexifina/russia-kaliningrad-law/tree/main) | 13 acts, 242 dated versions from 2014-10-10 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-kaliningrad-law](https://github.com/lexifina/russia-kaliningrad-law/tree/main) | 13 acts of Kaliningrad Oblast with every dated version the source gives (244 versions), in force from 2014-10-10 to 2026-10-30 | in-force | 2026-10-30 | current |

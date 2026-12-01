@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-smolensk-law](https://github.com/lexifina/russia-smolensk-law/tree/main) | 13 acts, 128 dated versions from 2014-10-01 to 2026-10-29; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-smolensk-law](https://github.com/lexifina/russia-smolensk-law/tree/main) | 13 acts of Smolensk Oblast with every dated version the source gives (129 versions), in force from 2014-10-01 to 2026-10-30 | in-force | 2026-10-30 | current |

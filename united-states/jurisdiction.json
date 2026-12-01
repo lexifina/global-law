@@ -165,8 +165,7 @@
   "histories": [
     "as-enacted",
     "current-only",
-    "in-force",
-    "metadata-only"
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/united-states",
   "repos": [
@@ -476,9 +475,24 @@
       "repo": "https://github.com/lexifina/united-states-cfr-law"
     },
     {
+      "path": "united-states/federal/court-rules",
+      "kind": "other records",
+      "repo": "https://github.com/lexifina/united-states-federal-rules-law"
+    },
+    {
+      "path": "united-states/federal/federal-register",
+      "kind": "other records",
+      "repo": "https://github.com/lexifina/united-states-federal-register-law"
+    },
+    {
       "path": "united-states/federal/irs-guidance",
       "kind": "regulations and guidance",
       "repo": "https://github.com/lexifina/united-states-irs-guidance-law"
+    },
+    {
+      "path": "united-states/federal/statutes-at-large",
+      "kind": "other records",
+      "repo": "https://github.com/lexifina/united-states-congress-law"
     },
     {
       "path": "united-states/federal/usc",
@@ -846,6 +860,11 @@
       "repo": "https://github.com/lexifina/united-states-new-mexico-appellate-caselaw"
     },
     {
+      "path": "united-states/new-mexico/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/united-states-new-mexico-law"
+    },
+    {
       "path": "united-states/new-mexico/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-new-mexico-caselaw"
@@ -879,11 +898,6 @@
       "path": "united-states/new-york/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-new-york-caselaw"
-    },
-    {
-      "path": "united-states/new-york/new-york-city/acts",
-      "kind": "legislation, subdivisions",
-      "repo": "https://github.com/lexifina/united-states-new-york-city-law"
     },
     {
       "path": "united-states/north-carolina-appellate/caselaw",
@@ -1004,6 +1018,11 @@
       "path": "united-states/puerto-rico-appellate/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-puerto-rico-appellate-caselaw"
+    },
+    {
+      "path": "united-states/puerto-rico/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/united-states-puerto-rico-law"
     },
     {
       "path": "united-states/puerto-rico/caselaw",
@@ -1134,6 +1153,11 @@
       "path": "united-states/virgin-islands-other-courts/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-virgin-islands-other-courts-caselaw"
+    },
+    {
+      "path": "united-states/virgin-islands/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/united-states-virgin-islands-law"
     },
     {
       "path": "united-states/virgin-islands/caselaw",

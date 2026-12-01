@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [latvia-law](https://github.com/lexifina/latvia-law/tree/main) | 4 acts, 152 dated versions from 1922-11-07 to 2026-10-15 | in-force | 2026-10-29 | stale |
+| `national/acts` | [latvia-law](https://github.com/lexifina/latvia-law/tree/main) | 4 acts, 152 dated versions from 1922-11-07 to 2026-10-15 | in-force | 2026-10-29 | current |
 
 ## Jurisdictions in this folder
 

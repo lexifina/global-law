@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [ghana-law](https://github.com/lexifina/ghana-law/tree/main) | 149 acts, 150 dated versions from 1960-08-09 to 2021-03-31 | in-force | 2026-11-06 | current |
+| `national/acts` | [ghana-law](https://github.com/lexifina/ghana-law/tree/main) | 149 acts, 150 dated versions from 1960-08-09 to 2021-03-31 | in-force | 2026-11-06 | pending-change |
 
 ## Jurisdictions in this folder
 

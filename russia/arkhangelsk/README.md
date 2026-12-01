@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-arkhangelsk-law](https://github.com/lexifina/russia-arkhangelsk-law/tree/main) | 12 acts, 190 dated versions from 2015-02-25 to 2026-10-28; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-arkhangelsk-law](https://github.com/lexifina/russia-arkhangelsk-law/tree/main) | 12 acts of Arkhangelsk Oblast with every dated version the source gives (191 versions), in force from 2015-02-25 to 2026-10-30 | in-force | 2026-10-30 | current |

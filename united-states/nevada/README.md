@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-nevada-law](https://github.com/lexifina/united-states-nevada-law/tree/main) | 825 acts, 899 dated versions from 2022-05-01 to 2026-10-23 | in-force | 2026-11-10 | current |
+| `acts` | [united-states-nevada-law](https://github.com/lexifina/united-states-nevada-law/tree/main) | 12,819 dated versions of 60,686 files from 1953-01-01 to 2026-12-01: constitution 220 files; code 49,183 files; session laws 9,369 files, 1977-2026; administrative code 413 files; register 1,378 files, 1998-2026; court rules 41 files; executive orders 29 files; city codes (2 cities) 53 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

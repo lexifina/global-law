@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-saratov-law](https://github.com/lexifina/russia-saratov-law/tree/main) | 12 acts, 299 dated versions from 2015-03-06 to 2026-10-21; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-saratov-law](https://github.com/lexifina/russia-saratov-law/tree/main) | 12 acts of Saratov Oblast with every dated version the source gives (304 versions), in force from 2015-03-06 to 2026-10-30 | in-force | 2026-10-30 | current |

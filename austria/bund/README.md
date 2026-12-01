@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [austria-law](https://github.com/lexifina/austria-law/tree/main) | from 1930-01-03 | in-force | 2026-06-12 | stale |
+| `acts` | [austria-law](https://github.com/lexifina/austria-law/tree/main) | from 1930-01-03 | in-force | 2026-11-02 | stale |

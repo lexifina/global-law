@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-illinois-law](https://github.com/lexifina/united-states-illinois-law/tree/main) | 2660 acts, 2666 dated versions from 2007-01-01 to 2026-10-31 | in-force | 2026-11-10 | current |
+| `acts` | [united-states-illinois-law](https://github.com/lexifina/united-states-illinois-law/tree/main) | 36,757 dated versions of 102,595 files from 1919-07-21 to 2026-11-30: constitution 155 files; code 69,230 files; session laws 13,076 files, 2003-2026; administrative code 2,748 files; court rules 417 files; city codes (1 city) 16,969 files | in-force | 2026-11-30 | current |
 
 ## Case law (1)
 

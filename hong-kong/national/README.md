@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [hong-kong-law](https://github.com/lexifina/hong-kong-law/tree/main) | from 1997-07-01 | in-force | 2026-08-01 | stale |
+| `acts` | [hong-kong-law](https://github.com/lexifina/hong-kong-law/tree/main) | from 1997-07-01 | in-force | 2026-08-01 | pending-change |

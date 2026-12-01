@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [south-korea-law](https://github.com/lexifina/south-korea-law/tree/main) | Four core acts with dated version histories and 500 additional acts with one current consolidated text each; normative source images remain deferred. | in-force | 2026-11-05 | current |
+| `acts` | [south-korea-law](https://github.com/lexifina/south-korea-law/tree/main) | Every act in force on law.go.kr (5,634 on 2026-11-27: Constitution, 법률, 대통령령, 총리령·부령, rules of constitutional bodies), each with every dated version; being built act by act: 19 acts with full history on 2026-11-27, the others of the earlier build one current text each. | in-force | 2026-11-27 | current |

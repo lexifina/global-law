@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [afghanistan-law](https://github.com/lexifina/afghanistan-law/tree/main) | 1 acts, 1 dated versions from 2004-01-03 to 2004-01-03; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |
+| `acts` | [afghanistan-law](https://github.com/lexifina/afghanistan-law/tree/main) | 1 acts, 1 dated versions from 2004-01-03 to 2004-01-03; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |

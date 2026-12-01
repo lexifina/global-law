@@ -16,13 +16,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `australian-capital-territory/acts` | [australia-australian-capital-territory-law](https://github.com/lexifina/australia-australian-capital-territory-law/tree/main) | Australian Capital Territory law: the Acts in force, republication by republication | in-force | 2026-10-04 | current |
+| `australian-capital-territory/acts` | [australia-australian-capital-territory-law](https://github.com/lexifina/australia-australian-capital-territory-law/tree/main) | Australian Capital Territory law: the Acts in force, republication by republication | in-force | 2026-10-04 | stale |
 | `new-south-wales/acts` | [australia-new-south-wales-law](https://github.com/lexifina/australia-new-south-wales-law/tree/main) | 668 acts, 693 dated versions from 1881-12-16 to 2026-07-08 | in-force | 2026-11-03 | current |
-| `northern-territory/acts` | [australia-northern-territory-law](https://github.com/lexifina/australia-northern-territory-law/tree/main) | Northern Territory (Australia) law: the Acts in force, reprint by reprint | in-force | 2026-10-12 | current |
+| `northern-territory/acts` | [australia-northern-territory-law](https://github.com/lexifina/australia-northern-territory-law/tree/main) | Northern Territory (Australia) law: the Acts in force, reprint by reprint | in-force | 2026-10-12 | stale |
 | `south-australia/acts` | [australia-south-australia-law](https://github.com/lexifina/australia-south-australia-law/tree/main) | South Australian law: the Acts in force, consolidated versions from the legislation website and the open data | in-force | 2026-10-03 | current |
 | `tasmania/acts` | [australia-tasmania-law](https://github.com/lexifina/australia-tasmania-law/tree/main) | Tasmanian law: every principal Act and statutory rule in force, version by version | in-force | 2026-11-05 | current |
 | `victoria/acts` | [australia-victoria-law](https://github.com/lexifina/australia-victoria-law/tree/main) | Catalogue metadata only, no law text: four catalogue groups covering 826 in-force Acts, 470 in-force statutory rules, 506 repealed Acts and 1779 revoked statutory rules, plus legal-system facts (five internal groups; 5374 dated group versions). This append refreshes only the Crimes Act 1958 and Fair Work (Commonwealth Powers) Act 2009 catalogue entries to versions in force from 1 November 2026. | in-force | 2026-11-05 | current |
-| `western-australia/acts` | [australia-western-australia-law](https://github.com/lexifina/australia-western-australia-law/tree/main) | Western Australian law: every Act and instrument of subsidiary legislation with a consolidated version, version by version | in-force | 2026-10-29 | current |
+| `western-australia/acts` | [australia-western-australia-law](https://github.com/lexifina/australia-western-australia-law/tree/main) | Western Australian law: every Act and instrument of subsidiary legislation with a consolidated version, version by version | in-force | 2026-10-29 | stale |
 
 ## Jurisdictions in this folder
 

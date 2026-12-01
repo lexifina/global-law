@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [nigeria-law](https://github.com/lexifina/nigeria-law/tree/main) | 7 acts, 11 dated versions from 2023-06-12 to 2026-02-18 | in-force | 2026-11-02 | stale |
+| `acts` | [nigeria-law](https://github.com/lexifina/nigeria-law/tree/main) | 7 acts, 11 dated versions from 2023-06-12 to 2026-02-18 | in-force | 2026-11-02 | pending-change |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-rio-negro-law](https://github.com/lexifina/argentina-rio-negro-law/tree/main) | 1739 acts, 1739 dated versions from 1960-02-24 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [argentina-rio-negro-law](https://github.com/lexifina/argentina-rio-negro-law/tree/main) | 1739 acts, 1739 dated versions from 1960-02-24 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

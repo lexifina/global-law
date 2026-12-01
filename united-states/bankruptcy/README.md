@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-bankruptcy-caselaw](https://github.com/lexifina/united-states-bankruptcy-caselaw/tree/main) | 66379 published decisions, one file each, dated the day decided: 66364 with their opinion text and 15 with CAP head matter only (CAP holds no opinion text for them); 134052 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-bankruptcy-caselaw](https://github.com/lexifina/united-states-bankruptcy-caselaw/tree/main) | 66379 published decisions, one file each, dated the day decided: 66364 with their opinion text and 15 with CAP head matter only (CAP holds no opinion text for them); 134052 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-newfoundland-and-labrador-law](https://github.com/lexifina/canada-newfoundland-and-labrador-law/tree/main) | Newfoundland and Labrador: consolidated statutes and regulations, change by change | in-force | 2026-10-29 | current |
+| `acts` | [canada-newfoundland-and-labrador-law](https://github.com/lexifina/canada-newfoundland-and-labrador-law/tree/main) | Newfoundland and Labrador: consolidated statutes and regulations, change by change | in-force | 2026-10-29 | stale |

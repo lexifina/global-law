@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-huancavelica-law](https://github.com/lexifina/peru-huancavelica-law/tree/main) | 146 acts, 146 dated versions from 2006-12-16 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-huancavelica-law](https://github.com/lexifina/peru-huancavelica-law/tree/main) | 146 acts, 146 dated versions from 2006-12-16 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

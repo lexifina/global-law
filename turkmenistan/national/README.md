@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [turkmenistan-law](https://github.com/lexifina/turkmenistan-law/tree/main) | 12 acts, 12 dated versions from 2015-07-01 to 2026-09-23; current text only, as the publisher gave it | current-only | 2026-11-04 | current |
+| `acts` | [turkmenistan-law](https://github.com/lexifina/turkmenistan-law/tree/main) | 12 acts, 12 dated versions from 2015-07-01 to 2026-09-23; current text only, as the publisher gave it | current-only | 2026-11-04 | pending-change |

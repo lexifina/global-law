@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-karachay-cherkessia-law](https://github.com/lexifina/russia-karachay-cherkessia-law/tree/main) | 12 acts, 188 dated versions from 2015-06-10 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-karachay-cherkessia-law](https://github.com/lexifina/russia-karachay-cherkessia-law/tree/main) | 12 acts of Karachay-Cherkess Republic with every dated version the source gives (190 versions), in force from 2015-06-10 to 2026-10-30 | in-force | 2026-10-30 | current |

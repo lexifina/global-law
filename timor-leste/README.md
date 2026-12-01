@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [timor-leste-law](https://github.com/lexifina/timor-leste-law/tree/main) | from 2002-05-20 | in-force | 2024-01-01 | stale |
+| `national/acts` | [timor-leste-law](https://github.com/lexifina/timor-leste-law/tree/main) | from 2002-05-20 | in-force | 2026-11-26 | current |
 
 ## Jurisdictions in this folder
 

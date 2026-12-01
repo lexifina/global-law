@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [thailand-law](https://github.com/lexifina/thailand-law/tree/main) | from 1998-08-19 | in-force | 2026-09-29 | stale |
+| `national/acts` | [thailand-law](https://github.com/lexifina/thailand-law/tree/main) | from 1998-08-19 | in-force | 2026-09-29 | current |
 
 ## Jurisdictions in this folder
 

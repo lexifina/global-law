@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-neuchatel-law](https://github.com/lexifina/switzerland-neuchatel-law/tree/main) | 328 acts, 328 dated versions from 2008-06-01 to 2026-08-26; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [switzerland-neuchatel-law](https://github.com/lexifina/switzerland-neuchatel-law/tree/main) | 328 acts, 328 dated versions from 2008-06-01 to 2026-08-26; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [finland-hallinto-oikeudet-caselaw](https://github.com/lexifina/finland-hallinto-oikeudet-caselaw/tree/main) | 4255 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 1526 citations of law linked to finland-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [finland-hallinto-oikeudet-caselaw](https://github.com/lexifina/finland-hallinto-oikeudet-caselaw/tree/main) | 4255 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 1526 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |

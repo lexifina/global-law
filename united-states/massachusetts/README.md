@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-massachusetts-law](https://github.com/lexifina/united-states-massachusetts-law/tree/main) | 381 acts, 383 dated versions from 2010-09-21 to 2026-10-31 | in-force | 2026-11-10 | current |
+| `acts` | [united-states-massachusetts-law](https://github.com/lexifina/united-states-massachusetts-law/tree/main) | 11,720 dated versions of 27,622 files from 1950-05-25 to 2026-12-01: constitution 230 files; code 16,433 files; session laws 9,770 files, 1950-2026; administrative code 57 files; register 1,115 files, 1976-2026; court rules 4 files; city codes (1 city) 13 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

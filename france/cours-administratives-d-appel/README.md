@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [france-cours-administratives-d-appel-caselaw](https://github.com/lexifina/france-cours-administratives-d-appel-caselaw/tree/main) | 217534 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 456675 citations of law linked to france-law. | in-force | 2026-11-05 | current |
+| `caselaw` | [france-cours-administratives-d-appel-caselaw](https://github.com/lexifina/france-cours-administratives-d-appel-caselaw/tree/main) | 217534 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 456675 citations of law linked to france-law. | in-force | 2026-11-05 | stale |

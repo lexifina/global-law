@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [north-macedonia-law](https://github.com/lexifina/north-macedonia-law/tree/main) | 20064 acts, 22870 dated versions from 1952-04-23 to 2026-11-10 | in-force | 2026-11-11 | current |
+| `acts` | [north-macedonia-law](https://github.com/lexifina/north-macedonia-law/tree/main) | 20064 acts, 22870 dated versions from 1952-04-23 to 2026-11-10 | in-force | 2026-11-11 | stale |

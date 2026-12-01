@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-guadalajara-city-law](https://github.com/lexifina/mexico-guadalajara-city-law/tree/main) | 101 acts, 101 dated versions from 2001-02-27 to 2026-09-17; current text only, as the publisher gave it | current-only | 2026-10-31 | current |
+| `acts` | [mexico-guadalajara-city-law](https://github.com/lexifina/mexico-guadalajara-city-law/tree/main) | 101 acts, 101 dated versions from 2001-02-27 to 2026-09-17; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |

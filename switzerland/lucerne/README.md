@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-lucerne-law](https://github.com/lexifina/switzerland-lucerne-law/tree/main) | 466 acts, 1128 dated versions from 1867-11-22 to 2026-10-01 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-lucerne-law](https://github.com/lexifina/switzerland-lucerne-law/tree/main) | 588 acts of Lucerne with every dated version the source gives (1634 versions), in force from 1867-11-22 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 

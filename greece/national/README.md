@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [greece-law](https://github.com/lexifina/greece-law/tree/main) | 689 acts, 782 dated versions from 2001-04-17 to 2026-10-26 | in-force | 2026-11-11 | current |
+| `acts` | [greece-law](https://github.com/lexifina/greece-law/tree/main) | 624 acts, 717 dated versions from 2001-04-17 to 2026-10-26 | in-force | 2026-11-04 | pending-change |

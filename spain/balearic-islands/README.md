@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-balearic-islands-law](https://github.com/lexifina/spain-balearic-islands-law/tree/main) | 265 acts, 614 dated versions from 1984-05-10 to 2026-08-12 | in-force | 2026-10-30 | current |
+| `acts` | [spain-balearic-islands-law](https://github.com/lexifina/spain-balearic-islands-law/tree/main) | 265 acts, 615 dated versions from 1984-05-10 to 2026-11-25 | in-force | 2026-10-30 | current |

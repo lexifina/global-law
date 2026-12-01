@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-birsfelden-city-law](https://github.com/lexifina/switzerland-birsfelden-city-law/tree/main) | 68 acts, 68 dated versions from 1989-02-01 to 2026-10-20; current text only, as the publisher gave it | current-only | 2026-11-04 | current |
+| `acts` | [switzerland-birsfelden-city-law](https://github.com/lexifina/switzerland-birsfelden-city-law/tree/main) | 139 acts of Birsfelden (city) with every dated version the source gives (162 versions), in force from 1989-02-01 to 2026-11-04 | in-force | 2026-11-04 | current |

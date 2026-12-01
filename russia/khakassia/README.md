@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-khakassia-law](https://github.com/lexifina/russia-khakassia-law/tree/main) | 12 acts, 188 dated versions from 2015-03-11 to 2026-10-15; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-khakassia-law](https://github.com/lexifina/russia-khakassia-law/tree/main) | 12 acts of Republic of Khakassia with every dated version the source gives (191 versions), in force from 2015-03-11 to 2026-10-30 | in-force | 2026-10-30 | current |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-maryland-law](https://github.com/lexifina/united-states-maryland-law/tree/main) | 37 acts, 37 dated versions from 2026-10-30 to 2026-11-03; current text only, as the publisher gave it | current-only | 2026-11-03 | current |
+| `acts` | [united-states-maryland-law](https://github.com/lexifina/united-states-maryland-law/tree/main) | 17,929 dated versions of 57,698 files from 1945-10-10 to 2026-12-01: constitution 301 files; code 39,505 files; session laws 14,181 files, 1992-2026; administrative code 3,549 files; register 93 files; city codes (1 city) 69 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

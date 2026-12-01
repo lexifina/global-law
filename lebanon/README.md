@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [lebanon-law](https://github.com/lexifina/lebanon-law/tree/main) | 4 acts, 4 dated versions from 1990-09-21 to 2022-01-13; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+| `national/acts` | [lebanon-law](https://github.com/lexifina/lebanon-law/tree/main) | 4 acts, 4 dated versions from 1990-09-21 to 2022-01-13; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
 
 ## Jurisdictions in this folder
 

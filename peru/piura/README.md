@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-piura-law](https://github.com/lexifina/peru-piura-law/tree/main) | 315 acts, 315 dated versions from 2009-04-26 to 2026-10-12; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-piura-law](https://github.com/lexifina/peru-piura-law/tree/main) | 315 acts, 315 dated versions from 2009-04-26 to 2026-10-12; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

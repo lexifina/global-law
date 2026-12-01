@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-maluku-law](https://github.com/lexifina/indonesia-maluku-law/tree/main) | 62 acts, 62 dated versions from 2005-08-18 to 2022-10-28; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [indonesia-maluku-law](https://github.com/lexifina/indonesia-maluku-law/tree/main) | 62 acts, 62 dated versions from 2005-08-18 to 2022-10-28; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

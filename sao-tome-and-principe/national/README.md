@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [sao-tome-and-principe-law](https://github.com/lexifina/sao-tome-and-principe-law/tree/main) | 1 acts, 6 dated versions from 1975-11-05 to 2003-02-28 | in-force | 2026-10-30 | stale |
+| `acts` | [sao-tome-and-principe-law](https://github.com/lexifina/sao-tome-and-principe-law/tree/main) | 1 acts, 6 dated versions from 1975-11-05 to 2003-02-28 | in-force | 2026-10-30 | pending-change |

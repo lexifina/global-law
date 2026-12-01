@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-tula-law](https://github.com/lexifina/russia-tula-law/tree/main) | 13 acts, 187 dated versions from 2014-11-25 to 2026-09-29; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-tula-law](https://github.com/lexifina/russia-tula-law/tree/main) | 13 acts of Tula Oblast with every dated version the source gives (189 versions), in force from 2014-11-25 to 2026-10-30 | in-force | 2026-10-30 | current |

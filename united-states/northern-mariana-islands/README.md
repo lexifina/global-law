@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-northern-mariana-islands-law](https://github.com/lexifina/united-states-northern-mariana-islands-law/tree/main) | Commonwealth Code of the Northern Mariana Islands (as published by the CNMI Law Revision Commission) | current-only | 2026-10-29 | current |
+| `acts` | [united-states-northern-mariana-islands-law](https://github.com/lexifina/united-states-northern-mariana-islands-law/tree/main) | 3,407 dated versions of 9,514 files from 1974-07-15 to 2026-11-30: constitution 26 files; code 7,195 files; session laws 1,825 files, 1995-2026; administrative code 292 files; register 136 files, 2013-2026; court rules 40 files | current-only | 2026-11-30 | stale |
 
 ## Case law (1)
 

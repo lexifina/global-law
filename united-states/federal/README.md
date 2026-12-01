@@ -3,17 +3,25 @@
 
 [global-law](../../) / [United States](../) / Federal law
 
-3 repositories under this folder (1 legislation, whole country, 2 regulations and guidance). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+6 repositories under this folder (1 legislation, whole country, 2 regulations and guidance, 3 other records). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `usc` | [united-states-law](https://github.com/lexifina/united-states-law/tree/main) | from 2018-01-12 | in-force | 2026-11-03 | current |
+| `usc` | [united-states-law](https://github.com/lexifina/united-states-law/tree/main) | from 2018-01-12 | in-force | 2026-11-03 | stale |
 
 ## Regulations and guidance (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `cfr` | [united-states-cfr-law](https://github.com/lexifina/united-states-cfr-law/tree/main) | 9176 acts, 35500 dated versions from 2015-12-18 to 2026-10-26 | in-force | 2026-10-28 | stale |
-| `irs-guidance` | [united-states-irs-guidance-law](https://github.com/lexifina/united-states-irs-guidance-law/tree/main) | United States: IRS guidance (Internal Revenue Bulletin) | as-enacted | 2026-11-09 | current |
+| `irs-guidance` | [united-states-irs-guidance-law](https://github.com/lexifina/united-states-irs-guidance-law/tree/main) | United States: IRS guidance (Internal Revenue Bulletin) | as-enacted | 2026-11-09 | stale |
+
+## Other records (3)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `court-rules` | [united-states-federal-rules-law](https://github.com/lexifina/united-states-federal-rules-law/tree/main) | 491 dated versions of 491 files dated 2025-12-01: court rules 491 files | current-only | 2025-12-01 | – |
+| `federal-register` | [united-states-federal-register-law](https://github.com/lexifina/united-states-federal-register-law/tree/main) | 128,452 dated versions of 128,422 files from 1955-03-13 to 2026-12-01: register 119,255 files, 1955-2026; executive orders 9,167 files | in-force | 2026-12-01 | – |
+| `statutes-at-large` | [united-states-congress-law](https://github.com/lexifina/united-states-congress-law/tree/main) | 102,767 dated versions of 86,884 files from 1789-06-01 to 2026-11-10: session laws 86,884 files, 1789-2026 | in-force | 2026-11-10 | – |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-nidwalden-law](https://github.com/lexifina/switzerland-nidwalden-law/tree/main) | 266 acts, 407 dated versions from 1956-04-29 to 2026-09-01 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-nidwalden-law](https://github.com/lexifina/switzerland-nidwalden-law/tree/main) | 398 acts of Nidwalden with every dated version the source gives (686 versions), in force from 1787-04-29 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 

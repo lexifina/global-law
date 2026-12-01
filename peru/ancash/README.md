@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-ancash-law](https://github.com/lexifina/peru-ancash-law/tree/main) | 159 acts, 159 dated versions from 2006-12-15 to 2026-08-02; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-ancash-law](https://github.com/lexifina/peru-ancash-law/tree/main) | 159 acts, 159 dated versions from 2006-12-15 to 2026-08-02; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

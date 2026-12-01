@@ -15,6 +15,6 @@ The 13 jurisdictions in this folder. Back to [Germany](README.md).
 - [Bund (federal law)](bund/) (1 repository)
 - [Bverfg](bverfg/) (1 repository)
 - [Bverwg](bverwg/) (1 repository)
-- [Hamburg](hamburg/) (0 repositories)
+- [Hamburg](hamburg/) (2 repositories)
 - [North Rhine-Westphalia](north-rhine-westphalia/) (1 repository)
 - [Saxony](saxony/) (1 repository)

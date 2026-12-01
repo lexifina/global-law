@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [brazil-stj-terceira-secao-caselaw](https://github.com/lexifina/brazil-stj-terceira-secao-caselaw/tree/main) | 183641 acórdãos of the STJ published in the Diário da Justiça from 2021-02-01 with their full text, one file and one commit each, dated the day decided (117470 by the day published, where the text gives no date); 646476 citations of law linked to brazil-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [brazil-stj-terceira-secao-caselaw](https://github.com/lexifina/brazil-stj-terceira-secao-caselaw/tree/main) | 183641 acórdãos of the STJ published in the Diário da Justiça from 2021-02-01 with their full text, one file and one commit each, dated the day decided (117470 by the day published, where the text gives no date); 646476 citations of law linked to brazil-law. | in-force | 2026-11-07 | stale |

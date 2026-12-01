@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-ohio-law](https://github.com/lexifina/united-states-ohio-law/tree/main) | 1526 acts, 1526 dated versions from 1985-07-01 to 2026-11-08; current text only, as the publisher gave it | current-only | 2026-11-11 | current |
+| `acts` | [united-states-ohio-law](https://github.com/lexifina/united-states-ohio-law/tree/main) | 29,887 dated versions of 71,403 files from 1912-10-29 to 2026-11-30: constitution 245 files; code 46,315 files; session laws 451 files, 2019-2026; administrative code 19,359 files; court rules 18 files; city codes (1 city) 5,015 files | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 

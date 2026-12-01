@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [equatorial-guinea-law](https://github.com/lexifina/equatorial-guinea-law/tree/main) | 2 acts, 2 dated versions from 2012-02-16 to 2022-03-02; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |
+| `national/acts` | [equatorial-guinea-law](https://github.com/lexifina/equatorial-guinea-law/tree/main) | 2 acts, 2 dated versions from 2012-02-16 to 2022-03-02; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | pending-change |
 
 ## Jurisdictions in this folder
 

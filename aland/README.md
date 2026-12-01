@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [aland-law](https://github.com/lexifina/aland-law/tree/main) | from 2016-01-01 | replayed | 2026-05-01 | stale |
+| `national/acts` | [aland-law](https://github.com/lexifina/aland-law/tree/main) | mixed | replayed | 2026-07-01 | current |
 
 ## Jurisdictions in this folder
 

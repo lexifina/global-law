@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [syria-law](https://github.com/lexifina/syria-law/tree/main) | 1 acts, 1 dated versions from 2012-02-27 to 2012-02-27; current text only, as the publisher gave it | current-only | 2026-10-28 | stale |
+| `acts` | [syria-law](https://github.com/lexifina/syria-law/tree/main) | 1 acts, 1 dated versions from 2012-02-27 to 2012-02-27; current text only, as the publisher gave it | current-only | 2026-10-28 | pending-change |

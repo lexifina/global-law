@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [liechtenstein-law](https://github.com/lexifina/liechtenstein-law/tree/main) | from 1921-10-24 | in-force | 2026-11-04 | current |
+| `acts` | [liechtenstein-law](https://github.com/lexifina/liechtenstein-law/tree/main) | from 1921-10-24 | in-force | 2026-11-04 | stale |

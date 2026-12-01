@@ -3,7 +3,7 @@
 
 [global-law](../) / Belarus
 
-No repository under this folder yet: see SOURCES.md for the official sources and why nothing is built.
+2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -14,3 +14,20 @@ No repository under this folder yet: see SOURCES.md for the official sources and
 Nothing of Belarusian law is held: global-law has only belarus/SOURCES.md and belarus/jurisdiction.json with empty corpora, and lexifina/belarus-law is a placeholder whose main branch is a single README (one commit, 2026-10-28, 'Paused, not yet law') saying the build is paused because pravo.by gives current text only and etalonline.by, which has the dated editions, returns HTTP 403. No law text, no case law, nothing linked.
 
 Shares are of what exists, not of what each repository says it holds; estimates are marked, with their method in [data/completeness.json](../data/completeness.json).
+
+## Legislation, whole country (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/acts` | [belarus-law](https://github.com/lexifina/belarus-law/tree/main) | Belarusian law: the Constitution and the codes, every edition shown by ETALON-ONLINE | – | – | unverified |
+
+## Legislation, subdivisions (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw/acts` | [belarus-caselaw](https://github.com/lexifina/belarus-caselaw/tree/main) | – | – | – | unverified |
+
+## Jurisdictions in this folder
+
+- [Caselaw](caselaw/) (1 repository)
+- [National](national/) (1 repository)

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [greenland-law](https://github.com/lexifina/greenland-law/tree/main) | from 1993-01-01 | replayed | 2026-10-19 | stale |
+| `national/acts` | [greenland-law](https://github.com/lexifina/greenland-law/tree/main) | from 1993-01-01 | replayed | 2026-11-25 | current |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [eswatini-law](https://github.com/lexifina/eswatini-law/tree/main) | 5 acts, 7 dated versions from 2001-10-18 to 2017-08-25 | in-force | 2026-10-30 | stale |
+| `acts` | [eswatini-law](https://github.com/lexifina/eswatini-law/tree/main) | 5 acts, 7 dated versions from 2001-10-18 to 2017-08-25 | in-force | 2026-10-30 | pending-change |

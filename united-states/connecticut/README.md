@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-connecticut-law](https://github.com/lexifina/united-states-connecticut-law/tree/main) | 72 acts, 318 dated versions from 2019-01-01 to 2026-07-01 | in-force | 2026-11-11 | current |
+| `acts` | [united-states-connecticut-law](https://github.com/lexifina/united-states-connecticut-law/tree/main) | 25,875 dated versions of 54,414 files from 1858-06-07 to 2026-11-30: constitution 16 files; code 28,651 files; session laws 7,722 files, 1858-2026; administrative code 17,672 files; register 246 files, 2015-2026; court rules 93 files; city codes (1 city) 14 files | in-force | 2026-11-30 | current |
 
 ## Case law (1)
 

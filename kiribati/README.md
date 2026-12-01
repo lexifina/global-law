@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [kiribati-law](https://github.com/lexifina/kiribati-law/tree/main) | 1 acts, 1 dated versions from 1979-07-12 to 1979-07-12; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | stale |
+| `national/acts` | [kiribati-law](https://github.com/lexifina/kiribati-law/tree/main) | 1 acts, 1 dated versions from 1979-07-12 to 1979-07-12; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | pending-change |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [netherlands-hoge-raad-caselaw](https://github.com/lexifina/netherlands-hoge-raad-caselaw/tree/main) | 76891 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 23059 citations of law linked to netherlands-law. | in-force | 2026-11-10 | current |
+| `caselaw` | [netherlands-hoge-raad-caselaw](https://github.com/lexifina/netherlands-hoge-raad-caselaw/tree/main) | 76891 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 23059 citations of law linked to netherlands-law. | in-force | 2026-11-10 | stale |

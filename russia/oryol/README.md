@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-oryol-law](https://github.com/lexifina/russia-oryol-law/tree/main) | 13 acts, 198 dated versions from 2014-10-14 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-oryol-law](https://github.com/lexifina/russia-oryol-law/tree/main) | 13 acts of Oryol Oblast with every dated version the source gives (199 versions), in force from 2014-10-14 to 2026-10-30 | in-force | 2026-10-30 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-northwest-territories-law](https://github.com/lexifina/canada-northwest-territories-law/tree/main) | from 2004-02-17 | in-force | 2025-09-01 | current |
+| `acts` | [canada-northwest-territories-law](https://github.com/lexifina/canada-northwest-territories-law/tree/main) | from 2004-02-17 | in-force | 2025-09-01 | stale |

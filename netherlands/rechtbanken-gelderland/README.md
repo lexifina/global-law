@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [netherlands-rechtbanken-gelderland-caselaw](https://github.com/lexifina/netherlands-rechtbanken-gelderland-caselaw/tree/main) | 34975 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 2594 citations of law linked to netherlands-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [netherlands-rechtbanken-gelderland-caselaw](https://github.com/lexifina/netherlands-rechtbanken-gelderland-caselaw/tree/main) | 34975 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 2594 citations of law linked to netherlands-law. | in-force | 2026-11-06 | stale |

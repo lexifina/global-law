@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-new-hampshire-other-courts-caselaw](https://github.com/lexifina/united-states-new-hampshire-other-courts-caselaw/tree/main) | 3333 published decisions, one file each, dated the day decided: 3333 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-new-hampshire-other-courts-caselaw](https://github.com/lexifina/united-states-new-hampshire-other-courts-caselaw/tree/main) | 3333 published decisions, one file each, dated the day decided: 3333 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

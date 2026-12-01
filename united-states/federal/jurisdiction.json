@@ -8,11 +8,15 @@
   "jurisdictions": [],
   "corpora": [
     "united-states/federal/cfr",
+    "united-states/federal/court-rules",
+    "united-states/federal/federal-register",
     "united-states/federal/irs-guidance",
+    "united-states/federal/statutes-at-large",
     "united-states/federal/usc"
   ],
   "histories": [
     "as-enacted",
+    "current-only",
     "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/united-states/federal",
@@ -23,9 +27,24 @@
       "repo": "https://github.com/lexifina/united-states-cfr-law"
     },
     {
+      "path": "united-states/federal/court-rules",
+      "kind": "other records",
+      "repo": "https://github.com/lexifina/united-states-federal-rules-law"
+    },
+    {
+      "path": "united-states/federal/federal-register",
+      "kind": "other records",
+      "repo": "https://github.com/lexifina/united-states-federal-register-law"
+    },
+    {
       "path": "united-states/federal/irs-guidance",
       "kind": "regulations and guidance",
       "repo": "https://github.com/lexifina/united-states-irs-guidance-law"
+    },
+    {
+      "path": "united-states/federal/statutes-at-large",
+      "kind": "other records",
+      "repo": "https://github.com/lexifina/united-states-congress-law"
     },
     {
       "path": "united-states/federal/usc",

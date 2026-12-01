@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bahrain-law](https://github.com/lexifina/bahrain-law/tree/main) | 2 acts, 3 dated versions from 1971-08-14 to 2026-10-30 | in-force | 2026-10-30 | stale |
+| `acts` | [bahrain-law](https://github.com/lexifina/bahrain-law/tree/main) | 2 acts, 3 dated versions from 1971-08-14 to 2026-10-30 | in-force | 2026-10-30 | pending-change |

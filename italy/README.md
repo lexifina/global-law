@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [italy-law](https://github.com/lexifina/italy-law/tree/main) | from 1947-02-22 | in-force | 2026-06-23 | stale |
+| `national/acts` | [italy-law](https://github.com/lexifina/italy-law/tree/main) | from 1947-02-22 | in-force | 2026-06-23 | current |
 
 ## Legislation, subdivisions (8)
 

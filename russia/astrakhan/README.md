@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-astrakhan-law](https://github.com/lexifina/russia-astrakhan-law/tree/main) | 12 acts, 246 dated versions from 2015-09-09 to 2026-10-19; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-astrakhan-law](https://github.com/lexifina/russia-astrakhan-law/tree/main) | 12 acts of Astrakhan Oblast with every dated version the source gives (248 versions), in force from 2015-09-09 to 2026-10-30 | in-force | 2026-10-30 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bulgaria-law](https://github.com/lexifina/bulgaria-law/tree/main) | 17368 acts, 17377 dated versions from 2000-01-01 to 2026-11-09 | in-force | 2026-11-11 | current |
+| `acts` | [bulgaria-law](https://github.com/lexifina/bulgaria-law/tree/main) | 17368 acts, 17377 dated versions from 2000-01-01 to 2026-11-09 | in-force | 2026-11-11 | stale |

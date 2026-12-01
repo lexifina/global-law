@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-uri-law](https://github.com/lexifina/switzerland-uri-law/tree/main) | 317 acts, 341 dated versions from 1932-07-15 to 2026-10-01 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-uri-law](https://github.com/lexifina/switzerland-uri-law/tree/main) | 377 acts of Uri with every dated version the source gives (408 versions), in force from 1869-05-02 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 

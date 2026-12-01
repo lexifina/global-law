@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-junin-law](https://github.com/lexifina/peru-junin-law/tree/main) | 261 acts, 261 dated versions from 2009-06-22 to 2026-10-05; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-junin-law](https://github.com/lexifina/peru-junin-law/tree/main) | 261 acts, 261 dated versions from 2009-06-22 to 2026-10-05; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

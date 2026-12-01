@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-la-plata-city-law](https://github.com/lexifina/argentina-la-plata-city-law/tree/main) | 225 acts, 225 dated versions from 2023-12-19 to 2026-09-30; current text only, as the publisher gave it | current-only | 2026-10-31 | current |
+| `acts` | [argentina-la-plata-city-law](https://github.com/lexifina/argentina-la-plata-city-law/tree/main) | 225 acts, 225 dated versions from 2023-12-19 to 2026-09-30; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-tumbes-law](https://github.com/lexifina/peru-tumbes-law/tree/main) | 156 acts, 156 dated versions from 2009-07-18 to 2026-10-29; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-tumbes-law](https://github.com/lexifina/peru-tumbes-law/tree/main) | 156 acts, 156 dated versions from 2009-07-18 to 2026-10-29; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

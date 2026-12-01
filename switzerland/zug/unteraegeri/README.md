@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-unteraegeri-city-law](https://github.com/lexifina/switzerland-unteraegeri-city-law/tree/main) | 49 acts, 60 dated versions from 1997-01-01 to 2026-09-01 | in-force | 2026-11-01 | current |
+| `acts` | [switzerland-unteraegeri-city-law](https://github.com/lexifina/switzerland-unteraegeri-city-law/tree/main) | 51 acts of Unterägeri (city) with every dated version the source gives (62 versions), in force from 1997-01-01 to 2026-11-01 | in-force | 2026-11-01 | current |

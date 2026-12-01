@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-baar-city-law](https://github.com/lexifina/switzerland-baar-city-law/tree/main) | 40 acts, 49 dated versions from 1980-08-12 to 2026-10-01 | in-force | 2026-11-02 | current |
+| `acts` | [switzerland-baar-city-law](https://github.com/lexifina/switzerland-baar-city-law/tree/main) | 40 acts, 49 dated versions from 1980-08-12 to 2026-10-01 | in-force | 2026-11-02 | pending-change |

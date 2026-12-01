@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [netherlands-rechtbanken-overijssel-caselaw](https://github.com/lexifina/netherlands-rechtbanken-overijssel-caselaw/tree/main) | 22086 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 1109 citations of law linked to netherlands-law. | in-force | 2026-11-09 | current |
+| `caselaw` | [netherlands-rechtbanken-overijssel-caselaw](https://github.com/lexifina/netherlands-rechtbanken-overijssel-caselaw/tree/main) | 22086 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 1109 citations of law linked to netherlands-law. | in-force | 2026-11-09 | stale |

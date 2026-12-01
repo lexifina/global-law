@@ -3,10 +3,16 @@
 
 [global-law](../../) / [United States](../) / Puerto Rico
 
-1 repository under this folder (1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+
+## Legislation, subdivisions (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `acts` | [united-states-puerto-rico-law](https://github.com/lexifina/united-states-puerto-rico-law/tree/main) | 14,300 dated versions of 14,276 files from 1895-05-10 to 2026-12-01: constitution 11 files; code 3 files; session laws 6,726 files, 1895-2026; administrative code 706 files; register 248 files, 1957-2026; court rules 23 files; city codes (1 city) 6,559 files | in-force | 2026-12-01 | – |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-puerto-rico-caselaw](https://github.com/lexifina/united-states-puerto-rico-caselaw/tree/main) | 39425 published decisions, one file each, dated the day decided: 39415 with their opinion text and 10 with CAP head matter only (CAP holds no opinion text for them); 134 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-puerto-rico-caselaw](https://github.com/lexifina/united-states-puerto-rico-caselaw/tree/main) | 39425 published decisions, one file each, dated the day decided: 39415 with their opinion text and 10 with CAP head matter only (CAP holds no opinion text for them); 134 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

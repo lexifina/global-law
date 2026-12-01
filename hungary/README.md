@@ -3,7 +3,7 @@
 
 [global-law](../) / Hungary
 
-No repository under this folder yet: see SOURCES.md for the official sources and why nothing is built.
+3 repositories under this folder (1 legislation, whole country, 2 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -14,3 +14,22 @@ No repository under this folder yet: see SOURCES.md for the official sources and
 Nothing of Hungarian law is held: global-law has only hungary/SOURCES.md and hungary/jurisdiction.json with empty corpora, and the one Lexifina repository, lexifina/hungary-law, is a 4-file placeholder (one commit, 2026-10-28, 'Hungary: sources, before any law') with no legal text. No other repository in the lexifina organisation mentions Hungary or Magyar.
 
 Shares are of what exists, not of what each repository says it holds; estimates are marked, with their method in [data/completeness.json](../data/completeness.json).
+
+## Legislation, whole country (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/acts` | [hungary-law](https://github.com/lexifina/hungary-law/tree/main) | Hungary | – | – | pending-change |
+
+## Legislation, subdivisions (2)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `alkotmanybirosag-caselaw/acts` | [hungary-alkotmanybirosag-caselaw](https://github.com/lexifina/hungary-alkotmanybirosag-caselaw/tree/main) | 12960 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | current |
+| `kuria-caselaw/acts` | [hungary-kuria-caselaw](https://github.com/lexifina/hungary-kuria-caselaw/tree/main) | 52700 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | current |
+
+## Jurisdictions in this folder
+
+- [Alkotmanybirosag Caselaw](alkotmanybirosag-caselaw/) (1 repository)
+- [Kuria Caselaw](kuria-caselaw/) (1 repository)
+- [Hungary](national/) (1 repository)

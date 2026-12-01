@@ -3,7 +3,7 @@
 
 [global-law](../) / Jamaica
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [jamaica-law](https://github.com/lexifina/jamaica-law/tree/main) | 4 acts, 185 dated versions from 1888-05-02 to 2026-07-16; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
 
+## Legislation, subdivisions (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `law-caselaw/acts` | [jamaica-law-caselaw](https://github.com/lexifina/jamaica-law-caselaw/tree/main) | – | – | – | unverified |
+
 ## Jurisdictions in this folder
 
+- [Law Caselaw](law-caselaw/) (1 repository)
 - [Jamaica](national/) (1 repository)

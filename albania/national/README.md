@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [albania-law](https://github.com/lexifina/albania-law/tree/main) | 19284 acts, 24017 dated versions from 1998-11-28 to 2026-11-10 | in-force | 2026-11-11 | current |
+| `acts` | [albania-law](https://github.com/lexifina/albania-law/tree/main) | 19284 acts, 24017 dated versions from 1998-11-28 to 2026-11-10 | in-force | 2026-11-11 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-british-columbia-law](https://github.com/lexifina/canada-british-columbia-law/tree/main) | British Columbia: catalogue of bills given Royal Assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-05-28 | current |
+| `acts` | [canada-british-columbia-law](https://github.com/lexifina/canada-british-columbia-law/tree/main) | British Columbia: catalogue of bills given Royal Assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-05-28 | stale |

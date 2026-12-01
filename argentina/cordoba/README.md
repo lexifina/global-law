@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-cordoba-law](https://github.com/lexifina/argentina-cordoba-law/tree/main) | 1 acts, 1 dated versions from 2001-12-10 to 2001-12-10; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [argentina-cordoba-law](https://github.com/lexifina/argentina-cordoba-law/tree/main) | 1 acts, 1 dated versions from 2001-12-10 to 2001-12-10; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

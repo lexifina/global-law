@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-tamaulipas-law](https://github.com/lexifina/mexico-tamaulipas-law/tree/main) | 157 acts, 1154 dated versions from 1921-02-08 to 2026-10-29 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-tamaulipas-law](https://github.com/lexifina/mexico-tamaulipas-law/tree/main) | 157 acts, 1154 dated versions from 1921-02-08 to 2026-10-29 | in-force | 2026-10-30 | stale |

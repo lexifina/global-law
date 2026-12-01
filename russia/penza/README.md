@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-penza-law](https://github.com/lexifina/russia-penza-law/tree/main) | 13 acts, 185 dated versions from 2014-10-20 to 2026-10-16; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-penza-law](https://github.com/lexifina/russia-penza-law/tree/main) | 13 acts of Penza Oblast with every dated version the source gives (186 versions), in force from 2014-10-20 to 2026-10-30 | in-force | 2026-10-30 | current |

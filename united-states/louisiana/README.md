@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-louisiana-law](https://github.com/lexifina/united-states-louisiana-law/tree/main) | 738 acts, 738 dated versions from 1997-05-01 to 2026-11-10; current text only, as the publisher gave it | current-only | 2026-11-10 | current |
+| `acts` | [united-states-louisiana-law](https://github.com/lexifina/united-states-louisiana-law/tree/main) | 17,036 dated versions of 69,685 files from 1984-02-27 to 2026-12-01: constitution 393 files; code 52,431 files; session laws 16,310 files, 2006-2026; administrative code 154 files; register 339 files, 1998-2026; court rules 30 files; city codes (1 city) 28 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

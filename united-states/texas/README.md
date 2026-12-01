@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-texas-law](https://github.com/lexifina/united-states-texas-law/tree/main) | 31 acts, 38 dated versions from 1989-09-01 to 2026-10-01 | in-force | 2026-10-01 | current |
+| `acts` | [united-states-texas-law](https://github.com/lexifina/united-states-texas-law/tree/main) | 34,014 dated versions of 158,027 files from 1905-04-13 to 2026-11-30: constitution 517 files; code 123,536 files; session laws 21,273 files, 1995-2026; administrative code 361 files; register 275 files, 2025-2026; court rules 18 files; city codes (6 cities) 12,047 files | in-force | 2026-11-30 | current |
 
 ## Case law (1)
 

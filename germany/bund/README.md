@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [germany-law](https://github.com/lexifina/germany-law/tree/main) | from 1949-05-24 | in-force | 2026-10-28 | unverified |
+| `acts` | [germany-law](https://github.com/lexifina/germany-law/tree/main) | from 1949-05-24 | in-force | 2026-10-28 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-ettingen-city-law](https://github.com/lexifina/switzerland-ettingen-city-law/tree/main) | 51 acts, 51 dated versions from 1992-09-22 to 2025-08-29; current text only, as the publisher gave it | current-only | 2026-11-04 | current |
+| `acts` | [switzerland-ettingen-city-law](https://github.com/lexifina/switzerland-ettingen-city-law/tree/main) | 51 acts of Ettingen (city) with every dated version the source gives (52 versions), in force from 1992-09-22 to 2026-11-04 | in-force | 2026-11-04 | current |

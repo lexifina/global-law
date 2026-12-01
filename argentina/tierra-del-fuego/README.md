@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-tierra-del-fuego-law](https://github.com/lexifina/argentina-tierra-del-fuego-law/tree/main) | 1 acts, 1 dated versions from 1991-05-29 to 1991-05-29; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [argentina-tierra-del-fuego-law](https://github.com/lexifina/argentina-tierra-del-fuego-law/tree/main) | 1 acts, 1 dated versions from 1991-05-29 to 1991-05-29; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

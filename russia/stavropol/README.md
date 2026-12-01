@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-stavropol-law](https://github.com/lexifina/russia-stavropol-law/tree/main) | 13 acts, 447 dated versions from 2014-10-01 to 2026-10-29; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-stavropol-law](https://github.com/lexifina/russia-stavropol-law/tree/main) | 13 acts of Stavropol Krai with every dated version the source gives (448 versions), in force from 2014-10-01 to 2026-10-30 | in-force | 2026-10-30 | current |

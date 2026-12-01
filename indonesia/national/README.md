@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-law](https://github.com/lexifina/indonesia-law/tree/main) | 4 acts, 6 dated versions from 1945-08-18 to 2026-01-02 | in-force | 2026-10-30 | stale |
+| `acts` | [indonesia-law](https://github.com/lexifina/indonesia-law/tree/main) | 4 acts, 6 dated versions from 1945-08-18 to 2026-01-02 | in-force | 2026-10-30 | pending-change |

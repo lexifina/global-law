@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-asturias-law](https://github.com/lexifina/spain-asturias-law/tree/main) | 141 acts, 299 dated versions from 1982-01-31 to 2026-09-29 | in-force | 2026-10-30 | current |
+| `acts` | [spain-asturias-law](https://github.com/lexifina/spain-asturias-law/tree/main) | 141 acts, 300 dated versions from 1982-01-31 to 2026-11-23 | in-force | 2026-10-30 | current |

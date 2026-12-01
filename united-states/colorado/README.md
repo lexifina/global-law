@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-colorado-law](https://github.com/lexifina/united-states-colorado-law/tree/main) | 453 acts, 457 dated versions from 2021-09-07 to 2024-10-01 | in-force | 2026-11-11 | current |
+| `acts` | [united-states-colorado-law](https://github.com/lexifina/united-states-colorado-law/tree/main) | 10,838 dated versions of 44,049 files from 1902-11-04 to 2026-12-01: constitution 355 files; code 30,107 files; session laws 6,532 files, 2019-2026; administrative code 905 files; register 1,419 files, 2014-2026; court rules 23 files; city codes (2 cities) 4,708 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

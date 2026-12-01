@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [poland-trybunal-konstytucyjny-caselaw](https://github.com/lexifina/poland-trybunal-konstytucyjny-caselaw/tree/main) | 9503 judgments with text from SAOS, one file and one commit each, dated the day given; 62422 citations of law linked to poland-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [poland-trybunal-konstytucyjny-caselaw](https://github.com/lexifina/poland-trybunal-konstytucyjny-caselaw/tree/main) | 9503 judgments with text from SAOS, one file and one commit each, dated the day given; 62422 citations of law linked to poland-law. | in-force | 2026-11-07 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [serbia-law](https://github.com/lexifina/serbia-law/tree/main) | 9749 acts, 13407 dated versions from 1800-02-07 to 2026-11-01 | in-force | 2026-11-04 | current |
+| `acts` | [serbia-law](https://github.com/lexifina/serbia-law/tree/main) | 9749 acts, 13407 dated versions from 1800-02-07 to 2026-11-01 | in-force | 2026-11-04 | stale |

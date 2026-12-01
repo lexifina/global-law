@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-nizhny-novgorod-law](https://github.com/lexifina/russia-nizhny-novgorod-law/tree/main) | 12 acts, 340 dated versions from 2015-04-02 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-nizhny-novgorod-law](https://github.com/lexifina/russia-nizhny-novgorod-law/tree/main) | 12 acts of Nizhny Novgorod Oblast with every dated version the source gives (341 versions), in force from 2015-04-02 to 2026-10-30 | in-force | 2026-10-30 | current |

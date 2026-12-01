@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [australia-australian-capital-territory-law](https://github.com/lexifina/australia-australian-capital-territory-law/tree/main) | Australian Capital Territory law: the Acts in force, republication by republication | in-force | 2026-10-04 | current |
+| `acts` | [australia-australian-capital-territory-law](https://github.com/lexifina/australia-australian-capital-territory-law/tree/main) | Australian Capital Territory law: the Acts in force, republication by republication | in-force | 2026-10-04 | stale |

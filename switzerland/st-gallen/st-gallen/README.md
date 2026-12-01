@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-st-gallen-city-law](https://github.com/lexifina/switzerland-st-gallen-city-law/tree/main) | 101 acts, 189 dated versions from 1992-12-31 to 2026-09-01 | in-force | 2026-11-03 | current |
+| `acts` | [switzerland-st-gallen-city-law](https://github.com/lexifina/switzerland-st-gallen-city-law/tree/main) | 247 acts of St. Gallen (city) with every dated version the source gives (431 versions), in force from 1980-02-12 to 2026-11-04 | in-force | 2026-11-04 | current |

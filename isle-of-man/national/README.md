@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [isle-of-man-law](https://github.com/lexifina/isle-of-man-law/tree/main) | 7 acts, 531 dated versions from 1645-06-25 to 2026-10-30 | in-force | 2026-10-30 | stale |
+| `acts` | [isle-of-man-law](https://github.com/lexifina/isle-of-man-law/tree/main) | 7 acts, 531 dated versions from 1645-06-25 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | pending-change |

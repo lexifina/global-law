@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-bashkortostan-law](https://github.com/lexifina/russia-bashkortostan-law/tree/main) | 12 acts, 174 dated versions from 2015-06-26 to 2026-10-05; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-bashkortostan-law](https://github.com/lexifina/russia-bashkortostan-law/tree/main) | 12 acts of Republic of Bashkortostan with every dated version the source gives (175 versions), in force from 2015-06-26 to 2026-10-30 | in-force | 2026-10-30 | current |

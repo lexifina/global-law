@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-murcia-law](https://github.com/lexifina/spain-murcia-law/tree/main) | 178 acts, 433 dated versions from 1982-07-09 to 2026-08-12 | in-force | 2026-10-30 | current |
+| `acts` | [spain-murcia-law](https://github.com/lexifina/spain-murcia-law/tree/main) | 179 acts, 434 dated versions from 1982-07-09 to 2026-11-04 | in-force | 2026-10-30 | current |

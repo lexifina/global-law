@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [france-conseil-constitutionnel-caselaw](https://github.com/lexifina/france-conseil-constitutionnel-caselaw/tree/main) | 7423 decisions with text from the DILA base(s) CONSTIT, one file and one commit each, dated the day decided; 19381 citations of law linked to france-law. | in-force | 2026-11-05 | current |
+| `caselaw` | [france-conseil-constitutionnel-caselaw](https://github.com/lexifina/france-conseil-constitutionnel-caselaw/tree/main) | 7423 decisions with text from the DILA base(s) CONSTIT, one file and one commit each, dated the day decided; 19381 citations of law linked to france-law. | in-force | 2026-11-05 | stale |

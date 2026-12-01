@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-san-luis-potosi-law](https://github.com/lexifina/mexico-san-luis-potosi-law/tree/main) | 79 acts, 981 dated versions from 1918-01-05 to 2026-10-22 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-san-luis-potosi-law](https://github.com/lexifina/mexico-san-luis-potosi-law/tree/main) | 79 acts, 981 dated versions from 1918-01-05 to 2026-10-22 | in-force | 2026-10-30 | stale |

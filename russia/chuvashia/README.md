@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-chuvashia-law](https://github.com/lexifina/russia-chuvashia-law/tree/main) | 13 acts, 214 dated versions from 2014-11-06 to 2026-10-26; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-chuvashia-law](https://github.com/lexifina/russia-chuvashia-law/tree/main) | 13 acts of Chuvash Republic with every dated version the source gives (215 versions), in force from 2014-11-06 to 2026-10-30 | in-force | 2026-10-30 | current |

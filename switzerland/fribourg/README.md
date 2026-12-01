@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-fribourg-law](https://github.com/lexifina/switzerland-fribourg-law/tree/main) | 792 acts, 1370 dated versions from 1808-07-09 to 2026-11-01 | in-force | 2026-11-05 | current |
+| `acts` | [switzerland-fribourg-law](https://github.com/lexifina/switzerland-fribourg-law/tree/main) | 792 acts of Fribourg with every dated version the source gives (1713 versions), in force from 1808-07-09 to 2026-11-05 | in-force | 2026-11-05 | current |
 
 ## Case law (1)
 

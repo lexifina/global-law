@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [puerto-rico-law](https://github.com/lexifina/puerto-rico-law/tree/main) | 12 acts, 12 dated versions from 2024-04-15 to 2026-08-21; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `national/acts` | [puerto-rico-law](https://github.com/lexifina/puerto-rico-law/tree/main) | 12 acts, 12 dated versions from 2024-04-15 to 2026-08-21; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |
 
 ## Jurisdictions in this folder
 

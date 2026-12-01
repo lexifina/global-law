@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [netherlands-law](https://github.com/lexifina/netherlands-law/tree/main) | 35466 acts, 55567 dated versions from 1815-02-13 to 2026-11-02 | in-force | 2026-11-05 | current |
+| `acts` | [netherlands-law](https://github.com/lexifina/netherlands-law/tree/main) | 42436 acts, 63819 dated versions from 1815-02-13 to 2026-11-06 | in-force | 2026-11-05 | stale |

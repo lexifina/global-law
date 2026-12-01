@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-law](https://github.com/lexifina/argentina-law/tree/main) | 139 acts, 624 dated versions from 1933-10-09 to 2026-09-21 | in-force | 2026-11-05 | current |
+| `acts` | [argentina-law](https://github.com/lexifina/argentina-law/tree/main) | 139 acts, 624 dated versions from 1933-10-09 to 2026-09-21 | in-force | 2026-11-05 | pending-change |

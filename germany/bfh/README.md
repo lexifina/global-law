@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [germany-bfh-caselaw](https://github.com/lexifina/germany-bfh-caselaw/tree/main) | 10885 published decisions of the Bundesfinanzhof, one file and one commit each, dated the day decided; 76530 citations of federal law linked to germany-law (25424 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-01-14 | current |
+| `caselaw` | [germany-bfh-caselaw](https://github.com/lexifina/germany-bfh-caselaw/tree/main) | 10885 published decisions of the Bundesfinanzhof, one file and one commit each, dated the day decided; 76530 citations of federal law linked to germany-law (25424 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-01-14 | stale |

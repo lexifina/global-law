@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-belem-city-law](https://github.com/lexifina/brazil-belem-city-law/tree/main) | 1 acts, 1 dated versions from 2026-09-09 to 2026-09-09; current text only, as the publisher gave it | current-only | 2026-10-31 | current |
+| `acts` | [brazil-belem-city-law](https://github.com/lexifina/brazil-belem-city-law/tree/main) | 1 acts, 1 dated versions from 2026-09-09 to 2026-09-09; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |

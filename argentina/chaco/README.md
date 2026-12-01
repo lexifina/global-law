@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-chaco-law](https://github.com/lexifina/argentina-chaco-law/tree/main) | 2990 acts, 2990 dated versions from 1972-01-09 to 2026-10-18; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [argentina-chaco-law](https://github.com/lexifina/argentina-chaco-law/tree/main) | 2990 acts, 2990 dated versions from 1972-01-09 to 2026-10-18; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

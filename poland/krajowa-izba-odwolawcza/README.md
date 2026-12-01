@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [poland-krajowa-izba-odwolawcza-caselaw](https://github.com/lexifina/poland-krajowa-izba-odwolawcza-caselaw/tree/main) | 49127 decisions with text, one file and one commit each, dated the day given: 22168 from SAOS (to 2018-09-06) and 26959 from the UZP portal orzeczenia.uzp.gov.pl (2018-06-01 to 2026-10-12); 19799 citations of law linked to poland-law. | in-force | 2026-11-09 | current |
+| `caselaw` | [poland-krajowa-izba-odwolawcza-caselaw](https://github.com/lexifina/poland-krajowa-izba-odwolawcza-caselaw/tree/main) | 49127 decisions with text, one file and one commit each, dated the day given: 22168 from SAOS (to 2018-09-06) and 26959 from the UZP portal orzeczenia.uzp.gov.pl (2018-06-01 to 2026-10-12); 19799 citations of law linked to poland-law. | in-force | 2026-11-09 | stale |

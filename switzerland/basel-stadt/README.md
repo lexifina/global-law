@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-basel-stadt-law](https://github.com/lexifina/switzerland-basel-stadt-law/tree/main) | 643 acts, 1408 dated versions from 1876-12-04 to 2026-11-03 | in-force | 2026-11-05 | current |
+| `acts` | [switzerland-basel-stadt-law](https://github.com/lexifina/switzerland-basel-stadt-law/tree/main) | 903 acts of Basel-Stadt with every dated version the source gives (2117 versions), in force from 1826-05-13 to 2026-11-05 | in-force | 2026-11-05 | current |
 
 ## Case law (1)
 

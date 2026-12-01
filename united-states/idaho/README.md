@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-idaho-law](https://github.com/lexifina/united-states-idaho-law/tree/main) | 415 acts, 415 dated versions from 2026-03-15 to 2026-10-23; current text only, as the publisher gave it | current-only | 2026-11-10 | current |
+| `acts` | [united-states-idaho-law](https://github.com/lexifina/united-states-idaho-law/tree/main) | 14,770 dated versions of 20,053 files from 1977-07-01 to 2026-11-30: constitution 229 files; code 6,948 files; session laws 11,763 files, 1995-2026; administrative code 370 files; register 11 files; court rules 731 files; city codes (1 city) 1 file | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 

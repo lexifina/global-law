@@ -3,7 +3,7 @@
 
 [global-law](../) / Dominica
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [dominica-law](https://github.com/lexifina/dominica-law/tree/main) | 3 acts, 3 dated versions from 2010-06-17 to 2014-01-09; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |
 
+## Legislation, subdivisions (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `law-caselaw/acts` | [dominica-law-caselaw](https://github.com/lexifina/dominica-law-caselaw/tree/main) | – | – | – | unverified |
+
 ## Jurisdictions in this folder
 
+- [Law Caselaw](law-caselaw/) (1 repository)
 - [Dominica](national/) (1 repository)

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-moscow-oblast-law](https://github.com/lexifina/russia-moscow-oblast-law/tree/main) | 281 acts, 281 dated versions from 2012-07-25 to 2026-09-15; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [russia-moscow-oblast-law](https://github.com/lexifina/russia-moscow-oblast-law/tree/main) | 281 acts, 281 dated versions from 2012-07-25 to 2026-09-15; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

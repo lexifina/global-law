@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-zug-law](https://github.com/lexifina/switzerland-zug-law/tree/main) | 323 acts, 886 dated versions from 1912-01-03 to 2026-10-01 | in-force | 2026-10-30 | current |
-| `baar/acts` | [switzerland-baar-city-law](https://github.com/lexifina/switzerland-baar-city-law/tree/main) | 40 acts, 49 dated versions from 1980-08-12 to 2026-10-01 | in-force | 2026-11-02 | current |
+| `acts` | [switzerland-zug-law](https://github.com/lexifina/switzerland-zug-law/tree/main) | 618 acts of Zug with every dated version the source gives (1572 versions), in force from 1826-05-13 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `baar/acts` | [switzerland-baar-city-law](https://github.com/lexifina/switzerland-baar-city-law/tree/main) | 40 acts, 49 dated versions from 1980-08-12 to 2026-10-01 | in-force | 2026-11-02 | pending-change |
 | `huenenberg/acts` | [switzerland-huenenberg-city-law](https://github.com/lexifina/switzerland-huenenberg-city-law/tree/main) | 49 acts, 85 dated versions from 1972-09-11 to 2026-10-20 | in-force | 2026-11-01 | current |
-| `menzingen/acts` | [switzerland-menzingen-city-law](https://github.com/lexifina/switzerland-menzingen-city-law/tree/main) | 41 acts, 41 dated versions from 1972-06-29 to 2026-08-01; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `menzingen/acts` | [switzerland-menzingen-city-law](https://github.com/lexifina/switzerland-menzingen-city-law/tree/main) | 42 acts of Menzingen (city) with every dated version the source gives (43 versions), in force from 1972-06-29 to 2026-11-01 | in-force | 2026-11-01 | pending-change |
 | `oberaegeri/acts` | [switzerland-oberaegeri-city-law](https://github.com/lexifina/switzerland-oberaegeri-city-law/tree/main) | 51 acts, 83 dated versions from 1972-08-14 to 2026-08-01 | in-force | 2026-11-05 | current |
 | `steinhausen/acts` | [switzerland-steinhausen-city-law](https://github.com/lexifina/switzerland-steinhausen-city-law/tree/main) | 51 acts, 58 dated versions from 1971-05-18 to 2026-10-01 | in-force | 2026-11-01 | current |
-| `unteraegeri/acts` | [switzerland-unteraegeri-city-law](https://github.com/lexifina/switzerland-unteraegeri-city-law/tree/main) | 49 acts, 60 dated versions from 1997-01-01 to 2026-09-01 | in-force | 2026-11-01 | current |
+| `unteraegeri/acts` | [switzerland-unteraegeri-city-law](https://github.com/lexifina/switzerland-unteraegeri-city-law/tree/main) | 51 acts of Unterägeri (city) with every dated version the source gives (62 versions), in force from 1997-01-01 to 2026-11-01 | in-force | 2026-11-01 | current |
 | `zug/acts` | [switzerland-zug-city-law](https://github.com/lexifina/switzerland-zug-city-law/tree/main) | 80 acts, 126 dated versions from 1968-07-02 to 2026-08-01 | in-force | 2026-11-01 | current |
 
 ## Case law (1)

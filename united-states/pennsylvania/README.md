@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-pennsylvania-law](https://github.com/lexifina/united-states-pennsylvania-law/tree/main) | 3510 acts, 3514 dated versions from 1859-03-30 to 2026-11-10 | in-force | 2026-11-10 | current |
+| `acts` | [united-states-pennsylvania-law](https://github.com/lexifina/united-states-pennsylvania-law/tree/main) | 24,507 dated versions of 79,184 files from 1859-03-30 to 2026-11-30: constitution 238 files; code 31,074 files; session laws 33,106 files, 1903-2026; administrative code 2,546 files; register 2,845 files, 1962-2026; court rules 33 files; city codes (1 city) 9,342 files | in-force | 2026-11-30 | current |
 
 ## Case law (1)
 

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-south-carolina-law](https://github.com/lexifina/united-states-south-carolina-law/tree/main) | 1304 acts, 1304 dated versions from 2026-10-23 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-03 | current |
+| `acts` | [united-states-south-carolina-law](https://github.com/lexifina/united-states-south-carolina-law/tree/main) | 7,585 dated versions of 39,132 files from 1979-04-13 to 2026-11-27: constitution 229 files; code 32,529 files; session laws 5,723 files, 1995-2026; administrative code 313 files; register 329 files, 1999-2026; court rules 9 files | current-only | 2026-11-27 | current |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-zacatecas-law](https://github.com/lexifina/mexico-zacatecas-law/tree/main) | 99 acts, 511 dated versions from 1944-09-23 to 2026-10-01 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-zacatecas-law](https://github.com/lexifina/mexico-zacatecas-law/tree/main) | 99 acts, 511 dated versions from 1944-09-23 to 2026-10-01 | in-force | 2026-10-30 | stale |

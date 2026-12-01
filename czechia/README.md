@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [czechia-law](https://github.com/lexifina/czechia-law/tree/main) | from 1918-10-28 | in-force | 2026-11-08 | stale |
+| `national/acts` | [czechia-law](https://github.com/lexifina/czechia-law/tree/main) | from 1918-10-28 | in-force | 2026-11-13 | current |
 
 ## Jurisdictions in this folder
 

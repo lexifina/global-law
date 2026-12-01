@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-state-of-mexico-law](https://github.com/lexifina/mexico-state-of-mexico-law/tree/main) | 133 acts, 1064 dated versions from 1917-11-13 to 2026-10-01 | in-force | 2026-10-30 | current |
+| `acts` | [mexico-state-of-mexico-law](https://github.com/lexifina/mexico-state-of-mexico-law/tree/main) | 133 acts, 1064 dated versions from 1917-11-13 to 2026-10-01 | in-force | 2026-10-30 | stale |

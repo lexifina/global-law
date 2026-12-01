@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-law](https://github.com/lexifina/spain-law/tree/main) | from 1835-11-27 | in-force | 2026-10-28 | stale |
+| `acts` | [spain-law](https://github.com/lexifina/spain-law/tree/main) | from 1835-11-27 | in-force | 2026-10-28 | current |

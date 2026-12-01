@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-bahia-blanca-city-law](https://github.com/lexifina/argentina-bahia-blanca-city-law/tree/main) | 97 acts, 97 dated versions from 2026-07-12 to 2026-10-25; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [argentina-bahia-blanca-city-law](https://github.com/lexifina/argentina-bahia-blanca-city-law/tree/main) | 97 acts, 97 dated versions from 2026-07-12 to 2026-10-25; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

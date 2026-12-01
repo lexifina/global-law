@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-nova-scotia-law](https://github.com/lexifina/canada-nova-scotia-law/tree/main) | 3 acts, 3 dated versions from 2026-01-26 to 2026-02-03; current text only, as the publisher gave it | current-only | 2026-10-29 | current |
+| `acts` | [canada-nova-scotia-law](https://github.com/lexifina/canada-nova-scotia-law/tree/main) | 3 acts, 3 dated versions from 2026-01-26 to 2026-02-03; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |

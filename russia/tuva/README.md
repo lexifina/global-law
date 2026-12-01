@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-tuva-law](https://github.com/lexifina/russia-tuva-law/tree/main) | 12 acts, 307 dated versions from 2015-04-13 to 2026-10-13; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-tuva-law](https://github.com/lexifina/russia-tuva-law/tree/main) | 12 acts of Tuva Republic with every dated version the source gives (310 versions), in force from 2015-04-13 to 2026-10-30 | in-force | 2026-10-30 | current |

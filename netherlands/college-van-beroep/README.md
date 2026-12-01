@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [netherlands-college-van-beroep-caselaw](https://github.com/lexifina/netherlands-college-van-beroep-caselaw/tree/main) | 15537 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 2120 citations of law linked to netherlands-law. | in-force | 2026-11-10 | current |
+| `caselaw` | [netherlands-college-van-beroep-caselaw](https://github.com/lexifina/netherlands-college-van-beroep-caselaw/tree/main) | 15537 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 2120 citations of law linked to netherlands-law. | in-force | 2026-11-10 | stale |

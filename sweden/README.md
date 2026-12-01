@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [sweden-law](https://github.com/lexifina/sweden-law/tree/main) | from 1723-10-16 | current-only | 2026-11-06 | current |
+| `national/acts` | [sweden-law](https://github.com/lexifina/sweden-law/tree/main) | from 1723-10-16 | current-only | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

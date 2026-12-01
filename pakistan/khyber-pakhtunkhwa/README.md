@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [pakistan-khyber-pakhtunkhwa-law](https://github.com/lexifina/pakistan-khyber-pakhtunkhwa-law/tree/main) | 284 acts, 291 dated versions from 2025-02-13 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [pakistan-khyber-pakhtunkhwa-law](https://github.com/lexifina/pakistan-khyber-pakhtunkhwa-law/tree/main) | 284 acts, 291 dated versions from 2025-02-13 to 2026-10-30 | in-force | 2026-10-30 | stale |

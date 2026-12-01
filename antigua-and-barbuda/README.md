@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [antigua-and-barbuda-law](https://github.com/lexifina/antigua-and-barbuda-law/tree/main) | 9 acts, 9 dated versions from 1992-01-01 to 2026-09-01; current text only, as the publisher gave it | current-only | 2026-11-03 | stale |
+| `national/acts` | [antigua-and-barbuda-law](https://github.com/lexifina/antigua-and-barbuda-law/tree/main) | 9 acts, 9 dated versions from 1992-01-01 to 2026-09-01; current text only, as the publisher gave it | current-only | 2026-11-03 | pending-change |
 
 ## Jurisdictions in this folder
 

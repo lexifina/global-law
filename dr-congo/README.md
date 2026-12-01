@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [dr-congo-law](https://github.com/lexifina/dr-congo-law/tree/main) | 4 acts, 6 dated versions from 2002-10-03 to 2024-03-12 | in-force | 2026-10-30 | stale |
+| `national/acts` | [dr-congo-law](https://github.com/lexifina/dr-congo-law/tree/main) | 4 acts, 6 dated versions from 2002-10-03 to 2024-03-12 | in-force | 2026-10-30 | pending-change |
 
 ## Jurisdictions in this folder
 

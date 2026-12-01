@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [costa-rica-law](https://github.com/lexifina/costa-rica-law/tree/main) | Costa Rica | metadata-only | – | unverified |
+| `national/acts` | [costa-rica-law](https://github.com/lexifina/costa-rica-law/tree/main) | Costa Rica | metadata-only | – | pending-change |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-pskov-law](https://github.com/lexifina/russia-pskov-law/tree/main) | 12 acts, 241 dated versions from 2015-02-09 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-pskov-law](https://github.com/lexifina/russia-pskov-law/tree/main) | 12 acts of Pskov Oblast with every dated version the source gives (243 versions), in force from 2015-02-09 to 2026-10-30 | in-force | 2026-10-30 | current |

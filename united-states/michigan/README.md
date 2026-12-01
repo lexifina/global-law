@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-michigan-law](https://github.com/lexifina/united-states-michigan-law/tree/main) | 2372 acts, 2403 dated versions from 1957-06-06 to 2026-10-30 | in-force | 2026-11-11 | current |
+| `acts` | [united-states-michigan-law](https://github.com/lexifina/united-states-michigan-law/tree/main) | 23,025 dated versions of 66,700 files from 1915-12-28 to 2026-11-30: constitution 14 files; code 46,087 files; session laws 11,158 files, 1991-2026; administrative code 769 files; register 113 files, 2024-2026; court rules 11 files; city codes (2 cities) 8,548 files | in-force | 2026-11-30 | current |
 
 ## Case law (1)
 

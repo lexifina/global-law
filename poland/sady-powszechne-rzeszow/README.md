@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [poland-sady-powszechne-rzeszow-caselaw](https://github.com/lexifina/poland-sady-powszechne-rzeszow-caselaw/tree/main) | 8542 judgments with text from SAOS, one file and one commit each, dated the day given; 69730 citations of law linked to poland-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [poland-sady-powszechne-rzeszow-caselaw](https://github.com/lexifina/poland-sady-powszechne-rzeszow-caselaw/tree/main) | 8542 judgments with text from SAOS, one file and one commit each, dated the day given; 69730 citations of law linked to poland-law. | in-force | 2026-11-07 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [czechia-law](https://github.com/lexifina/czechia-law/tree/main) | from 1918-10-28 | in-force | 2026-11-08 | stale |
+| `acts` | [czechia-law](https://github.com/lexifina/czechia-law/tree/main) | from 1918-10-28 | in-force | 2026-11-13 | current |

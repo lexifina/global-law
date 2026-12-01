@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-khanty-mansi-law](https://github.com/lexifina/russia-khanty-mansi-law/tree/main) | 13 acts, 236 dated versions from 2014-11-26 to 2026-10-28; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-khanty-mansi-law](https://github.com/lexifina/russia-khanty-mansi-law/tree/main) | 13 acts of Khanty-Mansi Autonomous Okrug (Yugra) with every dated version the source gives (237 versions), in force from 2014-11-26 to 2026-10-30 | in-force | 2026-10-30 | current |

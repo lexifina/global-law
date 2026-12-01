@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-law](https://github.com/lexifina/italy-law/tree/main) | from 1947-02-22 | in-force | 2026-06-23 | stale |
+| `acts` | [italy-law](https://github.com/lexifina/italy-law/tree/main) | from 1947-02-22 | in-force | 2026-06-23 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-alberta-law](https://github.com/lexifina/canada-alberta-law/tree/main) | Alberta: catalogue of bills given Royal Assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-05-14 | current |
+| `acts` | [canada-alberta-law](https://github.com/lexifina/canada-alberta-law/tree/main) | Alberta: catalogue of bills given Royal Assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-05-14 | stale |

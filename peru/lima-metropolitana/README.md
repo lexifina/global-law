@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-lima-metropolitana-law](https://github.com/lexifina/peru-lima-metropolitana-law/tree/main) | 122 acts, 122 dated versions from 2025-05-12 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-lima-metropolitana-law](https://github.com/lexifina/peru-lima-metropolitana-law/tree/main) | 122 acts, 122 dated versions from 2025-05-12 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

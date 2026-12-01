@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [croatia-law](https://github.com/lexifina/croatia-law/tree/main) | from 1990-12-22 | in-force | 2013-12-01 | current |
+| `acts` | [croatia-law](https://github.com/lexifina/croatia-law/tree/main) | from 1990-12-22 | in-force | 2013-12-01 | stale |

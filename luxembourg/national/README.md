@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [luxembourg-law](https://github.com/lexifina/luxembourg-law/tree/main) | from 1868-10-25 | in-force | 2026-08-29 | stale |
+| `acts` | [luxembourg-law](https://github.com/lexifina/luxembourg-law/tree/main) | from 1868-10-25 | in-force | 2026-08-29 | current |

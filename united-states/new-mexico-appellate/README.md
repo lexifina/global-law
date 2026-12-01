@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-new-mexico-appellate-caselaw](https://github.com/lexifina/united-states-new-mexico-appellate-caselaw/tree/main) | 6987 published decisions, one file each, dated the day decided: 6987 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-new-mexico-appellate-caselaw](https://github.com/lexifina/united-states-new-mexico-appellate-caselaw/tree/main) | 6987 published decisions, one file each, dated the day decided: 6987 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bhutan-law](https://github.com/lexifina/bhutan-law/tree/main) | 95 acts, 99 dated versions from 1980-10-01 to 2023-07-24 | in-force | 2026-11-05 | current |
+| `acts` | [bhutan-law](https://github.com/lexifina/bhutan-law/tree/main) | 95 acts, 99 dated versions from 1980-10-01 to 2023-07-24 | in-force | 2026-11-05 | stale |

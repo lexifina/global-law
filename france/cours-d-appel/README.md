@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [france-cours-d-appel-caselaw](https://github.com/lexifina/france-cours-d-appel-caselaw/tree/main) | 72929 decisions with text from the DILA base(s) CAPP (decisions of the cours d'appel and of first-instance courts), one file and one commit each, dated the day decided; 262520 citations of law linked to france-law. | in-force | 2026-11-05 | current |
+| `caselaw` | [france-cours-d-appel-caselaw](https://github.com/lexifina/france-cours-d-appel-caselaw/tree/main) | 72929 decisions with text from the DILA base(s) CAPP (decisions of the cours d'appel and of first-instance courts), one file and one commit each, dated the day decided; 262520 citations of law linked to france-law. | in-force | 2026-11-05 | stale |

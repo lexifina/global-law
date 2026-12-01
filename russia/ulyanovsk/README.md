@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-ulyanovsk-law](https://github.com/lexifina/russia-ulyanovsk-law/tree/main) | 12 acts, 240 dated versions from 2015-04-27 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-ulyanovsk-law](https://github.com/lexifina/russia-ulyanovsk-law/tree/main) | 12 acts of Ulyanovsk Oblast with every dated version the source gives (243 versions), in force from 2015-04-27 to 2026-10-30 | in-force | 2026-10-30 | current |

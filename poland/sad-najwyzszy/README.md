@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [poland-sad-najwyzszy-caselaw](https://github.com/lexifina/poland-sad-najwyzszy-caselaw/tree/main) | 38080 judgments with text from SAOS, one file and one commit each, dated the day given; 280530 citations of law linked to poland-law. | in-force | 2026-11-07 | current |
+| `caselaw` | [poland-sad-najwyzszy-caselaw](https://github.com/lexifina/poland-sad-najwyzszy-caselaw/tree/main) | 38080 judgments with text from SAOS, one file and one commit each, dated the day given; 280530 citations of law linked to poland-law. | in-force | 2026-11-07 | stale |

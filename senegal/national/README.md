@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [senegal-law](https://github.com/lexifina/senegal-law/tree/main) | 2 acts, 2 dated versions from 2008-05-07 to 2016-07-19; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | stale |
+| `acts` | [senegal-law](https://github.com/lexifina/senegal-law/tree/main) | 2 acts, 2 dated versions from 2008-05-07 to 2016-07-19; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | pending-change |

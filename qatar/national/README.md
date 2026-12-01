@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [qatar-law](https://github.com/lexifina/qatar-law/tree/main) | 1714 acts, 1722 dated versions from 1961-01-02 to 2026-10-17 | in-force | 2026-11-06 | current |
+| `acts` | [qatar-law](https://github.com/lexifina/qatar-law/tree/main) | 1714 acts, 1722 dated versions from 1961-01-02 to 2026-10-17 | in-force | 2026-11-06 | pending-change |

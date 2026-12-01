@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [israel-law](https://github.com/lexifina/israel-law/tree/main) | 15 acts, 93 dated versions from 1949-06-21 to 2026-09-09 | in-force | 2026-10-30 | stale |
+| `national/acts` | [israel-law](https://github.com/lexifina/israel-law/tree/main) | 15 acts, 93 dated versions from 1949-06-21 to 2026-09-09 | in-force | 2026-10-30 | pending-change |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-pasco-law](https://github.com/lexifina/peru-pasco-law/tree/main) | 181 acts, 181 dated versions from 2009-05-16 to 2026-10-03; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-pasco-law](https://github.com/lexifina/peru-pasco-law/tree/main) | 181 acts, 181 dated versions from 2009-05-16 to 2026-10-03; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

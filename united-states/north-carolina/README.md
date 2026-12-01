@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-north-carolina-law](https://github.com/lexifina/united-states-north-carolina-law/tree/main) | 397 acts, 418 dated versions from 2019-02-24 to 2026-11-08 | in-force | 2026-11-10 | current |
+| `acts` | [united-states-north-carolina-law](https://github.com/lexifina/united-states-north-carolina-law/tree/main) | 30,102 dated versions of 71,771 files from 1917-03-05 to 2026-12-01: constitution 155 files; code 41,942 files; session laws 8,742 files, 1917-2026; administrative code 490 files; register 19,319 files, 1977-2026; court rules 3 files; city codes (3 cities) 1,120 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

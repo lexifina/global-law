@@ -9,8 +9,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-guanajuato-law](https://github.com/lexifina/mexico-guanajuato-law/tree/main) | 116 acts, 707 dated versions from 1917-10-21 to 2026-10-16 | in-force | 2026-10-30 | current |
-| `leon/acts` | [mexico-leon-city-law](https://github.com/lexifina/mexico-leon-city-law/tree/main) | 97 acts, 97 dated versions from 1988-08-12 to 2026-01-07; current text only, as the publisher gave it | current-only | 2026-10-31 | current |
+| `acts` | [mexico-guanajuato-law](https://github.com/lexifina/mexico-guanajuato-law/tree/main) | 116 acts, 707 dated versions from 1917-10-21 to 2026-10-16 | in-force | 2026-10-30 | stale |
+| `leon/acts` | [mexico-leon-city-law](https://github.com/lexifina/mexico-leon-city-law/tree/main) | 97 acts, 97 dated versions from 1988-08-12 to 2026-01-07; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |
 
 ## Jurisdictions in this folder
 

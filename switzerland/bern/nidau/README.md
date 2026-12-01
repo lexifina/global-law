@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-nidau-city-law](https://github.com/lexifina/switzerland-nidau-city-law/tree/main) | 39 acts, 53 dated versions from 1969-02-25 to 2026-01-01 | in-force | 2026-11-03 | current |
+| `acts` | [switzerland-nidau-city-law](https://github.com/lexifina/switzerland-nidau-city-law/tree/main) | 58 acts of Nidau (city) with every dated version the source gives (86 versions), in force from 1969-02-25 to 2026-11-03 | in-force | 2026-11-03 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [netherlands-rechtbanken-den-haag-caselaw](https://github.com/lexifina/netherlands-rechtbanken-den-haag-caselaw/tree/main) | 108535 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 10948 citations of law linked to netherlands-law. | in-force | 2026-11-11 | current |
+| `caselaw` | [netherlands-rechtbanken-den-haag-caselaw](https://github.com/lexifina/netherlands-rechtbanken-den-haag-caselaw/tree/main) | 108535 published decisions with text (uitspraken and conclusies), one file and one commit each, dated the day decided; 10948 citations of law linked to netherlands-law. | in-force | 2026-11-11 | stale |

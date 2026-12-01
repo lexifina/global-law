@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-american-samoa-law](https://github.com/lexifina/united-states-american-samoa-law/tree/main) | 2 acts of American Samoa, the current text of each as of 2026-11-11 | current-only | 2026-11-11 | current |
+| `acts` | [united-states-american-samoa-law](https://github.com/lexifina/united-states-american-samoa-law/tree/main) | 353 dated versions of 430 files from 2022-09-06 to 2026-11-30: constitution 75 files; code 333 files; administrative code 12 files; court rules 10 files | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 

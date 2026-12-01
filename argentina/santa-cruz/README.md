@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-santa-cruz-law](https://github.com/lexifina/argentina-santa-cruz-law/tree/main) | 220 acts, 220 dated versions from 2022-02-03 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [argentina-santa-cruz-law](https://github.com/lexifina/argentina-santa-cruz-law/tree/main) | 220 acts, 220 dated versions from 2022-02-03 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |

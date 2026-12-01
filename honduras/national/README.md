@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [honduras-law](https://github.com/lexifina/honduras-law/tree/main) | 20 acts, 20 dated versions from 2015-03-02 to 2026-09-29; current text only, as the publisher gave it | current-only | 2026-11-06 | current |
+| `acts` | [honduras-law](https://github.com/lexifina/honduras-law/tree/main) | 20 acts, 20 dated versions from 2015-03-02 to 2026-09-29; current text only, as the publisher gave it | current-only | 2026-11-06 | pending-change |

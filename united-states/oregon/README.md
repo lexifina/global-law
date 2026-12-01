@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-oregon-law](https://github.com/lexifina/united-states-oregon-law/tree/main) | 581 acts, 581 dated versions from 2019-08-25 to 2026-10-31; current text only, as the publisher gave it | current-only | 2026-11-10 | current |
+| `acts` | [united-states-oregon-law](https://github.com/lexifina/united-states-oregon-law/tree/main) | 16,283 dated versions of 57,739 files from 1971-06-21 to 2026-11-30: constitution 378 files; code 41,659 files; session laws 12,074 files, 1971-2026; administrative code 3,151 files; court rules 99 files; city codes (1 city) 378 files | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 

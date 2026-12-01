@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [new-zealand-law](https://github.com/lexifina/new-zealand-law/tree/main) | 50 acts, 1215 dated versions from 1994-02-01 to 2026-10-01 | in-force | 2026-10-29 | stale |
+| `national/acts` | [new-zealand-law](https://github.com/lexifina/new-zealand-law/tree/main) | 14478 acts, 27538 dated versions from 1841-06-23 to 2026-10-01 | in-force | 2026-10-29 | stale |
 
 ## Jurisdictions in this folder
 

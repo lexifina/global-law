@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [finland-law](https://github.com/lexifina/finland-law/tree/main) | from 2000-03-01 | replayed | 2026-10-29 | current |
+| `acts` | [finland-law](https://github.com/lexifina/finland-law/tree/main) | from 2000-03-01 | replayed | 2026-10-29 | stale |

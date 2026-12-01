@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [palestine-law](https://github.com/lexifina/palestine-law/tree/main) | 1 acts, 273 dated versions from 1994-11-20 to 2026-08-30; catalogue entries only, no law text | metadata-only | 2026-10-29 | stale |
+| `acts` | [palestine-law](https://github.com/lexifina/palestine-law/tree/main) | 1 acts, 273 dated versions from 1994-11-20 to 2026-08-30 | in-force | 2026-10-29 | pending-change |

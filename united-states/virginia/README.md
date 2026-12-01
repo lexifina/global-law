@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-virginia-law](https://github.com/lexifina/united-states-virginia-law/tree/main) | 2636 acts, 2691 dated versions from 1786-01-03 to 2026-11-02 | in-force | 2026-11-10 | current |
+| `acts` | [united-states-virginia-law](https://github.com/lexifina/united-states-virginia-law/tree/main) | 32,122 dated versions of 68,307 files from 1786-01-03 to 2026-12-01: constitution 142 files; code 38,693 files; session laws 23,884 files, 1954-2026; administrative code 1,997 files; register 1,095 files, 1984-2026; court rules 23 files; city codes (2 cities) 2,473 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

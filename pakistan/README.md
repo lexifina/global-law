@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `balochistan/acts` | [pakistan-balochistan-law](https://github.com/lexifina/pakistan-balochistan-law/tree/main) | 258 acts, 258 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
-| `khyber-pakhtunkhwa/acts` | [pakistan-khyber-pakhtunkhwa-law](https://github.com/lexifina/pakistan-khyber-pakhtunkhwa-law/tree/main) | 284 acts, 291 dated versions from 2025-02-13 to 2026-10-30 | in-force | 2026-10-30 | current |
-| `sindh/acts` | [pakistan-sindh-law](https://github.com/lexifina/pakistan-sindh-law/tree/main) | 34 acts, 34 dated versions from 2026-07-09 to 2026-10-23; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `balochistan/acts` | [pakistan-balochistan-law](https://github.com/lexifina/pakistan-balochistan-law/tree/main) | 258 acts, 258 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+| `khyber-pakhtunkhwa/acts` | [pakistan-khyber-pakhtunkhwa-law](https://github.com/lexifina/pakistan-khyber-pakhtunkhwa-law/tree/main) | 284 acts, 291 dated versions from 2025-02-13 to 2026-10-30 | in-force | 2026-10-30 | stale |
+| `sindh/acts` | [pakistan-sindh-law](https://github.com/lexifina/pakistan-sindh-law/tree/main) | 34 acts, 34 dated versions from 2026-07-09 to 2026-10-23; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Jurisdictions in this folder
 

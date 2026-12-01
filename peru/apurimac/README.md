@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-apurimac-law](https://github.com/lexifina/peru-apurimac-law/tree/main) | 61 acts, 61 dated versions from 2010-03-14 to 2026-07-12; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-apurimac-law](https://github.com/lexifina/peru-apurimac-law/tree/main) | 61 acts, 61 dated versions from 2010-03-14 to 2026-07-12; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

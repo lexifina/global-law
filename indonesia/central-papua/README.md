@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-central-papua-law](https://github.com/lexifina/indonesia-central-papua-law/tree/main) | 11 acts, 11 dated versions from 2025-10-17 to 2026-06-03; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [indonesia-central-papua-law](https://github.com/lexifina/indonesia-central-papua-law/tree/main) | 11 acts, 11 dated versions from 2025-10-17 to 2026-06-03; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

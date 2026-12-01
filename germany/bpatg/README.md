@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [germany-bpatg-caselaw](https://github.com/lexifina/germany-bpatg-caselaw/tree/main) | 31203 published decisions of the Bundespatentgericht, one file and one commit each, dated the day decided; 92410 citations of federal law linked to germany-law (19865 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-07-08 | current |
+| `caselaw` | [germany-bpatg-caselaw](https://github.com/lexifina/germany-bpatg-caselaw/tree/main) | 31203 published decisions of the Bundespatentgericht, one file and one commit each, dated the day decided; 92410 citations of federal law linked to germany-law (19865 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-07-08 | stale |

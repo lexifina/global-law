@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [somalia-law](https://github.com/lexifina/somalia-law/tree/main) | 2 acts, 2 dated versions from 1964-04-03 to 2012-08-01; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+| `national/acts` | [somalia-law](https://github.com/lexifina/somalia-law/tree/main) | 2 acts, 2 dated versions from 1964-04-03 to 2012-08-01; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
 
 ## Jurisdictions in this folder
 

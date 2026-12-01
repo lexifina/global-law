@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [tanzania-law](https://github.com/lexifina/tanzania-law/tree/main) | 128 acts, 159 dated versions from 2002-07-31 to 2026-09-19 | in-force | 2026-11-05 | current |
+| `national/acts` | [tanzania-law](https://github.com/lexifina/tanzania-law/tree/main) | 128 acts, 159 dated versions from 2002-07-31 to 2026-09-19 | in-force | 2026-11-05 | stale |
 
 ## Jurisdictions in this folder
 

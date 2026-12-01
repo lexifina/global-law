@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-cusco-law](https://github.com/lexifina/peru-cusco-law/tree/main) | 205 acts, 205 dated versions from 2009-04-20 to 2026-10-03; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | current |
+| `acts` | [peru-cusco-law](https://github.com/lexifina/peru-cusco-law/tree/main) | 205 acts, 205 dated versions from 2009-04-20 to 2026-10-03; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |

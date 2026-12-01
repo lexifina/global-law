@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [burkina-faso-law](https://github.com/lexifina/burkina-faso-law/tree/main) | 1 acts, 1 dated versions from 2015-11-26 to 2015-11-26; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |
+| `acts` | [burkina-faso-law](https://github.com/lexifina/burkina-faso-law/tree/main) | 1 acts, 1 dated versions from 2015-11-26 to 2015-11-26; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |

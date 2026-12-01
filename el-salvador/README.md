@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [el-salvador-law](https://github.com/lexifina/el-salvador-law/tree/main) | 951 acts, 951 dated versions from 1934-11-23 to 2026-11-03; each act as enacted, later changes not applied | as-enacted | 2026-11-03 | stale |
+| `national/acts` | [el-salvador-law](https://github.com/lexifina/el-salvador-law/tree/main) | 1532 acts, 1532 dated versions from 1934-11-23 to 2026-11-03; each act as enacted, later changes not applied | as-enacted | 2026-11-03 | stale |
 
 ## Jurisdictions in this folder
 
