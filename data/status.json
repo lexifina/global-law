@@ -1,15 +1,15 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T21:54:53Z",
+ "generated": "2026-12-01T21:55:31Z",
  "updates": "running",
- "last_pass": "2026-12-01T21:54:53Z",
+ "last_pass": "2026-12-01T21:55:31Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T21:54:53Z",
- "last_published": "2026-12-01T21:54:53Z",
+ "last_successful_pass": "2026-12-01T21:55:31Z",
+ "last_published": "2026-12-01T21:55:31Z",
  "published_last_24h": {
-  "commits": 446,
-  "corpora_moved": 18,
-  "corpora_added": 6
+  "commits": 442,
+  "corpora_moved": 12,
+  "corpora_added": 5
  },
  "held_back": [
   "aland-caselaw",
@@ -149,7 +149,6 @@
   "united-states-kansas-law",
   "united-states-louisiana-law",
   "united-states-new-jersey-constitution-law",
-  "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
@@ -159,7 +158,6 @@
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
   "united-states-puerto-rico-law",
-  "united-states-rhode-island-law",
   "united-states-south-dakota-law",
   "united-states-tennessee-law",
   "united-states-texas-law",
@@ -865,11 +863,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-jersey-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-new-jersey-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -911,11 +904,6 @@
   },
   {
    "corpus": "united-states-puerto-rico-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-rhode-island-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1006,10 +994,10 @@
   }
  ],
  "freshness": {
-  "current": 488,
-  "pending-change": 85,
+  "current": 489,
+  "pending-change": 83,
   "stale": 408,
-  "unverified": 17,
+  "unverified": 18,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
