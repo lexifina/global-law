@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T23:04:06Z",
+ "generated": "2026-12-01T23:06:25Z",
  "updates": "running",
- "last_pass": "2026-12-01T23:04:06Z",
+ "last_pass": "2026-12-01T23:06:25Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T23:04:06Z",
- "last_published": "2026-12-01T23:04:06Z",
+ "last_successful_pass": "2026-12-01T23:06:25Z",
+ "last_published": "2026-12-01T23:06:25Z",
  "published_last_24h": {
-  "commits": 495,
-  "corpora_moved": 14,
+  "commits": 494,
+  "corpora_moved": 16,
   "corpora_added": 7
  },
  "held_back": [
@@ -125,7 +125,9 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-alabama-law",
+  "united-states-alaska-law",
   "united-states-american-samoa-law",
+  "united-states-arizona-law",
   "united-states-arkansas-law",
   "united-states-bankruptcy-caselaw",
   "united-states-ca5-caselaw",
@@ -135,9 +137,15 @@
   "united-states-ca9-district-caselaw",
   "united-states-cadc-caselaw",
   "united-states-cadc-district-caselaw",
+  "united-states-california-appellate-caselaw",
+  "united-states-california-caselaw",
   "united-states-california-constitution-law",
+  "united-states-california-law",
+  "united-states-california-other-courts-caselaw",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
+  "united-states-colorado-caselaw",
+  "united-states-connecticut-appellate-caselaw",
   "united-states-delaware-regulations-law",
   "united-states-delaware-session-laws-law",
   "united-states-district-of-columbia-regulations-law",
@@ -149,13 +157,13 @@
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
-  "united-states-massachusetts-law",
-  "united-states-michigan-law",
   "united-states-missouri-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
+  "united-states-new-york-other-courts-caselaw",
+  "united-states-north-carolina-appellate-caselaw",
   "united-states-north-carolina-law",
   "united-states-north-carolina-other-courts-caselaw",
   "united-states-north-carolina-regulations-law",
@@ -759,7 +767,17 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-alaska-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-american-samoa-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-arizona-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -809,8 +827,28 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-california-appellate-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-california-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-california-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-california-other-courts-caselaw",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -821,6 +859,16 @@
   {
    "corpus": "united-states-california-session-laws-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-colorado-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-connecticut-appellate-caselaw",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -879,16 +927,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-massachusetts-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-michigan-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-missouri-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -911,6 +949,16 @@
   {
    "corpus": "united-states-new-york-city-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-york-other-courts-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-north-carolina-appellate-caselaw",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1090,9 +1138,9 @@
   }
  ],
  "freshness": {
-  "current": 500,
-  "pending-change": 101,
-  "stale": 389,
+  "current": 497,
+  "pending-change": 109,
+  "stale": 384,
   "unverified": 14,
   "source-unavailable": 1
  },
