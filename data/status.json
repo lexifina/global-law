@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T08:35:16Z",
+ "generated": "2026-12-01T08:36:51Z",
  "updates": "running",
- "last_pass": "2026-12-01T08:35:16Z",
+ "last_pass": "2026-12-01T08:36:51Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T08:35:16Z",
- "last_published": "2026-12-01T08:35:16Z",
+ "last_successful_pass": "2026-12-01T08:36:51Z",
+ "last_published": "2026-12-01T08:36:51Z",
  "published_last_24h": {
-  "commits": 501,
+  "commits": 502,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -62,7 +62,6 @@
   "gabon-law",
   "gabon-law-caselaw",
   "gambia-law-caselaw",
-  "germany-bremen-law",
   "germany-law",
   "ghana-law",
   "gibraltar-law-caselaw",
@@ -494,11 +493,6 @@
   {
    "corpus": "gambia-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "germany-bremen-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1038,7 +1032,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1408,8 +1402,8 @@
   }
  ],
  "freshness": {
-  "current": 457,
-  "pending-change": 106,
+  "current": 458,
+  "pending-change": 105,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
