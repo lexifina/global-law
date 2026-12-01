@@ -4534,10 +4534,13 @@ def capture_day(corpus: str) -> tuple[str, int, int] | None:
 # caveats, never silently.
 _LAW_KINDS = {'', 'law', 'decree', 'amendment', 'act', 'amending law', 'lov', 'lbk', 'laki', 'ustawa', 'zakon',
               'rozporządzenie', 'legal notice', 'ordinance', 'several', 'enacted', 'original', 'version', 'repeal',
-              'asmade', 'as made', 'disallow'}  # Australia's Register: an instrument as made; a disallowance
+              'asmade', 'as made', 'disallow',  # Australia's Register: an instrument as made; a disallowance
+              # the US fleet's records (2026-12): a rule, court rule or presidential document as adopted or signed
+              'rule', 'final-rule', 'court-rule', 'executive-order', 'proclamation', 'presidential-document'}
 _START_KINDS = {'baseline', 'consolidated', 'current', 'current-only', 'current-text', 'publisher', 'consolidation',
                 'first published version (publisher)', 'tekst jednolity (current text)',
-                'start'}  # start: Liechtenstein's oldest version available of an act, the history before it to come
+                'start',  # start: Liechtenstein's oldest version available of an act, the history before it to come
+                'snapshot'}  # snapshot: the US fleet's current text as a publisher gives it, dated by its currency note
 _UNCREDITED_KINDS = {'unexplained', 'change no law explains', 'republication', 'obwieszczenie'}
 _COURT_KINDS = {'orzeczenie', 'nález',  # rulings of the Polish and Slovak constitutional courts
                 'acordao', 'acórdão', 'decisao', 'decisão'}  # brazil-law's court decisions (tribunais/)

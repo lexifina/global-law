@@ -2566,6 +2566,16 @@ class KindWords(unittest.TestCase):
         finally:
             law.close_readers()
 
+    def test_us_fleet_kinds_are_known(self):
+        law = self.t.law()
+        try:
+            self.assertEqual(law.kind_of('snapshot'), ('baseline', None))
+            for k in ('session-law', 'rule', 'final-rule', 'court-rule', 'executive-order', 'proclamation',
+                      'presidential-document', 'constitution', 'amendment', 'repeal'):
+                self.assertEqual(law.kind_of(k), ('law', None), k)
+        finally:
+            law.close_readers()
+
     def test_laws_lists_no_publisher(self):
         out, err, code = self.t.cli('laws', '2000-01-01', '2026-12-31', 'au')
         self.assertEqual(code, 0, err)
