@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:32:26Z",
+ "generated": "2026-12-01T22:33:34Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:32:26Z",
+ "last_pass": "2026-12-01T22:33:34Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:32:26Z",
- "last_published": "2026-12-01T22:32:26Z",
+ "last_successful_pass": "2026-12-01T22:33:34Z",
+ "last_published": "2026-12-01T22:33:34Z",
  "published_last_24h": {
-  "commits": 444,
+  "commits": 446,
   "corpora_moved": 14,
   "corpora_added": 7
  },
@@ -130,8 +130,6 @@
   "united-states-american-samoa-law",
   "united-states-arkansas-law",
   "united-states-bankruptcy-caselaw",
-  "united-states-ca1-caselaw",
-  "united-states-ca1-district-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-law",
   "united-states-california-regulations-law",
@@ -770,16 +768,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-ca1-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-ca1-district-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -1007,8 +995,8 @@
  ],
  "freshness": {
   "current": 505,
-  "pending-change": 87,
-  "stale": 398,
+  "pending-change": 85,
+  "stale": 400,
   "unverified": 14,
   "source-unavailable": 1
  },
