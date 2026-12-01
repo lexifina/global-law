@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:40:26Z",
+ "generated": "2026-12-01T22:43:31Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:40:26Z",
+ "last_pass": "2026-12-01T22:43:31Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:40:26Z",
- "last_published": "2026-12-01T22:40:26Z",
+ "last_successful_pass": "2026-12-01T22:43:31Z",
+ "last_published": "2026-12-01T22:43:31Z",
  "published_last_24h": {
-  "commits": 455,
-  "corpora_moved": 14,
+  "commits": 452,
+  "corpora_moved": 25,
   "corpora_added": 7
  },
  "held_back": [
@@ -132,11 +132,10 @@
   "united-states-bankruptcy-caselaw",
   "united-states-ca2-district-caselaw",
   "united-states-ca3-caselaw",
+  "united-states-ca5-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
-  "united-states-colorado-law",
-  "united-states-connecticut-law",
   "united-states-delaware-law",
   "united-states-delaware-regulations-law",
   "united-states-delaware-session-laws-law",
@@ -151,10 +150,8 @@
   "united-states-guam-session-laws-law",
   "united-states-illinois-law",
   "united-states-indiana-constitution-law",
-  "united-states-indiana-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
-  "united-states-kentucky-law",
   "united-states-maine-law",
   "united-states-maryland-law",
   "united-states-massachusetts-law",
@@ -162,24 +159,42 @@
   "united-states-minnesota-law",
   "united-states-mississippi-law",
   "united-states-missouri-law",
+  "united-states-montana-law",
+  "united-states-nebraska-law",
+  "united-states-nevada-law",
+  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
+  "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
+  "united-states-new-york-law",
+  "united-states-north-carolina-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
+  "united-states-north-dakota-law",
   "united-states-northern-mariana-islands-constitution-law",
+  "united-states-northern-mariana-islands-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
+  "united-states-ohio-law",
+  "united-states-oklahoma-law",
+  "united-states-oregon-law",
+  "united-states-pennsylvania-law",
+  "united-states-south-carolina-law",
+  "united-states-south-dakota-law",
+  "united-states-tennessee-caselaw",
+  "united-states-tennessee-law",
+  "united-states-texas-appellate-caselaw",
+  "united-states-texas-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-appellate-caselaw",
   "united-states-utah-constitution-law",
+  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
-  "united-states-vermont-caselaw",
   "united-states-virgin-islands-caselaw",
-  "united-states-virgin-islands-other-courts-caselaw",
   "united-states-virginia-other-courts-caselaw",
   "united-states-wyoming-caselaw",
   "uruguay-law-caselaw",
@@ -789,6 +804,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-ca5-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -801,16 +821,6 @@
   {
    "corpus": "united-states-california-session-laws-law",
    "reason": "held-by-maintainers",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-colorado-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-connecticut-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -884,11 +894,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-indiana-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-indiana-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -896,11 +901,6 @@
   {
    "corpus": "united-states-indiana-session-laws-law",
    "reason": "held-by-maintainers",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-kentucky-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -939,8 +939,33 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-montana-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-nebraska-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-nevada-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-hampshire-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-jersey-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -959,6 +984,16 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-new-york-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-north-carolina-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-north-carolina-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -969,8 +1004,18 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-north-dakota-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-northern-mariana-islands-constitution-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-northern-mariana-islands-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -981,6 +1026,56 @@
   {
    "corpus": "united-states-northern-mariana-islands-session-laws-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-ohio-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-oklahoma-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-oregon-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-pennsylvania-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-south-carolina-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-south-dakota-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-tennessee-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-tennessee-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-texas-appellate-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-texas-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1004,6 +1099,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-utah-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-utah-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -1014,17 +1114,7 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-vermont-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-virgin-islands-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-virgin-islands-other-courts-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1060,9 +1150,9 @@
   }
  ],
  "freshness": {
-  "current": 495,
-  "pending-change": 96,
-  "stale": 399,
+  "current": 481,
+  "pending-change": 111,
+  "stale": 398,
   "unverified": 14,
   "source-unavailable": 1
  },
