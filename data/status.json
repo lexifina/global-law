@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T00:47:13Z",
+ "generated": "2026-12-01T00:49:36Z",
  "updates": "running",
- "last_pass": "2026-12-01T00:47:13Z",
+ "last_pass": "2026-12-01T00:49:36Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T00:47:13Z",
- "last_published": "2026-12-01T00:47:13Z",
+ "last_successful_pass": "2026-12-01T00:49:36Z",
+ "last_published": "2026-12-01T00:49:36Z",
  "published_last_24h": {
-  "commits": 298,
+  "commits": 299,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -134,7 +134,6 @@
   "republic-of-congo-law-caselaw",
   "russia-law",
   "russia-law-caselaw",
-  "russia-leningrad-oblast-law",
   "russia-mordovia-law",
   "russia-pskov-law",
   "rwanda-law-caselaw",
@@ -379,7 +378,7 @@
   },
   {
    "corpus": "burkina-faso-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -863,11 +862,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-leningrad-oblast-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-mordovia-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1044,7 +1038,7 @@
   },
   {
    "corpus": "united-states-alaska-law",
-   "reason": "not-fast-forward",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1299,7 +1293,7 @@
   },
   {
    "corpus": "united-states-northern-mariana-islands-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1354,7 +1348,7 @@
   },
   {
    "corpus": "united-states-utah-constitution-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1364,7 +1358,7 @@
   },
   {
    "corpus": "united-states-utah-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1444,8 +1438,8 @@
   }
  ],
  "freshness": {
-  "current": 456,
-  "pending-change": 112,
+  "current": 457,
+  "pending-change": 111,
   "stale": 409,
   "unverified": 13,
   "source-unavailable": 1
