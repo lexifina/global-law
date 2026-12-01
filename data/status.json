@@ -1,15 +1,15 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T21:58:47Z",
+ "generated": "2026-12-01T22:00:25Z",
  "updates": "running",
- "last_pass": "2026-12-01T21:58:47Z",
+ "last_pass": "2026-12-01T22:00:25Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T21:58:47Z",
- "last_published": "2026-12-01T21:58:47Z",
+ "last_successful_pass": "2026-12-01T22:00:25Z",
+ "last_published": "2026-12-01T22:00:25Z",
  "published_last_24h": {
-  "commits": 447,
-  "corpora_moved": 12,
-  "corpora_added": 6
+  "commits": 444,
+  "corpora_moved": 14,
+  "corpora_added": 7
  },
  "held_back": [
   "aland-caselaw",
@@ -134,10 +134,8 @@
   "united-states-delaware-session-laws-law",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
-  "united-states-florida-law",
   "united-states-florida-regulations-law",
   "united-states-florida-session-laws-law",
-  "united-states-georgia-law",
   "united-states-guam-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
@@ -782,11 +780,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-florida-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-florida-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -794,11 +787,6 @@
   {
    "corpus": "united-states-florida-session-laws-law",
    "reason": "held-by-maintainers",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-georgia-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -958,8 +946,8 @@
   }
  ],
  "freshness": {
-  "current": 492,
-  "pending-change": 79,
+  "current": 494,
+  "pending-change": 77,
   "stale": 409,
   "unverified": 18,
   "source-unavailable": 1
