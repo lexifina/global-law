@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:57:48Z",
+ "generated": "2026-12-01T23:00:27Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:57:48Z",
+ "last_pass": "2026-12-01T23:00:27Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:57:48Z",
- "last_published": "2026-12-01T22:57:48Z",
+ "last_successful_pass": "2026-12-01T23:00:27Z",
+ "last_published": "2026-12-01T23:00:27Z",
  "published_last_24h": {
   "commits": 484,
-  "corpora_moved": 14,
+  "corpora_moved": 22,
   "corpora_added": 7
  },
  "held_back": [
@@ -132,6 +132,9 @@
   "united-states-ca7-caselaw",
   "united-states-ca8-caselaw",
   "united-states-ca9-caselaw",
+  "united-states-ca9-district-caselaw",
+  "united-states-cadc-caselaw",
+  "united-states-cadc-district-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -146,12 +149,9 @@
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
-  "united-states-maryland-law",
   "united-states-massachusetts-law",
   "united-states-michigan-law",
   "united-states-missouri-law",
-  "united-states-nevada-law",
-  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
@@ -159,16 +159,19 @@
   "united-states-new-york-city-law",
   "united-states-new-york-law",
   "united-states-north-carolina-law",
+  "united-states-north-carolina-other-courts-caselaw",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
+  "united-states-north-dakota-caselaw",
+  "united-states-northern-mariana-islands-caselaw",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
+  "united-states-ohio-appellate-caselaw",
   "united-states-ohio-law",
-  "united-states-oregon-other-courts-caselaw",
-  "united-states-pennsylvania-appellate-caselaw",
+  "united-states-ohio-other-courts-caselaw",
+  "united-states-oklahoma-caselaw",
   "united-states-pennsylvania-law",
-  "united-states-pennsylvania-other-courts-caselaw",
   "united-states-puerto-rico-appellate-caselaw",
   "united-states-puerto-rico-caselaw",
   "united-states-south-carolina-appellate-caselaw",
@@ -797,6 +800,21 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-ca9-district-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-cadc-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-cadc-district-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -867,11 +885,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-maryland-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-massachusetts-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -883,16 +896,6 @@
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-nevada-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-new-hampshire-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -932,6 +935,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-north-carolina-other-courts-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-north-carolina-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -939,6 +947,16 @@
   {
    "corpus": "united-states-north-carolina-session-laws-law",
    "reason": "held-by-maintainers",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-north-dakota-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-northern-mariana-islands-caselaw",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -957,27 +975,27 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-ohio-appellate-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
    "corpus": "united-states-ohio-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-oregon-other-courts-caselaw",
+   "corpus": "united-states-ohio-other-courts-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-pennsylvania-appellate-caselaw",
+   "corpus": "united-states-oklahoma-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-pennsylvania-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-pennsylvania-other-courts-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1109,8 +1127,8 @@
  ],
  "freshness": {
   "current": 495,
-  "pending-change": 104,
-  "stale": 391,
+  "pending-change": 107,
+  "stale": 388,
   "unverified": 14,
   "source-unavailable": 1
  },
