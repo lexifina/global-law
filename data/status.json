@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T21:28:44Z",
+ "generated": "2026-12-01T21:29:48Z",
  "updates": "running",
- "last_pass": "2026-12-01T21:28:44Z",
+ "last_pass": "2026-12-01T21:29:48Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T21:28:44Z",
- "last_published": "2026-12-01T21:28:44Z",
+ "last_successful_pass": "2026-12-01T21:29:48Z",
+ "last_published": "2026-12-01T21:29:48Z",
  "published_last_24h": {
-  "commits": 420,
-  "corpora_moved": 10,
+  "commits": 422,
+  "corpora_moved": 9,
   "corpora_added": 2
  },
  "held_back": [
@@ -172,7 +172,6 @@
   "united-states-virgin-islands-law",
   "united-states-virginia-law",
   "united-states-washington-law",
-  "united-states-wyoming-law",
   "uruguay-law-caselaw",
   "yemen-law",
   "zambia-law-caselaw",
@@ -721,7 +720,7 @@
   },
   {
    "corpus": "uganda-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -980,11 +979,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-wyoming-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "uruguay-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -1006,8 +1000,8 @@
   }
  ],
  "freshness": {
-  "current": 488,
-  "pending-change": 81,
+  "current": 489,
+  "pending-change": 80,
   "stale": 410,
   "unverified": 19,
   "source-unavailable": 1
