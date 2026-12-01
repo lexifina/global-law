@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T06:41:07Z",
+ "generated": "2026-12-01T06:43:19Z",
  "updates": "running",
- "last_pass": "2026-12-01T06:41:07Z",
+ "last_pass": "2026-12-01T06:43:19Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T06:41:07Z",
- "last_published": "2026-12-01T06:41:07Z",
+ "last_successful_pass": "2026-12-01T06:43:19Z",
+ "last_published": "2026-12-01T06:43:19Z",
  "published_last_24h": {
-  "commits": 384,
-  "corpora_moved": 11,
+  "commits": 389,
+  "corpora_moved": 10,
   "corpora_added": 1
  },
  "held_back": [
@@ -142,8 +142,6 @@
   "russia-kabardino-balkaria-law",
   "russia-kaliningrad-law",
   "russia-kalmykia-law",
-  "russia-kaluga-law",
-  "russia-karelia-law",
   "russia-kemerovo-law",
   "russia-khabarovsk-law",
   "russia-khakassia-law",
@@ -208,14 +206,12 @@
   "spain-la-rioja-law",
   "spain-law",
   "spain-madrid-law",
-  "spain-melilla-law",
   "spain-murcia-law",
   "spain-navarre-law",
   "sri-lanka-law-caselaw",
   "sudan-law",
   "suriname-law-caselaw",
   "switzerland-menzingen-city-law",
-  "switzerland-obwalden-law",
   "syria-law",
   "tanzania-law-caselaw",
   "timor-leste-law-caselaw",
@@ -960,16 +956,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-kaluga-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-karelia-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-kemerovo-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1290,11 +1276,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "spain-melilla-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "spain-murcia-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1322,11 +1303,6 @@
   {
    "corpus": "switzerland-menzingen-city-law",
    "reason": "check-failed",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "switzerland-obwalden-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1416,7 +1392,7 @@
   },
   {
    "corpus": "united-states-california-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1786,8 +1762,8 @@
   }
  ],
  "freshness": {
-  "current": 394,
-  "pending-change": 169,
+  "current": 398,
+  "pending-change": 165,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
