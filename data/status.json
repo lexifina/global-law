@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T07:53:36Z",
+ "generated": "2026-12-01T07:55:31Z",
  "updates": "running",
- "last_pass": "2026-12-01T07:53:36Z",
+ "last_pass": "2026-12-01T07:55:31Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T07:53:36Z",
- "last_published": "2026-12-01T07:53:36Z",
+ "last_successful_pass": "2026-12-01T07:55:31Z",
+ "last_published": "2026-12-01T07:55:31Z",
  "published_last_24h": {
-  "commits": 466,
-  "corpora_moved": 9,
+  "commits": 469,
+  "corpora_moved": 8,
   "corpora_added": 1
  },
  "held_back": [
@@ -144,8 +144,6 @@
   "russia-ryazan-law",
   "russia-saint-petersburg-law",
   "russia-saratov-law",
-  "russia-smolensk-law",
-  "russia-tatarstan-law",
   "russia-tyumen-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
@@ -939,16 +937,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-smolensk-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-tatarstan-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-tyumen-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1420,7 +1408,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1600,8 +1588,8 @@
   }
  ],
  "freshness": {
-  "current": 425,
-  "pending-change": 138,
+  "current": 427,
+  "pending-change": 136,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
