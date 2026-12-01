@@ -13,11 +13,11 @@ and publishes the result below.
 
 | | |
 | --- | --- |
-| Last 24 hours | 468 commits: 22 corpus updates, 7 corpora added |
+| Last 24 hours | 478 commits: 14 corpus updates, 7 corpora added |
 | Last successful pass | 2026-12-01 22:49 UTC |
-| Not pinned yet | `austria-bundesverwaltungsgericht-caselaw` (held by the maintainers, since 2026-11-07), `austria-justiz-caselaw` (held by the maintainers, since 2026-11-07), `austria-landesverwaltungsgerichte-caselaw` (held by the maintainers, since 2026-11-07), `austria-oberster-gerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verfassungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verwaltungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26) and 185 more |
+| Not pinned yet | `austria-bundesverwaltungsgericht-caselaw` (held by the maintainers, since 2026-11-07), `austria-justiz-caselaw` (held by the maintainers, since 2026-11-07), `austria-landesverwaltungsgerichte-caselaw` (held by the maintainers, since 2026-11-07), `austria-oberster-gerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verfassungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verwaltungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26) and 183 more |
 | Official sources not answering | Portalul legislativ (legislatie.just.ro), Ministerul Justiției (`romania/national/acts`, since 2026-11-08) |
-| Freshness | 486 of 1005 corpora current, 389 stale, 14 unverified ([FRESHNESS.md](../FRESHNESS.md)) |
+| Freshness | 486 of 1005 corpora current, 391 stale, 14 unverified ([FRESHNESS.md](../FRESHNESS.md)) |
 <!-- /status-summary -->
 
 ## What each pass does

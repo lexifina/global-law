@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:49:12Z",
+ "generated": "2026-12-01T22:49:50Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:49:12Z",
+ "last_pass": "2026-12-01T22:49:50Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:49:12Z",
- "last_published": "2026-12-01T22:49:12Z",
+ "last_successful_pass": "2026-12-01T22:49:50Z",
+ "last_published": "2026-12-01T22:49:50Z",
  "published_last_24h": {
-  "commits": 468,
-  "corpora_moved": 22,
+  "commits": 478,
+  "corpora_moved": 14,
   "corpora_added": 7
  },
  "held_back": [
@@ -176,8 +176,6 @@
   "united-states-pennsylvania-other-courts-caselaw",
   "united-states-puerto-rico-appellate-caselaw",
   "united-states-puerto-rico-caselaw",
-  "united-states-rhode-island-caselaw",
-  "united-states-rhode-island-other-courts-caselaw",
   "united-states-south-carolina-appellate-caselaw",
   "united-states-south-carolina-caselaw",
   "united-states-south-carolina-law",
@@ -1028,16 +1026,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-rhode-island-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-rhode-island-other-courts-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-south-carolina-appellate-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1175,8 +1163,8 @@
  ],
  "freshness": {
   "current": 486,
-  "pending-change": 115,
-  "stale": 389,
+  "pending-change": 113,
+  "stale": 391,
   "unverified": 14,
   "source-unavailable": 1
  },
