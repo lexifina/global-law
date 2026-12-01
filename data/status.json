@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T23:08:45Z",
+ "generated": "2026-12-01T23:10:23Z",
  "updates": "running",
- "last_pass": "2026-12-01T23:08:45Z",
+ "last_pass": "2026-12-01T23:10:23Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T23:08:45Z",
- "last_published": "2026-12-01T23:08:45Z",
+ "last_successful_pass": "2026-12-01T23:10:23Z",
+ "last_published": "2026-12-01T23:10:23Z",
  "published_last_24h": {
-  "commits": 499,
+  "commits": 501,
   "corpora_moved": 14,
   "corpora_added": 7
  },
@@ -137,10 +137,8 @@
   "united-states-ca9-district-caselaw",
   "united-states-cadc-caselaw",
   "united-states-cadc-district-caselaw",
-  "united-states-california-appellate-caselaw",
   "united-states-california-caselaw",
   "united-states-california-constitution-law",
-  "united-states-california-other-courts-caselaw",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-colorado-caselaw",
@@ -822,11 +820,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-california-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-california-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -834,11 +827,6 @@
   {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-california-other-courts-caselaw",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1109,8 +1097,8 @@
  ],
  "freshness": {
   "current": 499,
-  "pending-change": 104,
-  "stale": 387,
+  "pending-change": 102,
+  "stale": 389,
   "unverified": 14,
   "source-unavailable": 1
  },
