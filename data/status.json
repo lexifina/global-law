@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T08:32:15Z",
+ "generated": "2026-12-01T08:33:43Z",
  "updates": "running",
- "last_pass": "2026-12-01T08:32:15Z",
+ "last_pass": "2026-12-01T08:33:43Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T08:32:15Z",
- "last_published": "2026-12-01T08:32:15Z",
+ "last_successful_pass": "2026-12-01T08:33:43Z",
+ "last_published": "2026-12-01T08:33:43Z",
  "published_last_24h": {
-  "commits": 499,
+  "commits": 500,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -133,7 +133,6 @@
   "republic-of-congo-law-caselaw",
   "russia-law",
   "russia-law-caselaw",
-  "russia-tyumen-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
   "saint-kitts-and-nevis-law-caselaw",
@@ -854,11 +853,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-tyumen-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "rwanda-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -1420,8 +1414,8 @@
   }
  ],
  "freshness": {
-  "current": 455,
-  "pending-change": 108,
+  "current": 456,
+  "pending-change": 107,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
