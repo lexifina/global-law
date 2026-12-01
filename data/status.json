@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T06:47:42Z",
+ "generated": "2026-12-01T06:49:28Z",
  "updates": "running",
- "last_pass": "2026-12-01T06:47:42Z",
+ "last_pass": "2026-12-01T06:49:28Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T06:47:42Z",
- "last_published": "2026-12-01T06:47:42Z",
+ "last_successful_pass": "2026-12-01T06:49:28Z",
+ "last_published": "2026-12-01T06:49:28Z",
  "published_last_24h": {
-  "commits": 397,
+  "commits": 401,
   "corpora_moved": 10,
   "corpora_added": 1
  },
@@ -155,8 +155,6 @@
   "russia-mordovia-law",
   "russia-murmansk-law",
   "russia-nizhny-novgorod-law",
-  "russia-omsk-law",
-  "russia-primorsky-law",
   "russia-pskov-law",
   "russia-rostov-law",
   "russia-ryazan-law",
@@ -172,9 +170,7 @@
   "russia-tyumen-law",
   "russia-udmurtia-law",
   "russia-vladimir-law",
-  "russia-volgograd-law",
   "russia-voronezh-law",
-  "russia-yamalo-nenets-law",
   "russia-yaroslavl-law",
   "russia-zabaykalsky-law",
   "rwanda-law-caselaw",
@@ -1014,16 +1010,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-omsk-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-primorsky-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-pskov-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1099,17 +1085,7 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-volgograd-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "russia-voronezh-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-yamalo-nenets-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -1720,8 +1696,8 @@
   }
  ],
  "freshness": {
-  "current": 405,
-  "pending-change": 158,
+  "current": 409,
+  "pending-change": 154,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
