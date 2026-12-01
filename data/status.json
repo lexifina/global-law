@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T06:26:53Z",
+ "generated": "2026-12-01T06:28:52Z",
  "updates": "running",
- "last_pass": "2026-12-01T06:26:53Z",
+ "last_pass": "2026-12-01T06:28:52Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T06:26:53Z",
- "last_published": "2026-12-01T06:26:53Z",
+ "last_successful_pass": "2026-12-01T06:28:52Z",
+ "last_published": "2026-12-01T06:28:52Z",
  "published_last_24h": {
-  "commits": 357,
+  "commits": 358,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -56,6 +56,7 @@
   "egypt-law",
   "equatorial-guinea-law",
   "equatorial-guinea-law-caselaw",
+  "estonia-law",
   "eswatini-law",
   "ethiopia-law-caselaw",
   "france-law",
@@ -131,7 +132,6 @@
   "republic-of-congo-law-caselaw",
   "russia-law",
   "russia-law-caselaw",
-  "russia-volgograd-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
   "saint-kitts-and-nevis-law-caselaw",
@@ -461,6 +461,11 @@
   {
    "corpus": "equatorial-guinea-law-caselaw",
    "reason": "check-failed",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "estonia-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -839,11 +844,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-volgograd-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "rwanda-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -1210,7 +1210,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
