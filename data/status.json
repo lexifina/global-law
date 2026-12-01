@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T01:02:07Z",
+ "generated": "2026-12-01T01:15:15Z",
  "updates": "running",
- "last_pass": "2026-12-01T01:02:07Z",
+ "last_pass": "2026-12-01T01:15:15Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T01:02:07Z",
- "last_published": "2026-12-01T01:02:07Z",
+ "last_successful_pass": "2026-12-01T01:15:15Z",
+ "last_published": "2026-12-01T01:15:15Z",
  "published_last_24h": {
-  "commits": 300,
+  "commits": 301,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -117,7 +117,6 @@
   "new-zealand-law",
   "new-zealand-law-caselaw",
   "nicaragua-law-caselaw",
-  "niger-law",
   "niger-law-caselaw",
   "nigeria-law",
   "nigeria-law-caselaw",
@@ -417,7 +416,7 @@
   },
   {
    "corpus": "comoros-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -447,7 +446,7 @@
   },
   {
    "corpus": "dominican-republic-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -472,7 +471,7 @@
   },
   {
    "corpus": "equatorial-guinea-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -482,7 +481,7 @@
   },
   {
    "corpus": "ethiopia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -547,7 +546,7 @@
   },
   {
    "corpus": "guinea-bissau-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -776,11 +775,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "niger-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "niger-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -892,7 +886,7 @@
   },
   {
    "corpus": "saint-vincent-and-the-grenadines-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -967,7 +961,7 @@
   },
   {
    "corpus": "tanzania-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1217,7 +1211,7 @@
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1287,7 +1281,7 @@
   },
   {
    "corpus": "united-states-northern-mariana-islands-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1307,7 +1301,7 @@
   },
   {
    "corpus": "united-states-pennsylvania-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1327,7 +1321,7 @@
   },
   {
    "corpus": "united-states-tennessee-law",
-   "reason": "check-running",
+   "reason": "not-fast-forward",
    "since": "2026-12-01"
   },
   {
@@ -1347,12 +1341,12 @@
   },
   {
    "corpus": "united-states-utah-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-utah-session-laws-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1433,8 +1427,8 @@
  ],
  "freshness": {
   "current": 458,
-  "pending-change": 110,
-  "stale": 409,
+  "pending-change": 109,
+  "stale": 410,
   "unverified": 13,
   "source-unavailable": 1
  },
