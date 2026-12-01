@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T06:19:30Z",
+ "generated": "2026-12-01T06:21:02Z",
  "updates": "running",
- "last_pass": "2026-12-01T06:19:30Z",
+ "last_pass": "2026-12-01T06:21:02Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T06:19:30Z",
- "last_published": "2026-12-01T06:19:30Z",
+ "last_successful_pass": "2026-12-01T06:21:02Z",
+ "last_published": "2026-12-01T06:21:02Z",
  "published_last_24h": {
-  "commits": 351,
+  "commits": 352,
   "corpora_moved": 7,
   "corpora_added": 1
  },
@@ -131,7 +131,8 @@
   "republic-of-congo-law-caselaw",
   "russia-law",
   "russia-law-caselaw",
-  "russia-tver-law",
+  "russia-tyumen-law",
+  "russia-udmurtia-law",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law",
   "saint-kitts-and-nevis-law-caselaw",
@@ -146,6 +147,7 @@
   "somalia-law",
   "south-africa-law-caselaw",
   "south-korea-law-caselaw",
+  "spain-law",
   "sri-lanka-law-caselaw",
   "sudan-law",
   "suriname-law-caselaw",
@@ -839,7 +841,12 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "russia-tver-law",
+   "corpus": "russia-tyumen-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "russia-udmurtia-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -911,6 +918,11 @@
   {
    "corpus": "south-korea-law-caselaw",
    "reason": "check-failed",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "spain-law",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1390,8 +1402,8 @@
   }
  ],
  "freshness": {
-  "current": 460,
-  "pending-change": 103,
+  "current": 458,
+  "pending-change": 105,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
