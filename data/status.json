@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T15:19:15Z",
+ "generated": "2026-12-01T15:21:06Z",
  "updates": "running",
- "last_pass": "2026-12-01T15:19:15Z",
+ "last_pass": "2026-12-01T15:21:06Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T15:19:15Z",
- "last_published": "2026-12-01T15:19:15Z",
+ "last_successful_pass": "2026-12-01T15:21:06Z",
+ "last_published": "2026-12-01T15:21:06Z",
  "published_last_24h": {
-  "commits": 513,
-  "corpora_moved": 8,
+  "commits": 515,
+  "corpora_moved": 9,
   "corpora_added": 1
  },
  "held_back": [
@@ -146,8 +146,6 @@
   "south-africa-law-caselaw",
   "south-korea-law-caselaw",
   "spain-basque-country-law",
-  "spain-canary-islands-law",
-  "spain-catalonia-law",
   "sri-lanka-law-caselaw",
   "sudan-law",
   "suriname-law-caselaw",
@@ -920,16 +918,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "spain-canary-islands-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "spain-catalonia-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "sri-lanka-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-01"
@@ -1306,7 +1294,7 @@
   },
   {
    "corpus": "united-states-pennsylvania-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1426,8 +1414,8 @@
   }
  ],
  "freshness": {
-  "current": 463,
-  "pending-change": 110,
+  "current": 465,
+  "pending-change": 108,
   "stale": 408,
   "unverified": 18,
   "source-unavailable": 1
