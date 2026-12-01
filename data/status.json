@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T22:54:54Z",
+ "generated": "2026-12-01T22:55:32Z",
  "updates": "running",
- "last_pass": "2026-12-01T22:54:54Z",
+ "last_pass": "2026-12-01T22:55:32Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T22:54:54Z",
- "last_published": "2026-12-01T22:54:54Z",
+ "last_successful_pass": "2026-12-01T22:55:32Z",
+ "last_published": "2026-12-01T22:55:32Z",
  "published_last_24h": {
-  "commits": 479,
-  "corpora_moved": 17,
+  "commits": 484,
+  "corpora_moved": 14,
   "corpora_added": 7
  },
  "held_back": [
@@ -187,8 +187,6 @@
   "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
-  "united-states-vermont-law",
-  "united-states-virgin-islands-caselaw",
   "united-states-virginia-law",
   "united-states-virginia-other-courts-caselaw",
   "united-states-washington-law",
@@ -1078,16 +1076,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-vermont-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-virgin-islands-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-virginia-law",
    "reason": "check-running",
    "since": "2026-12-01"
@@ -1144,9 +1132,9 @@
   }
  ],
  "freshness": {
-  "current": 490,
-  "pending-change": 110,
-  "stale": 390,
+  "current": 491,
+  "pending-change": 108,
+  "stale": 391,
   "unverified": 14,
   "source-unavailable": 1
  },
