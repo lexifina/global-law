@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-01T07:49:14Z",
+ "generated": "2026-12-01T07:51:15Z",
  "updates": "running",
- "last_pass": "2026-12-01T07:49:14Z",
+ "last_pass": "2026-12-01T07:51:15Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-01T07:49:14Z",
- "last_published": "2026-12-01T07:49:14Z",
+ "last_successful_pass": "2026-12-01T07:51:15Z",
+ "last_published": "2026-12-01T07:51:15Z",
  "published_last_24h": {
-  "commits": 463,
-  "corpora_moved": 7,
+  "commits": 464,
+  "corpora_moved": 8,
   "corpora_added": 1
  },
  "held_back": [
@@ -63,8 +63,10 @@
   "gabon-law",
   "gabon-law-caselaw",
   "gambia-law-caselaw",
-  "germany-bavaria-law",
+  "germany-brandenburg-law",
+  "germany-bremen-law",
   "germany-law",
+  "germany-north-rhine-westphalia-law",
   "ghana-law",
   "gibraltar-law-caselaw",
   "greece-law",
@@ -132,7 +134,6 @@
   "qatar-law",
   "republic-of-congo-law",
   "republic-of-congo-law-caselaw",
-  "russia-kemerovo-law",
   "russia-khakassia-law",
   "russia-kurgan-law",
   "russia-law",
@@ -535,12 +536,22 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "germany-bavaria-law",
+   "corpus": "germany-brandenburg-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "germany-bremen-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
   {
    "corpus": "germany-law",
+   "reason": "check-running",
+   "since": "2026-12-01"
+  },
+  {
+   "corpus": "germany-north-rhine-westphalia-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -877,11 +888,6 @@
   {
    "corpus": "republic-of-congo-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "russia-kemerovo-law",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1311,7 +1317,7 @@
   },
   {
    "corpus": "united-states-guam-session-laws-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1336,7 +1342,7 @@
   },
   {
    "corpus": "united-states-indiana-regulations-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1426,7 +1432,7 @@
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-01"
   },
   {
@@ -1606,8 +1612,8 @@
   }
  ],
  "freshness": {
-  "current": 424,
-  "pending-change": 139,
+  "current": 423,
+  "pending-change": 140,
   "stale": 414,
   "unverified": 13,
   "source-unavailable": 1
