@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T17:27:13Z",
+ "generated": "2026-12-02T17:47:55Z",
  "updates": "running",
- "last_pass": "2026-12-02T17:27:13Z",
+ "last_pass": "2026-12-02T17:47:55Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T17:27:13Z",
- "last_published": "2026-12-02T17:27:13Z",
+ "last_successful_pass": "2026-12-02T17:47:55Z",
+ "last_published": "2026-12-02T17:47:55Z",
  "published_last_24h": {
-  "commits": 1085,
-  "corpora_moved": 176,
+  "commits": 1089,
+  "corpora_moved": 184,
   "corpora_added": 93
  },
  "held_back": [
@@ -25,9 +25,7 @@
   "argentina-cordoba-law",
   "argentina-coronel-dorrego-city-law",
   "argentina-coronel-pringles-city-law",
-  "argentina-daireaux-city-law",
   "argentina-entre-rios-law",
-  "argentina-exaltacion-de-la-cruz-city-law",
   "argentina-florentino-ameghino-city-law",
   "argentina-formosa-law",
   "argentina-general-alvear-city-law",
@@ -47,7 +45,6 @@
   "argentina-misiones-law",
   "argentina-monte-hermoso-city-law",
   "argentina-moreno-city-law",
-  "argentina-necochea-city-law",
   "argentina-patagones-city-law",
   "argentina-pellegrini-city-law",
   "argentina-pilar-city-law",
@@ -212,13 +209,60 @@
   "mexico-puebla-law",
   "mexico-zacatecas-law",
   "moldova-gagauzia-law",
+  "montenegro-law",
+  "netherlands-law",
+  "new-zealand-law",
+  "nigeria-akwa-ibom-law",
+  "nigeria-anambra-law",
+  "nigeria-ebonyi-law",
+  "nigeria-kogi-law",
+  "nigeria-lagos-law",
+  "nigeria-nasarawa-law",
+  "nigeria-niger-law",
+  "nigeria-osun-law",
+  "north-macedonia-law",
+  "norway-law",
+  "oman-law",
+  "pakistan-balochistan-law",
+  "pakistan-khyber-pakhtunkhwa-law",
+  "pakistan-sindh-law",
+  "palestine-law",
+  "papua-new-guinea-bougainville-law",
+  "paraguay-law",
+  "peru-amazonas-law",
+  "peru-ancash-law",
+  "peru-apurimac-law",
+  "peru-arequipa-law",
+  "peru-ayacucho-law",
+  "peru-cajamarca-law",
+  "peru-callao-law",
+  "peru-cusco-law",
+  "peru-huancavelica-law",
+  "peru-huanuco-law",
+  "peru-ica-law",
+  "peru-la-libertad-law",
+  "peru-law",
+  "peru-lima-law",
+  "peru-loreto-law",
+  "peru-madre-de-dios-law",
+  "peru-moquegua-law",
+  "peru-pasco-law",
+  "peru-tacna-law",
+  "peru-tumbes-law",
   "poland-sady-administracyjne-caselaw",
+  "portugal-azores-law",
+  "portugal-madeira-law",
+  "qatar-law",
+  "russia-law",
+  "russia-moscow-oblast-law",
+  "russia-yamalo-nenets-law",
   "united-states-california-constitution-law",
   "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
   "united-states-delaware-session-laws-law",
+  "united-states-district-of-columbia-law",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
   "united-states-florida-regulations-law",
@@ -238,6 +282,7 @@
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
+  "united-states-rhode-island-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
@@ -247,7 +292,7 @@
  "holds": [
   {
    "corpus": "albania-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -302,7 +347,7 @@
   },
   {
    "corpus": "argentina-coronel-dorrego-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -311,17 +356,7 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "argentina-daireaux-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "argentina-entre-rios-law",
-   "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "argentina-exaltacion-de-la-cruz-city-law",
    "reason": "check-failed",
    "since": "2026-12-02"
   },
@@ -342,47 +377,47 @@
   },
   {
    "corpus": "argentina-general-guido-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "argentina-general-la-madrid-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "argentina-general-lavalle-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "argentina-general-villegas-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "argentina-la-plata-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "argentina-lanus-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "argentina-las-flores-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "argentina-lincoln-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "argentina-loberia-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -417,11 +452,6 @@
   },
   {
    "corpus": "argentina-moreno-city-law",
-   "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "argentina-necochea-city-law",
    "reason": "check-failed",
    "since": "2026-12-02"
   },
@@ -1237,11 +1267,211 @@
   },
   {
    "corpus": "mexico-zacatecas-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "moldova-gagauzia-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "montenegro-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "netherlands-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "new-zealand-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nigeria-akwa-ibom-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nigeria-anambra-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nigeria-ebonyi-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nigeria-kogi-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nigeria-lagos-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nigeria-nasarawa-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nigeria-niger-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nigeria-osun-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "north-macedonia-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "norway-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "oman-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "pakistan-balochistan-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "pakistan-khyber-pakhtunkhwa-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "pakistan-sindh-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "palestine-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "papua-new-guinea-bougainville-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "paraguay-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-amazonas-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-ancash-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-apurimac-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-arequipa-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-ayacucho-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-cajamarca-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-callao-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-cusco-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-huancavelica-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-huanuco-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-ica-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-la-libertad-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-lima-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-loreto-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-madre-de-dios-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-moquegua-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-pasco-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-tacna-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "peru-tumbes-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -1251,13 +1481,43 @@
    "since": "2026-12-02"
   },
   {
+   "corpus": "portugal-azores-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "portugal-madeira-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "qatar-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "russia-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "russia-moscow-oblast-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "russia-yamalo-nenets-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
   },
   {
    "corpus": "united-states-california-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -1279,6 +1539,11 @@
    "corpus": "united-states-delaware-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-district-of-columbia-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-district-of-columbia-regulations-law",
@@ -1376,6 +1641,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-rhode-island-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-texas-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -1402,9 +1672,9 @@
   }
  ],
  "freshness": {
-  "current": 423,
-  "pending-change": 241,
-  "stale": 332,
+  "current": 418,
+  "pending-change": 282,
+  "stale": 296,
   "unverified": 94,
   "source-unavailable": 1
  },
