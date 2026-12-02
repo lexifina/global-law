@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [timor-leste-law-caselaw](https://github.com/lexifina/timor-leste-law-caselaw/tree/main) | 5 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [timor-leste-law-caselaw](https://github.com/lexifina/timor-leste-law-caselaw/tree/main) | 5 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

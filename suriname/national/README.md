@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [suriname-law-caselaw](https://github.com/lexifina/suriname-law-caselaw/tree/main) | 979 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [suriname-law-caselaw](https://github.com/lexifina/suriname-law-caselaw/tree/main) | 979 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

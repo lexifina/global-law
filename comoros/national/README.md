@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 10 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 10 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

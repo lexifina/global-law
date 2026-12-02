@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [madagascar-law-caselaw](https://github.com/lexifina/madagascar-law-caselaw/tree/main) | 1,255 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [madagascar-law-caselaw](https://github.com/lexifina/madagascar-law-caselaw/tree/main) | 1,255 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [algeria-law-caselaw](https://github.com/lexifina/algeria-law-caselaw/tree/main) | 372 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [algeria-law-caselaw](https://github.com/lexifina/algeria-law-caselaw/tree/main) | 372 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

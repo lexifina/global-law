@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [angola-law-caselaw](https://github.com/lexifina/angola-law-caselaw/tree/main) | 617 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [angola-law-caselaw](https://github.com/lexifina/angola-law-caselaw/tree/main) | 617 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

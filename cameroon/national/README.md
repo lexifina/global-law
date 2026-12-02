@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [cameroon-law-caselaw](https://github.com/lexifina/cameroon-law-caselaw/tree/main) | 707 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [cameroon-law-caselaw](https://github.com/lexifina/cameroon-law-caselaw/tree/main) | 707 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

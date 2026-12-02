@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [tonga-law-caselaw](https://github.com/lexifina/tonga-law-caselaw/tree/main) | 1,271 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [tonga-law-caselaw](https://github.com/lexifina/tonga-law-caselaw/tree/main) | 1,271 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

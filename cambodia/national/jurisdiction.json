@@ -6,7 +6,8 @@
   "path": "cambodia/national",
   "jurisdictions": [],
   "corpora": [
-    "cambodia/national/acts"
+    "cambodia/national/acts",
+    "cambodia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "cambodia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/cambodia-law"
+    },
+    {
+      "path": "cambodia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/cambodia-law-caselaw"
     }
   ]
 }

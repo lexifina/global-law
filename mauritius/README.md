@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [mauritius-law-caselaw](https://github.com/lexifina/mauritius-law-caselaw/tree/main) | 11,804 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [mauritius-law-caselaw](https://github.com/lexifina/mauritius-law-caselaw/tree/main) | 11,804 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

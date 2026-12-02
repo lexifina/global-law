@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [south-africa-law-caselaw](https://github.com/lexifina/south-africa-law-caselaw/tree/main) | 935 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [south-africa-law-caselaw](https://github.com/lexifina/south-africa-law-caselaw/tree/main) | 935 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

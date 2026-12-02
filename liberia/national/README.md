@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [liberia-law-caselaw](https://github.com/lexifina/liberia-law-caselaw/tree/main) | 401 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [liberia-law-caselaw](https://github.com/lexifina/liberia-law-caselaw/tree/main) | 401 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [singapore-caselaw](https://github.com/lexifina/singapore-caselaw/tree/main) | – | – | – | pending-change |
+| `national/caselaw` | [singapore-caselaw](https://github.com/lexifina/singapore-caselaw/tree/main) | 15,582 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

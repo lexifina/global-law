@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [guernsey-law-caselaw](https://github.com/lexifina/guernsey-law-caselaw/tree/main) | 9 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [guernsey-law-caselaw](https://github.com/lexifina/guernsey-law-caselaw/tree/main) | 9 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

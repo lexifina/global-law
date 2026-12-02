@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [tonga-law-caselaw](https://github.com/lexifina/tonga-law-caselaw/tree/main) | 1,271 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [tonga-law-caselaw](https://github.com/lexifina/tonga-law-caselaw/tree/main) | 1,271 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

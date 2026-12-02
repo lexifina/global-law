@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [republic-of-congo-law-caselaw](https://github.com/lexifina/republic-of-congo-law-caselaw/tree/main) | 170 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [republic-of-congo-law-caselaw](https://github.com/lexifina/republic-of-congo-law-caselaw/tree/main) | 170 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

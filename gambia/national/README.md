@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [gambia-law-caselaw](https://github.com/lexifina/gambia-law-caselaw/tree/main) | 29 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [gambia-law-caselaw](https://github.com/lexifina/gambia-law-caselaw/tree/main) | 29 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

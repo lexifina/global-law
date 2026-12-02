@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [uganda-law-caselaw](https://github.com/lexifina/uganda-law-caselaw/tree/main) | 6 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [uganda-law-caselaw](https://github.com/lexifina/uganda-law-caselaw/tree/main) | 6 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

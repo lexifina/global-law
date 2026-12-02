@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [bolivia-law](https://github.com/lexifina/bolivia-law/tree/main) | 36 acts, 39 dated versions from 2009-02-07 to 2025-11-10 | in-force | 2026-10-29 | pending-change |
+| `national/acts` | [bolivia-law](https://github.com/lexifina/bolivia-law/tree/main) | 36 acts, 39 dated versions from 2009-02-07 to 2025-11-10 | in-force | 2026-10-29 | stale |
 
 ## Jurisdictions in this folder
 

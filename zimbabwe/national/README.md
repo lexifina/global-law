@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [zimbabwe-law-caselaw](https://github.com/lexifina/zimbabwe-law-caselaw/tree/main) | 428 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [zimbabwe-law-caselaw](https://github.com/lexifina/zimbabwe-law-caselaw/tree/main) | 428 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

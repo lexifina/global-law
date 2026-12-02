@@ -3,11 +3,10 @@
   "scheme": "country (its English name; the ISO 3166-1 code is `code`) / level (federal, national, or an ISO 3166-2 subdivision) / corpus",
   "date_rule": "Each corpus is read from its own history at the commit the tree pins: the In-force trailer of each commit is authoritative (git cannot store dates before 1970). Root commits up to 2 November 2026 are in in-force order; since then each one moves pins forward.",
   "future_rule": "Most corpora keep laws not yet in force on a future branch; a few keep them on main, dated ahead, and the tools show them only from that date.",
-  "countries": 208,
+  "countries": 207,
   "awaiting_corpus_json": [
     "afghanistan/national/acts",
     "albania/national/acts",
-    "antigua-and-barbuda/national/acts",
     "argentina/buenos-aires-city/acts",
     "argentina/buenos-aires/acts",
     "argentina/buenos-aires/adolfo-alsina/acts",
@@ -109,13 +108,11 @@
     "argentina/tierra-del-fuego/acts",
     "argentina/tucuman/acts",
     "australia/new-south-wales/acts",
-    "bahamas/national/acts",
     "bahrain/national/acts",
     "belgium/flanders/acts",
     "belgium/german-speaking-community/acts",
     "belgium/national/acts",
     "bhutan/national/acts",
-    "bolivia/national/acts",
     "bosnia-and-herzegovina/brcko/acts",
     "bosnia-and-herzegovina/federation/acts",
     "bosnia-and-herzegovina/federation/bosnian-podrinje-canton/acts",
@@ -200,7 +197,6 @@
     "brazil/tocantins/acts",
     "brunei/national/acts",
     "bulgaria/national/acts",
-    "burkina-faso/national/acts",
     "canada/nova-scotia/acts",
     "canada/saskatchewan/acts",
     "cayman-islands/national/acts",
@@ -343,7 +339,6 @@
     "nigeria/kogi/acts",
     "nigeria/lagos/acts",
     "nigeria/nasarawa/acts",
-    "nigeria/national/acts",
     "nigeria/niger/acts",
     "nigeria/osun/acts",
     "north-macedonia/national/acts",
@@ -397,7 +392,6 @@
     "senegal/national/acts",
     "serbia/national/acts",
     "sierra-leone/national/acts",
-    "singapore/national/caselaw",
     "somalia/national/acts",
     "south-africa/national/acts",
     "spain/andalusia/acts",
@@ -442,7 +436,6 @@
     "switzerland/valais/acts",
     "switzerland/vaud/acts",
     "switzerland/vaud/lausanne/acts",
-    "switzerland/zug/baar/acts",
     "switzerland/zug/huenenberg/acts",
     "switzerland/zug/oberaegeri/acts",
     "switzerland/zug/steinhausen/acts",
@@ -454,9 +447,7 @@
     "syria/national/acts",
     "tajikistan/national/acts",
     "togo/national/acts",
-    "turkmenistan/national/acts",
     "united-arab-emirates/abu-dhabi/acts",
-    "ukraine/national/acts",
     "united-arab-emirates/dubai/acts",
     "united-arab-emirates/national/acts",
     "united-states/federal/cfr",
@@ -741,13 +732,13 @@
     {
       "path": "antigua-and-barbuda/national/acts",
       "url": "https://github.com/lexifina/antigua-and-barbuda-law.git",
-      "name": "Antigua and Barbuda",
+      "name": "Antigua and Barbuda: the Constitution, the Revised Edition of the Laws, Acts of Parliament and statutory instruments from laws.gov.ag",
       "record_note": "Publisher: Government of Antigua and Barbuda (laws.gov.ag).",
       "publisher": "Government of Antigua and Barbuda (laws.gov.ag)",
       "code": "AG",
-      "iso_path": "ag/acts",
+      "iso_path": "ag/national/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 9,
       "history_from": "1992-01-01",
       "history": "current-only",
@@ -762,7 +753,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Antigua and Barbuda",
+      "language": "en"
     },
     {
       "path": "antigua-and-barbuda/national/caselaw",
@@ -3769,6 +3762,31 @@
       "kind": "legislation"
     },
     {
+      "path": "austria/bundesverwaltungsgericht/caselaw",
+      "url": "https://github.com/lexifina/austria-bundesverwaltungsgericht-caselaw.git",
+      "name": "Case law: Austria, Bundesverwaltungsgericht (BVwG)",
+      "label": "Austria case law (Bundesverwaltungsgericht (BVwG))",
+      "language": "de",
+      "coverage": "280000 decision texts (Entscheidungstexte) of the Bundesverwaltungsgericht from RIS, 2014-01-07 to 2026-01-29, one file and one commit each, dated the day decided. Decisions after 2026-01-29 are not yet in.",
+      "history": "in-force",
+      "history_from": "2014-01-07",
+      "record_to": "2026-01-29",
+      "checked_on": "2026-12-02",
+      "in_force_trailer": "Decided",
+      "record_note": "Court decisions, not laws: every commit is Kind: court. Only full decision texts are taken, not the Rechtssätze (headnote summaries). Each commit names the provisions it cites (Cites:).",
+      "kind": "judgments",
+      "source": {
+        "publisher": "Bundeskanzleramt, RIS - Rechtsinformationssystem des Bundes",
+        "dataset": "RIS OGD Judikatur (Bvwg)",
+        "url": "https://data.bka.gv.at/ris/api/v2.6/Judikatur"
+      },
+      "licence": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
+      "credit": "Datenquelle: RIS - Rechtsinformationssystem des Bundes (www.ris.bka.gv.at), Bundeskanzleramt; Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.de",
+      "iso_path": "at/bundesverwaltungsgericht/caselaw",
+      "described_by": "corpus.json",
+      "code": "AT"
+    },
+    {
       "path": "austria/burgenland/acts",
       "url": "https://github.com/lexifina/austria-burgenland-law.git",
       "name": "Burgenland provincial law (Landesrecht Burgenland konsolidiert): 1,429 acts and ordinances",
@@ -3829,7 +3847,8 @@
       "licence": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
       "credit": "Datenquelle: RIS - Rechtsinformationssystem des Bundes (www.ris.bka.gv.at), Bundeskanzleramt; Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.de; abgerufen 2026-11-07",
       "iso_path": "at/justiz/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "AT"
     },
     {
       "path": "austria/landesverwaltungsgerichte/caselaw",
@@ -3859,7 +3878,8 @@
       "licence": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
       "credit": "Datenquelle: RIS - Rechtsinformationssystem des Bundes (www.ris.bka.gv.at), Bundeskanzleramt; Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.de; abgerufen 2026-11-07",
       "iso_path": "at/landesverwaltungsgerichte/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "AT"
     },
     {
       "path": "austria/oberster-gerichtshof/caselaw",
@@ -3889,7 +3909,8 @@
       "licence": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
       "credit": "Datenquelle: RIS - Rechtsinformationssystem des Bundes (www.ris.bka.gv.at), Bundeskanzleramt; Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.de; abgerufen 2026-11-07",
       "iso_path": "at/oberster-gerichtshof/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "AT"
     },
     {
       "path": "austria/verfassungsgerichtshof/caselaw",
@@ -3919,7 +3940,8 @@
       "licence": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
       "credit": "Datenquelle: RIS - Rechtsinformationssystem des Bundes (www.ris.bka.gv.at), Bundeskanzleramt; Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.de; abgerufen 2026-11-07",
       "iso_path": "at/verfassungsgerichtshof/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "AT"
     },
     {
       "path": "austria/verwaltungsgerichtshof/caselaw",
@@ -3949,7 +3971,8 @@
       "licence": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
       "credit": "Datenquelle: RIS - Rechtsinformationssystem des Bundes (www.ris.bka.gv.at), Bundeskanzleramt; Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.de; abgerufen 2026-11-07",
       "iso_path": "at/verwaltungsgerichtshof/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "AT"
     },
     {
       "path": "azerbaijan/national/acts",
@@ -4042,9 +4065,9 @@
     {
       "path": "bahamas/national/acts",
       "url": "https://github.com/lexifina/bahamas-law.git",
-      "name": "The Bahamas",
-      "label": "Bahamas",
-      "language": "",
+      "name": "The Bahamas: the Constitution, the principal Acts and the subsidiary legislation of the Statute Law of The Bahamas, as consolidated on Bahamas Laws On-line",
+      "label": "The Bahamas",
+      "language": "en",
       "coverage": "3 acts, 10 dated versions from 1973-07-10 to 2016-12-31",
       "in_force_trailer": "In-force",
       "record_to": "2026-10-29",
@@ -4054,9 +4077,9 @@
         "corpus.json has no citation rule, so citations of this law are not recognised"
       ],
       "code": "BS",
-      "iso_path": "bs/acts",
+      "iso_path": "bs/national/acts",
       "publisher": "Government of The Bahamas, Bahamas Laws On-line (Statute Law of The Bahamas)",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 3,
       "history_from": "1973-07-10",
       "history": "in-force",
@@ -4069,7 +4092,11 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "citation": {
+        "file": "((?:acts|subsidiary)/[0-9]{4}/[^/]+|constitution)/(?:s|art)-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(section|s\\.?|article|art\\.?) ?{n}\\b"
+      }
     },
     {
       "path": "bahamas/national/caselaw",
@@ -4454,9 +4481,9 @@
     {
       "path": "bolivia/national/acts",
       "url": "https://github.com/lexifina/bolivia-law.git",
-      "name": "Bolivia",
+      "name": "Bolivia: la Constitución Política del Estado, los códigos, las leyes, los decretos leyes y los decretos supremos del Estado Plurinacional de Bolivia",
       "label": "Bolivia",
-      "language": "",
+      "language": "es",
       "coverage": "36 acts, 39 dated versions from 2009-02-07 to 2025-11-10",
       "in_force_trailer": "In-force",
       "record_to": "2026-10-29",
@@ -4466,10 +4493,10 @@
         "corpus.json has no citation rule, so citations of this law are not recognised"
       ],
       "code": "BO",
-      "iso_path": "bo/acts",
+      "iso_path": "bo/national/acts",
       "publisher": "Gaceta Oficial del Estado Plurinacional de Bolivia",
-      "described_by": "data/repo.json",
-      "acts": 36,
+      "described_by": "corpus.json",
+      "acts": 23497,
       "history_from": "2009-02-07",
       "history": "in-force",
       "checked_on": "2026-10-29",
@@ -4481,7 +4508,11 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "citation": {
+        "file": "((?:codigos|constituciones-historicas)/[^/]+|(?:leyes|decretos-leyes|decretos-supremos)/[0-9]{4}/[^/]+|constitucion)/(?:parte-[0-9]+/)?art-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(art[íi]culo|art\\.) ?{n}\\b"
+      }
     },
     {
       "path": "bosnia-and-herzegovina/brcko/acts",
@@ -6864,7 +6895,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-corte-especial/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-monocraticas-corte-especial-2021-2023/caselaw",
@@ -6896,7 +6928,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-monocraticas-corte-especial-2021-2023/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-monocraticas-corte-especial-2024-2026/caselaw",
@@ -6928,7 +6961,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-monocraticas-corte-especial-2024-2026/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-monocraticas-primeira-secao-2021-2023/caselaw",
@@ -6960,7 +6994,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-monocraticas-primeira-secao-2021-2023/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-monocraticas-primeira-secao-2024-2026/caselaw",
@@ -6992,7 +7027,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-monocraticas-primeira-secao-2024-2026/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-monocraticas-segunda-secao-2021-2023/caselaw",
@@ -7024,7 +7060,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-monocraticas-segunda-secao-2021-2023/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-monocraticas-segunda-secao-2024-2026/caselaw",
@@ -7056,7 +7093,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-monocraticas-segunda-secao-2024-2026/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-monocraticas-terceira-secao-2021-2023/caselaw",
@@ -7088,7 +7126,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-monocraticas-terceira-secao-2021-2023/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-monocraticas-terceira-secao-2024-2026/caselaw",
@@ -7120,7 +7159,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-monocraticas-terceira-secao-2024-2026/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-primeira-secao/caselaw",
@@ -7152,7 +7192,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-primeira-secao/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-segunda-secao/caselaw",
@@ -7184,7 +7225,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-segunda-secao/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/stj-terceira-secao/caselaw",
@@ -7216,7 +7258,8 @@
       "licence": "CC BY",
       "credit": "Superior Tribunal de Justiça (STJ), Portal de Dados Abertos, licensed under Creative Commons Attribution (CC BY)",
       "iso_path": "br/stj-terceira-secao/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "BR"
     },
     {
       "path": "brazil/tocantins/acts",
@@ -7380,10 +7423,10 @@
       "record_note": "Publisher: Secrétariat général du Gouvernement et du Conseil des ministres (LegiBurkina).",
       "publisher": "Secrétariat général du Gouvernement et du Conseil des ministres (LegiBurkina)",
       "code": "BF",
-      "iso_path": "bf/acts",
+      "iso_path": "bf/national/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "acts": 1,
+      "described_by": "corpus.json",
+      "acts": 1331,
       "history_from": "2015-11-26",
       "history": "current-only",
       "coverage": "1 acts, 1 dated versions from 2015-11-26 to 2015-11-26; current text only, as the publisher gave it",
@@ -7537,6 +7580,20 @@
         "file": "((?:constitution-texts|laws|royal-decrees|sub-decrees|prakas|decisions|agreements)/[0-9]{4}/[^/]+|constitution)/(?:km|en)/art-0*([0-9]+)\\.md",
         "cites": "(Article|មាត្រា)\\s*{n}\\b"
       }
+    },
+    {
+      "path": "cambodia/national/caselaw",
+      "url": "https://github.com/lexifina/cambodia-law-caselaw.git",
+      "name": "Cambodia: case law in git (ECCC)",
+      "language": "km",
+      "coverage": "8,899 decisions, one file and one commit each, dated the day decided",
+      "history": "in-force",
+      "in_force_trailer": "Decided",
+      "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE.",
+      "kind": "judgments",
+      "iso_path": "kh/national/caselaw",
+      "described_by": "corpus.json",
+      "code": "KH"
     },
     {
       "path": "cameroon/national/acts",
@@ -9075,7 +9132,8 @@
       "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "credit": "Source: Finlex (www.finlex.fi), Ministry of Justice of Finland; Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; retrieved 2026-11-07",
       "iso_path": "fi/hallinto-oikeudet/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FI"
     },
     {
       "path": "finland/hovioikeudet/caselaw",
@@ -9105,7 +9163,8 @@
       "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "credit": "Source: Finlex (www.finlex.fi), Ministry of Justice of Finland; Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; retrieved 2026-11-07",
       "iso_path": "fi/hovioikeudet/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FI"
     },
     {
       "path": "finland/korkein-hallinto-oikeus/caselaw",
@@ -9135,7 +9194,8 @@
       "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "credit": "Source: Finlex (www.finlex.fi), Ministry of Justice of Finland; Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; retrieved 2026-11-07",
       "iso_path": "fi/korkein-hallinto-oikeus/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FI"
     },
     {
       "path": "finland/korkein-oikeus/caselaw",
@@ -9165,7 +9225,8 @@
       "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "credit": "Source: Finlex (www.finlex.fi), Ministry of Justice of Finland; Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; retrieved 2026-11-07",
       "iso_path": "fi/korkein-oikeus/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FI"
     },
     {
       "path": "finland/markkinaoikeus/caselaw",
@@ -9195,7 +9256,8 @@
       "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "credit": "Source: Finlex (www.finlex.fi), Ministry of Justice of Finland; Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; retrieved 2026-11-07",
       "iso_path": "fi/markkinaoikeus/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FI"
     },
     {
       "path": "finland/national/acts",
@@ -9261,7 +9323,8 @@
       "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "credit": "Source: Finlex (www.finlex.fi), Ministry of Justice of Finland; Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; retrieved 2026-11-07",
       "iso_path": "fi/tyotuomioistuin/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FI"
     },
     {
       "path": "finland/vakuutusoikeus/caselaw",
@@ -9291,7 +9354,8 @@
       "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "credit": "Source: Finlex (www.finlex.fi), Ministry of Justice of Finland; Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; retrieved 2026-11-07",
       "iso_path": "fi/vakuutusoikeus/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FI"
     },
     {
       "path": "france/conseil-constitutionnel/caselaw",
@@ -9324,7 +9388,8 @@
       "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
       "credit": "Source: DILA, base CONSTIT; producer: Conseil constitutionnel; Licence Ouverte 2.0 (Etalab); last update 2026-11-05",
       "iso_path": "fr/conseil-constitutionnel/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FR"
     },
     {
       "path": "france/conseil-d-etat/caselaw",
@@ -9357,7 +9422,8 @@
       "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
       "credit": "Source: DILA, base JADE; producer: Conseil d'État; Licence Ouverte 2.0 (Etalab); last update 2026-11-10",
       "iso_path": "fr/conseil-d-etat/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FR"
     },
     {
       "path": "france/cour-de-cassation/caselaw",
@@ -9390,7 +9456,8 @@
       "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
       "credit": "Source: DILA, base CASS (decisions published in the Bulletin) and INCA (unpublished decisions); producer: Cour de cassation; Licence Ouverte 2.0 (Etalab); last update 2026-11-05",
       "iso_path": "fr/cour-de-cassation/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FR"
     },
     {
       "path": "france/cours-administratives-d-appel/caselaw",
@@ -9423,7 +9490,8 @@
       "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
       "credit": "Source: DILA, base JADE; producer: Conseil d'État; Licence Ouverte 2.0 (Etalab); last update 2026-11-05",
       "iso_path": "fr/cours-administratives-d-appel/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FR"
     },
     {
       "path": "france/cours-d-appel/caselaw",
@@ -9456,7 +9524,8 @@
       "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
       "credit": "Source: DILA, base CAPP (decisions of the cours d'appel and of first-instance courts); producer: Cour de cassation; Licence Ouverte 2.0 (Etalab); last update 2026-11-05",
       "iso_path": "fr/cours-d-appel/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FR"
     },
     {
       "path": "france/national/acts",
@@ -9555,7 +9624,8 @@
       "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
       "credit": "Source: DILA, base JADE; producer: Conseil d'État; Licence Ouverte 2.0 (Etalab); last update 2026-11-10",
       "iso_path": "fr/tribunaux-administratifs/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "FR"
     },
     {
       "path": "gabon/national/acts",
@@ -9710,7 +9780,8 @@
       },
       "licence": "CC0 1.0 (the decisions are official works, § 5 UrhG)",
       "iso_path": "de/bag/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "DE-BAG"
     },
     {
       "path": "germany/bavaria/acts",
@@ -9788,7 +9859,8 @@
       },
       "licence": "CC0 1.0 (the decisions are official works, § 5 UrhG)",
       "iso_path": "de/bfh/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "DE-BFH"
     },
     {
       "path": "germany/bgh/caselaw",
@@ -9816,7 +9888,8 @@
       },
       "licence": "CC0 1.0 (the decisions are official works, § 5 UrhG)",
       "iso_path": "de/bgh/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "DE-BGH"
     },
     {
       "path": "germany/bpatg/caselaw",
@@ -9844,7 +9917,8 @@
       },
       "licence": "CC0 1.0 (the decisions are official works, § 5 UrhG)",
       "iso_path": "de/bpatg/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "DE"
     },
     {
       "path": "germany/brandenburg/acts",
@@ -10035,7 +10109,8 @@
       },
       "licence": "CC0 1.0 (the decisions are official works, § 5 UrhG)",
       "iso_path": "de/bverfg/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "DE"
     },
     {
       "path": "germany/bverwg/caselaw",
@@ -10063,7 +10138,8 @@
       },
       "licence": "CC0 1.0 (the decisions are official works, § 5 UrhG)",
       "iso_path": "de/bverwg/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "DE"
     },
     {
       "path": "germany/hamburg/acts",
@@ -14983,7 +15059,8 @@
         ]
       },
       "iso_path": "nl/centrale-raad-van-beroep/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/college-van-beroep/caselaw",
@@ -15017,7 +15094,8 @@
         ]
       },
       "iso_path": "nl/college-van-beroep/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/gerechtshoven/caselaw",
@@ -15051,7 +15129,8 @@
         ]
       },
       "iso_path": "nl/gerechtshoven/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/hoge-raad/caselaw",
@@ -15085,7 +15164,8 @@
         ]
       },
       "iso_path": "nl/hoge-raad/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/national/acts",
@@ -15151,7 +15231,8 @@
         ]
       },
       "iso_path": "nl/overige/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/raad-van-state/caselaw",
@@ -15185,7 +15266,8 @@
         ]
       },
       "iso_path": "nl/raad-van-state/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-amsterdam/caselaw",
@@ -15219,7 +15301,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-amsterdam/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-den-haag/caselaw",
@@ -15253,7 +15336,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-den-haag/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-gelderland/caselaw",
@@ -15287,7 +15371,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-gelderland/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-limburg/caselaw",
@@ -15321,7 +15406,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-limburg/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-midden-nederland/caselaw",
@@ -15355,7 +15441,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-midden-nederland/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-noord-holland/caselaw",
@@ -15389,7 +15476,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-noord-holland/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-noord-nederland/caselaw",
@@ -15423,7 +15511,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-noord-nederland/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-oost-brabant/caselaw",
@@ -15457,7 +15546,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-oost-brabant/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-overijssel/caselaw",
@@ -15491,7 +15581,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-overijssel/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-rotterdam/caselaw",
@@ -15525,7 +15616,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-rotterdam/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "netherlands/rechtbanken-zeeland-west-brabant/caselaw",
@@ -15559,7 +15651,8 @@
         ]
       },
       "iso_path": "nl/rechtbanken-zeeland-west-brabant/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "NL"
     },
     {
       "path": "new-zealand/national/acts",
@@ -15842,9 +15935,9 @@
     {
       "path": "nigeria/national/acts",
       "url": "https://github.com/lexifina/nigeria-law.git",
-      "name": "Nigeria",
+      "name": "Nigeria: the Constitution of 1999, the Laws of the Federation of Nigeria 2004 and later federal Acts",
       "label": "Nigeria",
-      "language": "",
+      "language": "en",
       "coverage": "7 acts, 11 dated versions from 2023-06-12 to 2026-02-18",
       "in_force_trailer": "In-force",
       "record_to": "2026-11-02",
@@ -15854,9 +15947,9 @@
         "corpus.json has no citation rule, so citations of this law are not recognised"
       ],
       "code": "NG",
-      "iso_path": "ng/acts",
+      "iso_path": "ng/national/acts",
       "publisher": "Federal Government Printer (Nigeria)",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 7,
       "history_from": "2023-06-12",
       "history": "in-force",
@@ -17182,7 +17275,8 @@
         "licence": "Decisions are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); neither SAOS nor the UZP portal states reuse conditions"
       },
       "iso_path": "pl/krajowa-izba-odwolawcza/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/national/acts",
@@ -17268,7 +17362,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sad-najwyzszy/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-bialystok/caselaw",
@@ -17296,7 +17391,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-bialystok/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-gdansk/caselaw",
@@ -17324,7 +17420,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-gdansk/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-katowice/caselaw",
@@ -17352,7 +17449,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-katowice/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-krakow/caselaw",
@@ -17380,7 +17478,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-krakow/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-lodz/caselaw",
@@ -17408,7 +17507,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-lodz/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-lublin/caselaw",
@@ -17436,7 +17536,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-lublin/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-poznan/caselaw",
@@ -17464,7 +17565,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-poznan/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-rzeszow/caselaw",
@@ -17492,7 +17594,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-rzeszow/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-szczecin/caselaw",
@@ -17520,7 +17623,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-szczecin/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-warszawa/caselaw",
@@ -17548,7 +17652,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-warszawa/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/sady-powszechne-wroclaw/caselaw",
@@ -17576,7 +17681,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/sady-powszechne-wroclaw/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "poland/trybunal-konstytucyjny/caselaw",
@@ -17604,7 +17710,8 @@
         "licence": "Judgments are official documents, not subject to copyright (Art. 4 of the Polish Copyright Act); SAOS states no reuse conditions"
       },
       "iso_path": "pl/trybunal-konstytucyjny/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "PL"
     },
     {
       "path": "portugal/azores/acts",
@@ -22592,11 +22699,16 @@
     {
       "path": "singapore/national/caselaw",
       "url": "https://github.com/lexifina/singapore-caselaw.git",
-      "in_force_trailer": "In-force",
-      "described_by": "path",
-      "kind": "legislation",
-      "iso_path": "sg/caselaw/acts",
-      "code": "SG"
+      "in_force_trailer": "Decided",
+      "described_by": "corpus.json",
+      "kind": "judgments",
+      "iso_path": "sg/national/caselaw",
+      "code": "SG",
+      "name": "Singapore: court judgments in git",
+      "language": "en",
+      "coverage": "15,582 decisions, one file and one commit each, dated the day decided",
+      "history": "in-force",
+      "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
     },
     {
       "path": "slovakia/national/acts",
@@ -23154,7 +23266,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 200,
@@ -23205,7 +23317,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 198,
@@ -23355,7 +23467,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 161,
@@ -23405,7 +23517,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 378,
@@ -23505,7 +23617,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 184,
@@ -23916,7 +24028,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 263,
@@ -26131,7 +26243,8 @@
         ]
       },
       "iso_path": "ch/sz/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "CH-SZ"
     },
     {
       "path": "switzerland/solothurn/acts",
@@ -27042,19 +27155,19 @@
       "path": "switzerland/zug/baar/acts",
       "url": "https://github.com/lexifina/switzerland-baar-city-law.git",
       "name": "Baar (city)",
-      "record_note": "Publisher: Einwohnergemeinde Baar, SRS (baar.tlex.ch).",
+      "record_note": "Texts from Einwohnergemeinde Baar, SRS (baar.tlex.ch).",
       "publisher": "Einwohnergemeinde Baar, SRS (baar.tlex.ch)",
       "future_branch": "zukunft",
       "code": "CH-ZG-BAAR",
-      "iso_path": "ch-zg-baar/acts",
+      "iso_path": "ch/zug/baar/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 40,
       "history_from": "1980-08-12",
       "history": "in-force",
-      "coverage": "40 acts, 49 dated versions from 1980-08-12 to 2026-10-01",
+      "coverage": "40 acts of Baar (city) with every dated version the source gives (51 versions), in force from 1980-08-12 to 2026-11-02",
       "record_to": "2026-11-02",
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-01",
       "derived": [
         "acts",
         "checked_on",
@@ -27065,8 +27178,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-30",
-        "checked_against_official_source": "2026-11-30",
+        "as_of": "2026-12-02",
+        "checked_against_official_source": "2026-12-02",
         "totals": {
           "acts": 40,
           "by_status": {
@@ -27082,12 +27195,18 @@
             "source": "lexwork-baar-city",
             "name": "Baar: systematic collection (baar.tlex.ch)",
             "state": "available",
-            "last_successful_check": "2026-11-30",
-            "last_successful_contact": "2026-11-30"
+            "last_successful_check": "2026-12-02",
+            "last_successful_contact": "2026-12-02"
           }
         ]
       },
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "de",
+      "citation": {
+        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
+      },
+      "selection": "selected-acts"
     },
     {
       "path": "switzerland/zug/caselaw",
@@ -27180,15 +27299,15 @@
       "record_note": "Texts from Gemeinde Menzingen, SRS (menzingen.tlex.ch).",
       "publisher": "Gemeinde Menzingen, SRS (menzingen.tlex.ch)",
       "code": "CH-ZG-MENZINGEN",
-      "iso_path": "ch/zg-menzingen/acts",
+      "iso_path": "ch/zug/menzingen/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
       "acts": 42,
       "history_from": "1972-06-29",
       "history": "in-force",
-      "coverage": "42 acts of Menzingen (city) with every dated version the source gives (43 versions), in force from 1972-06-29 to 2026-11-01",
+      "coverage": "42 acts of Menzingen (city) with every dated version the source gives (44 versions), in force from 1972-06-29 to 2026-11-01",
       "record_to": "2026-11-01",
-      "checked_on": "2026-11-25",
+      "checked_on": "2026-11-27",
       "derived": [
         "acts",
         "checked_on",
@@ -27205,15 +27324,15 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-26",
-        "checked_against_official_source": "2026-11-26",
+        "as_of": "2026-12-02",
+        "checked_against_official_source": "2026-12-02",
         "totals": {
           "acts": 42,
           "by_status": {
-            "current": 6,
+            "current": 7,
             "pending-change": 0,
             "stale": 0,
-            "unverified": 36,
+            "unverified": 35,
             "source-unavailable": 0
           }
         },
@@ -27222,8 +27341,8 @@
             "source": "lexwork-menzingen-city",
             "name": "Menzingen: systematic collection (menzingen.tlex.ch)",
             "state": "available",
-            "last_successful_check": "2026-11-26",
-            "last_successful_contact": "2026-11-26"
+            "last_successful_check": "2026-12-02",
+            "last_successful_contact": "2026-12-02"
           }
         ]
       },
@@ -28077,13 +28196,13 @@
     {
       "path": "turkmenistan/national/acts",
       "url": "https://github.com/lexifina/turkmenistan-law.git",
-      "name": "Turkmenistan",
+      "name": "Turkmenistan law: the Constitution, codes and laws of Turkmenistan as the Mejlis publishes them (mejlis.gov.tm), in Turkmen",
       "record_note": "Publisher: Türkmenistanyň Mejlisi (mejlis.gov.tm).",
       "publisher": "Türkmenistanyň Mejlisi (mejlis.gov.tm)",
       "code": "TM",
-      "iso_path": "tm/acts",
+      "iso_path": "tm/national/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 12,
       "history_from": "2015-07-01",
       "history": "current-only",
@@ -28098,7 +28217,13 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Turkmenistan",
+      "language": "tk",
+      "citation": {
+        "file": "((?:kodeksler/[^/]+)|(?:kanunlar/[0-9]{4}/[^/]+)|konstitusiya)/art-0*([0-9]+[0-9-]*)\\.md",
+        "cites": "(^|[^0-9]){n}\\s*-?\\s*n[jy][iy]\\s+madda"
+      }
     },
     {
       "path": "tuvalu/national/acts",
@@ -28116,13 +28241,6 @@
       "kind": "legislation",
       "label": "Tuvalu",
       "language": "en"
-    },
-    {
-      "path": "united-arab-emirates/abu-dhabi/acts",
-      "url": "https://github.com/lexifina/uae-abu-dhabi-law.git",
-      "in_force_trailer": "In-force",
-      "described_by": "path",
-      "kind": "legislation"
     },
     {
       "path": "uganda/national/acts",
@@ -28177,13 +28295,13 @@
     {
       "path": "ukraine/national/acts",
       "url": "https://github.com/lexifina/ukraine-law.git",
-      "name": "Ukraine",
+      "name": "Ukrainian law: the Constitution, the codes and the laws in force, every edition in the Verkhovna Rada's database",
       "record_note": "Publisher: Verkhovna Rada of Ukraine (Zakonodavstvo Ukrainy).",
       "publisher": "Verkhovna Rada of Ukraine (Zakonodavstvo Ukrainy)",
       "code": "UA",
-      "iso_path": "ua/acts",
+      "iso_path": "ua/national/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 5,
       "history_from": "2020-01-01",
       "history": "current-only",
@@ -28198,7 +28316,32 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Ukraine",
+      "language": "uk"
+    },
+    {
+      "path": "ukraine/national/caselaw",
+      "url": "https://github.com/lexifina/ukraine-law-caselaw.git",
+      "name": "Судові рішення України / Ukraine court decisions",
+      "language": "uk",
+      "coverage": "0 decisions, one file and one commit each, dated the day decided",
+      "history": "in-force",
+      "in_force_trailer": "Decided",
+      "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE.",
+      "kind": "judgments",
+      "iso_path": "ua/national/caselaw",
+      "described_by": "corpus.json",
+      "code": "UA"
+    },
+    {
+      "path": "united-arab-emirates/abu-dhabi/acts",
+      "url": "https://github.com/lexifina/uae-abu-dhabi-law.git",
+      "in_force_trailer": "In-force",
+      "described_by": "path",
+      "kind": "legislation",
+      "code": "AE-AZ",
+      "iso_path": "ae/abu-dhabi/acts"
     },
     {
       "path": "united-arab-emirates/dubai/acts",
@@ -28361,7 +28504,8 @@
         "reporters": "So.2d, Ala. App., So.3d, So."
       },
       "iso_path": "us/alabama-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-AL"
     },
     {
       "path": "united-states/alabama/caselaw",
@@ -28476,7 +28620,8 @@
         "reporters": "P.2d, P.3d"
       },
       "iso_path": "us/alaska-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-AK"
     },
     {
       "path": "united-states/alaska/caselaw",
@@ -28519,7 +28664,8 @@
         "reporters": "P.2d, P.3d, Alaska"
       },
       "iso_path": "us/alaska/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-AK"
     },
     {
       "path": "united-states/american-samoa/acts",
@@ -28668,7 +28814,8 @@
         "reporters": "Ariz., Ariz. App., P.3d"
       },
       "iso_path": "us/arizona-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-AZ"
     },
     {
       "path": "united-states/arizona/caselaw",
@@ -28783,7 +28930,8 @@
         "reporters": "Ark. App., S.W.3d, Ark."
       },
       "iso_path": "us/arkansas-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-AR"
     },
     {
       "path": "united-states/arkansas/caselaw",
@@ -28905,7 +29053,8 @@
         "reporters": "Cal. App. 2d, Cal. App. 3d, Cal. App. 4th, Cal. App., Cal. Rptr. 3d, Cal. App. 5th, Cal. 4th, Cal. 3d"
       },
       "iso_path": "us/california-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-CA"
     },
     {
       "path": "united-states/california/caselaw",
@@ -28992,7 +29141,8 @@
         "reporters": "Coffey, Cal. Dist. Ct., Myrick, Cal. Rptr. 3d, Cal. Super. Ct., Cal. 4th, Cal. 3d, Colo. L. Rep."
       },
       "iso_path": "us/california-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-CA"
     },
     {
       "path": "united-states/colorado/acts",
@@ -29064,7 +29214,8 @@
         "reporters": "P.2d, P.3d, Colo. App."
       },
       "iso_path": "us/colorado-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-CO"
     },
     {
       "path": "united-states/colorado/caselaw",
@@ -29179,7 +29330,8 @@
         "reporters": "Conn. App., A.3d, Conn. Supp."
       },
       "iso_path": "us/connecticut-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-CT"
     },
     {
       "path": "united-states/connecticut/caselaw",
@@ -29266,7 +29418,8 @@
         "reporters": "Conn. Supp., Conn. Cir. Ct., Root, Kirby, Day, Conn., Colo. L. Rep."
       },
       "iso_path": "us/connecticut-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-CT"
     },
     {
       "path": "united-states/dakota-territory/caselaw",
@@ -29309,7 +29462,8 @@
         "reporters": "Dakota"
       },
       "iso_path": "us/dakota-territory/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/delaware/acts",
@@ -29429,7 +29583,8 @@
         "reporters": "Del., A.2d, Del. Ch., Del. Cas., A.3d, Wheel. Cr. Cas."
       },
       "iso_path": "us/delaware-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-DE"
     },
     {
       "path": "united-states/district-of-columbia/acts",
@@ -29507,7 +29662,8 @@
         "reporters": "A.2d"
       },
       "iso_path": "us/district-of-columbia-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-DC"
     },
     {
       "path": "united-states/district-of-columbia/caselaw",
@@ -29594,7 +29750,8 @@
         "reporters": "D.C., S.C.D.C. (N.S.), D.C. (patent), F. Cas., Colo. L. Rep."
       },
       "iso_path": "us/district-of-columbia-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-DC"
     },
     {
       "path": "united-states/federal/bankruptcy/caselaw",
@@ -31070,7 +31227,8 @@
         "reporters": "So.2d, So.3d"
       },
       "iso_path": "us/florida-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-FL"
     },
     {
       "path": "united-states/florida/caselaw",
@@ -31157,7 +31315,8 @@
         "reporters": "Fla. Supp. 2d, Fla. Supp., F. Cas., So.2d"
       },
       "iso_path": "us/florida-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-FL"
     },
     {
       "path": "united-states/georgia/acts",
@@ -31228,7 +31387,8 @@
         "reporters": "Ga. App., S.E.2d, Ga."
       },
       "iso_path": "us/georgia-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-GA"
     },
     {
       "path": "united-states/georgia/caselaw",
@@ -31421,7 +31581,8 @@
         "reporters": "Haw., Haw. App., P.3d"
       },
       "iso_path": "us/hawaii-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-HI"
     },
     {
       "path": "united-states/hawaii/caselaw",
@@ -31536,7 +31697,8 @@
         "reporters": "Idaho, P.3d"
       },
       "iso_path": "us/idaho-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-ID"
     },
     {
       "path": "united-states/idaho/caselaw",
@@ -31650,7 +31812,8 @@
         "reporters": "Ill. App., Ill. App. 3d, Ill. App. 2d, N.E.3d"
       },
       "iso_path": "us/illinois-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-IL"
     },
     {
       "path": "united-states/illinois/caselaw",
@@ -31737,7 +31900,8 @@
         "reporters": "Ill. Ct. Cl., Ill. Cir. Ct. Rep., Colo. L. Rep., Law Times (N.S.)"
       },
       "iso_path": "us/illinois-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-IL"
     },
     {
       "path": "united-states/indiana/acts",
@@ -31815,7 +31979,8 @@
         "reporters": "N.E.2d, Ind. App., N.E.3d, Ind."
       },
       "iso_path": "us/indiana-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-IN"
     },
     {
       "path": "united-states/indiana/caselaw",
@@ -31902,7 +32067,8 @@
         "reporters": "N.E.2d, N.E.3d, Wilson, Wheel. Cr. Cas."
       },
       "iso_path": "us/indiana-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-IN"
     },
     {
       "path": "united-states/iowa/acts",
@@ -31974,7 +32140,8 @@
         "reporters": "N.W.2d"
       },
       "iso_path": "us/iowa-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-IA"
     },
     {
       "path": "united-states/iowa/caselaw",
@@ -32089,7 +32256,8 @@
         "reporters": "Kan. App. 2d, Kan. App., P.3d, S.W.2d"
       },
       "iso_path": "us/kansas-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-KS"
     },
     {
       "path": "united-states/kansas/caselaw",
@@ -32204,7 +32372,8 @@
         "reporters": "S.W.2d, S.W.3d"
       },
       "iso_path": "us/kentucky-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-KY"
     },
     {
       "path": "united-states/kentucky/caselaw",
@@ -32319,7 +32488,8 @@
         "reporters": "So.2d, So.3d, So., La. App., Teiss., Pelt., Gunby, McGl."
       },
       "iso_path": "us/louisiana-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-LA"
     },
     {
       "path": "united-states/louisiana/caselaw",
@@ -32508,7 +32678,8 @@
         "reporters": "Md. App., A.3d"
       },
       "iso_path": "us/maryland-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-MD"
     },
     {
       "path": "united-states/maryland/caselaw",
@@ -32595,7 +32766,8 @@
         "reporters": "Balt. C. Rep., Md. Ch., H. & McH., H. & J., Bland, Md. App., Wheel. Cr. Cas."
       },
       "iso_path": "us/maryland-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-MD"
     },
     {
       "path": "united-states/massachusetts/acts",
@@ -32671,7 +32843,8 @@
         "reporters": "Mass. App. Ct., Mass. App. Div., N.E.3d, Mass. App. Dec., Mass. App. Div., Mass. Supp."
       },
       "iso_path": "us/massachusetts-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-MA"
     },
     {
       "path": "united-states/massachusetts/caselaw",
@@ -32758,7 +32931,8 @@
         "reporters": "Mass. L. Rptr., Rec. Co. Ct., Mass. App. Dec., Mass. Supp., Rep. Cont. El., Super. Ct. Jud., Davis L. Ct. Cas., Mass. App. Div., Wheel. Cr. Cas."
       },
       "iso_path": "us/massachusetts-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-MA"
     },
     {
       "path": "united-states/michigan/acts",
@@ -32829,7 +33003,8 @@
         "reporters": "Mich. App., N.W.2d"
       },
       "iso_path": "us/michigan-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-MI"
     },
     {
       "path": "united-states/michigan/caselaw",
@@ -32943,7 +33118,8 @@
         "reporters": "N.W.2d"
       },
       "iso_path": "us/minnesota-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-MN"
     },
     {
       "path": "united-states/minnesota/caselaw",
@@ -33058,7 +33234,8 @@
         "reporters": "So.2d, So.3d, Miss., S.W.2d"
       },
       "iso_path": "us/mississippi-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-MS"
     },
     {
       "path": "united-states/mississippi/caselaw",
@@ -33174,7 +33351,8 @@
         "reporters": "S.W.2d, S.W.3d, Mo. App., Mo."
       },
       "iso_path": "us/missouri-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-MO"
     },
     {
       "path": "united-states/missouri/caselaw",
@@ -33361,7 +33539,8 @@
         "reporters": "Neb. App., N.W.2d"
       },
       "iso_path": "us/nebraska-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NE"
     },
     {
       "path": "united-states/nebraska/caselaw",
@@ -33548,7 +33727,8 @@
         "reporters": "N.H., A.3d"
       },
       "iso_path": "us/new-hampshire/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NH"
     },
     {
       "path": "united-states/new-hampshire/other-courts/caselaw",
@@ -33591,7 +33771,8 @@
         "reporters": "N.H., Smith (N. H.), U.S."
       },
       "iso_path": "us/new-hampshire-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NH"
     },
     {
       "path": "united-states/new-jersey/acts",
@@ -33668,7 +33849,8 @@
         "reporters": "N.J. Super., N.J. Tax, A.3d, B.R."
       },
       "iso_path": "us/new-jersey-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NJ"
     },
     {
       "path": "united-states/new-jersey/caselaw",
@@ -33755,7 +33937,8 @@
         "reporters": "N.J. Eq., N.J. Super., N.J. Misc., N.J. Tax, A.3d, N.J.L., N.J."
       },
       "iso_path": "us/new-jersey-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NJ"
     },
     {
       "path": "united-states/new-mexico/acts",
@@ -33772,7 +33955,8 @@
       "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)').",
       "iso_path": "us/new-mexico/acts",
       "described_by": "corpus.json",
-      "kind": "legislation"
+      "kind": "legislation",
+      "code": "US"
     },
     {
       "path": "united-states/new-mexico/appellate/caselaw",
@@ -33815,7 +33999,8 @@
         "reporters": "N.M., N.M. App., P.3d"
       },
       "iso_path": "us/new-mexico-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/new-mexico/caselaw",
@@ -33858,7 +34043,8 @@
         "reporters": "N.M., N.M. App., P.3d"
       },
       "iso_path": "us/new-mexico/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/new-york/acts",
@@ -33928,7 +34114,8 @@
         "reporters": "A.D.2d, A.D., A.D.3d, N.Y.S., Misc., Misc.2d, N.Y. St. Rep., Misc.3d, N.Y. Crim., N.Y., Liquor Tax Rep., Mills Surr. and 4 more"
       },
       "iso_path": "us/new-york-appellate-1714-1933/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NY"
     },
     {
       "path": "united-states/new-york/appellate/1934-1991/caselaw",
@@ -33971,7 +34158,8 @@
         "reporters": "A.D.2d, A.D., A.D.3d, N.Y.S., Misc., Misc.2d, N.Y. St. Rep., Misc.3d, N.Y. Crim., N.Y., Liquor Tax Rep., Mills Surr. and 4 more"
       },
       "iso_path": "us/new-york-appellate-1934-1991/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NY"
     },
     {
       "path": "united-states/new-york/appellate/1992-2018/caselaw",
@@ -34014,7 +34202,8 @@
         "reporters": "A.D.2d, A.D., A.D.3d, N.Y.S., Misc., Misc.2d, N.Y. St. Rep., Misc.3d, N.Y. Crim., N.Y., Liquor Tax Rep., Mills Surr. and 4 more"
       },
       "iso_path": "us/new-york-appellate-1992-2018/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NY"
     },
     {
       "path": "united-states/new-york/caselaw",
@@ -34101,7 +34290,8 @@
         "reporters": "Misc.2d, Misc., N.Y.S., N.Y. Sup. Ct., N.Y. St. Rep., How. Pr., Misc.3d, N.Y. Super. Ct., Barb., Wend., Johns., Daly (N.Y.) and 52 more"
       },
       "iso_path": "us/new-york-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NY"
     },
     {
       "path": "united-states/north-carolina/acts",
@@ -34173,7 +34363,8 @@
         "reporters": "N.C. App., S.E.2d"
       },
       "iso_path": "us/north-carolina-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NC"
     },
     {
       "path": "united-states/north-carolina/caselaw",
@@ -34260,7 +34451,8 @@
         "reporters": "N.C."
       },
       "iso_path": "us/north-carolina-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-NC"
     },
     {
       "path": "united-states/north-dakota/acts",
@@ -34483,7 +34675,8 @@
         "reporters": "Ohio App. 3d, Ohio Law Abs., Ohio App., Ohio App. 2d, N.E.3d, Ohio App. Unrep., Ohio C.C. Dec., Ohio C.A., Ohio C.C. (N.S.), Ohio L.R., Ohio Misc."
       },
       "iso_path": "us/ohio-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-OH"
     },
     {
       "path": "united-states/ohio/caselaw",
@@ -34570,7 +34763,8 @@
         "reporters": "Ohio C.C. (N.S.), Ohio C.C. Dec., Ohio N.P. (n.s.), Ohio Cir. Dec., Ohio C.C., Ohio Law Abs., Ohio Misc. 2d, Ohio N.P., Ohio Misc., Cin. Sup. Ct. Rep., Disney (Ohio), Ohio L.R. and 9 more"
       },
       "iso_path": "us/ohio-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-OH"
     },
     {
       "path": "united-states/oklahoma/acts",
@@ -34641,7 +34835,8 @@
         "reporters": "P.2d, P.3d, Indian Terr."
       },
       "iso_path": "us/oklahoma-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-OK"
     },
     {
       "path": "united-states/oklahoma/caselaw",
@@ -34756,7 +34951,8 @@
         "reporters": "Or. App., P.3d"
       },
       "iso_path": "us/oregon-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-OR"
     },
     {
       "path": "united-states/oregon/caselaw",
@@ -34843,7 +35039,8 @@
         "reporters": "Or. Tax, Or. App., Or."
       },
       "iso_path": "us/oregon-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-OR"
     },
     {
       "path": "united-states/pennsylvania/acts",
@@ -34914,7 +35111,8 @@
         "reporters": "Pa. Super., A.3d, Pa. Commw., A.2d, Pa., Pa. D. & C., Pa. D. & C.2d, Pa. D. & C.3d"
       },
       "iso_path": "us/pennsylvania-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-PA"
     },
     {
       "path": "united-states/pennsylvania/caselaw",
@@ -35001,7 +35199,8 @@
         "reporters": "Pa. D. & C., Pa. D. & C.2d, Pa. D. & C.3d, Pa. D. & C.4th, Pa. D. & C.5th, Pa., Miles, Foster, Pears., U.S., Add., Dall. and 15 more"
       },
       "iso_path": "us/pennsylvania-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-PA"
     },
     {
       "path": "united-states/puerto-rico/acts",
@@ -35018,7 +35217,8 @@
       "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)'). 6,635 versions are secondary copies (official source blocked or without a free copy), each labelled.",
       "iso_path": "us/puerto-rico/acts",
       "described_by": "corpus.json",
-      "kind": "legislation"
+      "kind": "legislation",
+      "code": "US"
     },
     {
       "path": "united-states/puerto-rico/appellate/caselaw",
@@ -35061,7 +35261,8 @@
         "reporters": "T.C.A."
       },
       "iso_path": "us/puerto-rico-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/puerto-rico/caselaw",
@@ -35104,7 +35305,8 @@
         "reporters": "P.R. Dec., P.R., P.R. Sent."
       },
       "iso_path": "us/puerto-rico/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/puerto-rico/supreme-court/caselaw",
@@ -35117,7 +35319,8 @@
       "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE. Overlaps united-states/puerto-rico/caselaw (the Caselaw Access Project's reporters) for 1998-2018; this record is the Poder Judicial's own text.",
       "kind": "judgments",
       "iso_path": "us/puerto-rico/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/rhode-island/acts",
@@ -35188,7 +35391,8 @@
         "reporters": "R.I., A.2d, A.3d"
       },
       "iso_path": "us/rhode-island/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-RI"
     },
     {
       "path": "united-states/rhode-island/other-courts/caselaw",
@@ -35231,7 +35435,8 @@
         "reporters": "R.I. Dec., Rec. V.A. Ct. (R.I.), Super. Ct. (R.I.)"
       },
       "iso_path": "us/rhode-island-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-RI"
     },
     {
       "path": "united-states/south-carolina/acts",
@@ -35302,7 +35507,8 @@
         "reporters": "S.C., S.C.L., S.C. Eq., S.E.2d"
       },
       "iso_path": "us/south-carolina-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-SC"
     },
     {
       "path": "united-states/south-carolina/caselaw",
@@ -35389,7 +35595,8 @@
         "reporters": "S.C.L., Rec. Co. Ch. (S.C.), S.E.2d, S.C. Eq., F. Cas., S.C."
       },
       "iso_path": "us/south-carolina-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-SC"
     },
     {
       "path": "united-states/south-dakota/acts",
@@ -35532,7 +35739,8 @@
         "reporters": "S.W.2d, Tenn. App., S.W.3d, Tenn. Crim. App."
       },
       "iso_path": "us/tennessee-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-TN"
     },
     {
       "path": "united-states/tennessee/caselaw",
@@ -35619,7 +35827,8 @@
         "reporters": "Tenn. Ch. R., Tenn."
       },
       "iso_path": "us/tennessee-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-TN"
     },
     {
       "path": "united-states/texas/acts",
@@ -35689,7 +35898,8 @@
         "reporters": "S.W.2d, S.W.3d, S.W., Tex. Civ. App., Tex. Ct. App., Willson, White & W., Posey, Tex., Tex. L. R."
       },
       "iso_path": "us/texas-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-TX"
     },
     {
       "path": "united-states/texas/caselaw",
@@ -35776,7 +35986,8 @@
         "reporters": "Am. Tribal Law, Navajo Rptr."
       },
       "iso_path": "us/tribal/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/utah/acts",
@@ -35854,7 +36065,8 @@
         "reporters": "P.3d, P.2d"
       },
       "iso_path": "us/utah-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-UT"
     },
     {
       "path": "united-states/utah/caselaw",
@@ -35987,7 +36199,8 @@
       "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)').",
       "iso_path": "us/virgin-islands/acts",
       "described_by": "corpus.json",
-      "kind": "legislation"
+      "kind": "legislation",
+      "code": "US"
     },
     {
       "path": "united-states/virgin-islands/caselaw",
@@ -36030,7 +36243,8 @@
         "reporters": "V.I."
       },
       "iso_path": "us/virgin-islands/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/virgin-islands/other-courts/caselaw",
@@ -36073,7 +36287,8 @@
         "reporters": "V.I., F. Supp."
       },
       "iso_path": "us/virgin-islands-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US"
     },
     {
       "path": "united-states/virginia/acts",
@@ -36144,7 +36359,8 @@
         "reporters": "Va. App., Va., S.E.2d, Va. (Patt. & Heath), Va. Dec."
       },
       "iso_path": "us/virginia-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-VA"
     },
     {
       "path": "united-states/virginia/caselaw",
@@ -36231,7 +36447,8 @@
         "reporters": "Va. Cir., Va., Va. Col. Dec., Va. Ch. Dec., Jeff., Howison, Va. Dec."
       },
       "iso_path": "us/virginia-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-VA"
     },
     {
       "path": "united-states/washington/acts",
@@ -36302,7 +36519,8 @@
         "reporters": "Wash. App., P.3d"
       },
       "iso_path": "us/washington-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-WA"
     },
     {
       "path": "united-states/washington/caselaw",
@@ -36462,7 +36680,8 @@
         "reporters": "Ct. Cl."
       },
       "iso_path": "us/west-virginia-other-courts/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-WV"
     },
     {
       "path": "united-states/wisconsin/acts",
@@ -36533,7 +36752,8 @@
         "reporters": "Wis. 2d, N.W.2d"
       },
       "iso_path": "us/wisconsin-appellate/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-WI"
     },
     {
       "path": "united-states/wisconsin/caselaw",
@@ -36576,7 +36796,8 @@
         "reporters": "Wis., Wis. 2d, N.W.2d, Pin., Chand., Bur., Colo. L. Rep."
       },
       "iso_path": "us/wisconsin/caselaw",
-      "described_by": "corpus.json"
+      "described_by": "corpus.json",
+      "code": "US-WI"
     },
     {
       "path": "united-states/wyoming/acts",
@@ -36954,7 +37175,7 @@
     }
   ],
   "countries_rule": "countries counts the country folders with at least one corpus that holds law text; countries_listed counts every country folder, countries_catalogue_only names those whose corpora hold catalogue entries only, countries_without_corpus those with no corpus yet (only SOURCES.md).",
-  "countries_listed": 214,
+  "countries_listed": 213,
   "countries_catalogue_only": [
     "costa-rica",
     "isle-of-man",

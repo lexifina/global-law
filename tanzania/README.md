@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [tanzania-law-caselaw](https://github.com/lexifina/tanzania-law-caselaw/tree/main) | 7,005 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [tanzania-law-caselaw](https://github.com/lexifina/tanzania-law-caselaw/tree/main) | 7,005 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

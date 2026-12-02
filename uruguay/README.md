@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [uruguay-law-caselaw](https://github.com/lexifina/uruguay-law-caselaw/tree/main) | 49,558 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [uruguay-law-caselaw](https://github.com/lexifina/uruguay-law-caselaw/tree/main) | 49,558 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

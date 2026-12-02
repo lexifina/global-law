@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [mozambique-law-caselaw](https://github.com/lexifina/mozambique-law-caselaw/tree/main) | 175 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [mozambique-law-caselaw](https://github.com/lexifina/mozambique-law-caselaw/tree/main) | 175 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

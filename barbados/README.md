@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [barbados-law-caselaw](https://github.com/lexifina/barbados-law-caselaw/tree/main) | 509 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [barbados-law-caselaw](https://github.com/lexifina/barbados-law-caselaw/tree/main) | 509 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

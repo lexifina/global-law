@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [libya-law-caselaw](https://github.com/lexifina/libya-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [libya-law-caselaw](https://github.com/lexifina/libya-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

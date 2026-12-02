@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [iceland-law-caselaw](https://github.com/lexifina/iceland-law-caselaw/tree/main) | 6,390 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [iceland-law-caselaw](https://github.com/lexifina/iceland-law-caselaw/tree/main) | 6,390 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

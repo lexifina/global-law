@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bahamas-law](https://github.com/lexifina/bahamas-law/tree/main) | 3 acts, 10 dated versions from 1973-07-10 to 2016-12-31 | in-force | 2026-10-29 | pending-change |
+| `acts` | [bahamas-law](https://github.com/lexifina/bahamas-law/tree/main) | 3 acts, 10 dated versions from 1973-07-10 to 2016-12-31 | in-force | 2026-10-29 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [bahamas-law-caselaw](https://github.com/lexifina/bahamas-law-caselaw/tree/main) | 3,958 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [bahamas-law-caselaw](https://github.com/lexifina/bahamas-law-caselaw/tree/main) | 3,958 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

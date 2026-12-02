@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [oman-law](https://github.com/lexifina/oman-law/tree/main) | 96 acts, 103 dated versions from 1976-12-15 to 2026-09-13 | in-force | 2026-11-03 | pending-change |
+| `national/acts` | [oman-law](https://github.com/lexifina/oman-law/tree/main) | 96 acts, 103 dated versions from 1976-12-15 to 2026-09-13 | in-force | 2026-11-03 | stale |
 
 ## Jurisdictions in this folder
 

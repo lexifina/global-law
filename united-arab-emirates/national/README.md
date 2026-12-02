@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-arab-emirates-law](https://github.com/lexifina/united-arab-emirates-law/tree/main) | 1 acts, 1 dated versions from 2023-03-29 to 2023-03-29; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
+| `acts` | [united-arab-emirates-law](https://github.com/lexifina/united-arab-emirates-law/tree/main) | 1 acts, 1 dated versions from 2023-03-29 to 2023-03-29; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

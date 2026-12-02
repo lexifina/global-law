@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [burkina-faso-law](https://github.com/lexifina/burkina-faso-law/tree/main) | 1 acts, 1 dated versions from 2015-11-26 to 2015-11-26; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |
+| `acts` | [burkina-faso-law](https://github.com/lexifina/burkina-faso-law/tree/main) | 1 acts, 1 dated versions from 2015-11-26 to 2015-11-26; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [burkina-faso-law-caselaw](https://github.com/lexifina/burkina-faso-law-caselaw/tree/main) | 364 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [burkina-faso-law-caselaw](https://github.com/lexifina/burkina-faso-law-caselaw/tree/main) | 364 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

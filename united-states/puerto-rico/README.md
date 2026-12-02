@@ -17,7 +17,7 @@
 | --- | --- | --- | --- | --- | --- |
 | `appellate/caselaw` | [united-states-puerto-rico-appellate-caselaw](https://github.com/lexifina/united-states-puerto-rico-appellate-caselaw/tree/main) | 2678 published decisions, one file each, dated the day decided: 2678 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 25 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-puerto-rico-caselaw](https://github.com/lexifina/united-states-puerto-rico-caselaw/tree/main) | 39425 published decisions, one file each, dated the day decided: 39415 with their opinion text and 10 with CAP head matter only (CAP holds no opinion text for them); 134 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
-| `supreme-court/caselaw` | [puerto-rico-law-caselaw](https://github.com/lexifina/puerto-rico-law-caselaw/tree/main) | 6,106 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `supreme-court/caselaw` | [puerto-rico-law-caselaw](https://github.com/lexifina/puerto-rico-law-caselaw/tree/main) | 6,106 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

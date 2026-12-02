@@ -15,10 +15,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `sublaws` | [azerbaijan-sublaws](https://github.com/lexifina/azerbaijan-sublaws/tree/main) | Normative sub-laws of the Republic of Azerbaijan (decrees of the President, decisions of the Cabinet of Ministers, normative legal acts of central executive bodies) | in-force | 2026-10-28 | – |
+| `sublaws` | [azerbaijan-sublaws](https://github.com/lexifina/azerbaijan-sublaws/tree/main) | Normative sub-laws of the Republic of Azerbaijan (decrees of the President, decisions of the Cabinet of Ministers, normative legal acts of central executive bodies) | in-force | 2026-10-28 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [azerbaijan-law-caselaw](https://github.com/lexifina/azerbaijan-law-caselaw/tree/main) | 644 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [azerbaijan-law-caselaw](https://github.com/lexifina/azerbaijan-law-caselaw/tree/main) | 644 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

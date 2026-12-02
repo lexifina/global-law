@@ -6,10 +6,12 @@
   "path": "ukraine/national",
   "jurisdictions": [],
   "corpora": [
-    "ukraine/national/acts"
+    "ukraine/national/acts",
+    "ukraine/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/ukraine/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "ukraine/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/ukraine-law"
+    },
+    {
+      "path": "ukraine/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/ukraine-law-caselaw"
     }
   ]
 }

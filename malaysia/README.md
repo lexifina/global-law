@@ -22,7 +22,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [malaysia-law-caselaw](https://github.com/lexifina/malaysia-law-caselaw/tree/main) | 84 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [malaysia-law-caselaw](https://github.com/lexifina/malaysia-law-caselaw/tree/main) | 84 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [cabo-verde-law-caselaw](https://github.com/lexifina/cabo-verde-law-caselaw/tree/main) | 818 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [cabo-verde-law-caselaw](https://github.com/lexifina/cabo-verde-law-caselaw/tree/main) | 818 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [micronesia-law-caselaw](https://github.com/lexifina/micronesia-law-caselaw/tree/main) | 2,296 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [micronesia-law-caselaw](https://github.com/lexifina/micronesia-law-caselaw/tree/main) | 2,296 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

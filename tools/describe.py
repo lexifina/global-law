@@ -343,6 +343,35 @@ def subdivision_code(code: str | None, country: str, depth: int) -> str:
     return code
 
 
+def inherit_codes(corpora: list[dict], folders: dict, country_code) -> None:
+    """A corpus with no code of its own takes its place's (2026-12-02: 147 had none, mostly courts). Walking up from
+    its folder: the folder's own code, else the code of a corpus filed directly in that folder (a state's acts give
+    US-AL to united-states/alabama/appellate/caselaw), else, at the country's own level, the country's code (a
+    national court such as netherlands/hoge-raad/caselaw is the Netherlands')."""
+    by_folder: dict[str, list[str]] = {}
+    for c in corpora:
+        if c.get('code'):
+            by_folder.setdefault(c['path'].rsplit('/', 1)[0], []).append(c['code'])
+    for c in corpora:
+        if c.get('code'):
+            continue
+        folder = c['path'].rsplit('/', 1)[0]
+        while '/' in folder:
+            own = folders.get(folder, {}).get('code') or next(iter(sorted(by_folder.get(folder, []))), '')
+            if own:
+                c['code'] = str(own).upper()
+                break
+            folder = folder.rsplit('/', 1)[0]
+        else:
+            cc = country_code(c['path'])
+            iso = (c.get('iso_path') or '').split('/')
+            sub = folders.get('/'.join(c['path'].split('/')[:2]), {}).get('level') == 'subdivision'
+            if cc and sub and len(iso) >= 3 and re.fullmatch(r'[a-z0-9]{1,3}', iso[1]):
+                c['code'] = f'{cc}-{iso[1].upper()}'  # a canton's courts (ch/sz/caselaw): CH-SZ, not CH
+            elif cc:
+                c['code'] = cc
+
+
 def main(argv: list[str]) -> int:
     global TOKEN
     check = '--check' in argv
@@ -472,6 +501,7 @@ def main(argv: list[str]) -> int:
             c.pop('code')
         if not c.get('iso_path') and cc:
             c['iso_path'] = '/'.join([cc.lower()] + c['path'].split('/')[1:])
+    inherit_codes(corpora, folders, country_code)
     unread = [c['path'] for c in corpora if c.get('described_by') == 'path']
     if unread:  # nothing could be read from these repositories: private without a token, or gone
         print(f'warning: {len(unread)} corpus repositories gave no corpus.json, data/repo.json or jurisdiction.json '

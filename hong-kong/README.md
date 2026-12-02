@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [hong-kong-law-caselaw](https://github.com/lexifina/hong-kong-law-caselaw/tree/main) | 24,352 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [hong-kong-law-caselaw](https://github.com/lexifina/hong-kong-law-caselaw/tree/main) | 24,352 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

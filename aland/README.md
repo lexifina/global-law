@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [aland-caselaw](https://github.com/lexifina/aland-caselaw/tree/main) | 47 decisions of Ålands förvaltningsdomstol and its predecessor courts published on finlex.fi, and 1342 ärenden of Ålandsdelegationen (934 from its register at ambetsverket.ax, 408 of 1997-2006 from its printed series XIII); one file and one commit each, dated the day decided. | in-force | 2026-11-26 | – |
+| `national/caselaw` | [aland-caselaw](https://github.com/lexifina/aland-caselaw/tree/main) | 47 decisions of Ålands förvaltningsdomstol and its predecessor courts published on finlex.fi, and 1342 ärenden of Ålandsdelegationen (934 from its register at ambetsverket.ax, 408 of 1997-2006 from its printed series XIII); one file and one commit each, dated the day decided. | in-force | 2026-11-26 | current |
 
 ## Jurisdictions in this folder
 

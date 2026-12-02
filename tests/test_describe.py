@@ -66,3 +66,19 @@ class HistoryDerivation(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class InheritCodes(unittest.TestCase):
+    """A corpus with no code takes its place's: a state's code for its courts, the country's for a national court."""
+
+    def test_codes_come_from_the_place(self):
+        corpora = [{'path': 'united-states/alabama/acts', 'code': 'US-AL'},
+                   {'path': 'united-states/alabama/appellate/caselaw'},
+                   {'path': 'netherlands/hoge-raad/caselaw'},
+                   {'path': 'switzerland/schwyz/caselaw'},
+                   {'path': 'switzerland/uri/caselaw', 'iso_path': 'ch/ur/caselaw'},
+                   {'path': 'nowhere/court/caselaw'}]
+        folders = {'switzerland/schwyz': {'code': 'CH-SZ'}, 'netherlands': {'code': 'NL'},
+                   'switzerland': {'code': 'CH'}, 'switzerland/uri': {'level': 'subdivision'}}
+        describe.inherit_codes(corpora, folders, lambda p: folders.get(p.split('/')[0], {}).get('code', ''))
+        self.assertEqual([c.get('code') for c in corpora], ['US-AL', 'US-AL', 'NL', 'CH-SZ', 'CH-UR', None])

@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [monaco-law-caselaw](https://github.com/lexifina/monaco-law-caselaw/tree/main) | 6,213 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [monaco-law-caselaw](https://github.com/lexifina/monaco-law-caselaw/tree/main) | 6,213 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

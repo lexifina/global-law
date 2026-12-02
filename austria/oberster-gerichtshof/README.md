@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [austria-oberster-gerichtshof-caselaw](https://github.com/lexifina/austria-oberster-gerichtshof-caselaw/tree/main) | 145586 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 5318 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | – |
+| `caselaw` | [austria-oberster-gerichtshof-caselaw](https://github.com/lexifina/austria-oberster-gerichtshof-caselaw/tree/main) | 145586 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 5318 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | stale |

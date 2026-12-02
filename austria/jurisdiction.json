@@ -8,6 +8,7 @@
   "path": "austria",
   "jurisdictions": [
     "austria/bund",
+    "austria/bundesverwaltungsgericht",
     "austria/burgenland",
     "austria/justiz",
     "austria/landesverwaltungsgerichte",
@@ -25,6 +26,11 @@
       "path": "austria/bund/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/austria-law"
+    },
+    {
+      "path": "austria/bundesverwaltungsgericht/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-bundesverwaltungsgericht-caselaw"
     },
     {
       "path": "austria/burgenland/acts",

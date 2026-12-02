@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [saudi-arabia-law](https://github.com/lexifina/saudi-arabia-law/tree/main) | from 1992-03-06 | in-force | 2025-07-21 | pending-change |
+| `acts` | [saudi-arabia-law](https://github.com/lexifina/saudi-arabia-law/tree/main) | from 1992-03-06 | in-force | 2025-07-21 | stale |

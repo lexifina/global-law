@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-washington-law](https://github.com/lexifina/united-states-washington-law/tree/main) | 35,777 dated versions of 87,651 files from 1898-06-20 to 2026-11-30: constitution 271 files; code 51,999 files; session laws 6,388 files, 2007-2026; administrative code 2,857 files; register 14,906 files, 1965-2026; court rules 1,143 files; city codes (2 cities) 10,087 files | current-only | 2026-11-30 | current |
+| `acts` | [united-states-washington-law](https://github.com/lexifina/united-states-washington-law/tree/main) | 35,777 dated versions of 87,651 files from 1898-06-20 to 2026-11-30: constitution 271 files; code 51,999 files; session laws 6,388 files, 2007-2026; administrative code 2,857 files; register 14,906 files, 1965-2026; court rules 1,143 files; city codes (2 cities) 10,087 files | current-only | 2026-11-30 | pending-change |
 
 ## Case law (2)
 

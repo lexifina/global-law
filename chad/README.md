@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [chad-law-caselaw](https://github.com/lexifina/chad-law-caselaw/tree/main) | 180 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [chad-law-caselaw](https://github.com/lexifina/chad-law-caselaw/tree/main) | 180 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

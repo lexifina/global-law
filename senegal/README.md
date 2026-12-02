@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [senegal-caselaw](https://github.com/lexifina/senegal-caselaw/tree/main) | 244 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [senegal-caselaw](https://github.com/lexifina/senegal-caselaw/tree/main) | 244 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

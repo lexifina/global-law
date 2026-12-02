@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [seychelles-law-caselaw](https://github.com/lexifina/seychelles-law-caselaw/tree/main) | 29 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [seychelles-law-caselaw](https://github.com/lexifina/seychelles-law-caselaw/tree/main) | 29 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

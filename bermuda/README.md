@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [bermuda-law-caselaw](https://github.com/lexifina/bermuda-law-caselaw/tree/main) | 367 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [bermuda-law-caselaw](https://github.com/lexifina/bermuda-law-caselaw/tree/main) | 367 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

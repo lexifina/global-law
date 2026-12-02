@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [zambia-law-caselaw](https://github.com/lexifina/zambia-law-caselaw/tree/main) | 330 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [zambia-law-caselaw](https://github.com/lexifina/zambia-law-caselaw/tree/main) | 330 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

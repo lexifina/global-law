@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [saint-lucia-law-caselaw](https://github.com/lexifina/saint-lucia-law-caselaw/tree/main) | 1,535 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [saint-lucia-law-caselaw](https://github.com/lexifina/saint-lucia-law-caselaw/tree/main) | 1,535 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

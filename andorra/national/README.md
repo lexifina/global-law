@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [andorra-law-caselaw](https://github.com/lexifina/andorra-law-caselaw/tree/main) | 2,384 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [andorra-law-caselaw](https://github.com/lexifina/andorra-law-caselaw/tree/main) | 2,384 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

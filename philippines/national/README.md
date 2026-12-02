@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [philippines-law-caselaw](https://github.com/lexifina/philippines-law-caselaw/tree/main) | 25,608 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [philippines-law-caselaw](https://github.com/lexifina/philippines-law-caselaw/tree/main) | 25,608 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

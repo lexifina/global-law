@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [egypt-law](https://github.com/lexifina/egypt-law/tree/main) | 2 acts, 2 dated versions from 2019-04-23 to 2019-04-23; current text only, as the publisher gave it | current-only | 2026-11-02 | pending-change |
+| `national/acts` | [egypt-law](https://github.com/lexifina/egypt-law/tree/main) | 2 acts, 2 dated versions from 2019-04-23 to 2019-04-23; current text only, as the publisher gave it | current-only | 2026-11-02 | stale |
 
 ## Jurisdictions in this folder
 

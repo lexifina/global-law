@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [jordan-law](https://github.com/lexifina/jordan-law/tree/main) | 1 acts, 1 dated versions from 2022-01-31 to 2022-01-31; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |
+| `national/acts` | [jordan-law](https://github.com/lexifina/jordan-law/tree/main) | 1 acts, 1 dated versions from 2022-01-31 to 2022-01-31; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |
 
 ## Jurisdictions in this folder
 

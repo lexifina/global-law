@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [gibraltar-law-caselaw](https://github.com/lexifina/gibraltar-law-caselaw/tree/main) | 642 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [gibraltar-law-caselaw](https://github.com/lexifina/gibraltar-law-caselaw/tree/main) | 642 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

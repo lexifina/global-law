@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 10 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 10 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

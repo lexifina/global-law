@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [cote-divoire-law-caselaw](https://github.com/lexifina/cote-divoire-law-caselaw/tree/main) | 3,406 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [cote-divoire-law-caselaw](https://github.com/lexifina/cote-divoire-law-caselaw/tree/main) | 3,406 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

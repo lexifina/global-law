@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [nicaragua-law-caselaw](https://github.com/lexifina/nicaragua-law-caselaw/tree/main) | 11 decisions, one file and one commit each, dated the day La Gaceta published them | in-force | – | – |
+| `national/caselaw` | [nicaragua-law-caselaw](https://github.com/lexifina/nicaragua-law-caselaw/tree/main) | 11 decisions, one file and one commit each, dated the day La Gaceta published them | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

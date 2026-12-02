@@ -22,7 +22,7 @@
     "corpora": {"type": "array", "items": {"$ref": "#/$defs/corpus"}}
   },
   "$defs": {
-    "path": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(/[a-z0-9]+(-[a-z0-9]+)*){2,3}$"},
+    "path": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(/[a-z0-9]+(-[a-z0-9]+)*){2,4}$"},
     "folders": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}},
     "day": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
     "strings": {"type": "array", "items": {"type": "string"}},

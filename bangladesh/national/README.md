@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [bangladesh-law-caselaw](https://github.com/lexifina/bangladesh-law-caselaw/tree/main) | 4,440 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [bangladesh-law-caselaw](https://github.com/lexifina/bangladesh-law-caselaw/tree/main) | 4,440 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

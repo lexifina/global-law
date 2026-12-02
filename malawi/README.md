@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [malawi-law-caselaw](https://github.com/lexifina/malawi-law-caselaw/tree/main) | 118 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [malawi-law-caselaw](https://github.com/lexifina/malawi-law-caselaw/tree/main) | 118 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-california-law](https://github.com/lexifina/united-states-california-law/tree/main) | 68,301 dated versions of 246,626 files from 1879-03-03 to 2026-12-01: constitution 405 files; code 165,193 files; session laws 48,539 files, 1996-2026; administrative code 407 files; register 369 files, 2018-2026; court rules 21 files; city codes (7 cities) 31,692 files | in-force | 2026-12-01 | current |
+| `acts` | [united-states-california-law](https://github.com/lexifina/united-states-california-law/tree/main) | 68,301 dated versions of 246,626 files from 1879-03-03 to 2026-12-01: constitution 405 files; code 165,193 files; session laws 48,539 files, 1996-2026; administrative code 407 files; register 369 files, 2018-2026; court rules 21 files; city codes (7 cities) 31,692 files | in-force | 2026-12-01 | pending-change |
 
 ## Case law (3)
 

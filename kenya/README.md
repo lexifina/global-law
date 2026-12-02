@@ -23,7 +23,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [kenya-law-caselaw](https://github.com/lexifina/kenya-law-caselaw/tree/main) | 761 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [kenya-law-caselaw](https://github.com/lexifina/kenya-law-caselaw/tree/main) | 761 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

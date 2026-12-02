@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [marshall-islands-caselaw](https://github.com/lexifina/marshall-islands-caselaw/tree/main) | 343 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [marshall-islands-caselaw](https://github.com/lexifina/marshall-islands-caselaw/tree/main) | 343 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

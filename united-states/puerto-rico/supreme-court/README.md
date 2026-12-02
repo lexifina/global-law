@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [puerto-rico-law-caselaw](https://github.com/lexifina/puerto-rico-law-caselaw/tree/main) | 6,106 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [puerto-rico-law-caselaw](https://github.com/lexifina/puerto-rico-law-caselaw/tree/main) | 6,106 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

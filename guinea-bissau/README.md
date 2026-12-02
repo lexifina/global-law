@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [guinea-bissau-law-caselaw](https://github.com/lexifina/guinea-bissau-law-caselaw/tree/main) | 1 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [guinea-bissau-law-caselaw](https://github.com/lexifina/guinea-bissau-law-caselaw/tree/main) | 1 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

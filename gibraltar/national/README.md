@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [gibraltar-law-caselaw](https://github.com/lexifina/gibraltar-law-caselaw/tree/main) | 642 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [gibraltar-law-caselaw](https://github.com/lexifina/gibraltar-law-caselaw/tree/main) | 642 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

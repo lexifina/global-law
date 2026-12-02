@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [yemen-law](https://github.com/lexifina/yemen-law/tree/main) | 1 acts, 1 dated versions from 2001-02-28 to 2001-02-28; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
+| `national/acts` | [yemen-law](https://github.com/lexifina/yemen-law/tree/main) | 1 acts, 1 dated versions from 2001-02-28 to 2001-02-28; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Jurisdictions in this folder
 

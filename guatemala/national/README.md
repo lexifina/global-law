@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [guatemala-law-caselaw](https://github.com/lexifina/guatemala-law-caselaw/tree/main) | 23,664 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [guatemala-law-caselaw](https://github.com/lexifina/guatemala-law-caselaw/tree/main) | 23,664 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [iran-law](https://github.com/lexifina/iran-law/tree/main) | 1 acts, 1 dated versions from 1989-07-28 to 1989-07-28; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |
+| `acts` | [iran-law](https://github.com/lexifina/iran-law/tree/main) | 1 acts, 1 dated versions from 1989-07-28 to 1989-07-28; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |

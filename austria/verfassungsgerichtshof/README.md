@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [austria-verfassungsgerichtshof-caselaw](https://github.com/lexifina/austria-verfassungsgerichtshof-caselaw/tree/main) | 25810 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 33091 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | – |
+| `caselaw` | [austria-verfassungsgerichtshof-caselaw](https://github.com/lexifina/austria-verfassungsgerichtshof-caselaw/tree/main) | 25810 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 33091 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | stale |

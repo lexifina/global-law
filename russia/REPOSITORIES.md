@@ -102,4 +102,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [russia-law-caselaw](https://github.com/lexifina/russia-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [russia-law-caselaw](https://github.com/lexifina/russia-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

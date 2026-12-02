@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [antigua-and-barbuda-law](https://github.com/lexifina/antigua-and-barbuda-law/tree/main) | 9 acts, 9 dated versions from 1992-01-01 to 2026-09-01; current text only, as the publisher gave it | current-only | 2026-11-03 | pending-change |
+| `acts` | [antigua-and-barbuda-law](https://github.com/lexifina/antigua-and-barbuda-law/tree/main) | 9 acts, 9 dated versions from 1992-01-01 to 2026-09-01; current text only, as the publisher gave it | current-only | 2026-11-03 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [antigua-and-barbuda-law-caselaw](https://github.com/lexifina/antigua-and-barbuda-law-caselaw/tree/main) | 1,126 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [antigua-and-barbuda-law-caselaw](https://github.com/lexifina/antigua-and-barbuda-law-caselaw/tree/main) | 1,126 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

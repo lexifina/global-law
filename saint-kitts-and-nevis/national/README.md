@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [saint-kitts-and-nevis-law-caselaw](https://github.com/lexifina/saint-kitts-and-nevis-law-caselaw/tree/main) | 661 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [saint-kitts-and-nevis-law-caselaw](https://github.com/lexifina/saint-kitts-and-nevis-law-caselaw/tree/main) | 661 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
