@@ -8,13 +8,13 @@ so an answer about today's law can say how current it is.
 
 | | Corpora | Current | Pending a change | Stale | Unverified | Checked in 7 days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 1005 | 467 | 87 | 441 | 9 | 22.0% |
-| National | 398 | 22 | 81 | 285 | 9 | 6.5% |
+| All | 1005 | 467 | 85 | 442 | 10 | 22.0% |
+| National | 398 | 22 | 79 | 286 | 10 | 6.5% |
 | Subnational | 607 | 445 | 6 | 156 | 0 | 32.1% |
 
 National law longest since a check: `angola/national/acts` (2026-10-28), `armenia/national/acts` (2026-10-28), `azerbaijan/national/acts` (2026-10-28), `bermuda/national/acts` (2026-10-28), `china/national/acts` (2026-10-28), `fiji/national/acts` (2026-10-28).
 
-Never checked: `andorra/national/acts`, `bangladesh/national/acts`, `belarus/national/acts`, `pakistan/national/acts`, `san-marino/national/acts`, `singapore/national/acts`, `switzerland/bund/acts`, `tuvalu/national/acts` and 1 more.
+Never checked: `andorra/national/acts`, `bangladesh/national/acts`, `belarus/national/acts`, `jamaica/law-caselaw/acts`, `pakistan/national/acts`, `san-marino/national/acts`, `singapore/national/acts`, `switzerland/bund/acts` and 2 more.
 <!-- /freshness-summary -->
 
 ## Check one
