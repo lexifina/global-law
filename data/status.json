@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T00:07:54Z",
+ "generated": "2026-12-02T00:11:28Z",
  "updates": "running",
- "last_pass": "2026-12-02T00:07:54Z",
+ "last_pass": "2026-12-02T00:11:28Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T00:07:54Z",
- "last_published": "2026-12-02T00:07:54Z",
+ "last_successful_pass": "2026-12-02T00:11:28Z",
+ "last_published": "2026-12-02T00:11:28Z",
  "published_last_24h": {
-  "commits": 560,
+  "commits": 559,
   "corpora_moved": 14,
   "corpora_added": 7
  },
@@ -134,7 +134,6 @@
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-connecticut-caselaw",
-  "united-states-connecticut-law",
   "united-states-dakota-territory-caselaw",
   "united-states-delaware-other-courts-caselaw",
   "united-states-delaware-regulations-law",
@@ -169,8 +168,6 @@
   "united-states-minnesota-caselaw",
   "united-states-mississippi-law",
   "united-states-missouri-appellate-caselaw",
-  "united-states-missouri-caselaw",
-  "united-states-montana-caselaw",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
@@ -220,7 +217,7 @@
   },
   {
    "corpus": "angola-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -310,7 +307,7 @@
   },
   {
    "corpus": "british-virgin-islands-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -320,7 +317,7 @@
   },
   {
    "corpus": "burkina-faso-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -460,7 +457,7 @@
   },
   {
    "corpus": "ireland-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -575,7 +572,7 @@
   },
   {
    "corpus": "new-zealand-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -685,7 +682,7 @@
   },
   {
    "corpus": "sri-lanka-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -810,11 +807,6 @@
   },
   {
    "corpus": "united-states-connecticut-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-connecticut-law",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -989,16 +981,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-missouri-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-states-montana-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -1150,9 +1132,9 @@
   }
  ],
  "freshness": {
-  "current": 450,
-  "pending-change": 109,
-  "stale": 431,
+  "current": 451,
+  "pending-change": 107,
+  "stale": 432,
   "unverified": 14,
   "source-unavailable": 1
  },
