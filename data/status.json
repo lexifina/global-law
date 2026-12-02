@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T09:58:59Z",
+ "generated": "2026-12-02T10:00:01Z",
  "updates": "running",
- "last_pass": "2026-12-02T09:58:59Z",
+ "last_pass": "2026-12-02T10:00:01Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T09:58:59Z",
- "last_published": "2026-12-02T09:58:59Z",
+ "last_successful_pass": "2026-12-02T10:00:01Z",
+ "last_published": "2026-12-02T10:00:01Z",
  "published_last_24h": {
-  "commits": 751,
-  "corpora_moved": 114,
+  "commits": 754,
+  "corpora_moved": 112,
   "corpora_added": 7
  },
  "held_back": [
@@ -144,7 +144,6 @@
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
-  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
@@ -822,11 +821,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-york-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-north-carolina-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -898,8 +892,8 @@
   }
  ],
  "freshness": {
-  "current": 468,
-  "pending-change": 69,
+  "current": 469,
+  "pending-change": 68,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
