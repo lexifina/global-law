@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T01:55:31Z",
+ "generated": "2026-12-02T02:00:55Z",
  "updates": "running",
- "last_pass": "2026-12-02T01:55:31Z",
+ "last_pass": "2026-12-02T02:00:55Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T01:55:31Z",
- "last_published": "2026-12-02T01:55:31Z",
+ "last_successful_pass": "2026-12-02T02:00:55Z",
+ "last_published": "2026-12-02T02:00:55Z",
  "published_last_24h": {
-  "commits": 597,
-  "corpora_moved": 115,
+  "commits": 601,
+  "corpora_moved": 112,
   "corpora_added": 7
  },
  "held_back": [
@@ -124,12 +124,12 @@
   "ukraine-law",
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
+  "united-states-arizona-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
   "united-states-delaware-session-laws-law",
-  "united-states-district-of-columbia-law",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
   "united-states-florida-regulations-law",
@@ -137,10 +137,11 @@
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
   "united-states-indiana-constitution-law",
+  "united-states-indiana-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
+  "united-states-maine-law",
   "united-states-missouri-law",
-  "united-states-nebraska-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
@@ -150,13 +151,16 @@
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
-  "united-states-tennessee-law",
+  "united-states-ohio-law",
+  "united-states-oklahoma-law",
+  "united-states-texas-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
+  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
-  "united-states-west-virginia-law",
+  "united-states-washington-law",
   "uruguay-law-caselaw",
   "yemen-law",
   "zambia-law-caselaw",
@@ -724,6 +728,11 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "united-states-arizona-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -747,11 +756,6 @@
    "corpus": "united-states-delaware-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-district-of-columbia-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-district-of-columbia-regulations-law",
@@ -789,6 +793,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-indiana-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-indiana-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -799,12 +808,12 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-missouri-law",
-   "reason": "check-failed",
+   "corpus": "united-states-maine-law",
+   "reason": "not-fast-forward",
    "since": "2026-12-02"
   },
   {
-   "corpus": "united-states-nebraska-law",
+   "corpus": "united-states-missouri-law",
    "reason": "not-fast-forward",
    "since": "2026-12-02"
   },
@@ -854,7 +863,17 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-tennessee-law",
+   "corpus": "united-states-ohio-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "united-states-oklahoma-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "united-states-texas-law",
    "reason": "not-fast-forward",
    "since": "2026-12-02"
   },
@@ -874,6 +893,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-utah-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-utah-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -884,7 +908,7 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-west-virginia-law",
+   "corpus": "united-states-washington-law",
    "reason": "not-fast-forward",
    "since": "2026-12-02"
   },
@@ -910,8 +934,8 @@
   }
  ],
  "freshness": {
-  "current": 466,
-  "pending-change": 71,
+  "current": 458,
+  "pending-change": 79,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
