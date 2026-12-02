@@ -1,20 +1,19 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T16:04:16Z",
+ "generated": "2026-12-02T16:07:29Z",
  "updates": "running",
- "last_pass": "2026-12-02T16:04:16Z",
+ "last_pass": "2026-12-02T16:07:29Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T16:04:16Z",
- "last_published": "2026-12-02T16:04:16Z",
+ "last_successful_pass": "2026-12-02T16:07:29Z",
+ "last_published": "2026-12-02T16:07:29Z",
  "published_last_24h": {
-  "commits": 937,
-  "corpora_moved": 186,
+  "commits": 953,
+  "corpora_moved": 176,
   "corpora_added": 93
  },
  "held_back": [
   "antigua-and-barbuda-law",
   "bahamas-law",
-  "bahrain-law",
   "bolivia-law",
   "burkina-faso-law",
   "france-law",
@@ -25,7 +24,6 @@
   "nigeria-law",
   "poland-sady-administracyjne-caselaw",
   "switzerland-baar-city-law",
-  "switzerland-menzingen-city-law",
   "turkmenistan-law",
   "ukraine-law",
   "united-states-california-constitution-law",
@@ -39,13 +37,16 @@
   "united-states-florida-session-laws-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
+  "united-states-illinois-law",
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
+  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
+  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
@@ -55,12 +56,13 @@
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
   "united-states-utah-regulations-law",
-  "united-states-utah-session-laws-law"
+  "united-states-utah-session-laws-law",
+  "united-states-washington-law"
  ],
  "holds": [
   {
    "corpus": "antigua-and-barbuda-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -69,18 +71,13 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "bahrain-law",
+   "corpus": "bolivia-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
   {
-   "corpus": "bolivia-law",
-   "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "burkina-faso-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -120,12 +117,7 @@
   },
   {
    "corpus": "switzerland-baar-city-law",
-   "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-menzingen-city-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -194,6 +186,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-illinois-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-indiana-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -207,6 +204,11 @@
    "corpus": "united-states-indiana-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-hampshire-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-constitution-law",
@@ -227,6 +229,11 @@
    "corpus": "united-states-new-york-city-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-york-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-north-carolina-regulations-law",
@@ -277,12 +284,17 @@
    "corpus": "united-states-utah-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-washington-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
   }
  ],
  "freshness": {
   "current": 470,
-  "pending-change": 56,
-  "stale": 469,
+  "pending-change": 55,
+  "stale": 470,
   "unverified": 92,
   "source-unavailable": 1
  },
