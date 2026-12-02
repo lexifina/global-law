@@ -9,15 +9,15 @@ change as a commit dated the day it takes effect. Then, every 15 minutes, a pass
 and publishes the result below.
 
 <!-- status-summary -->
-**Updates: running**: last published 2026-12-02 15:10 UTC; status refreshed 2026-12-02 15:10 UTC.
+**Updates: running**: last published 2026-12-02 15:16 UTC; status refreshed 2026-12-02 15:16 UTC.
 
 | | |
 | --- | --- |
-| Last 24 hours | 920 commits: 172 corpus updates, 93 corpora added |
-| Last successful pass | 2026-12-02 15:10 UTC |
-| Not pinned yet | `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26), `france-law` (it failed a check, since 2026-11-26), `iran-law` (it failed a check, since 2026-11-26), `iraq-law` (it failed a check, since 2026-11-26), `israel-law` (it failed a check, since 2026-11-26), `jordan-law` (it failed a check, since 2026-11-26), `lebanon-law` (it failed a check, since 2026-11-26) and 48 more |
+| Last 24 hours | 920 commits: 173 corpus updates, 93 corpora added |
+| Last successful pass | 2026-12-02 15:16 UTC |
+| Not pinned yet | `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26), `france-law` (it failed a check, since 2026-11-26), `iran-law` (it failed a check, since 2026-11-26), `iraq-law` (it failed a check, since 2026-11-26), `israel-law` (it failed a check, since 2026-11-26), `jordan-law` (it failed a check, since 2026-11-26), `lebanon-law` (it failed a check, since 2026-11-26) and 49 more |
 | Official sources not answering | Portalul legislativ (legislatie.just.ro), Ministerul Justiției (`romania/national/acts`, since 2026-11-08) |
-| Freshness | 472 of 1088 corpora current, 459 stale, 91 unverified ([FRESHNESS.md](../FRESHNESS.md)) |
+| Freshness | 471 of 1088 corpora current, 459 stale, 91 unverified ([FRESHNESS.md](../FRESHNESS.md)) |
 <!-- /status-summary -->
 
 ## What each pass does
