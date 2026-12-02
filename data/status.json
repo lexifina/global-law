@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T13:09:11Z",
+ "generated": "2026-12-02T13:10:06Z",
  "updates": "running",
- "last_pass": "2026-12-02T13:09:11Z",
+ "last_pass": "2026-12-02T13:10:06Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T13:09:11Z",
- "last_published": "2026-12-02T13:09:11Z",
+ "last_successful_pass": "2026-12-02T13:10:06Z",
+ "last_published": "2026-12-02T13:10:06Z",
  "published_last_24h": {
-  "commits": 832,
-  "corpora_moved": 135,
+  "commits": 837,
+  "corpora_moved": 132,
   "corpora_added": 71
  },
  "held_back": [
@@ -82,7 +82,6 @@
   "marshall-islands-caselaw",
   "mauritania-law-caselaw",
   "mauritius-law-caselaw",
-  "micronesia-law-caselaw",
   "monaco-law-caselaw",
   "morocco-law-caselaw",
   "nepal-law-caselaw",
@@ -432,7 +431,7 @@
   },
   {
    "corpus": "japan-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -502,11 +501,6 @@
   },
   {
    "corpus": "mauritius-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "micronesia-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -687,7 +681,7 @@
   },
   {
    "corpus": "ukraine-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -863,8 +857,8 @@
  ],
  "freshness": {
   "current": 467,
-  "pending-change": 83,
-  "stale": 444,
+  "pending-change": 82,
+  "stale": 445,
   "unverified": 10,
   "source-unavailable": 1
  },
