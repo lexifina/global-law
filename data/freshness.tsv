@@ -1,11 +1,16 @@
 path	level	status	last_verified	check_due	method	pinned	newest	acts	acts_current	acts_pending	acts_stale	acts_unverified	per_act	official_source
 afghanistan/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	75e5431e8a00f8a2b5e9123d399eaa99fe577ec2	26279c9ff608b687fb18ff4c2f85c9562bbd674b	1					no	Ministry of Justice of Afghanistan
 aland/national/acts	national	current	2026-11-26	2026-12-03	stated	a5443016cbf79bd21fd57030fcfeec11c2269117	a5443016cbf79bd21fd57030fcfeec11c2269117	660					no	Ålex
+aland/national/caselaw	national	current	2026-11-26	2026-12-03	stated	4c6d1f69067a1348f4f7a8f9d4252aa4d824d42c	4c6d1f69067a1348f4f7a8f9d4252aa4d824d42c						no	
 albania/national/acts	national	stale	2026-11-11	2026-11-18	act-checks	f0d1318006c5ed38ec7c2f2e6aa23b7fe61b0b0d	f0d1318006c5ed38ec7c2f2e6aa23b7fe61b0b0d	18254	17731	511	0	12	yes	Qendra e Botimeve Zyrtare
 algeria/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	7d4d50636585286fc042dcdaad9eedff6f335ffc	7d4d50636585286fc042dcdaad9eedff6f335ffc	155					no	Journal Officiel de la République Algérienne (JORADP), Secrétariat Général du Gouvernement
+algeria/national/caselaw	national	unverified				853e254cd66b353caea6ef99d6e6726c69591470	853e254cd66b353caea6ef99d6e6726c69591470						no	
 andorra/national/acts	national	unverified				fcc6941897af8ea50b1afd09103e17ba58fd1769	fcc6941897af8ea50b1afd09103e17ba58fd1769						no	Butlletí Oficial del Principat d'Andorra
+andorra/national/caselaw	national	unverified				3dbf833c023961de388e3077fd14fb881b163cb9	3dbf833c023961de388e3077fd14fb881b163cb9						no	
 angola/national/acts	national	stale	2026-10-28	2026-11-04	source-retrieval	5db1e79bfcdc58de2b9639c83341d4b08561d5ca	5db1e79bfcdc58de2b9639c83341d4b08561d5ca	1					no	Imprensa Nacional — Diário da República de Angola
+angola/national/caselaw	national	unverified				148a69eda4e5f81a81ccefd7ddda8a2511f32d40	148a69eda4e5f81a81ccefd7ddda8a2511f32d40						no	
 antigua-and-barbuda/national/acts	national	pending-change	2026-11-03	2026-11-10	source-retrieval	d5cd07295663df9c191ce414475f0d8f6605df35	ed15be2dc3a130da1b6a3f9fa17b62f33adff86d	9					no	Government of Antigua and Barbuda (laws.gov.ag)
+antigua-and-barbuda/national/caselaw	national	unverified				3cb0fc254ab9e2ba0dfe376bee8f83cc1ce42b49	3cb0fc254ab9e2ba0dfe376bee8f83cc1ce42b49						no	
 argentina/buenos-aires-city/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	b186cd7449a23482a192665b5fd60f56aa4d7dee	b186cd7449a23482a192665b5fd60f56aa4d7dee	119					no	Normativa BA (boletinoficial.buenosaires.gob.ar)
 argentina/buenos-aires/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	839205a3dc2169121d78daf5d302e15bafbe2cd9	839205a3dc2169121d78daf5d302e15bafbe2cd9	10733					no	Normas GBA (normas.gba.gob.ar)
 argentina/buenos-aires/adolfo-alsina/acts	subnational	current	2026-11-02	2026-12-02	source-retrieval	1cfe2951be152e1bf8298fc2b7450318ef98e60e	1cfe2951be152e1bf8298fc2b7450318ef98e60e	206					no	Boletín Oficial Municipal de Adolfo Alsina (SIBOM)
@@ -118,19 +123,31 @@ australia/victoria/acts	subnational	current	2026-11-05	2026-12-05	source-retriev
 australia/western-australia/acts	subnational	stale	2026-10-29	2026-11-28	stated	2c845408a644099b6bd59254cb53f3206bcb9e15	2c845408a644099b6bd59254cb53f3206bcb9e15	1286					no	WA Legislation
 austria/bund/acts	national	stale	2026-11-09	2026-11-16	stated	3263b59b78da82e12ea758647f88e92a8765106c	3263b59b78da82e12ea758647f88e92a8765106c	100					no	RIS (Rechtsinformationssystem des Bundes)
 austria/burgenland/acts	subnational	current	2026-11-10	2026-12-10	stated	7801465d88b73c53378125b907fb381475fe349d	7801465d88b73c53378125b907fb381475fe349d	1429					no	
+austria/justiz/caselaw	national	stale	2026-11-07	2026-11-14	stated	d5293c2a3c75c100b161824822fa1d3cf60a0ab6	d5293c2a3c75c100b161824822fa1d3cf60a0ab6						no	Bundeskanzleramt, RIS - Rechtsinformationssystem des Bundes
+austria/landesverwaltungsgerichte/caselaw	national	stale	2026-11-07	2026-11-14	stated	ed43d7e7baaa978d41b2a4ad8f4513b21f3e222a	ed43d7e7baaa978d41b2a4ad8f4513b21f3e222a						no	Bundeskanzleramt, RIS - Rechtsinformationssystem des Bundes
+austria/oberster-gerichtshof/caselaw	national	stale	2026-11-07	2026-11-14	stated	0056cd194b965c8a689a4fb271cfa0ad9f2fb41f	0056cd194b965c8a689a4fb271cfa0ad9f2fb41f						no	Bundeskanzleramt, RIS - Rechtsinformationssystem des Bundes
+austria/verfassungsgerichtshof/caselaw	national	stale	2026-11-07	2026-11-14	stated	65f1550a1cad2a80134da128f323d6a242000580	65f1550a1cad2a80134da128f323d6a242000580						no	Bundeskanzleramt, RIS - Rechtsinformationssystem des Bundes
+austria/verwaltungsgerichtshof/caselaw	national	stale	2026-11-07	2026-11-14	stated	bbbea47247f3ec5e86566c1f8a41611d0a88574b	bbbea47247f3ec5e86566c1f8a41611d0a88574b						no	Bundeskanzleramt, RIS - Rechtsinformationssystem des Bundes
 azerbaijan/national/acts	national	stale	2026-10-28	2026-11-04	stated	7a8578b47e18d746c527dde9ec5aa7374ef40bc4	7a8578b47e18d746c527dde9ec5aa7374ef40bc4	5					no	e-qanun.az
+azerbaijan/national/caselaw	national	unverified				0b42d9b1bcc0dcf4fecd77057ec7500ec3945e72	0b42d9b1bcc0dcf4fecd77057ec7500ec3945e72						no	
+azerbaijan/national/sublaws	national	stale	2026-10-29	2026-11-05	stated	089d41801205feb3ecc5c113787c51a1f10e72c5	089d41801205feb3ecc5c113787c51a1f10e72c5	3					no	
 bahamas/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	082bfc7814763253a4190d7c05e4c1bd352c0b5d	7aa7dd3b6b8fa2ed9e99c0dc1f42e1d84d4c3b7f	3					no	Government of The Bahamas, Bahamas Laws On-line (Statute Law of The Bahamas)
+bahamas/national/caselaw	national	unverified				0bfbc8711e1f089f73071b7fbdbbdd4259311977	0bfbc8711e1f089f73071b7fbdbbdd4259311977						no	
 bahrain/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	c53d24da80f317a3322a0ae88898ed96784ea0f8	41d3199756cfdb875e6eb3efd21870d2bdfc90a7	2					no	Legislation and Legal Opinion Commission (Kingdom of Bahrain)
 bangladesh/national/acts	national	unverified				f5f487b34f9afac0d9c8dde885854fa6b249ba83	f5f487b34f9afac0d9c8dde885854fa6b249ba83						no	Laws of Bangladesh (bdlaws.minlaw.gov.bd)
+bangladesh/national/caselaw	national	unverified				c0adde80d68fccf211c42960ade2ca62cfd4ef60	c0adde80d68fccf211c42960ade2ca62cfd4ef60						no	
 barbados/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	a241cf1487b07c8131e227dac9835e2d95e60c95	a241cf1487b07c8131e227dac9835e2d95e60c95	122					no	Supreme Court Registry, Barbados Law Courts (Laws of Barbados)
-belarus/national/caselaw	national	unverified				73a89cb80e3daab03320c94e20f1e9761c39b5cb	73a89cb80e3daab03320c94e20f1e9761c39b5cb						no	
+barbados/national/caselaw	national	unverified				572ebef252da63e8739356de53f6243df919c328	572ebef252da63e8739356de53f6243df919c328						no	
 belarus/national/acts	national	unverified				831d2e6e9f5d33b54bae936c2c30658a5eaeee0c	831d2e6e9f5d33b54bae936c2c30658a5eaeee0c						no	
+belarus/national/caselaw	national	unverified				73a89cb80e3daab03320c94e20f1e9761c39b5cb	73a89cb80e3daab03320c94e20f1e9761c39b5cb						no	
 belgium/flanders/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	a5d9573367db5214cd020edfd2635246adc7abf7	a5d9573367db5214cd020edfd2635246adc7abf7	148					no	Vlaamse Codex (Flemish Government)
 belgium/german-speaking-community/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	b0a88ecf1c15885de607227e2eeba382a3c056bf	b0a88ecf1c15885de607227e2eeba382a3c056bf	9					no	Parlament der Deutschsprachigen Gemeinschaft (Rechtsgrundlagen der Deutschsprachigen Gemeinschaft, 9. Auflage, August 2026)
 belgium/national/acts	national	stale	2026-11-02	2026-11-09	source-retrieval	064d1514e8f2fa5ee29b0eb6d0361c1a6ac6f521	064d1514e8f2fa5ee29b0eb6d0361c1a6ac6f521	29					no	Justel (SPF Justice, Moniteur belge)
 belize/national/acts	national	stale	2026-10-29	2026-11-05	stated	43dfad3b11af6ebc8565e0378cfd03eda1d90561	43dfad3b11af6ebc8565e0378cfd03eda1d90561						no	Attorney General's Ministry of Belize (agm.gov.bz)
 benin/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	1d660c716dab4a45548508718ab28c4b8bafe19d	1d660c716dab4a45548508718ab28c4b8bafe19d	7234					no	Assemblée nationale and Cour constitutionnelle du Bénin
+benin/national/caselaw	national	unverified				469eec4502f90d39f491304f2b58be4dad1d59b4	469eec4502f90d39f491304f2b58be4dad1d59b4						no	
 bermuda/national/acts	national	stale	2026-10-28	2026-11-04	stated	91717841d2a5b0eb1fc5042369af283fd7758251	91717841d2a5b0eb1fc5042369af283fd7758251	1552					no	Bermuda Laws Online
+bermuda/national/caselaw	national	unverified				e4b57b5f26f206d45dc772bc14dc823783a20c65	e4b57b5f26f206d45dc772bc14dc823783a20c65						no	
 bhutan/national/acts	national	stale	2026-11-05	2026-11-12	source-retrieval	e8dc307d606e2f466a708fc446af6bc93a8f9b7f	e8dc307d606e2f466a708fc446af6bc93a8f9b7f	95					no	Office of the Attorney General of Bhutan
 bolivia/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	ebee5d2d71d2b68c093353b3d6e54a643d5565c7	4e0043569b50c1c51d502a1ffb62c69d5b6be7d1	36					no	Gaceta Oficial del Estado Plurinacional de Bolivia
 bosnia-and-herzegovina/brcko/acts	subnational	current	2026-11-11	2026-12-11	act-checks	2caf46104445c10f620b4b44c777a26a97bf2ec7	2caf46104445c10f620b4b44c777a26a97bf2ec7	94	66	28	0	0	yes	Skupština Brčko distrikta BiH (skupstinabd.ba)
@@ -229,13 +246,18 @@ brazil/stj-segunda-secao/caselaw	national	stale	2026-11-07	2026-11-14	stated	f69
 brazil/stj-terceira-secao/caselaw	national	stale	2026-11-07	2026-11-14	stated	bae1137acf0b5041338d085ba9e068eefff8de99	bae1137acf0b5041338d085ba9e068eefff8de99						no	Superior Tribunal de Justiça, Portal de Dados Abertos (dadosabertos.web.stj.jus.br)
 brazil/tocantins/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	df985d315a83a4c06bef5e3b2589a97cd2160c85	df985d315a83a4c06bef5e3b2589a97cd2160c85	1066					no	Assembleia Legislativa do Estado do Tocantins (al.to.leg.br)
 british-virgin-islands/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	c517e3b9e231bea1a0f07709e077349769048435	c517e3b9e231bea1a0f07709e077349769048435	2					no	United Nations Treaty Collection and Wikidata
+british-virgin-islands/national/caselaw	national	unverified				dfd319c43b16896719cccd2de0aaaf46a5c832a2	dfd319c43b16896719cccd2de0aaaf46a5c832a2						no	
 brunei/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	28495ec0a7b06a1882dbdf14229a0e7542726e22	28495ec0a7b06a1882dbdf14229a0e7542726e22	2					no	Lexifina (compiled from Wikidata and the UN Treaty Collection)
 bulgaria/national/acts	national	stale	2026-11-11	2026-11-18	act-checks	75dd2a7977a6d407a3626b54f5430fc5f13dd6b9	75dd2a7977a6d407a3626b54f5430fc5f13dd6b9	16168	14428	1740	0	0	yes	Народно събрание на Република България (parliament.bg)
 burkina-faso/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	9818a0289401987375453113d5d3cfc0db0890f3	35bc8a49a80547710e01a1550e95164cc743eb1d	1					no	Secrétariat général du Gouvernement et du Conseil des ministres (LegiBurkina)
+burkina-faso/national/caselaw	national	unverified				8c30a8035e2a62bfed6200a00abe0625cf81275e	8c30a8035e2a62bfed6200a00abe0625cf81275e						no	
 burundi/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	f2831522db76b4d4c6bb8565a6114aaa7e42410d	f2831522db76b4d4c6bb8565a6114aaa7e42410d	4					no	World Intellectual Property Organization (WIPO Lex) and Wikidata
+burundi/national/caselaw	national	unverified				715b078ca32b1cab7689f54741e63487cfddda00	715b078ca32b1cab7689f54741e63487cfddda00						no	
 cabo-verde/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	3d18bbeaeefb4e03fdc950411ec4658e47057d7a	3d18bbeaeefb4e03fdc950411ec4658e47057d7a	4					no	Imprensa Nacional de Cabo Verde (Boletim Oficial)
+cabo-verde/national/caselaw	national	unverified				2d56391624b7fcff2ef78ac94a9a03efa4a37550	2d56391624b7fcff2ef78ac94a9a03efa4a37550						no	
 cambodia/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	2e674c917089127294b1d665a03a0c54a22d3700	2e674c917089127294b1d665a03a0c54a22d3700	3					no	United Nations Treaty Collection and Wikidata; Senate of Cambodia (Constitution)
 cameroon/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	1abc0fa88bdaf60e1da61c2c0dc43a4e72cd9f61	1abc0fa88bdaf60e1da61c2c0dc43a4e72cd9f61	445					no	Chambre des comptes de la Cour suprême du Cameroun
+cameroon/national/caselaw	national	unverified				03ee1abd8ebf3500bfe69fe3c95f62c615b20785	03ee1abd8ebf3500bfe69fe3c95f62c615b20785						no	
 canada/alberta/acts	subnational	stale	2026-10-30	2026-11-29	stated	aef7ad4c8b99482220a70597e06dc17156eb06b3	aef7ad4c8b99482220a70597e06dc17156eb06b3	2					no	
 canada/british-columbia/acts	subnational	stale	2026-10-30	2026-11-29	stated	9b53474315ba96b4da16b18370e72abdfedeaeb5	9b53474315ba96b4da16b18370e72abdfedeaeb5	2					no	
 canada/federal/acts	national	stale	2026-11-03	2026-11-10	stated	7b5eb88f34ef8223328e76850260aacd373afa89	7b5eb88f34ef8223328e76850260aacd373afa89	5868					no	Justice Laws Website (Department of Justice Canada)
@@ -250,32 +272,40 @@ canada/quebec/acts	subnational	stale	2026-10-30	2026-11-29	stated	d5509b8cff1afa
 canada/saskatchewan/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	db238958c72e7cc0723e97200e6f3fb8fe7f61bc	db238958c72e7cc0723e97200e6f3fb8fe7f61bc	2					no	Legislative Assembly of Saskatchewan (Votes and Proceedings)
 cayman-islands/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	10ca904bf6e0d58588df721998ec8b3e57dd95bc	10ca904bf6e0d58588df721998ec8b3e57dd95bc	10					no	Cayman Islands Government, Legislation Unit (legislation.gov.ky)
 central-african-republic/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	8161ab026e9a02eea91f71199d103741f9833a79	8161ab026e9a02eea91f71199d103741f9833a79	40					no	Digithèque MJP, Université de Perpignan (copy of the Journal officiel)
+central-african-republic/national/caselaw	national	unverified				9a59f236b8874ef5c3783bc6ce0bdaa27566397b	9a59f236b8874ef5c3783bc6ce0bdaa27566397b						no	
 chad/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	dcb71330299ddee76faf3f99a06830e8be06bcbc	dcb71330299ddee76faf3f99a06830e8be06bcbc	4487					no	Présidence de la République du Tchad (presidence.td)
+chad/national/caselaw	national	unverified				0146c248d0dd38cac2f9ef5326bd459b06a5dcd9	0146c248d0dd38cac2f9ef5326bd459b06a5dcd9						no	
 chile/national/acts	national	stale	2026-11-02	2026-11-09	source-retrieval	1cc2af833b141885608189628835baa244a2635a	1cc2af833b141885608189628835baa244a2635a	382					no	Biblioteca del Congreso Nacional (LeyChile)
 china/national/acts	national	stale	2026-10-28	2026-11-04	stated	018625e29e1616046184015c8a31015d5d52008e	018625e29e1616046184015c8a31015d5d52008e	173					no	中国人大网
 colombia/national/acts	national	stale	2026-11-02	2026-11-09	source-retrieval	5717360c389338c4e7511b84ee28f049e6a9fd41	5717360c389338c4e7511b84ee28f049e6a9fd41	2392					no	Secretaría General del Senado (basedoc)
 comoros/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	ed6e37eb0c8d865707586dfa2266e58e90f30978	ed6e37eb0c8d865707586dfa2266e58e90f30978	225					no	Lexifina (compiled from Wikidata, the UN Treaty Collection and WIPO Lex)
+comoros/national/caselaw	national	unverified				aba4f046d9c81c26b32b7d4f6e7f02409fa3e5c5	aba4f046d9c81c26b32b7d4f6e7f02409fa3e5c5						no	
 cook-islands/national/acts	national	stale	2026-10-29	2026-11-05	stated	77666f5154dd02c062d0a2eb1807a221a651b6b3	77666f5154dd02c062d0a2eb1807a221a651b6b3						no	cookislandslaws.gov.ck
 costa-rica/national/acts	national	pending-change				9ebd04069ea3fb7d2468c628f292fe70399e712b	710cc38b9133811d3cae7518a308bdcd0a0385fb						no	
 cote-divoire/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	ee005cab086279f51fc254462ba3f9956b93a217	bbf0b9426bb7e9bd52a07fe9b8dd0aac79650b35	3					no	Assemblée nationale de Côte d’Ivoire
+cote-divoire/national/caselaw	national	unverified				82dfa62b2e05cefc7a4829a3c1fa2c0aa60d9fb0	82dfa62b2e05cefc7a4829a3c1fa2c0aa60d9fb0						no	
 croatia/national/acts	national	stale	2026-11-11	2026-11-18	act-checks	5d68dbb3d2f75d52c7fa84364eaeefc341b7a80c	5d68dbb3d2f75d52c7fa84364eaeefc341b7a80c	36370	25145	11225	0	0	yes	Narodne novine
 cuba/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	74a07ce878ec63e121740fbfe1a539e7b8a8087c	74a07ce878ec63e121740fbfe1a539e7b8a8087c	7					no	Gaceta Oficial de la República de Cuba (Ministerio de Justicia)
 cyprus/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	c82195b5b008d88f0cd82c2cbc022dc3ee570376	c82195b5b008d88f0cd82c2cbc022dc3ee570376	11					no	CyLaw (Cyprus Bar Association, KINOP)
 czechia/national/acts	national	current	2026-12-02	2026-12-09	act-checks	5255d6d70539f03554ade45e23b6a9ce2431cfc1	5255d6d70539f03554ade45e23b6a9ce2431cfc1	26821	26821	0	0	0	yes	e-Sbírka
 denmark/national/acts	national	stale	2026-10-29	2026-11-05	stated	c73d1bfea41fa38e3ff129104111025fe3dcce43	c73d1bfea41fa38e3ff129104111025fe3dcce43	1432					no	Retsinformation (Civilstyrelsen)
 djibouti/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	79162098719187445f46be1839d8388388523034	79162098719187445f46be1839d8388388523034	9					no	Presidency of the Republic of Djibouti (presidence.dj)
-dominica/national/caselaw	national	unverified				a7b32893d39ef2163bd846d8f72226ca85951b44	a7b32893d39ef2163bd846d8f72226ca85951b44						no	
+djibouti/national/caselaw	national	unverified				ef4586bfdcdcfed5ffc38d45ea5a2192c86c720d	ef4586bfdcdcfed5ffc38d45ea5a2192c86c720d						no	
 dominica/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	a0a1c6ef536aec08c95284508c8a9efbba021c1f	a0a1c6ef536aec08c95284508c8a9efbba021c1f	3					no	Government of the Commonwealth of Dominica (Web Portal, Laws)
+dominica/national/caselaw	national	unverified				a7b32893d39ef2163bd846d8f72226ca85951b44	a7b32893d39ef2163bd846d8f72226ca85951b44						no	
 dominican-republic/national/acts	national	pending-change	2026-10-28	2026-11-04	stated	c3bd7c2c35d427bf3dc4f7fdef82aa25b7afec34	cb99d874ec8b5421725233b4fa2f27bf629b8eda	3					no	Consultoría Jurídica del Poder Ejecutivo
 dr-congo/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	05e7ac0b2ea1b243465168b7368353061ac4422f	254ebaeb6dd24c33e14c2a7060ab6664f1ab68a8	4					no	Journal officiel de la République démocratique du Congo
+dr-congo/national/caselaw	national	unverified				8c9a5bea834c22a0e3c4745843694a58112eec2f	8c9a5bea834c22a0e3c4745843694a58112eec2f						no	
 ecuador/national/acts	national	stale	2026-11-01	2026-11-08	source-retrieval	d3e821be36bdc156ef473cf793e7122615967080	d3e821be36bdc156ef473cf793e7122615967080	8					no	Registro Oficial del Ecuador
 egypt/national/acts	national	pending-change	2026-11-02	2026-11-09	source-retrieval	a9a9f589c7537c1ff1796795ac87efbbd042c95a	881fba256d3524c0716357d3b12308e2a8944232	2					no	State Information Service (Egypt)
 el-salvador/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	693be5d1080bf34b79d3cc2e2f509f71550ecfac	693be5d1080bf34b79d3cc2e2f509f71550ecfac	1532					no	Asamblea Legislativa de la República de El Salvador (Índice Legislativo)
 equatorial-guinea/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	f982e4a3781dc128145fcb110d37b5ea8f55fa9c	6746b118db6628c0b3ff15c85ecedc73d29f4ed3	2					no	Boletín Oficial del Estado de Guinea Ecuatorial
+equatorial-guinea/national/caselaw	national	unverified				ae3e17b597302cfe0d6f49c96af85ed473bf9e39	ae3e17b597302cfe0d6f49c96af85ed473bf9e39						no	
 eritrea/national/acts	national	stale	2026-10-31	2026-11-07	source-retrieval	c43a11562176b0fe70e94251e8dce449b23b9b5c	c43a11562176b0fe70e94251e8dce449b23b9b5c	6					no	WIPO Lex (constitution text); Wikidata and the UN Treaty Collection (facts)
 estonia/national/acts	national	current	2026-12-02	2026-12-09	act-checks	6770bf098b81f827a8e492bf37851795e0ce7f5e	6770bf098b81f827a8e492bf37851795e0ce7f5e	13110	0	0	0	13110	yes	Riigi Teataja
 eswatini/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	1003f017b993ec761a298c23f77f48420824acba	9fa50bc48e22d7bb14026f33071019ff41cc8063	5					no	EswatiniLII
 ethiopia/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	58f7a37fc5ec4fa0afb353cd885837b4fdccecd9	58f7a37fc5ec4fa0afb353cd885837b4fdccecd9	78					no	Equipo Nizkor / Derechos Human Rights (copy of the Federal Negarit Gazeta text)
+ethiopia/national/caselaw	national	unverified				6cf47ffc99433a20a9128490d41410a9c53d905c	6cf47ffc99433a20a9128490d41410a9c53d905c						no	
 eurasian-economic-union/union/acts	national	stale	2026-11-12	2026-11-19	stated	68df8c5b36cc77fa7d544007f41ac5ab78bbf2cc	68df8c5b36cc77fa7d544007f41ac5ab78bbf2cc	327					no	Евразийский экономический союз
 european-union/union/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	92040de9fcd5ac21271acf01e4f2cbefd5e46855	92040de9fcd5ac21271acf01e4f2cbefd5e46855	10070					no	Publications Office of the European Union (EUR-Lex)
 faroe-islands/national/acts	national	stale	2026-10-29	2026-11-05	stated	83a04c69ea709675c6833e6f5d437a9fdbdff7ab	83a04c69ea709675c6833e6f5d437a9fdbdff7ab	3					no	Lógasavnið (logir.fo)
@@ -296,7 +326,9 @@ france/cours-d-appel/caselaw	national	stale	2026-11-06	2026-11-13	stated	d111c4a
 france/national/acts	national	pending-change	2026-11-25	2026-12-02	act-checks	8d453f3b17a432ebf3f54dbb420a6201b809c827	5a7890db61aca4c9894c9e21494b7b01a164269d	119384	0	0	0	119384	yes	Direction de l'information légale et administrative (DILA)
 france/tribunaux-administratifs/caselaw	national	stale	2026-11-10	2026-11-17	stated	fcb0c84ce7b182fb2f81225f4d0b6a8225c27ace	fcb0c84ce7b182fb2f81225f4d0b6a8225c27ace						no	Direction de l'information légale et administrative (DILA)
 gabon/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	717c2f33e1b9373fcef484b2ad19c8f330bb6ccd	b722475fb068c42e478c757c60cb4b60dc1b27d1	3					no	Journal Officiel de la République Gabonaise (journal-officiel.ga)
+gabon/national/caselaw	national	unverified				4de0b8980708afa45108f8769cab1846ed71520e	4de0b8980708afa45108f8769cab1846ed71520e						no	
 gambia/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	4c79bdc7880fdf37ad02d9dfa4c853f2687bea86	4c79bdc7880fdf37ad02d9dfa4c853f2687bea86	1					no	National Assembly of The Gambia (assembly.gm)
+gambia/national/caselaw	national	unverified				eee6aca1be8cd0441724f398d70ea49b80d4e784	eee6aca1be8cd0441724f398d70ea49b80d4e784						no	
 georgia/national/acts	national	stale	2026-10-28	2026-11-04	stated	044667000e018194cb550a8412ae2543417c8ec7	044667000e018194cb550a8412ae2543417c8ec7						no	Matsne (Legislative Herald of Georgia)
 germany/bag/caselaw	national	stale	2026-11-07	2026-11-14	stated	887899037d37a2b71f6b268669f01604880981ab	887899037d37a2b71f6b268669f01604880981ab						no	Bundesarbeitsgericht
 germany/bavaria/acts	subnational	current	2026-12-02	2027-01-01	act-checks	b0e4f9b586dc8ae068f695fd3790129310a6cf37	b0e4f9b586dc8ae068f695fd3790129310a6cf37	768	26	0	0	742	yes	Bayerische Staatskanzlei (Bürgerservice BAYERN.RECHT)
@@ -314,21 +346,28 @@ germany/north-rhine-westphalia/acts	subnational	current	2026-12-02	2027-01-01	ac
 germany/saxony/acts	subnational	current	2026-12-02	2027-01-01	act-checks	bb6b74117a47e5d71c576177d1ee34ee195eb9f1	bb6b74117a47e5d71c576177d1ee34ee195eb9f1	792	757	35	0	0	yes	Sächsische Staatskanzlei (REVOSax)
 ghana/national/acts	national	pending-change	2026-11-06	2026-11-13	source-retrieval	eabe1617ca2a06deb7bc2530da0ac4d297ad6e5f	529afa52c21ecfae3179377d3ec7247b4a6882e8	149					no	GhaLII
 gibraltar/national/acts	national	stale	2026-10-28	2026-11-04	stated	2a46f708e0d0e08760fe0872f514f66da71de47f	2a46f708e0d0e08760fe0872f514f66da71de47f	3					no	Gibraltar Laws (gibraltarlaws.gov.gi)
+gibraltar/national/caselaw	national	unverified				810d644c6644ac254fd014dcc5a1d4d23ebd14d6	810d644c6644ac254fd014dcc5a1d4d23ebd14d6						no	
 greece/national/acts	national	pending-change	2026-11-04	2026-11-11	source-retrieval	4973694bc16f1661527d2ade1172ba90a020b9ce	889446da4856c64b28848c8baf94b6abeae241f9	624					no	Εθνικό Τυπογραφείο (National Printing Office)
 greenland/national/acts	national	current	2026-11-26	2026-12-03	stated	95f7a65ccb61ccf47ea26a62bf5771e7db1078b6	95f7a65ccb61ccf47ea26a62bf5771e7db1078b6	2022					no	Nalunaarutit (Grønlands Selvstyre)
 grenada/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	558b2646d773cb29973d78b855b39f889cc5e6c1	558b2646d773cb29973d78b855b39f889cc5e6c1	7					no	Laws of Grenada (laws.gov.gd)
 guatemala/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	fd442daf893bffb2b2a4dd198ed089185660ae08	fd442daf893bffb2b2a4dd198ed089185660ae08	6					no	Corte de Constitucionalidad de Guatemala
+guatemala/national/caselaw	national	unverified				3a4b49985b7562f041f1e0f247e15957daaf3375	3a4b49985b7562f041f1e0f247e15957daaf3375						no	
 guernsey/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	dd89c7e58c4e8864b8d70e1176f59109fe3e8f89	3c51da39da3c1202a5a03f7cf044291a1e2307ba	109					no	Lexifina (compiled from Wikidata and the UN Treaty Collection)
+guernsey/national/caselaw	national	unverified				cb7edc0211db6a9ed8b5bca2fdeb34a1c176f919	cb7edc0211db6a9ed8b5bca2fdeb34a1c176f919						no	
 guinea-bissau/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	07e6846593bb8c7e68840aaa025ed1aa33f1b373	e6762079dee880b0c3684a4740697bc014966274	4					no	World Intellectual Property Organization (WIPO Lex) and Wikidata
+guinea-bissau/national/caselaw	national	unverified				82c92971342a9d35753754d5e93d1886dc438afd	82c92971342a9d35753754d5e93d1886dc438afd						no	
 guinea/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	e81c29168d8cc0a0923e205ad0064e954b35e839	3094b761321016896a291597c3d8e790bc38a207	3					no	Journal officiel de la République de Guinée (SGG)
+guinea/national/caselaw	national	unverified				7031b10e293ba81da76690d8d19b36de6ea6eac9	7031b10e293ba81da76690d8d19b36de6ea6eac9						no	
 guyana/national/acts	national	pending-change	2026-11-03	2026-11-10	source-retrieval	4426ff18fcd0cee6246eda3118d382ac4d827fd0	d2222c1321787f02df85f86df59a9f33bf3e674f	38					no	Ministry of Legal Affairs, Laws of Guyana
 haiti/national/acts	national	pending-change	2026-11-06	2026-11-13	source-retrieval	3e94f30bc7e9ee723686e88f7dc4dbc007e4e908	7e99368ef1309744dfa6e00b8771056f52c46480	3					no	Digithèque MJP, Université de Perpignan (copie de tiers)
 honduras/national/acts	national	pending-change	2026-11-06	2026-11-13	source-retrieval	16ebdf0cf295be94cd43baa9944ff65edb16b863	021d3cfc298541a65bc6988a297b4fbaeb6929ce	20					no	Organización de los Estados Americanos (copia de la Constitución actualizada)
 hong-kong/national/acts	national	pending-change	2026-10-28	2026-11-04	stated	e2032839ab2d7c699644c465e96cc0f9693aeb84	67c38ac8b2d1ba4b8d77c1d00d3a066dfe0850f5	2912					no	Department of Justice of Hong Kong (DATA.GOV.HK)
+hong-kong/national/caselaw	national	unverified				1ef8dccdaa71500d4dfbaa43e2b24bd149d3f8b9	1ef8dccdaa71500d4dfbaa43e2b24bd149d3f8b9						no	
+hungary/national/acts	national	pending-change				3fac9625caaae079184f5ecf1fb27e3a221f8eb8	b98b5f0ff1ffe560ff4118562596db1bd5062677						no	
 hungary/national/alkotmanybirosag/caselaw	national	current	2026-11-26	2026-12-03	stated	ab42e1d985e8d813b806e9265a5d7b140103d829	ab42e1d985e8d813b806e9265a5d7b140103d829						no	
 hungary/national/kuria/caselaw	national	current	2026-11-26	2026-12-03	stated	f23de0939433b2c790615dd36954de41a77b4d17	f23de0939433b2c790615dd36954de41a77b4d17						no	
-hungary/national/acts	national	pending-change				3fac9625caaae079184f5ecf1fb27e3a221f8eb8	b98b5f0ff1ffe560ff4118562596db1bd5062677						no	
 iceland/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	22b50aa7ac3a02a7d1375ee00c133085ba2cedc9	22b50aa7ac3a02a7d1375ee00c133085ba2cedc9	10					no	Prime Minister's Office of Iceland (government.is)
+iceland/national/caselaw	national	unverified				0b5db8207729b7dd0265b33029669dd94c239d6b	0b5db8207729b7dd0265b33029669dd94c239d6b						no	
 india/maharashtra/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	d2c58505f147ccff96799bafcfd1a4290ebd874c	d2c58505f147ccff96799bafcfd1a4290ebd874c	50					no	Law and Judiciary Department, Government of Maharashtra
 india/national/acts	national	stale	2026-11-02	2026-11-09	source-retrieval	758a0a03fcbecc8579e061fd4681f2662a2c9506	758a0a03fcbecc8579e061fd4681f2662a2c9506	10					no	Legislative Department, Ministry of Law and Justice (Government of India)
 indonesia/bali/acts	subnational	stale	2026-10-31	2026-11-30	source-retrieval	580c26dcbce93cf0d6456e444ffb9cf1097dfb67	580c26dcbce93cf0d6456e444ffb9cf1097dfb67	92					no	JDIH Provinsi Bali (Biro Hukum Sekretariat Daerah Provinsi Bali)
@@ -362,6 +401,7 @@ indonesia/yogyakarta/kulon-progo-regency/acts	subnational	current	2026-11-04	202
 iran/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	4dca142aa5b32b4975281478e1b885996a7a98cd	fbb7c0297dbffe3071bed1b9d6d199ad9eb8f930	1					no	Guardian Council of the Constitution (Iran)
 iraq/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	3a8b642f4575169094ead5b4b228c970d43ac53e	9b25e7e2c09f9c23e7e38964c1fb17c915e0c31d	1					no	College of Law, Al-Muthanna University (copy of the Official Gazette)
 ireland/national/acts	national	stale	2026-10-28	2026-11-04	stated	04aa234d8a0642ef50ed163a213fad91d1e4c679	04aa234d8a0642ef50ed163a213fad91d1e4c679	604					no	Law Reform Commission (Revised Acts)
+ireland/national/caselaw	national	unverified				f2684fe6aac36f61ef5c6338faacd204b4575fba	f2684fe6aac36f61ef5c6338faacd204b4575fba						no	
 isle-of-man/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	2257d932a2bcfe161325b244b1ed98a4990f3d51	b35265b4111bb76c449506e8b188f95cbefdf175	7					no	Wikipedia contributors (List of acts of Tynwald); citations are the Isle of Man Government's
 israel/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	bc59fd428f411aac5d67481d4b29ba99ee539178	e9c258da493425b8970274792541c2000ed89790	15					no	Hebrew Wikisource and Wikidata
 italy/emilia-romagna/acts	subnational	current	2026-11-24	2026-12-24	act-checks	7939c630e7787af39a5c6d90f288819b8e157244	7939c630e7787af39a5c6d90f288819b8e157244	639	93	0	0	546	yes	Assemblea legislativa della Regione Emilia-Romagna, Demetra
@@ -373,41 +413,53 @@ italy/piedmont/acts	subnational	current	2026-11-24	2026-12-24	act-checks	a785f41
 italy/sardinia/acts	subnational	current	2026-11-24	2026-12-24	act-checks	acd8812a9af9e31b37cf6e2d8727e6dac7001a0c	acd8812a9af9e31b37cf6e2d8727e6dac7001a0c	1938	65	7	0	1866	yes	Regione Autonoma della Sardegna, Banca dati giuridica delle leggi regionali
 italy/sicily/acts	subnational	current	2026-11-24	2026-12-24	act-checks	9294cff50108a886880e8e0aa0eb9e0f05b65c87	9294cff50108a886880e8e0aa0eb9e0f05b65c87	1	1	0	0	0	yes	Assemblea Regionale Siciliana
 italy/tuscany/acts	subnational	current	2026-11-24	2026-12-24	act-checks	dd838935e164d6abc3fbdf23bd718b54385fa60c	dd838935e164d6abc3fbdf23bd718b54385fa60c	1336	48	0	0	1288	yes	Consiglio regionale della Toscana, Raccolta normativa della Regione Toscana
-jamaica/national/caselaw	national	unverified				6b80779130e3601d904f484189d6f5e8bc0844b8	6b80779130e3601d904f484189d6f5e8bc0844b8						no	
 jamaica/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	6554c844c2ca09df856960eeeb93d8328c45ce74	6554c844c2ca09df856960eeeb93d8328c45ce74	4					no	Houses of Parliament of Jamaica
+jamaica/national/caselaw	national	unverified				6b80779130e3601d904f484189d6f5e8bc0844b8	6b80779130e3601d904f484189d6f5e8bc0844b8						no	
 japan/national/acts	national	stale	2026-11-06	2026-11-13	stated	77a3de93ddf545de356a70f90b1ca298d3024217	77a3de93ddf545de356a70f90b1ca298d3024217	8982					no	e-Gov 法令検索 (Digital Agency)
+japan/national/caselaw	national	unverified				c9570aa767d74204d7b7f25d4b851218ae11f116	c9570aa767d74204d7b7f25d4b851218ae11f116						no	
 jersey/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	a12bd327622fbf8a769e8f9041129c35d7e11faa	a12bd327622fbf8a769e8f9041129c35d7e11faa	11					no	Jersey Legal Information Board (jerseylaw.je)
 jordan/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	5b3a59c49524f9316f24e3151831b346f6bedf28	693d3ca1a4dc4f4256232b93d26e9eb17887030f	1					no	Ministry of Foreign Affairs of Jordan (mfa.gov.jo)
 kazakhstan/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	62f3454eacf681ae3bfe8bd09b922981008826f7	62f3454eacf681ae3bfe8bd09b922981008826f7	3					no	Adilet legal information system (Ministry of Justice of Kazakhstan)
 kenya/garissa/acts	subnational	current	2026-11-03	2026-12-03	source-retrieval	b8900f167ac865cfc3716acab9adc011baefd931	b8900f167ac865cfc3716acab9adc011baefd931	6					no	County Assembly of Garissa (Kenya Gazette Supplement, Government Printer)
 kenya/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	81ce529dbeda817c55862baf02d982366625fb84	81ce529dbeda817c55862baf02d982366625fb84	9					no	Kenya Law (National Council for Law Reporting)
+kenya/national/caselaw	national	unverified				d7f1f3e3f7a11198caf60c3d430443891f34b930	d7f1f3e3f7a11198caf60c3d430443891f34b930						no	
 kenya/taita-taveta/acts	subnational	stale	2026-10-31	2026-11-30	source-retrieval	0cb2cee5ed7a7fab64722a96812b269e45f987bb	0cb2cee5ed7a7fab64722a96812b269e45f987bb	4					no	County Assembly of Taita-Taveta (Kenya Gazette Supplement, Government Printer)
 kenya/tana-river/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	922050f920393e98f6eba2ead63864e694dc5559	922050f920393e98f6eba2ead63864e694dc5559	6					no	County Assembly of Tana River (Kenya Gazette Supplement, Government Printer)
 kiribati/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	06b99b677965058ed25d5c3b13b00918f8396370	6ca0dd0ddc847b8494deb0b736f4bdfe3a4d6e5b	1					no	The National Archives (legislation.gov.uk)
 kosovo/national/acts	national	stale	2026-11-10	2026-11-17	act-checks	c9c410a74f3d2e10d090cae8ae1dc0f0d27ae551	c9c410a74f3d2e10d090cae8ae1dc0f0d27ae551	5263	4666	597	0	0	yes	Official Gazette of the Republic of Kosovo
 kuwait/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	be1ac9bacfc76fbed7a339e3c8ec8fbb87317063	a2e30ca1dcd422c9467c093998e1ea4c0f43ae28	1					no	Ministry of Justice of Kuwait (وزارة العدل)
+kuwait/national/caselaw	national	unverified				efdc04fd404a1d505d589799fb16a819502f37b5	efdc04fd404a1d505d589799fb16a819502f37b5						no	
 kyrgyzstan/national/acts	national	stale	2026-11-03	2026-11-10	stated	f8191c3ff059b609158156516d137a3d1f2798b7	f8191c3ff059b609158156516d137a3d1f2798b7	2940					no	Ministry of Justice of the Kyrgyz Republic (cbd.minjust.gov.kg)
 laos/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	250be87392e10aba92a4a70eb5b98b078c86c227	250be87392e10aba92a4a70eb5b98b078c86c227	545					no	United Nations Treaty Collection and Wikidata
 latvia/national/acts	national	current	2026-12-02	2026-12-09	act-checks	5bcb4da8cd6fba6886dc6c3d90acba85623aa58a	5bcb4da8cd6fba6886dc6c3d90acba85623aa58a	9611	8109	0	0	1502	yes	Latvijas Vēstnesis (likumi.lv)
 lebanon/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	4cb582c09f657a6fd67db7b18f08fe79383681d0	847d43f6421727fd512f3803814a283080fc1542	4					no	Constitutional Council of Lebanon (cc.gov.lb)
 lesotho/national/acts	national	stale	2026-11-05	2026-11-12	source-retrieval	b5a0d23668affc1f0af67caf89ec55f4607babdd	b5a0d23668affc1f0af67caf89ec55f4607babdd	6					no	LesLII
 liberia/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	3a98a2346e272aaca2b779b24c3198ad41d170ee	3a98a2346e272aaca2b779b24c3198ad41d170ee	5					no	LiberLII (Liberia Legal Information Institute)
+liberia/national/caselaw	national	unverified				0226d64e648256ecd760fca4c15e30e8ae6dcc87	0226d64e648256ecd760fca4c15e30e8ae6dcc87						no	
 libya/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	8679af50bf3efa6323491279674b53b97e6ea1bc	8679af50bf3efa6323491279674b53b97e6ea1bc	1					no	Ministry of Justice of Libya
+libya/national/caselaw	national	unverified				d9356890b7e14f9da39685dd58165ab6f4ed6018	d9356890b7e14f9da39685dd58165ab6f4ed6018						no	
 liechtenstein/national/acts	national	stale	2026-11-04	2026-11-11	stated	6264d3feef12cbb966043f081fa743db0bada24a	6264d3feef12cbb966043f081fa743db0bada24a	3689					no	Rechtsdienst der Regierung (Lilex)
 lithuania/national/acts	national	current	2026-12-02	2026-12-09	act-checks	31c6c3ef3b70acc73b6d317684fa2fada879759c	31c6c3ef3b70acc73b6d317684fa2fada879759c	13023	11317	10	0	1696	yes	Teisės aktų registras (e-TAR)
 luxembourg/national/acts	national	current	2026-12-02	2026-12-09	act-checks	aee1a7508d9f8f15fa3180e92209b824e55fed61	aee1a7508d9f8f15fa3180e92209b824e55fed61	6918	969	24	0	5925	yes	Legilux (Journal officiel du Grand-Duché de Luxembourg)
 macau/national/acts	national	pending-change	2026-11-05	2026-11-12	source-retrieval	e892321ee6a593d3bbddd9c72d8e93e187f61e84	177f33e278d899f5f8480c4a323c5d11ed1a906f	64					no	Legislative Assembly of the Macao SAR (al.gov.mo)
 madagascar/national/acts	national	stale	2026-11-06	2026-11-13	source-retrieval	8c2cbe45e4664be3a67dd55becbfd1fdd87be058	8c2cbe45e4664be3a67dd55becbfd1fdd87be058	13374					no	CNLEGIS (Secrétariat Général du Gouvernement, Primature)
+madagascar/national/caselaw	national	unverified				742506d1a5789668361b69a3d1724ea2447cd31b	742506d1a5789668361b69a3d1724ea2447cd31b						no	
 malawi/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	72b0b27b9f6aedf9c9be422c222a4e22be4371a3	72b0b27b9f6aedf9c9be422c222a4e22be4371a3	36					no	MalawiLII
+malawi/national/caselaw	national	unverified				f323da62dc73fcf0e9524d98493bd459e504f215	f323da62dc73fcf0e9524d98493bd459e504f215						no	
 malaysia/national/acts	national	pending-change	2026-11-03	2026-11-10	source-retrieval	544e17127a2f389fa95077547919258997412605	e2e0370cae38ddf8a944581bbabdbce4c56377a6	3					no	Attorney General's Chambers of Malaysia (Laws of Malaysia)
+malaysia/national/caselaw	national	unverified				aea5cd952a8ecc61a379f685625c20d84b3754ec	aea5cd952a8ecc61a379f685625c20d84b3754ec						no	
 malaysia/sabah/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	4ca024eae04a7076f286a903fc5c29e495a525c8	4ca024eae04a7076f286a903fc5c29e495a525c8	37					no	State Attorney-General's Chambers, Sabah (Sabah Lawnet)
 malaysia/sarawak/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	61e87f594cab891082388bc08942985045d80030	61e87f594cab891082388bc08942985045d80030	73					no	State Attorney-General's Chambers, Sarawak (Sarawak LawNet)
 maldives/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	50afef532ea97ae311336f84144ccc16804532bb	50afef532ea97ae311336f84144ccc16804532bb	175					no	Attorney General's Office of the Maldives (mvlaw.gov.mv)
 mali/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	8f33928d61ed853769f9ed28cf0ad6fbd484b0ae	8f33928d61ed853769f9ed28cf0ad6fbd484b0ae	7354					no	Secrétariat général du Gouvernement (Journal officiel de la République du Mali)
+mali/national/caselaw	national	unverified				8036523a1a0942037bb0c106173d30e107ae0804	8036523a1a0942037bb0c106173d30e107ae0804						no	
 malta/national/acts	national	pending-change	2026-11-26	2026-12-03	act-checks	66cdde84d4d3830f047b125f5ea0927585c5fafb	10ce18e78cde8d4a5ea784e6858cbfd047265903	5058	719	4	0	4335	yes	legislation.mt
 marshall-islands/national/acts	national	current	2026-11-26	2026-12-03	source-retrieval	f3fb1f56c09bb5139e2f593a8a0739fdca14215d	f3fb1f56c09bb5139e2f593a8a0739fdca14215d	3					no	World Intellectual Property Organization (WIPO Lex) and Wikidata
+marshall-islands/national/caselaw	national	unverified				451c8a935304ada59c0bd416ff68c72b09e92ac8	451c8a935304ada59c0bd416ff68c72b09e92ac8						no	
 mauritania/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	4c8f15b149c4271b49336adeec805c70e064f19c	4c8f15b149c4271b49336adeec805c70e064f19c	858					no	Ministère des Finances (Mauritanie)
+mauritania/national/caselaw	national	unverified				0391a9a4452595d757b3d8f0bcbb772f7a50a88f	0391a9a4452595d757b3d8f0bcbb772f7a50a88f						no	
 mauritius/national/acts	national	stale	2026-10-28	2026-11-04	source-retrieval	00e1a09e6d98c823a215cd1a3642536f8329b704	00e1a09e6d98c823a215cd1a3642536f8329b704	1					no	Attorney General's Office (Revised Laws of Mauritius)
+mauritius/national/caselaw	national	unverified				ba0d194eff33240445a9ecd18cf0eb9bb091be36	ba0d194eff33240445a9ecd18cf0eb9bb091be36						no	
 mexico/aguascalientes/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	cd64936db9b3bba60b2834e109fb72f347db6ffd	cd64936db9b3bba60b2834e109fb72f347db6ffd	164					no	Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)
 mexico/baja-california-sur/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	54f12b2d2c4a0cde06c954f7f247d24e360c6bb2	54f12b2d2c4a0cde06c954f7f247d24e360c6bb2	136					no	Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)
 mexico/baja-california/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	761e0d1411478fa7fbb60bb5036722c8d0b06ed1	761e0d1411478fa7fbb60bb5036722c8d0b06ed1	165					no	Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)
@@ -445,17 +497,22 @@ mexico/veracruz/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	18
 mexico/yucatan/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	745073bfe35eb881b4229ddf7574b20b5c545756	745073bfe35eb881b4229ddf7574b20b5c545756	104					no	Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)
 mexico/zacatecas/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	f7adece13d2b3bae3efb611683c20470d45834a2	f7adece13d2b3bae3efb611683c20470d45834a2	99					no	Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)
 micronesia/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	5c4b6059a428f264bbb7259765fcc3d12d9dbb03	5c4b6059a428f264bbb7259765fcc3d12d9dbb03	323					no	FSM Legal Information System (unofficial)
+micronesia/national/caselaw	national	unverified				27f5fee8605fe243c0e305838776d6ae49708cb3	27f5fee8605fe243c0e305838776d6ae49708cb3						no	
 moldova/gagauzia/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	abf3f45d16a124b77e6bf46bb037c3d878712402	abf3f45d16a124b77e6bf46bb037c3d878712402	229					no	People's Assembly of Gagauzia (Halk Topluşu), halktoplushu.md
 moldova/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	96f81ca3f2cd38e128b4c36613a7c07dc6af14bc	96f81ca3f2cd38e128b4c36613a7c07dc6af14bc	1					no	Registrul de stat al actelor juridice (Ministerul Justiției)
 monaco/national/acts	national	stale	2026-10-28	2026-11-04	stated	c8d9f1edefec5b7f1346b9c1768dc9742c14af30	c8d9f1edefec5b7f1346b9c1768dc9742c14af30						no	Legimonaco
+monaco/national/caselaw	national	unverified				917616ab66323c3b44d758a3b097a9c62b2ceb90	917616ab66323c3b44d758a3b097a9c62b2ceb90						no	
 mongolia/national/acts	national	stale	2026-10-28	2026-11-04	stated	fde23fa3066192315c2731e3d7d18e811278688c	fde23fa3066192315c2731e3d7d18e811278688c						no	legalinfo.mn
 montenegro/national/acts	national	stale	2026-11-10	2026-11-17	act-checks	d565c650627f09cb15ecbcfe87f99363b3ab1dec	d565c650627f09cb15ecbcfe87f99363b3ab1dec	32510	31487	15	0	1008	yes	Službeni list Crne Gore
 morocco/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	5a0a93aff77ba17b921f0f571521d948628ee552	5a0a93aff77ba17b921f0f571521d948628ee552	553					no	Ministère de la Justice du Royaume du Maroc (Adala)
+morocco/national/caselaw	national	unverified				18b95f48b67cdc7531d5084dd01ab118cd09bf2d	18b95f48b67cdc7531d5084dd01ab118cd09bf2d						no	
 mozambique/national/acts	national	pending-change	2026-11-06	2026-11-13	source-retrieval	932a8c042b737345c082df2cfa64fff2ac6b2b12	a027a5e4f848155ca8167d689e861192bef472ee	3					no	Assembleia da República de Moçambique
+mozambique/national/caselaw	national	unverified				cdcbd40aa6c73a21bd04cdcd7d0f5525ebf3c814	cdcbd40aa6c73a21bd04cdcd7d0f5525ebf3c814						no	
 myanmar/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	02d907c2116c84e1492139f73f2d85dac792be6f	02d907c2116c84e1492139f73f2d85dac792be6f	4					no	Printing and Publishing Enterprise, Ministry of Information (Myanmar)
 namibia/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	3f8588658907776de6345caa28756f52de2a550e	3f8588658907776de6345caa28756f52de2a550e	6					no	NamibLII
 nauru/national/acts	national	stale	2026-11-06	2026-11-13	stated	d924a3c31747c9e60705b32a43aa562940e15728	d924a3c31747c9e60705b32a43aa562940e15728	334					no	RONLAW (ronlaw.gov.nr)
 nepal/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	e4eb0664ccb6bd93d2dab18ca1357c6b0ee9309c	e4eb0664ccb6bd93d2dab18ca1357c6b0ee9309c	224					no	Nepal Law Commission (lawcommission.gov.np)
+nepal/national/caselaw	national	unverified				d5439837a137d7240a211a80a5b97d07474adcd5	d5439837a137d7240a211a80a5b97d07474adcd5						no	
 netherlands/centrale-raad-van-beroep/caselaw	national	stale	2026-11-10	2026-11-17	stated	27ec4579a2550deea7f5c9a4f6005d11395eb2d8	27ec4579a2550deea7f5c9a4f6005d11395eb2d8						no	de Rechtspraak (rechtspraak.nl)
 netherlands/college-van-beroep/caselaw	national	stale	2026-11-11	2026-11-18	stated	1136df6a8c4c4a00243acd0184d44edddd039025	1136df6a8c4c4a00243acd0184d44edddd039025						no	de Rechtspraak (rechtspraak.nl)
 netherlands/gerechtshoven/caselaw	national	stale	2026-11-11	2026-11-18	stated	0fbe4abb77b2722b4115b60d9484d62d78d5c8a8	0fbe4abb77b2722b4115b60d9484d62d78d5c8a8						no	de Rechtspraak (rechtspraak.nl)
@@ -476,7 +533,9 @@ netherlands/rechtbanken-rotterdam/caselaw	national	stale	2026-11-11	2026-11-18	s
 netherlands/rechtbanken-zeeland-west-brabant/caselaw	national	stale	2026-11-11	2026-11-18	stated	39f91aa37ef00ed89f61437d5e146cb5c7e81b69	39f91aa37ef00ed89f61437d5e146cb5c7e81b69						no	de Rechtspraak (rechtspraak.nl)
 new-zealand/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	00ab4123c093ef99ab570a8a4c69406789ad252d	00ab4123c093ef99ab570a8a4c69406789ad252d	14478					no	Parliamentary Counsel Office (New Zealand Legislation)
 nicaragua/national/acts	national	stale	2026-10-28	2026-11-04	stated	340a127e0e5516aa8a6b0d4638c5ffb8a118c03a	340a127e0e5516aa8a6b0d4638c5ffb8a118c03a	2					no	Normas Jurídicas de Nicaragua
+nicaragua/national/caselaw	national	unverified				821f1ee84b0ebf802cf2dd061cee43a969e12726	821f1ee84b0ebf802cf2dd061cee43a969e12726						no	
 niger/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	7cba6452cab7dba3c5746a406a74cc7d96b1fe83	7cba6452cab7dba3c5746a406a74cc7d96b1fe83	340					no	Gouvernement du Niger (gouv.ne), Textes fondamentaux
+niger/national/caselaw	national	unverified				3236e97e66b8cdcb70d58e8d0df77937ad2b98ca	3236e97e66b8cdcb70d58e8d0df77937ad2b98ca						no	
 nigeria/akwa-ibom/acts	subnational	stale	2026-11-01	2026-12-01	source-retrieval	6550406e3cb1287630ad3c67b0a41ed293ef1ce3	6550406e3cb1287630ad3c67b0a41ed293ef1ce3	1					no	Akwa Ibom State Government
 nigeria/anambra/acts	subnational	stale	2026-11-01	2026-12-01	source-retrieval	7e7e0ae392df5082734ceb0fa78ddbd38ecc8a9f	7e7e0ae392df5082734ceb0fa78ddbd38ecc8a9f	1					no	Anambra State Government
 nigeria/ebonyi/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	90342395658d0efaeb6acde33735432a7f752df9	90342395658d0efaeb6acde33735432a7f752df9	2					no	Ebonyi State Government
@@ -484,6 +543,7 @@ nigeria/kogi/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	012
 nigeria/lagos/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	c866a4a1b53e2711a38cb693802ecdbe11089b56	c866a4a1b53e2711a38cb693802ecdbe11089b56	3					no	Lagos State Ministry of Justice
 nigeria/nasarawa/acts	subnational	stale	2026-11-01	2026-12-01	source-retrieval	eb39787ec36e57f69bbceb341a9199eb8342f823	eb39787ec36e57f69bbceb341a9199eb8342f823	3					no	Nasarawa State Government
 nigeria/national/acts	national	pending-change	2026-11-02	2026-11-09	source-retrieval	be46b4eb151a9b8bf61f19efc405f185de88cf19	b27bd0752af8409be7ffcead6596918cd466c64a	7					no	Federal Government Printer (Nigeria)
+nigeria/national/caselaw	national	unverified				d3298fc9b2e02b1c3b523e956ef7a68d9b78b255	d3298fc9b2e02b1c3b523e956ef7a68d9b78b255						no	
 nigeria/niger/acts	subnational	stale	2026-11-01	2026-12-01	source-retrieval	c40ae0333b995823487cbd481de4523501f851f2	c40ae0333b995823487cbd481de4523501f851f2	1					no	Niger State Government
 nigeria/osun/acts	subnational	stale	2026-11-01	2026-12-01	source-retrieval	42eb5b218a47368e6b9e1aeb06267bdecd43579b	42eb5b218a47368e6b9e1aeb06267bdecd43579b	1					no	State Government of Osun
 north-korea/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	0f83bdf0a904f0b99b638923fa43c4d579abf5cc	0f83bdf0a904f0b99b638923fa43c4d579abf5cc	4					no	Wikidata and the UN Treaty Collection (facts only)
@@ -495,8 +555,10 @@ pakistan/khyber-pakhtunkhwa/acts	subnational	stale	2026-10-30	2026-11-29	source-
 pakistan/national/acts	national	unverified				e3e8efe0d8dd1141b9b7461fcb32d665157cc77f	e3e8efe0d8dd1141b9b7461fcb32d665157cc77f						no	The Pakistan Code
 pakistan/sindh/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	41b77369482047945465821a03ce607467a6c82c	41b77369482047945465821a03ce607467a6c82c	34					no	Law, Parliamentary Affairs and Criminal Prosecution Department, Government of Sindh
 palau/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	ceb3e90159c842cbff604a5be003abd738e08880	ceb3e90159c842cbff604a5be003abd738e08880	3					no	Palau Code Commission (Publication And Law Access Unit)
+palau/national/caselaw	national	unverified				ce0fa8d08d9ca4157b32d30882cd3eccc6b6029e	ce0fa8d08d9ca4157b32d30882cd3eccc6b6029e						no	
 palestine/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	ad4f69cf6822a86b0edc3451349c464e78fc3c50	c3c5b57a3fabff0c98cf220d6e34387ad37179dc	1					no	Al-Muqtafi index of Al-Waqa'i' al-Filastiniyya (Institute of Law, Birzeit University)
 panama/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	dd3eaa1d7e99fbc9b3ed0ae352721f6f72d69be9	dd3eaa1d7e99fbc9b3ed0ae352721f6f72d69be9	781					no	Asamblea Nacional de Panamá
+panama/national/caselaw	national	unverified				07b6798d4da52def5156df427ef705fd151d9eb8	07b6798d4da52def5156df427ef705fd151d9eb8						no	
 papua-new-guinea/bougainville/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	ac07f1ae1de14f12b08a15e3ebd8f4d04d455322	ac07f1ae1de14f12b08a15e3ebd8f4d04d455322	3					no	Autonomous Bougainville Government (abg.gov.pg)
 papua-new-guinea/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	9a6a341d73f7b2bacbed1d5626bd19d93721288c	2cf5a93e1a84bd2f6ac2360a359a1b2f93cc86b5	4					no	National Parliament of Papua New Guinea (Office of Legislative Counsel reprint)
 paraguay/national/acts	national	pending-change	2026-10-28	2026-11-04	source-retrieval	586b1e510f29e4054b0e4fa03dd480196151bc5b	c287fe739f027acd459eb5c923189befdb9920bb	92					no	Biblioteca y Archivo Central del Congreso Nacional (BACN)
@@ -528,6 +590,7 @@ peru/tacna/acts	subnational	stale	2026-10-31	2026-11-30	source-retrieval	7760f84
 peru/tumbes/acts	subnational	stale	2026-10-31	2026-11-30	source-retrieval	957275980233f7728e57d1a0ed7a803782ee7628	957275980233f7728e57d1a0ed7a803782ee7628	156					no	Gobierno Regional de Tumbes
 peru/ucayali/acts	subnational	stale	2026-10-31	2026-11-30	source-retrieval	ee3c9be65c6eccc07fb75cf069baeb2d9dafc710	ee3c9be65c6eccc07fb75cf069baeb2d9dafc710	218					no	Gobierno Regional de Ucayali
 philippines/national/acts	national	stale	2026-11-02	2026-11-09	source-retrieval	570c26d4233c0018d0a82778b0b074715e070b52	570c26d4233c0018d0a82778b0b074715e070b52	18393					no	Official Gazette of the Republic of the Philippines
+philippines/national/caselaw	national	unverified				fa025f2f09eb674aea1ff5d70f686e9b9805db06	fa025f2f09eb674aea1ff5d70f686e9b9805db06						no	
 poland/krajowa-izba-odwolawcza/caselaw	national	stale	2026-11-09	2026-11-16	stated	78178c7fd074f7823b92b5b99f2ccce7c26caccf	78178c7fd074f7823b92b5b99f2ccce7c26caccf						no	SAOS (saos.org.pl) to 2018-09-06; then the Urząd Zamówień Publicznych portal of KIO decisions
 poland/national/acts	national	current	2026-12-02	2026-12-09	act-checks	9640f3c692431adbc94477a0010b086837670901	9640f3c692431adbc94477a0010b086837670901	164984	148915	10	0	16059	yes	Dziennik Ustaw
 poland/sad-najwyzszy/caselaw	national	stale	2026-11-07	2026-11-14	stated	f426e311fbf258960569d25f07da5c348cc192e9	f426e311fbf258960569d25f07da5c348cc192e9						no	SAOS, System Analizy Orzeczeń Sądowych (saos.org.pl), from the courts' own portals
@@ -549,6 +612,7 @@ portugal/national/acts	national	stale	2026-10-28	2026-11-04	stated	f68afc943d11e
 puerto-rico/national/acts	national	stale	2026-11-05	2026-11-12	source-retrieval	4019eb78d598d9984dd584c6445def6c5f0f3649	4019eb78d598d9984dd584c6445def6c5f0f3649	12					no	Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual
 qatar/national/acts	national	pending-change	2026-11-06	2026-11-13	source-retrieval	b2c26e373a06e92ee595ca5ed8e3b3a659c6c7e1	b09178d0de738fcf7f5d628e5811be588f56a6bd	1714					no	Al Meezan (Ministry of Justice, State of Qatar)
 republic-of-congo/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	0bdaeff9095e9cf4acc840e2fc6fc484b99e37e2	707eaa34488250838caa79958bac39f003d256dc	2					no	Secrétariat général du gouvernement (SGG), République du Congo
+republic-of-congo/national/caselaw	national	unverified				6aa77a32e066cf31ad87c24419595c1a6f64c993	6aa77a32e066cf31ad87c24419595c1a6f64c993						no	
 romania/national/acts	national	source-unavailable	2026-11-08	2026-11-15	act-checks	2d4c02b8d97b01bd127c05fb959e6d514532c85a	2d4c02b8d97b01bd127c05fb959e6d514532c85a	526787	455563	29438	4595	37191	yes	Portalul legislativ (Ministerul Justiției)
 russia/adygea/acts	subnational	current	2026-12-02	2027-01-01	act-checks	f6a8447181d3e1450b89a224d82e7151f15a7aff	f6a8447181d3e1450b89a224d82e7151f15a7aff	1295	1295	0	0	0	yes	Официальный интернет-портал правовой информации (publication.pravo.gov.ru)
 russia/altai-krai/acts	subnational	current	2026-12-02	2027-01-01	act-checks	53e80e6bb96bcfe081f3cb487ac28480a21ef3a6	53e80e6bb96bcfe081f3cb487ac28480a21ef3a6	1377	1370	7	0	0	yes	Официальный интернет-портал правовой информации (publication.pravo.gov.ru)
@@ -595,6 +659,7 @@ russia/mordovia/acts	subnational	current	2026-12-02	2027-01-01	act-checks	819df5
 russia/moscow-oblast/acts	subnational	stale	2026-10-30	2026-11-29	source-retrieval	b76aafcf86faa66d799ec6f5b8ec6a683cc2665e	b76aafcf86faa66d799ec6f5b8ec6a683cc2665e	281					no	Московская областная Дума (mosoblduma.ru)
 russia/murmansk/acts	subnational	current	2026-12-02	2027-01-01	act-checks	5d7f420d1afc80551fd112d0217c82fa5ff2de72	5d7f420d1afc80551fd112d0217c82fa5ff2de72	941	941	0	0	0	yes	Официальный интернет-портал правовой информации (publication.pravo.gov.ru)
 russia/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	a0312c26db1a227abd95e2fe10f2d3d7bdebd48e	106c86c3c3d7b2641e902885269f7dc9ec7e97d7	1					no	Официальный интернет-портал правовой информации (pravo.gov.ru)
+russia/national/caselaw	national	unverified				f25f09fbe7b453dafd105a1a224abfcd9e29b74a	f25f09fbe7b453dafd105a1a224abfcd9e29b74a						no	
 russia/nenets/acts	subnational	current	2026-12-02	2027-01-01	act-checks	b34577c86848c384f9dd15542ae17b26e219796b	b34577c86848c384f9dd15542ae17b26e219796b	1016	1016	0	0	0	yes	Официальный интернет-портал правовой информации (publication.pravo.gov.ru)
 russia/nizhny-novgorod/acts	subnational	current	2026-12-02	2027-01-01	act-checks	04aa08f75f3a6cd1408010d7bcb449eb70f38497	04aa08f75f3a6cd1408010d7bcb449eb70f38497	2206	2206	0	0	0	yes	Официальный интернет-портал правовой информации (publication.pravo.gov.ru)
 russia/north-ossetia/acts	subnational	current	2026-12-02	2027-01-01	act-checks	b5913bb0293db8dc1738d95a21183f6dbbb29e52	b5913bb0293db8dc1738d95a21183f6dbbb29e52	1111	1111	0	0	0	yes	Официальный интернет-портал правовой информации (publication.pravo.gov.ru)
@@ -635,25 +700,32 @@ russia/yaroslavl/acts	subnational	current	2026-12-02	2027-01-01	act-checks	b33d0
 russia/zabaykalsky/acts	subnational	current	2026-12-02	2027-01-01	act-checks	c3e74684918809a6f9438ecb314ad3354cb1a967	c3e74684918809a6f9438ecb314ad3354cb1a967	1648	1648	0	0	0	yes	Официальный интернет-портал правовой информации (publication.pravo.gov.ru)
 rwanda/national/acts	national	stale	2026-10-28	2026-11-04	stated	6d6180a581d8a568cb9ba7256e514734fe1ba436	6d6180a581d8a568cb9ba7256e514734fe1ba436	7					no	Official Gazette of the Republic of Rwanda
 saint-kitts-and-nevis/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	0e97feebcec32cdd55d66025ddff5ef654164d23	bec55b28202110370fb9a2f568a3237b338413ce	2					no	legislation.gov.uk (The National Archives)
+saint-kitts-and-nevis/national/caselaw	national	unverified				967cdf63f913e5a068c0c8627125c7bb08336720	967cdf63f913e5a068c0c8627125c7bb08336720						no	
 saint-lucia/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	2885da529a375b7b5fb9a5f9bb91670263a227f8	2885da529a375b7b5fb9a5f9bb91670263a227f8	1					no	Attorney General's Chambers of Saint Lucia (Revised Laws of Saint Lucia)
+saint-lucia/national/caselaw	national	unverified				fbc37b4d42dfe8c6cadd5b29f7b4c1a8495eabf5	fbc37b4d42dfe8c6cadd5b29f7b4c1a8495eabf5						no	
 saint-vincent-and-the-grenadines/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	2ecb3e91de9d723b2587db1926392110c812dd28	2ecb3e91de9d723b2587db1926392110c812dd28	3					no	legislation.gov.uk (The National Archives, King's Printer scan, OCR by Lexifina)
+saint-vincent-and-the-grenadines/national/caselaw	national	unverified				e41539d708b1e23227ab59e69a5e0a4969c5f68b	e41539d708b1e23227ab59e69a5e0a4969c5f68b						no	
 samoa/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	6915d575cdcb4a09d500c931a40ddf7848881277	6915d575cdcb4a09d500c931a40ddf7848881277	225					no	Ministry of Justice and Courts Administration of Samoa (Legislative Drafting Division)
 san-marino/national/acts	national	unverified				8e533c9fbcd960010f4063cde2a8d5fab0255427	8e533c9fbcd960010f4063cde2a8d5fab0255427						no	Consiglio Grande e Generale
 sao-tome-and-principe/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	9de7ac905efbac62e24d265d4dbbfd83db88ddd5	e211a6aedb6092b2d709530f291a8c3b4d03f94e	1					no	Assembleia Nacional de São Tomé e Príncipe
 saudi-arabia/national/acts	national	pending-change	2026-11-03	2026-11-10	stated	dff9d3732474987293dbfdaaf8a4a3d3d7b5d0b7	7eeb0df4c6f7f0b91a07aece1fdb2da2e19a98f5	40					no	Bureau of Experts at the Council of Ministers (laws.boe.gov.sa)
 senegal/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	302aad07e5d27f1033aa23af21cd19f46bbc1a77	d470b2dd061188b1a484ec34448436dddd5433a3	2					no	Journal officiel de la République du Sénégal
+senegal/national/caselaw	national	unverified				bcea307c6eb5fb19f3d3e2136f881dbe249f0e20	bcea307c6eb5fb19f3d3e2136f881dbe249f0e20						no	
 serbia/national/acts	national	stale	2026-11-04	2026-11-11	source-retrieval	0f93bc7508bb098cc0bbdb118b2e4efff1f58892	0f93bc7508bb098cc0bbdb118b2e4efff1f58892	9749					no	Службени гласник (Правно-информациони систем РС)
 seychelles/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	e2b78266903e4c3b256a0a5465a7aba955ba93c9	e2b78266903e4c3b256a0a5465a7aba955ba93c9	5					no	SeyLII
-sierra-leone/national/caselaw	national	unverified				7294fb03d7d0b1575aa7a8705e533e7ac4d8cb7b	7294fb03d7d0b1575aa7a8705e533e7ac4d8cb7b						no	
+seychelles/national/caselaw	national	unverified				91db0c315845dbdedc891294ab5f4d5783c2a2f2	91db0c315845dbdedc891294ab5f4d5783c2a2f2						no	
 sierra-leone/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	63dd787629d942e2e360f84ce7fbe0e926bd0046	63dd787629d942e2e360f84ce7fbe0e926bd0046	7					no	SierraLII
-singapore/national/caselaw	national	pending-change				26c9882b50f56ceb0c583b8ac62af0a2b54bac8f	d80fff7c20bb8139211ff0c056a5822a6a9eae7d						no	
+sierra-leone/national/caselaw	national	unverified				7294fb03d7d0b1575aa7a8705e533e7ac4d8cb7b	7294fb03d7d0b1575aa7a8705e533e7ac4d8cb7b						no	
 singapore/national/acts	national	unverified				2c8f2a4a7a5217be8e96d2d99a9f25b814ade338	2c8f2a4a7a5217be8e96d2d99a9f25b814ade338						no	
+singapore/national/caselaw	national	unverified				d80fff7c20bb8139211ff0c056a5822a6a9eae7d	d80fff7c20bb8139211ff0c056a5822a6a9eae7d						no	
 slovakia/national/acts	national	stale	2026-11-23	2026-11-30	act-checks	d8eaf622a0af1d2f722e02da622907b90ff371cd	d8eaf622a0af1d2f722e02da622907b90ff371cd	27090	0	116	27090	0	yes	Slov-Lex (Ministry of Justice)
 slovenia/national/acts	national	current	2026-12-02	2026-12-09	act-checks	d56e454b8cc395866a70a873809aea9e3d8aefb8	d56e454b8cc395866a70a873809aea9e3d8aefb8	3823	55	5	0	3763	yes	PIS (Government Office for Legislation)
 solomon-islands/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	49d2b737e1b440c383e5561745d163c68154c746	49d2b737e1b440c383e5561745d163c68154c746	3					no	legislation.gov.uk (The National Archives)
 somalia/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	1bbfdf32ec9e87b740284fb6fc41164a721eb1c0	132f4d8460e8ed4676c0febb91bcbf6c63e18964	2					no	Federal Parliament of Somalia
 south-africa/national/acts	national	stale	2026-11-04	2026-11-11	source-retrieval	4ebf763ffbf5b065e6a87217eae44915eb0a243b	4ebf763ffbf5b065e6a87217eae44915eb0a243b	195					no	Government of South Africa (GCIS gov.za; Department of Justice)
+south-africa/national/caselaw	national	unverified				dbd30932467cb13e5d2c4d77493e6d38b01428e8	dbd30932467cb13e5d2c4d77493e6d38b01428e8						no	
 south-korea/national/acts	national	current	2026-11-27	2026-12-04	source-retrieval	2153885f2f9ed386d079356fab71458b53a797ad	2153885f2f9ed386d079356fab71458b53a797ad	514					no	법제처 국가법령정보센터 (National Law Information Center)
+south-korea/national/caselaw	national	unverified				2d3117c55f9b762fa10fce4036805c55e1c31279	2d3117c55f9b762fa10fce4036805c55e1c31279						no	
 south-sudan/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	c6a421336b2f0f6195a5d23c35c05d23a3544053	c6a421336b2f0f6195a5d23c35c05d23a3544053	3					no	Ministry of Justice and Constitutional Affairs (MoJCA), Republic of South Sudan
 spain/andalusia/acts	subnational	current	2026-12-02	2027-01-01	act-checks	48a38b63bc55646a7383f3ed98ad7cc44d6e5ba2	48a38b63bc55646a7383f3ed98ad7cc44d6e5ba2	242	9	0	0	233	yes	Agencia Estatal Boletín Oficial del Estado, legislación consolidada (www.boe.es)
 spain/aragon/acts	subnational	current	2026-12-02	2027-01-01	act-checks	637e1ce751f70fcbf8cce5c09a9dc864a26a7366	637e1ce751f70fcbf8cce5c09a9dc864a26a7366	260	0	1	0	259	yes	Agencia Estatal Boletín Oficial del Estado, legislación consolidada (www.boe.es)
@@ -677,10 +749,12 @@ spain/navarre/acts	subnational	current	2026-12-02	2027-01-01	act-checks	1194cb8c
 spain/valencia/acts	subnational	current	2026-11-23	2026-12-23	act-checks	22587a2159d92edeb52f89cf7ad0efd5731c7a31	22587a2159d92edeb52f89cf7ad0efd5731c7a31	263	0	7	263	0	yes	Agencia Estatal Boletín Oficial del Estado, legislación consolidada (www.boe.es)
 sri-lanka/central/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	209fe3b1c2e733aff6f0a48882c894875bcf61a8	209fe3b1c2e733aff6f0a48882c894875bcf61a8	5					no	Central Provincial Council
 sri-lanka/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	bdf7c43d109fcc0619948401a651ee3080ce7feb	bdf7c43d109fcc0619948401a651ee3080ce7feb	625					no	Parliament of Sri Lanka
+sri-lanka/national/caselaw	national	unverified				162ab81165542cb3568538a0233e761378774f35	162ab81165542cb3568538a0233e761378774f35						no	
 sri-lanka/northern/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	bfed14f9e00f2cc653086dd8491943799e8bd000	bfed14f9e00f2cc653086dd8491943799e8bd000	12					no	Northern Provincial Council
 sri-lanka/uva/acts	subnational	current	2026-11-05	2026-12-05	source-retrieval	a408d98315eaaeb36c7ea7586945718352e5d03c	a408d98315eaaeb36c7ea7586945718352e5d03c	27					no	Uva Provincial Council
 sudan/national/acts	national	pending-change	2026-10-28	2026-11-04	source-retrieval	3d2b6145579040085e1a386d68982ca9bad6cf1a	9156f78304e94adff110b91c581a1dd76d5489f4	1					no	Ministry of Justice of Sudan (وزارة العدل)
 suriname/national/acts	national	stale	2026-10-29	2026-11-05	source-retrieval	91cc07aa9653a33db038e9612dc9875e19b538ba	91cc07aa9653a33db038e9612dc9875e19b538ba	8					no	Staatsblad van de Republiek Suriname (dna.sr, sris.sr)
+suriname/national/caselaw	national	unverified				e890ae32a81b50f766c81cdeaa781bc07e6c2997	e890ae32a81b50f766c81cdeaa781bc07e6c2997						no	
 sweden/national/acts	national	stale	2026-11-06	2026-11-13	stated	773972bb09c2e21aa5a7f0007faaa77df7db064c	773972bb09c2e21aa5a7f0007faaa77df7db064c	3					no	Svensk författningssamling (Regeringskansliet)
 switzerland/aargau/acts	subnational	current	2026-12-02	2027-01-01	act-checks	29c6f4f9d66f7a68f05796051f76ef348a623ab0	29c6f4f9d66f7a68f05796051f76ef348a623ab0	394	55	2	0	337	yes	Kanton Aargau, SAR (gesetzessammlungen.ag.ch)
 switzerland/aargau/caselaw	subnational	current	2026-11-06	2026-12-06	stated	7d676ba52e758bf611acbd5791c6c1fef9f90334	7d676ba52e758bf611acbd5791c6c1fef9f90334						no	
@@ -763,13 +837,17 @@ switzerland/zurich/oberrieden/acts	subnational	current	2026-12-02	2027-01-01	act
 switzerland/zurich/winterthur/acts	subnational	current	2026-12-02	2027-01-01	act-checks	980efc503256f618afaea16654d41a57144088f1	980efc503256f618afaea16654d41a57144088f1	151	22	0	0	129	yes	Stadt Winterthur, SRS (winterthur.tlex.ch)
 syria/national/acts	national	pending-change	2026-10-28	2026-11-04	source-retrieval	c303d397b40f72a5f540c39eb8be5c52c8a9dbe6	ddb6748cb60883f0470e7b1b20f4851a9721c807	1					no	People's Assembly of the Syrian Arab Republic (parliament.gov.sy)
 taiwan/national/acts	national	stale	2026-11-03	2026-11-10	stated	fe86aeb98ae07480bcda4389aab0ea4568e3ac8e	fe86aeb98ae07480bcda4389aab0ea4568e3ac8e	7398					no	Laws and Regulations Database (law.moj.gov.tw)
-tajikistan/national/caselaw	national	unverified				4b5edbe1300a9ec79dab1eb03fffaf8aafb381b1	4b5edbe1300a9ec79dab1eb03fffaf8aafb381b1						no	
 tajikistan/national/acts	national	current	2026-11-27	2026-12-04	source-retrieval	45d7c08d576a4a64d2e80db8cf8e3c10f773c95e	45d7c08d576a4a64d2e80db8cf8e3c10f773c95e	19231					no	Majlisi namoyandagoni Majlisi Olii Jumhurii Tojikiston (parlament.tj)
+tajikistan/national/caselaw	national	unverified				4b5edbe1300a9ec79dab1eb03fffaf8aafb381b1	4b5edbe1300a9ec79dab1eb03fffaf8aafb381b1						no	
 tanzania/national/acts	national	stale	2026-11-05	2026-11-12	source-retrieval	9d168d6a7c9181547c338ab79cc151bb3220a8a8	9d168d6a7c9181547c338ab79cc151bb3220a8a8	128					no	TanzLII
+tanzania/national/caselaw	national	unverified				d5aa7e7f68fb8bb4c39f1c302ad0d4840a66a67e	d5aa7e7f68fb8bb4c39f1c302ad0d4840a66a67e						no	
 thailand/national/acts	national	current	2026-11-27	2026-12-04	stated	d0f9722faee52e604c8f6aaf92a746a96c064fb6	d0f9722faee52e604c8f6aaf92a746a96c064fb6	92					no	Office of the Council of State
 timor-leste/national/acts	national	current	2026-11-26	2026-12-03	stated	d037b46503248c463547fd4fa58c0ea420cb2795	d037b46503248c463547fd4fa58c0ea420cb2795	2					no	Jornal da República
+timor-leste/national/caselaw	national	unverified				456f247503d2394dc4eb59c7ada9d0ab471751d0	456f247503d2394dc4eb59c7ada9d0ab471751d0						no	
 togo/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	ba6d4b6183c5a41b98529738b0d86583737c1287	c79bb097d4d25ca01ff1efd3a83a7bc789d16cb7	3					no	Journal Officiel de la République togolaise
+togo/national/caselaw	national	unverified				d1b9193083a83c3486a73f88d55d178461fa3cc9	d1b9193083a83c3486a73f88d55d178461fa3cc9						no	
 tonga/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	e1ae6b0c52f8a8ebd5e9c3ae9cfa6c27bc5f628b	e1ae6b0c52f8a8ebd5e9c3ae9cfa6c27bc5f628b	2					no	Attorney General's Office of Tonga (Tongan Legislation)
+tonga/national/caselaw	national	unverified				e73bc158fab16dcf367fd1db292bcfbfe924ee0b	e73bc158fab16dcf367fd1db292bcfbfe924ee0b						no	
 trinidad-and-tobago/national/acts	national	stale	2026-10-28	2026-11-04	stated	1fe81deac299db3c298cd7a18a1328964d808ad2	1fe81deac299db3c298cd7a18a1328964d808ad2						no	laws.gov.tt
 tunisia/national/acts	national	stale	2026-11-05	2026-11-12	source-retrieval	86c6e5aabf9b4430fc8115e51a48738395b544de	86c6e5aabf9b4430fc8115e51a48738395b544de	31					no	legislation-securite.tn (consolidated copy of the official text)
 turkey/national/acts	national	stale	2026-10-28	2026-11-04	stated	de5188aa98a65a8d2572d1c0cccbaf3ee11c86f3	de5188aa98a65a8d2572d1c0cccbaf3ee11c86f3	4					no	Mevzuat Bilgi Sistemi
@@ -777,6 +855,7 @@ turkmenistan/national/acts	national	pending-change	2026-11-04	2026-11-11	source-
 tuvalu/national/acts	national	unverified				a4c07a2800e25e122ef112bfdb0c8536ba3f26e0	a4c07a2800e25e122ef112bfdb0c8536ba3f26e0						no	
 uae-abu-dhabi/national/acts	national	pending-change				5aeb4a42164dee48524bda3220294cef8a5af18a	00aa7b6edc7b714f544dbbcee95ec0bc3d00575e						no	
 uganda/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	343d508b1dc7cdc400f2bbc9362b15a59dc5682c	343d508b1dc7cdc400f2bbc9362b15a59dc5682c	32					no	ULII
+uganda/national/caselaw	national	unverified				99e693d13b569a8cc30cc1396260938443c8b85c	99e693d13b569a8cc30cc1396260938443c8b85c						no	
 ukraine/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	026a6ad523119c4b7b63c5d3f7d7eb26924334d7	ccceb641e506666c0e7cb098f6eeaf16d74fddb2	5					no	Verkhovna Rada of Ukraine (Zakonodavstvo Ukrainy)
 united-arab-emirates/dubai/acts	subnational	pending-change	2026-11-02	2026-12-02	source-retrieval	5a9c6de5be7b02f37e9e92e10be93dc3f0e70d40	0dd3218810262bae141f040e3b09243ddcb7dae6	110					no	Supreme Legislation Committee in the Emirate of Dubai, Dubai Legislation Portal
 united-arab-emirates/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	338c1d8c1f1bbd254e809be5a7d12b7bdbd2be5f	ed0d0a7b58d77f7ed757c96e4d4b43e701be3267	1					no	UAE Legislation (uaelegislation.gov.ae), UAE Cabinet
@@ -955,6 +1034,7 @@ united-states/pennsylvania/other-courts/caselaw	national	stale	2026-11-09	2026-1
 united-states/puerto-rico/acts	national	current	2026-12-01	2026-12-08	stated	4e56a1879b7d18db0e6efa15eb697195d2276ad6	4e56a1879b7d18db0e6efa15eb697195d2276ad6						no	
 united-states/puerto-rico/appellate/caselaw	national	stale	2026-11-09	2026-11-16	stated	dd9e8189b98013f8f335716819d9e8cbc33702f7	dd9e8189b98013f8f335716819d9e8cbc33702f7						no	Caselaw Access Project (Harvard Law School Library)
 united-states/puerto-rico/caselaw	national	stale	2026-11-09	2026-11-16	stated	28dae3ce11ae96f7fe34a2849523930260c5c42d	28dae3ce11ae96f7fe34a2849523930260c5c42d						no	Caselaw Access Project (Harvard Law School Library)
+united-states/puerto-rico/supreme-court/caselaw	national	unverified				dc86a6c35f606d88154df0c9f82ceaf6a23bdbf6	dc86a6c35f606d88154df0c9f82ceaf6a23bdbf6						no	
 united-states/rhode-island/acts	subnational	current	2026-12-01	2026-12-31	source-retrieval	cf9d17c2c2cfe7f5885af1966aa1ce8df9953d38	cf9d17c2c2cfe7f5885af1966aa1ce8df9953d38	160					no	Rhode Island General Assembly (webserver.rilegislature.gov)
 united-states/rhode-island/caselaw	national	stale	2026-11-09	2026-11-16	stated	cffdd1f04cf250c9f7e0c51b362cba02f7a5f869	cffdd1f04cf250c9f7e0c51b362cba02f7a5f869						no	Caselaw Access Project (Harvard Law School Library)
 united-states/rhode-island/other-courts/caselaw	national	stale	2026-11-09	2026-11-16	stated	64f2bc96147f78fc6774bad38eafbbc37c135f2d	64f2bc96147f78fc6774bad38eafbbc37c135f2d						no	Caselaw Access Project (Harvard Law School Library)
@@ -996,6 +1076,7 @@ united-states/wisconsin/caselaw	national	stale	2026-11-09	2026-11-16	stated	f9af
 united-states/wyoming/acts	subnational	current	2026-12-01	2026-12-31	source-retrieval	a4bd87eb94c5402b40c12f364d2c7090c9cf0a37	a4bd87eb94c5402b40c12f364d2c7090c9cf0a37	1567					no	Wyoming Legislative Service Office
 united-states/wyoming/caselaw	subnational	current	2026-11-09	2026-12-09	stated	e4b24417b03e3e17b5f636901c4c76a9342ccadc	e4b24417b03e3e17b5f636901c4c76a9342ccadc						no	Caselaw Access Project (Harvard Law School Library)
 uruguay/national/acts	national	pending-change	2026-11-02	2026-11-09	source-retrieval	2c0702ab85385fcc76b3bdaecae1aa1efea2ba6e	a1301aa64ca36d1e8decd75bffdf7a51cd37985b	1030					no	IMPO (Dirección Nacional de Impresiones y Publicaciones Oficiales)
+uruguay/national/caselaw	national	unverified				9698509c4874a6f92a0f148202f011e0ab2502db	9698509c4874a6f92a0f148202f011e0ab2502db						no	
 uzbekistan/national/acts	national	unverified				594f2bbc3e9ce84649bccea32a16316a230b22e3	594f2bbc3e9ce84649bccea32a16316a230b22e3						no	
 vanuatu/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	b65fcb2df49e2cc5b5fd63a67fcf14b3c0873077	b65fcb2df49e2cc5b5fd63a67fcf14b3c0873077	1					no	Parliament of the Republic of Vanuatu
 vatican-city/national/acts	national	stale	2026-10-28	2026-11-04	source-retrieval	d61f66b4c78829d8044ff57a91e85b82b7bde92a	d61f66b4c78829d8044ff57a91e85b82b7bde92a	2					no	Governatorato dello Stato della Città del Vaticano (vaticanstate.va)
@@ -1003,4 +1084,6 @@ venezuela/national/acts	national	stale	2026-11-02	2026-11-09	source-retrieval	6e
 vietnam/national/acts	national	stale	2026-11-03	2026-11-10	source-retrieval	fc6161fbe773a283f9c4523dcd7cb5a405c14fab	fc6161fbe773a283f9c4523dcd7cb5a405c14fab	162					no	Cơ sở dữ liệu quốc gia về pháp luật (vbpl.vn, Bộ Tư pháp)
 yemen/national/acts	national	pending-change	2026-10-30	2026-11-06	source-retrieval	61be815dbfd99a72b16dd7d67cb94426f398859b	ea8f24681b72041524695fcf748ccc9a03c2a47c	1					no	Supreme Commission for Elections and Referendum (scer.org.ye)
 zambia/national/acts	national	stale	2026-10-30	2026-11-06	source-retrieval	aeddce827b824f035a56388f1dff2e0c98b96d5f	aeddce827b824f035a56388f1dff2e0c98b96d5f	27					no	ZambiaLII
+zambia/national/caselaw	national	unverified				4edb9e8b7fc088cfcb810b73e3c5aed620b94830	4edb9e8b7fc088cfcb810b73e3c5aed620b94830						no	
 zimbabwe/national/acts	national	pending-change	2026-10-29	2026-11-05	source-retrieval	3c7700456139725feeedbd284b6512a3799ab211	8de76774e35bcf7b0b55aa4f984d2b1f2a6388d5	23					no	Veritas (veritaszim.net)
+zimbabwe/national/caselaw	national	unverified				83bd016f7e8f17caf3183bc9c16e8ab40494232e	83bd016f7e8f17caf3183bc9c16e8ab40494232e						no	
