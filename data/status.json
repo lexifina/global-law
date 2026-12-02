@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T12:38:36Z",
+ "generated": "2026-12-02T12:41:37Z",
  "updates": "running",
- "last_pass": "2026-12-02T12:38:36Z",
+ "last_pass": "2026-12-02T12:41:37Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T12:38:36Z",
- "last_published": "2026-12-02T12:38:36Z",
+ "last_successful_pass": "2026-12-02T12:41:37Z",
+ "last_published": "2026-12-02T12:41:37Z",
  "published_last_24h": {
-  "commits": 790,
-  "corpora_moved": 113,
+  "commits": 792,
+  "corpora_moved": 112,
   "corpora_added": 13
  },
  "held_back": [
@@ -17,6 +17,7 @@
   "bahamas-law",
   "bahrain-law",
   "bolivia-law",
+  "brazil-stj-monocraticas-segunda-secao-2021-2023-caselaw",
   "burkina-faso-law",
   "egypt-law",
   "france-law",
@@ -94,6 +95,11 @@
   {
    "corpus": "bolivia-law",
    "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "brazil-stj-monocraticas-segunda-secao-2021-2023-caselaw",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -359,8 +365,8 @@
  ],
  "freshness": {
   "current": 471,
-  "pending-change": 66,
-  "stale": 453,
+  "pending-change": 67,
+  "stale": 452,
   "unverified": 14,
   "source-unavailable": 1
  },
