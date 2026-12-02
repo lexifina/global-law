@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T18:14:54Z",
+ "generated": "2026-12-02T18:18:10Z",
  "updates": "running",
- "last_pass": "2026-12-02T18:14:54Z",
+ "last_pass": "2026-12-02T18:18:10Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T18:14:54Z",
- "last_published": "2026-12-02T18:14:54Z",
+ "last_successful_pass": "2026-12-02T18:18:10Z",
+ "last_published": "2026-12-02T18:18:10Z",
  "published_last_24h": {
-  "commits": 1221,
-  "corpora_moved": 175,
+  "commits": 1225,
+  "corpora_moved": 172,
   "corpora_added": 92
  },
  "held_back": [
@@ -38,7 +38,6 @@
   "argentina-pilar-city-law",
   "argentina-pinamar-city-law",
   "argentina-quilmes-city-law",
-  "argentina-roque-perez-city-law",
   "argentina-saavedra-city-law",
   "argentina-saladillo-city-law",
   "argentina-salto-city-law",
@@ -130,7 +129,6 @@
   "nigeria-nasarawa-law",
   "nigeria-niger-law",
   "nigeria-osun-law",
-  "north-macedonia-law",
   "norway-law",
   "oman-law",
   "pakistan-balochistan-law",
@@ -170,7 +168,6 @@
   "switzerland-ilanz-glion-city-law",
   "switzerland-kloten-city-law",
   "switzerland-lausanne-city-law",
-  "switzerland-oberrieden-city-law",
   "switzerland-rapperswil-jona-city-law",
   "switzerland-solothurn-city-law",
   "switzerland-ticino-law",
@@ -340,11 +337,6 @@
   },
   {
    "corpus": "argentina-quilmes-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "argentina-roque-perez-city-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -804,11 +796,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "north-macedonia-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "norway-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -1000,11 +987,6 @@
   },
   {
    "corpus": "switzerland-lausanne-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-oberrieden-city-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -1210,8 +1192,8 @@
   }
  ],
  "freshness": {
-  "current": 453,
-  "pending-change": 207,
+  "current": 455,
+  "pending-change": 205,
   "stale": 336,
   "unverified": 94,
   "source-unavailable": 1
