@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-saladillo-city-law](https://github.com/lexifina/argentina-saladillo-city-law/tree/main) | 211 acts, 211 dated versions from 2018-01-17 to 2026-07-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `acts` | [argentina-saladillo-city-law](https://github.com/lexifina/argentina-saladillo-city-law/tree/main) | 211 acts, 211 dated versions from 2018-01-17 to 2026-07-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |

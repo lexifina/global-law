@@ -10,7 +10,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [switzerland-geneva-law](https://github.com/lexifina/switzerland-geneva-law/tree/main) | 737 acts, 737 dated versions from 1923-01-01 to 2026-10-27; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
-| `geneva/acts` | [switzerland-geneva-city-law](https://github.com/lexifina/switzerland-geneva-city-law/tree/main) | 113 acts, 113 dated versions from 1981-02-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
+| `geneva/acts` | [switzerland-geneva-city-law](https://github.com/lexifina/switzerland-geneva-city-law/tree/main) | 113 acts, 113 dated versions from 1981-02-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-02 | pending-change |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-ohio-appellate-caselaw](https://github.com/lexifina/united-states-ohio-appellate-caselaw/tree/main) | 49621 published decisions, one file each, dated the day decided: 49510 with their opinion text and 111 with CAP head matter only (CAP holds no opinion text for them); 65 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-ohio-appellate-caselaw](https://github.com/lexifina/united-states-ohio-appellate-caselaw/tree/main) | 49621 published decisions, one file each, dated the day decided: 49510 with their opinion text and 111 with CAP head matter only (CAP holds no opinion text for them); 65 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |

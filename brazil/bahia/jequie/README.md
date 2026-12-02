@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-jequie-city-law](https://github.com/lexifina/brazil-jequie-city-law/tree/main) | 22 acts, 22 dated versions from 1999-05-06 to 2025-10-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-jequie-city-law](https://github.com/lexifina/brazil-jequie-city-law/tree/main) | 22 acts, 22 dated versions from 1999-05-06 to 2025-10-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |

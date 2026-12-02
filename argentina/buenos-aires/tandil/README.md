@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-tandil-city-law](https://github.com/lexifina/argentina-tandil-city-law/tree/main) | 251 acts, 251 dated versions from 2019-12-28 to 2026-10-23; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-tandil-city-law](https://github.com/lexifina/argentina-tandil-city-law/tree/main) | 251 acts, 251 dated versions from 2019-12-28 to 2026-10-23; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

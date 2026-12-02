@@ -9,8 +9,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-zurich-law](https://github.com/lexifina/switzerland-zurich-law/tree/main) | 589 acts, 1647 dated versions from 1866-10-30 to 2026-10-01 | in-force | 2026-10-30 | stale |
-| `kloten/acts` | [switzerland-kloten-city-law](https://github.com/lexifina/switzerland-kloten-city-law/tree/main) | 92 acts, 144 dated versions from 1968-05-30 to 2026-11-01 | in-force | 2026-11-01 | current |
+| `acts` | [switzerland-zurich-law](https://github.com/lexifina/switzerland-zurich-law/tree/main) | 589 acts, 1647 dated versions from 1866-10-30 to 2026-10-01 | in-force | 2026-10-30 | pending-change |
+| `kloten/acts` | [switzerland-kloten-city-law](https://github.com/lexifina/switzerland-kloten-city-law/tree/main) | 92 acts, 144 dated versions from 1968-05-30 to 2026-11-01 | in-force | 2026-11-01 | pending-change |
 | `oberrieden/acts` | [switzerland-oberrieden-city-law](https://github.com/lexifina/switzerland-oberrieden-city-law/tree/main) | 49 acts, 65 dated versions from 1991-01-22 to 2026-10-01 | in-force | 2026-11-02 | current |
 | `winterthur/acts` | [switzerland-winterthur-city-law](https://github.com/lexifina/switzerland-winterthur-city-law/tree/main) | 151 acts, 298 dated versions from 1973-10-01 to 2026-10-15 | in-force | 2026-11-05 | current |
 

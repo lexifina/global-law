@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-santa-catarina-law](https://github.com/lexifina/brazil-santa-catarina-law/tree/main) | 10500 acts, 10500 dated versions from 1947-09-22 to 2025-05-08; current text only, as the publisher gave it | current-only | 2026-11-03 | current |
+| `acts` | [brazil-santa-catarina-law](https://github.com/lexifina/brazil-santa-catarina-law/tree/main) | 10500 acts, 10500 dated versions from 1947-09-22 to 2025-05-08; current text only, as the publisher gave it | current-only | 2026-11-03 | pending-change |

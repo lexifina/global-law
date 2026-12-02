@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [montenegro-law](https://github.com/lexifina/montenegro-law/tree/main) | 36001 acts, 36022 dated versions from 1992-01-15 to 2026-11-11 | in-force | 2026-11-11 | stale |
+| `acts` | [montenegro-law](https://github.com/lexifina/montenegro-law/tree/main) | 36001 acts, 36022 dated versions from 1992-01-15 to 2026-11-11 | in-force | 2026-11-11 | pending-change |

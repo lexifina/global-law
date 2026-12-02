@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [germany-saxony-law](https://github.com/lexifina/germany-saxony-law/tree/main) | 792 acts, 4898 dated versions from 1990-10-27 to 2026-10-17 | in-force | 2026-10-30 | current |
+| `acts` | [germany-saxony-law](https://github.com/lexifina/germany-saxony-law/tree/main) | 792 acts, 4898 dated versions from 1990-10-27 to 2026-10-17 | in-force | 2026-10-30 | pending-change |

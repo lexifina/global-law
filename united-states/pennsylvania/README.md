@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-pennsylvania-appellate-caselaw](https://github.com/lexifina/united-states-pennsylvania-appellate-caselaw/tree/main) | 115406 published decisions, one file each, dated the day decided: 106607 with their opinion text and 8799 with CAP head matter only (CAP holds no opinion text for them); 621 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-pennsylvania-appellate-caselaw](https://github.com/lexifina/united-states-pennsylvania-appellate-caselaw/tree/main) | 115406 published decisions, one file each, dated the day decided: 106607 with their opinion text and 8799 with CAP head matter only (CAP holds no opinion text for them); 621 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-pennsylvania-caselaw](https://github.com/lexifina/united-states-pennsylvania-caselaw/tree/main) | 89271 published decisions, one file each, dated the day decided: 88776 with their opinion text and 495 with CAP head matter only (CAP holds no opinion text for them); 173 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-pennsylvania-other-courts-caselaw](https://github.com/lexifina/united-states-pennsylvania-other-courts-caselaw/tree/main) | 38589 published decisions, one file each, dated the day decided: 38584 with their opinion text and 5 with CAP head matter only (CAP holds no opinion text for them); 155 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-pennsylvania-other-courts-caselaw](https://github.com/lexifina/united-states-pennsylvania-other-courts-caselaw/tree/main) | 38589 published decisions, one file each, dated the day decided: 38584 with their opinion text and 5 with CAP head matter only (CAP holds no opinion text for them); 155 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

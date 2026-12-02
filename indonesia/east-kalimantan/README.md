@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-east-kalimantan-law](https://github.com/lexifina/indonesia-east-kalimantan-law/tree/main) | 28 acts, 28 dated versions from 2006-04-26 to 2024-12-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [indonesia-east-kalimantan-law](https://github.com/lexifina/indonesia-east-kalimantan-law/tree/main) | 28 acts, 28 dated versions from 2006-04-26 to 2024-12-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |

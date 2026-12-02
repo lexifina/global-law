@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [pakistan-balochistan-law](https://github.com/lexifina/pakistan-balochistan-law/tree/main) | 258 acts, 258 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+| `acts` | [pakistan-balochistan-law](https://github.com/lexifina/pakistan-balochistan-law/tree/main) | 258 acts, 258 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |

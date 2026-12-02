@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-georgia-appellate-caselaw](https://github.com/lexifina/united-states-georgia-appellate-caselaw/tree/main) | 101981 published decisions, one file each, dated the day decided: 101967 with their opinion text and 14 with CAP head matter only (CAP holds no opinion text for them); 384 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-georgia-appellate-caselaw](https://github.com/lexifina/united-states-georgia-appellate-caselaw/tree/main) | 101981 published decisions, one file each, dated the day decided: 101967 with their opinion text and 14 with CAP head matter only (CAP holds no opinion text for them); 384 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |

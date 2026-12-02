@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-valais-law](https://github.com/lexifina/switzerland-valais-law/tree/main) | 692 acts, 1172 dated versions from 1802-09-04 to 2026-11-01 | in-force | 2026-11-05 | current |
+| `acts` | [switzerland-valais-law](https://github.com/lexifina/switzerland-valais-law/tree/main) | 692 acts, 1172 dated versions from 1802-09-04 to 2026-11-01 | in-force | 2026-11-05 | pending-change |
 
 ## Case law (1)
 

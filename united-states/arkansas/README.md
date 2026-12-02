@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-arkansas-appellate-caselaw](https://github.com/lexifina/united-states-arkansas-appellate-caselaw/tree/main) | 9198 published decisions, one file each, dated the day decided: 9158 with their opinion text and 40 with CAP head matter only (CAP holds no opinion text for them); 94 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-arkansas-appellate-caselaw](https://github.com/lexifina/united-states-arkansas-appellate-caselaw/tree/main) | 9198 published decisions, one file each, dated the day decided: 9158 with their opinion text and 40 with CAP head matter only (CAP holds no opinion text for them); 94 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-arkansas-caselaw](https://github.com/lexifina/united-states-arkansas-caselaw/tree/main) | 51190 published decisions, one file each, dated the day decided: 51168 with their opinion text and 22 with CAP head matter only (CAP holds no opinion text for them); 118 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

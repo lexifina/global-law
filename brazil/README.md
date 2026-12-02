@@ -8,4 +8,4 @@
 ## More
 
 - [REPOSITORIES.md](REPOSITORIES.md): all 85 repositories by kind (1 legislation, whole country, 72 legislation, subdivisions, 12 case law), with coverage, history, how far each record runs, freshness and a link to its `main`
-- [JURISDICTIONS.md](JURISDICTIONS.md): the 36 jurisdictions in this folder, each with its own page
+- [JURISDICTIONS.md](JURISDICTIONS.md): the 24 jurisdictions in this folder, each with its own page

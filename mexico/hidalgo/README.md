@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-hidalgo-law](https://github.com/lexifina/mexico-hidalgo-law/tree/main) | 143 acts, 773 dated versions from 1920-10-04 to 2026-10-23 | in-force | 2026-10-30 | stale |
+| `acts` | [mexico-hidalgo-law](https://github.com/lexifina/mexico-hidalgo-law/tree/main) | 143 acts, 773 dated versions from 1920-10-04 to 2026-10-23 | in-force | 2026-10-30 | pending-change |

@@ -15,8 +15,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `sabah/acts` | [malaysia-sabah-law](https://github.com/lexifina/malaysia-sabah-law/tree/main) | 37 acts, 37 dated versions from 2010-07-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
-| `sarawak/acts` | [malaysia-sarawak-law](https://github.com/lexifina/malaysia-sarawak-law/tree/main) | 73 acts, 73 dated versions from 2004-01-01 to 2026-06-30; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `sabah/acts` | [malaysia-sabah-law](https://github.com/lexifina/malaysia-sabah-law/tree/main) | 37 acts, 37 dated versions from 2010-07-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |
+| `sarawak/acts` | [malaysia-sarawak-law](https://github.com/lexifina/malaysia-sarawak-law/tree/main) | 73 acts, 73 dated versions from 2004-01-01 to 2026-06-30; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |
 
 ## Case law (1)
 

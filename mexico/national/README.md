@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-law](https://github.com/lexifina/mexico-law/tree/main) | 364 acts, 2483 dated versions from 1917-04-15 to 2026-10-08 | in-force | 2026-11-02 | stale |
+| `acts` | [mexico-law](https://github.com/lexifina/mexico-law/tree/main) | 364 acts, 2483 dated versions from 1917-04-15 to 2026-10-08 | in-force | 2026-11-02 | pending-change |

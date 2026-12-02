@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-mato-grosso-do-sul-law](https://github.com/lexifina/brazil-mato-grosso-do-sul-law/tree/main) | 332 acts, 349 dated versions from 1981-10-27 to 2026-11-05 | in-force | 2026-11-05 | current |
+| `acts` | [brazil-mato-grosso-do-sul-law](https://github.com/lexifina/brazil-mato-grosso-do-sul-law/tree/main) | 332 acts, 349 dated versions from 1981-10-27 to 2026-11-05 | in-force | 2026-11-05 | pending-change |

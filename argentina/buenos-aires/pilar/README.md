@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-pilar-city-law](https://github.com/lexifina/argentina-pilar-city-law/tree/main) | 113 acts, 183 dated versions from 2017-11-03 to 2022-12-01 | in-force | 2026-11-01 | stale |
+| `acts` | [argentina-pilar-city-law](https://github.com/lexifina/argentina-pilar-city-law/tree/main) | 113 acts, 183 dated versions from 2017-11-03 to 2022-12-01 | in-force | 2026-11-01 | pending-change |

@@ -3,7 +3,7 @@
 
 [global-law](../) / [Brazil](README.md) / Jurisdictions
 
-The 36 jurisdictions in this folder. Back to [Brazil](README.md).
+The 24 jurisdictions in this folder. Back to [Brazil](README.md).
 
 - [Alagoas](alagoas/) (2 repositories)
 - [Amapa](amapa/) (1 repository)
@@ -16,7 +16,7 @@ The 36 jurisdictions in this folder. Back to [Brazil](README.md).
 - [Mato Grosso](mato-grosso/) (3 repositories)
 - [Mato Grosso do Sul](mato-grosso-do-sul/) (1 repository)
 - [Minas Gerais](minas-gerais/) (6 repositories)
-- [Brazil: national law](national/) (1 repository)
+- [Brazil: national law](national/) (13 repositories)
 - [Pará](para/) (4 repositories)
 - [Paraiba](paraiba/) (2 repositories)
 - [Paraná](parana/) (7 repositories)
@@ -28,16 +28,4 @@ The 36 jurisdictions in this folder. Back to [Brazil](README.md).
 - [Roraima](roraima/) (1 repository)
 - [Santa Catarina](santa-catarina/) (1 repository)
 - [São Paulo](sao-paulo/) (7 repositories)
-- [Stj Corte Especial](stj-corte-especial/) (1 repository)
-- [Stj Monocraticas Corte Especial 2021 2023](stj-monocraticas-corte-especial-2021-2023/) (1 repository)
-- [Stj Monocraticas Corte Especial 2024 2026](stj-monocraticas-corte-especial-2024-2026/) (1 repository)
-- [Stj Monocraticas Primeira Secao 2021 2023](stj-monocraticas-primeira-secao-2021-2023/) (1 repository)
-- [Stj Monocraticas Primeira Secao 2024 2026](stj-monocraticas-primeira-secao-2024-2026/) (1 repository)
-- [Stj Monocraticas Segunda Secao 2021 2023](stj-monocraticas-segunda-secao-2021-2023/) (1 repository)
-- [Stj Monocraticas Segunda Secao 2024 2026](stj-monocraticas-segunda-secao-2024-2026/) (1 repository)
-- [Stj Monocraticas Terceira Secao 2021 2023](stj-monocraticas-terceira-secao-2021-2023/) (1 repository)
-- [Stj Monocraticas Terceira Secao 2024 2026](stj-monocraticas-terceira-secao-2024-2026/) (1 repository)
-- [Stj Primeira Secao](stj-primeira-secao/) (1 repository)
-- [Stj Segunda Secao](stj-segunda-secao/) (1 repository)
-- [Stj Terceira Secao](stj-terceira-secao/) (1 repository)
 - [Tocantins](tocantins/) (1 repository)

@@ -25,21 +25,14 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `hallinto-oikeudet/caselaw` | [finland-hallinto-oikeudet-caselaw](https://github.com/lexifina/finland-hallinto-oikeudet-caselaw/tree/main) | 4255 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 1526 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
-| `hovioikeudet/caselaw` | [finland-hovioikeudet-caselaw](https://github.com/lexifina/finland-hovioikeudet-caselaw/tree/main) | 3214 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 1662 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
-| `korkein-hallinto-oikeus/caselaw` | [finland-korkein-hallinto-oikeus-caselaw](https://github.com/lexifina/finland-korkein-hallinto-oikeus-caselaw/tree/main) | 20708 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 12131 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
-| `korkein-oikeus/caselaw` | [finland-korkein-oikeus-caselaw](https://github.com/lexifina/finland-korkein-oikeus-caselaw/tree/main) | 15198 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 4490 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
-| `markkinaoikeus/caselaw` | [finland-markkinaoikeus-caselaw](https://github.com/lexifina/finland-markkinaoikeus-caselaw/tree/main) | 7467 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 7017 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
-| `tyotuomioistuin/caselaw` | [finland-tyotuomioistuin-caselaw](https://github.com/lexifina/finland-tyotuomioistuin-caselaw/tree/main) | 6732 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 8119 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
-| `vakuutusoikeus/caselaw` | [finland-vakuutusoikeus-caselaw](https://github.com/lexifina/finland-vakuutusoikeus-caselaw/tree/main) | 1740 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 301 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
+| `national/hallinto-oikeudet/caselaw` | [finland-hallinto-oikeudet-caselaw](https://github.com/lexifina/finland-hallinto-oikeudet-caselaw/tree/main) | 4255 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 1526 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
+| `national/hovioikeudet/caselaw` | [finland-hovioikeudet-caselaw](https://github.com/lexifina/finland-hovioikeudet-caselaw/tree/main) | 3214 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 1662 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
+| `national/korkein-hallinto-oikeus/caselaw` | [finland-korkein-hallinto-oikeus-caselaw](https://github.com/lexifina/finland-korkein-hallinto-oikeus-caselaw/tree/main) | 20708 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 12131 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
+| `national/korkein-oikeus/caselaw` | [finland-korkein-oikeus-caselaw](https://github.com/lexifina/finland-korkein-oikeus-caselaw/tree/main) | 15198 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 4490 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
+| `national/markkinaoikeus/caselaw` | [finland-markkinaoikeus-caselaw](https://github.com/lexifina/finland-markkinaoikeus-caselaw/tree/main) | 7467 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 7017 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
+| `national/tyotuomioistuin/caselaw` | [finland-tyotuomioistuin-caselaw](https://github.com/lexifina/finland-tyotuomioistuin-caselaw/tree/main) | 6732 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 8119 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
+| `national/vakuutusoikeus/caselaw` | [finland-vakuutusoikeus-caselaw](https://github.com/lexifina/finland-vakuutusoikeus-caselaw/tree/main) | 1740 decisions published on finlex.fi, one file and one commit each (Finnish text, and Swedish where published), dated the day given; 301 citations of law linked to finland-law. | in-force | 2026-11-07 | stale |
 
 ## Jurisdictions in this folder
 
-- [Hallinto Oikeudet](hallinto-oikeudet/) (1 repository)
-- [Hovioikeudet](hovioikeudet/) (1 repository)
-- [Korkein Hallinto Oikeus](korkein-hallinto-oikeus/) (1 repository)
-- [Korkein Oikeus](korkein-oikeus/) (1 repository)
-- [Markkinaoikeus](markkinaoikeus/) (1 repository)
-- [Finland: national law](national/) (1 repository)
-- [Tyotuomioistuin](tyotuomioistuin/) (1 repository)
-- [Vakuutusoikeus](vakuutusoikeus/) (1 repository)
+- [Finland: national law](national/) (8 repositories)

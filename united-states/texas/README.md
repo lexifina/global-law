@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-texas-appellate-caselaw](https://github.com/lexifina/united-states-texas-appellate-caselaw/tree/main) | 148223 published decisions, one file each, dated the day decided: 148223 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1128 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-texas-appellate-caselaw](https://github.com/lexifina/united-states-texas-appellate-caselaw/tree/main) | 148223 published decisions, one file each, dated the day decided: 148223 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1128 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-texas-caselaw](https://github.com/lexifina/united-states-texas-caselaw/tree/main) | 84189 published decisions, one file each, dated the day decided: 84155 with their opinion text and 34 with CAP head matter only (CAP holds no opinion text for them); 172 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

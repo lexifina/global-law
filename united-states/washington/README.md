@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-washington-law](https://github.com/lexifina/united-states-washington-law/tree/main) | 35,777 dated versions of 87,651 files from 1898-06-20 to 2026-11-30: constitution 271 files; code 51,999 files; session laws 6,388 files, 2007-2026; administrative code 2,857 files; register 14,906 files, 1965-2026; court rules 1,143 files; city codes (2 cities) 10,087 files | current-only | 2026-11-30 | pending-change |
+| `acts` | [united-states-washington-law](https://github.com/lexifina/united-states-washington-law/tree/main) | 35,777 dated versions of 87,651 files from 1898-06-20 to 2026-11-30: constitution 271 files; code 51,999 files; session laws 6,388 files, 2007-2026; administrative code 2,857 files; register 14,906 files, 1965-2026; court rules 1,143 files; city codes (2 cities) 10,087 files | current-only | 2026-11-30 | current |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-washington-appellate-caselaw](https://github.com/lexifina/united-states-washington-appellate-caselaw/tree/main) | 65109 published decisions, one file each, dated the day decided: 65019 with their opinion text and 90 with CAP head matter only (CAP holds no opinion text for them); 277 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-washington-appellate-caselaw](https://github.com/lexifina/united-states-washington-appellate-caselaw/tree/main) | 65109 published decisions, one file each, dated the day decided: 65019 with their opinion text and 90 with CAP head matter only (CAP holds no opinion text for them); 277 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-washington-caselaw](https://github.com/lexifina/united-states-washington-caselaw/tree/main) | 41044 published decisions, one file each, dated the day decided: 41042 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 138 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

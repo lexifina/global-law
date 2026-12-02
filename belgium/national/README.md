@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [belgium-law](https://github.com/lexifina/belgium-law/tree/main) | 29 acts, 2188 dated versions from 1981-04-28 to 2026-07-24 | in-force | 2026-11-02 | stale |
+| `acts` | [belgium-law](https://github.com/lexifina/belgium-law/tree/main) | 29 acts, 2188 dated versions from 1981-04-28 to 2026-07-24 | in-force | 2026-11-02 | pending-change |

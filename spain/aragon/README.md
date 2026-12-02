@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-aragon-law](https://github.com/lexifina/spain-aragon-law/tree/main) | 260 acts, 532 dated versions from 1983-10-08 to 2026-08-10 | in-force | 2026-10-30 | current |
+| `acts` | [spain-aragon-law](https://github.com/lexifina/spain-aragon-law/tree/main) | 260 acts, 532 dated versions from 1983-10-08 to 2026-08-10 | in-force | 2026-10-30 | pending-change |

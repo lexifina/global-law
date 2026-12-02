@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-maryland-appellate-caselaw](https://github.com/lexifina/united-states-maryland-appellate-caselaw/tree/main) | 10454 published decisions, one file each, dated the day decided: 10453 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 252 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-maryland-appellate-caselaw](https://github.com/lexifina/united-states-maryland-appellate-caselaw/tree/main) | 10454 published decisions, one file each, dated the day decided: 10453 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 252 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |

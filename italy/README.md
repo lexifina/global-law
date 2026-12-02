@@ -25,12 +25,12 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `emilia-romagna/acts` | [italy-emilia-romagna-law](https://github.com/lexifina/italy-emilia-romagna-law/tree/main) | 636 acts, 820 dated versions from 1971-12-28 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `emilia-romagna/acts` | [italy-emilia-romagna-law](https://github.com/lexifina/italy-emilia-romagna-law/tree/main) | 636 acts, 820 dated versions from 1971-12-28 to 2026-10-30 | in-force | 2026-10-30 | pending-change |
 | `friuli-venezia-giulia/acts` | [italy-friuli-venezia-giulia-law](https://github.com/lexifina/italy-friuli-venezia-giulia-law/tree/main) | 1312 acts, 1312 dated versions from 2026-11-02 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
-| `lazio/acts` | [italy-lazio-law](https://github.com/lexifina/italy-lazio-law/tree/main) | 1908 acts, 1908 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `lazio/acts` | [italy-lazio-law](https://github.com/lexifina/italy-lazio-law/tree/main) | 1908 acts, 1908 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
 | `marche/acts` | [italy-marche-law](https://github.com/lexifina/italy-marche-law/tree/main) | 1180 acts, 1180 dated versions from 2026-10-30 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
 | `piedmont/acts` | [italy-piedmont-law](https://github.com/lexifina/italy-piedmont-law/tree/main) | 983 acts, 983 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
-| `sardinia/acts` | [italy-sardinia-law](https://github.com/lexifina/italy-sardinia-law/tree/main) | 1938 acts, 1938 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `sardinia/acts` | [italy-sardinia-law](https://github.com/lexifina/italy-sardinia-law/tree/main) | 1938 acts, 1938 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
 | `sicily/acts` | [italy-sicily-law](https://github.com/lexifina/italy-sicily-law/tree/main) | 1 acts, 1 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
 | `tuscany/acts` | [italy-tuscany-law](https://github.com/lexifina/italy-tuscany-law/tree/main) | 1332 acts, 1471 dated versions from 2026-10-30 to 2026-10-30 | in-force | 2026-10-30 | current |
 

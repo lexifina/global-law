@@ -4,7 +4,14 @@
   "legislature": "Bundestag and Bundesrat",
   "iso_path": "de/bund",
   "path": "germany/bund",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "germany/bund/bag",
+    "germany/bund/bfh",
+    "germany/bund/bgh",
+    "germany/bund/bpatg",
+    "germany/bund/bverfg",
+    "germany/bund/bverwg"
+  ],
   "corpora": [
     "germany/bund/acts"
   ],
@@ -17,6 +24,36 @@
       "path": "germany/bund/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/germany-law"
+    },
+    {
+      "path": "germany/bund/bag/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/germany-bag-caselaw"
+    },
+    {
+      "path": "germany/bund/bfh/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/germany-bfh-caselaw"
+    },
+    {
+      "path": "germany/bund/bgh/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/germany-bgh-caselaw"
+    },
+    {
+      "path": "germany/bund/bpatg/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/germany-bpatg-caselaw"
+    },
+    {
+      "path": "germany/bund/bverfg/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/germany-bverfg-caselaw"
+    },
+    {
+      "path": "germany/bund/bverwg/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/germany-bverwg-caselaw"
     }
   ]
 }

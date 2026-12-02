@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-barra-mansa-city-law](https://github.com/lexifina/brazil-barra-mansa-city-law/tree/main) | 29 acts, 60 dated versions from 1990-04-05 to 2026-09-03 | in-force | 2026-11-05 | current |
+| `acts` | [brazil-barra-mansa-city-law](https://github.com/lexifina/brazil-barra-mansa-city-law/tree/main) | 29 acts, 60 dated versions from 1990-04-05 to 2026-09-03 | in-force | 2026-11-05 | pending-change |

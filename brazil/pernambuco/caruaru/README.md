@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-caruaru-city-law](https://github.com/lexifina/brazil-caruaru-city-law/tree/main) | 607 acts, 607 dated versions from 2020-05-28 to 2026-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-caruaru-city-law](https://github.com/lexifina/brazil-caruaru-city-law/tree/main) | 607 acts, 607 dated versions from 2020-05-28 to 2026-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |

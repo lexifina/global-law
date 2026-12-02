@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [moldova-gagauzia-law](https://github.com/lexifina/moldova-gagauzia-law/tree/main) | 229 acts, 229 dated versions from 1995-10-31 to 2026-09-09; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | stale |
+| `acts` | [moldova-gagauzia-law](https://github.com/lexifina/moldova-gagauzia-law/tree/main) | 229 acts, 229 dated versions from 1995-10-31 to 2026-09-09; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | pending-change |

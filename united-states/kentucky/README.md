@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-kentucky-appellate-caselaw](https://github.com/lexifina/united-states-kentucky-appellate-caselaw/tree/main) | 5724 published decisions, one file each, dated the day decided: 5724 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 76 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-kentucky-appellate-caselaw](https://github.com/lexifina/united-states-kentucky-appellate-caselaw/tree/main) | 5724 published decisions, one file each, dated the day decided: 5724 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 76 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-kentucky-caselaw](https://github.com/lexifina/united-states-kentucky-caselaw/tree/main) | 73681 published decisions, one file each, dated the day decided: 73678 with their opinion text and 3 with CAP head matter only (CAP holds no opinion text for them); 99 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

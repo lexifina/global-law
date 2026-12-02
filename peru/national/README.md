@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-law](https://github.com/lexifina/peru-law/tree/main) | 63 acts, 378 dated versions from 1993-12-31 to 2026-08-02 | in-force | 2026-11-06 | stale |
+| `acts` | [peru-law](https://github.com/lexifina/peru-law/tree/main) | 63 acts, 378 dated versions from 1993-12-31 to 2026-08-02 | in-force | 2026-11-06 | pending-change |

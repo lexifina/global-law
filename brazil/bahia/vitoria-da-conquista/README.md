@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-vitoria-da-conquista-city-law](https://github.com/lexifina/brazil-vitoria-da-conquista-city-law/tree/main) | 28 acts, 28 dated versions from 2022-08-29 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-vitoria-da-conquista-city-law](https://github.com/lexifina/brazil-vitoria-da-conquista-city-law/tree/main) | 28 acts, 28 dated versions from 2022-08-29 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |

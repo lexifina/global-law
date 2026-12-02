@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-new-jersey-appellate-caselaw](https://github.com/lexifina/united-states-new-jersey-appellate-caselaw/tree/main) | 20752 published decisions, one file each, dated the day decided: 20752 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 419 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-new-jersey-appellate-caselaw](https://github.com/lexifina/united-states-new-jersey-appellate-caselaw/tree/main) | 20752 published decisions, one file each, dated the day decided: 20752 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 419 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-new-jersey-caselaw](https://github.com/lexifina/united-states-new-jersey-caselaw/tree/main) | 72591 published decisions, one file each, dated the day decided: 71364 with their opinion text and 1227 with CAP head matter only (CAP holds no opinion text for them); 226 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-new-jersey-other-courts-caselaw](https://github.com/lexifina/united-states-new-jersey-other-courts-caselaw/tree/main) | 21683 published decisions, one file each, dated the day decided: 21683 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 223 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-new-jersey-other-courts-caselaw](https://github.com/lexifina/united-states-new-jersey-other-courts-caselaw/tree/main) | 21683 published decisions, one file each, dated the day decided: 21683 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 223 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

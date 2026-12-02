@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-volta-redonda-city-law](https://github.com/lexifina/brazil-volta-redonda-city-law/tree/main) | 8 acts, 69 dated versions from 1990-04-05 to 2026-10-01 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-volta-redonda-city-law](https://github.com/lexifina/brazil-volta-redonda-city-law/tree/main) | 8 acts, 69 dated versions from 1990-04-05 to 2026-10-01 | in-force | 2026-11-06 | pending-change |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `municipal/acts` | [brazil-amapa-municipal-law](https://github.com/lexifina/brazil-amapa-municipal-law/tree/main) | 14 acts, 14 dated versions from 2025-11-27 to 2026-09-15; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `municipal/acts` | [brazil-amapa-municipal-law](https://github.com/lexifina/brazil-amapa-municipal-law/tree/main) | 14 acts, 14 dated versions from 2025-11-27 to 2026-09-15; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
 
 ## Jurisdictions in this folder
 

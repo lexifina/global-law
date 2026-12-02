@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-lazio-law](https://github.com/lexifina/italy-lazio-law/tree/main) | 1908 acts, 1908 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [italy-lazio-law](https://github.com/lexifina/italy-lazio-law/tree/main) | 1908 acts, 1908 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |

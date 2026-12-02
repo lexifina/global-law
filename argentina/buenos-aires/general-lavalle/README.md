@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-general-lavalle-city-law](https://github.com/lexifina/argentina-general-lavalle-city-law/tree/main) | 196 acts, 196 dated versions from 2017-07-09 to 2026-10-08; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-general-lavalle-city-law](https://github.com/lexifina/argentina-general-lavalle-city-law/tree/main) | 196 acts, 196 dated versions from 2017-07-09 to 2026-10-08; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | pending-change |

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `cfr` | [united-states-cfr-law](https://github.com/lexifina/united-states-cfr-law/tree/main) | 9176 acts, 35500 dated versions from 2015-12-18 to 2026-10-26 | in-force | 2026-10-28 | stale |
+| `cfr` | [united-states-cfr-law](https://github.com/lexifina/united-states-cfr-law/tree/main) | 9176 acts, 35500 dated versions from 2015-12-18 to 2026-10-26 | in-force | 2026-10-28 | pending-change |
 | `irs-guidance` | [united-states-irs-guidance-law](https://github.com/lexifina/united-states-irs-guidance-law/tree/main) | United States: IRS guidance (Internal Revenue Bulletin) | as-enacted | 2026-11-09 | stale |
 
 ## Case law (29)

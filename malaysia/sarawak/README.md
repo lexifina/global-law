@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [malaysia-sarawak-law](https://github.com/lexifina/malaysia-sarawak-law/tree/main) | 73 acts, 73 dated versions from 2004-01-01 to 2026-06-30; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [malaysia-sarawak-law](https://github.com/lexifina/malaysia-sarawak-law/tree/main) | 73 acts, 73 dated versions from 2004-01-01 to 2026-06-30; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |

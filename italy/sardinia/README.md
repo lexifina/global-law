@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-sardinia-law](https://github.com/lexifina/italy-sardinia-law/tree/main) | 1938 acts, 1938 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [italy-sardinia-law](https://github.com/lexifina/italy-sardinia-law/tree/main) | 1938 acts, 1938 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [belgium-flanders-law](https://github.com/lexifina/belgium-flanders-law/tree/main) | 148 acts, 265 dated versions from 2006-06-01 to 2026-09-01 | in-force | 2026-11-05 | current |
+| `acts` | [belgium-flanders-law](https://github.com/lexifina/belgium-flanders-law/tree/main) | 148 acts, 265 dated versions from 2006-06-01 to 2026-09-01 | in-force | 2026-11-05 | pending-change |

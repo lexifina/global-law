@@ -19,13 +19,13 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [belgium-law](https://github.com/lexifina/belgium-law/tree/main) | 29 acts, 2188 dated versions from 1981-04-28 to 2026-07-24 | in-force | 2026-11-02 | stale |
+| `national/acts` | [belgium-law](https://github.com/lexifina/belgium-law/tree/main) | 29 acts, 2188 dated versions from 1981-04-28 to 2026-07-24 | in-force | 2026-11-02 | pending-change |
 
 ## Legislation, subdivisions (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `flanders/acts` | [belgium-flanders-law](https://github.com/lexifina/belgium-flanders-law/tree/main) | 148 acts, 265 dated versions from 2006-06-01 to 2026-09-01 | in-force | 2026-11-05 | current |
+| `flanders/acts` | [belgium-flanders-law](https://github.com/lexifina/belgium-flanders-law/tree/main) | 148 acts, 265 dated versions from 2006-06-01 to 2026-09-01 | in-force | 2026-11-05 | pending-change |
 | `german-speaking-community/acts` | [belgium-german-speaking-community-law](https://github.com/lexifina/belgium-german-speaking-community-law/tree/main) | 9 acts, 9 dated versions from 2014-07-01 to 2026-01-01; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Jurisdictions in this folder

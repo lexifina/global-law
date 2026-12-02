@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [nigeria-ebonyi-law](https://github.com/lexifina/nigeria-ebonyi-law/tree/main) | 2 acts, 2 dated versions from 2021-11-11 to 2024-12-30; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [nigeria-ebonyi-law](https://github.com/lexifina/nigeria-ebonyi-law/tree/main) | 2 acts, 2 dated versions from 2021-11-11 to 2024-12-30; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |

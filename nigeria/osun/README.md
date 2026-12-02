@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [nigeria-osun-law](https://github.com/lexifina/nigeria-osun-law/tree/main) | 1 acts, 1 dated versions from 2015-02-10 to 2015-02-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `acts` | [nigeria-osun-law](https://github.com/lexifina/nigeria-osun-law/tree/main) | 1 acts, 1 dated versions from 2015-02-10 to 2015-02-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [tajikistan-law](https://github.com/lexifina/tajikistan-law/tree/main) | 19231 acts, 20714 dated versions from 1945-06-26 to 2026-02-16 | in-force | 2026-11-27 | current |
+| `national/acts` | [tajikistan-law](https://github.com/lexifina/tajikistan-law/tree/main) | 19231 acts, 20714 dated versions from 1945-06-26 to 2026-02-16 | in-force | 2026-11-27 | pending-change |
 
 ## Case law (1)
 

@@ -8,13 +8,7 @@
   "path": "austria",
   "jurisdictions": [
     "austria/bund",
-    "austria/bundesverwaltungsgericht",
-    "austria/burgenland",
-    "austria/justiz",
-    "austria/landesverwaltungsgerichte",
-    "austria/oberster-gerichtshof",
-    "austria/verfassungsgerichtshof",
-    "austria/verwaltungsgerichtshof"
+    "austria/burgenland"
   ],
   "corpora": [],
   "histories": [
@@ -28,39 +22,39 @@
       "repo": "https://github.com/lexifina/austria-law"
     },
     {
-      "path": "austria/bundesverwaltungsgericht/caselaw",
+      "path": "austria/bund/bundesverwaltungsgericht/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/austria-bundesverwaltungsgericht-caselaw"
+    },
+    {
+      "path": "austria/bund/justiz/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-justiz-caselaw"
+    },
+    {
+      "path": "austria/bund/landesverwaltungsgerichte/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-landesverwaltungsgerichte-caselaw"
+    },
+    {
+      "path": "austria/bund/oberster-gerichtshof/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-oberster-gerichtshof-caselaw"
+    },
+    {
+      "path": "austria/bund/verfassungsgerichtshof/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-verfassungsgerichtshof-caselaw"
+    },
+    {
+      "path": "austria/bund/verwaltungsgerichtshof/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-verwaltungsgerichtshof-caselaw"
     },
     {
       "path": "austria/burgenland/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/austria-burgenland-law"
-    },
-    {
-      "path": "austria/justiz/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/austria-justiz-caselaw"
-    },
-    {
-      "path": "austria/landesverwaltungsgerichte/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/austria-landesverwaltungsgerichte-caselaw"
-    },
-    {
-      "path": "austria/oberster-gerichtshof/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/austria-oberster-gerichtshof-caselaw"
-    },
-    {
-      "path": "austria/verfassungsgerichtshof/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/austria-verfassungsgerichtshof-caselaw"
-    },
-    {
-      "path": "austria/verwaltungsgerichtshof/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/austria-verwaltungsgerichtshof-caselaw"
     }
   ]
 }

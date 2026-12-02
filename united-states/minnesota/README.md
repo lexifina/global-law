@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-minnesota-appellate-caselaw](https://github.com/lexifina/united-states-minnesota-appellate-caselaw/tree/main) | 12278 published decisions, one file each, dated the day decided: 12275 with their opinion text and 3 with CAP head matter only (CAP holds no opinion text for them); 164 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-minnesota-appellate-caselaw](https://github.com/lexifina/united-states-minnesota-appellate-caselaw/tree/main) | 12278 published decisions, one file each, dated the day decided: 12275 with their opinion text and 3 with CAP head matter only (CAP holds no opinion text for them); 164 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-minnesota-caselaw](https://github.com/lexifina/united-states-minnesota-caselaw/tree/main) | 43689 published decisions, one file each, dated the day decided: 43665 with their opinion text and 24 with CAP head matter only (CAP holds no opinion text for them); 149 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

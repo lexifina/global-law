@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-chacabuco-city-law](https://github.com/lexifina/argentina-chacabuco-city-law/tree/main) | 203 acts, 203 dated versions from 2024-05-16 to 2026-09-30; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `acts` | [argentina-chacabuco-city-law](https://github.com/lexifina/argentina-chacabuco-city-law/tree/main) | 203 acts, 203 dated versions from 2024-05-16 to 2026-09-30; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |

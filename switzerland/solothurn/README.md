@@ -10,7 +10,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [switzerland-solothurn-law](https://github.com/lexifina/switzerland-solothurn-law/tree/main) | 385 acts of Solothurn with every dated version the source gives (1120 versions), in force from 1803-10-29 to 2026-10-30 | in-force | 2026-10-30 | current |
-| `solothurn/acts` | [switzerland-solothurn-city-law](https://github.com/lexifina/switzerland-solothurn-city-law/tree/main) | 96 acts, 100 dated versions from 1994-08-01 to 2026-08-18 | in-force | 2026-11-02 | current |
+| `solothurn/acts` | [switzerland-solothurn-city-law](https://github.com/lexifina/switzerland-solothurn-city-law/tree/main) | 96 acts, 100 dated versions from 1994-08-01 to 2026-08-18 | in-force | 2026-11-02 | pending-change |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-ica-law](https://github.com/lexifina/peru-ica-law/tree/main) | 175 acts, 175 dated versions from 2009-05-21 to 2026-08-20; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |
+| `acts` | [peru-ica-law](https://github.com/lexifina/peru-ica-law/tree/main) | 175 acts, 175 dated versions from 2009-05-21 to 2026-08-20; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | pending-change |

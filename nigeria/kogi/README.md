@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [nigeria-kogi-law](https://github.com/lexifina/nigeria-kogi-law/tree/main) | 2 acts, 2 dated versions from 2024-01-24 to 2025-12-12; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [nigeria-kogi-law](https://github.com/lexifina/nigeria-kogi-law/tree/main) | 2 acts, 2 dated versions from 2024-01-24 to 2025-12-12; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |

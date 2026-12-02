@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-durango-law](https://github.com/lexifina/mexico-durango-law/tree/main) | 128 acts, 808 dated versions from 1917-11-04 to 2026-09-05 | in-force | 2026-10-30 | stale |
+| `acts` | [mexico-durango-law](https://github.com/lexifina/mexico-durango-law/tree/main) | 128 acts, 808 dated versions from 1917-11-04 to 2026-09-05 | in-force | 2026-10-30 | pending-change |

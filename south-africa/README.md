@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [south-africa-law](https://github.com/lexifina/south-africa-law/tree/main) | 195 acts, 233 dated versions from 1993-07-02 to 2026-06-26 | in-force | 2026-11-04 | stale |
+| `national/acts` | [south-africa-law](https://github.com/lexifina/south-africa-law/tree/main) | 195 acts, 233 dated versions from 1993-07-02 to 2026-06-26 | in-force | 2026-11-04 | pending-change |
 
 ## Case law (1)
 

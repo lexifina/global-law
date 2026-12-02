@@ -16,7 +16,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `caselaw` | [united-states-west-virginia-caselaw](https://github.com/lexifina/united-states-west-virginia-caselaw/tree/main) | 22570 published decisions, one file each, dated the day decided: 22570 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 186 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-west-virginia-other-courts-caselaw](https://github.com/lexifina/united-states-west-virginia-other-courts-caselaw/tree/main) | 5205 published decisions, one file each, dated the day decided: 5205 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-west-virginia-other-courts-caselaw](https://github.com/lexifina/united-states-west-virginia-other-courts-caselaw/tree/main) | 5205 published decisions, one file each, dated the day decided: 5205 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

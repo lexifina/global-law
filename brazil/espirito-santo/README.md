@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `cachoeiro-de-itapemirim/acts` | [brazil-cachoeiro-de-itapemirim-city-law](https://github.com/lexifina/brazil-cachoeiro-de-itapemirim-city-law/tree/main) | 174 acts, 174 dated versions from 2007-01-12 to 2020-06-23; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | current |
+| `cachoeiro-de-itapemirim/acts` | [brazil-cachoeiro-de-itapemirim-city-law](https://github.com/lexifina/brazil-cachoeiro-de-itapemirim-city-law/tree/main) | 174 acts, 174 dated versions from 2007-01-12 to 2020-06-23; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | pending-change |
 | `municipal/acts` | [brazil-espirito-santo-municipal-law](https://github.com/lexifina/brazil-espirito-santo-municipal-law/tree/main) | 14 acts, 14 dated versions from 2021-04-06 to 2022-12-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
 
 ## Jurisdictions in this folder

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [australia-new-south-wales-law](https://github.com/lexifina/australia-new-south-wales-law/tree/main) | 668 acts, 693 dated versions from 1881-12-16 to 2026-07-08 | in-force | 2026-11-03 | current |
+| `acts` | [australia-new-south-wales-law](https://github.com/lexifina/australia-new-south-wales-law/tree/main) | 668 acts, 693 dated versions from 1881-12-16 to 2026-07-08 | in-force | 2026-11-03 | pending-change |

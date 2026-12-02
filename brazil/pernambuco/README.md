@@ -10,10 +10,10 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `cabo-de-santo-agostinho/acts` | [brazil-cabo-de-santo-agostinho-city-law](https://github.com/lexifina/brazil-cabo-de-santo-agostinho-city-law/tree/main) | 32 acts, 61 dated versions from 1990-04-03 to 2026-07-17 | in-force | 2026-11-04 | current |
-| `caruaru/acts` | [brazil-caruaru-city-law](https://github.com/lexifina/brazil-caruaru-city-law/tree/main) | 607 acts, 607 dated versions from 2020-05-28 to 2026-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `caruaru/acts` | [brazil-caruaru-city-law](https://github.com/lexifina/brazil-caruaru-city-law/tree/main) | 607 acts, 607 dated versions from 2020-05-28 to 2026-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
 | `municipal/acts` | [brazil-pernambuco-municipal-law](https://github.com/lexifina/brazil-pernambuco-municipal-law/tree/main) | 49 acts, 49 dated versions from 2025-12-30 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
 | `santa-cruz-do-capibaribe/acts` | [brazil-santa-cruz-do-capibaribe-city-law](https://github.com/lexifina/brazil-santa-cruz-do-capibaribe-city-law/tree/main) | 41 acts, 46 dated versions from 1990-04-02 to 2024-03-19 | in-force | 2026-11-06 | current |
-| `sao-lourenco-da-mata/acts` | [brazil-sao-lourenco-da-mata-city-law](https://github.com/lexifina/brazil-sao-lourenco-da-mata-city-law/tree/main) | 14 acts, 22 dated versions from 2008-10-02 to 2024-12-19 | in-force | 2026-11-06 | current |
+| `sao-lourenco-da-mata/acts` | [brazil-sao-lourenco-da-mata-city-law](https://github.com/lexifina/brazil-sao-lourenco-da-mata-city-law/tree/main) | 14 acts, 22 dated versions from 2008-10-02 to 2024-12-19 | in-force | 2026-11-06 | pending-change |
 
 ## Jurisdictions in this folder
 

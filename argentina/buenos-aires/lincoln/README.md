@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-lincoln-city-law](https://github.com/lexifina/argentina-lincoln-city-law/tree/main) | 1 acts, 1 dated versions from 2017-01-11 to 2017-01-11; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `acts` | [argentina-lincoln-city-law](https://github.com/lexifina/argentina-lincoln-city-law/tree/main) | 1 acts, 1 dated versions from 2017-01-11 to 2017-01-11; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |

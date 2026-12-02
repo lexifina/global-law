@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-almirante-tamandare-city-law](https://github.com/lexifina/brazil-almirante-tamandare-city-law/tree/main) | 75 acts, 75 dated versions from 2013-07-12 to 2017-01-04; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [brazil-almirante-tamandare-city-law](https://github.com/lexifina/brazil-almirante-tamandare-city-law/tree/main) | 75 acts, 75 dated versions from 2013-07-12 to 2017-01-04; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | pending-change |

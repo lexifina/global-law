@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-yogyakarta-law](https://github.com/lexifina/indonesia-yogyakarta-law/tree/main) | 110 acts, 110 dated versions from 2000-11-08 to 2024-10-09; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |
+| `acts` | [indonesia-yogyakarta-law](https://github.com/lexifina/indonesia-yogyakarta-law/tree/main) | 110 acts, 110 dated versions from 2000-11-08 to 2024-10-09; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | pending-change |
 | `kulon-progo-regency/acts` | [indonesia-kulon-progo-regency-law](https://github.com/lexifina/indonesia-kulon-progo-regency-law/tree/main) | 95 acts, 95 dated versions from 2002-02-23 to 2026-09-18; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | current |
 
 ## Jurisdictions in this folder

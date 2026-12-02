@@ -16,7 +16,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `abu-dhabi/acts` | [uae-abu-dhabi-law](https://github.com/lexifina/uae-abu-dhabi-law/tree/main) | – | – | – | unverified |
-| `dubai/acts` | [uae-dubai-law](https://github.com/lexifina/uae-dubai-law/tree/main) | 110 acts, 110 dated versions from 1992-01-28 to 2026-06-01; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `dubai/acts` | [uae-dubai-law](https://github.com/lexifina/uae-dubai-law/tree/main) | 110 acts, 110 dated versions from 1992-01-28 to 2026-06-01; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | pending-change |
 
 ## Jurisdictions in this folder
 

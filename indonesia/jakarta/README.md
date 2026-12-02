@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-jakarta-law](https://github.com/lexifina/indonesia-jakarta-law/tree/main) | 34 acts, 34 dated versions from 2000-11-24 to 2026-07-10; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [indonesia-jakarta-law](https://github.com/lexifina/indonesia-jakarta-law/tree/main) | 34 acts, 34 dated versions from 2000-11-24 to 2026-07-10; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |

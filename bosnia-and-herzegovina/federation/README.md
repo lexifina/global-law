@@ -13,7 +13,7 @@
 | `bosnian-podrinje-canton/acts` | [bosnia-bosnian-podrinje-canton-law](https://github.com/lexifina/bosnia-bosnian-podrinje-canton-law/tree/main) | 33 acts, 33 dated versions from 2014-01-25 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | current |
 | `canton-10/acts` | [bosnia-canton-10-law](https://github.com/lexifina/bosnia-canton-10-law/tree/main) | 48 acts, 48 dated versions from 1998-07-11 to 2025-10-21; each act as enacted, later changes not applied | as-enacted | 2026-11-11 | current |
 | `central-bosnia-canton/acts` | [bosnia-central-bosnia-canton-law](https://github.com/lexifina/bosnia-central-bosnia-canton-law/tree/main) | 36 acts, 36 dated versions from 2018-03-23 to 2026-07-28; each act as enacted, later changes not applied | as-enacted | 2026-11-09 | current |
-| `tuzla-canton/acts` | [bosnia-tuzla-canton-law](https://github.com/lexifina/bosnia-tuzla-canton-law/tree/main) | 73 acts, 73 dated versions from 2010-10-02 to 2026-07-18; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | current |
+| `tuzla-canton/acts` | [bosnia-tuzla-canton-law](https://github.com/lexifina/bosnia-tuzla-canton-law/tree/main) | 73 acts, 73 dated versions from 2010-10-02 to 2026-07-18; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | pending-change |
 | `zenica-doboj-canton/acts` | [bosnia-zenica-doboj-canton-law](https://github.com/lexifina/bosnia-zenica-doboj-canton-law/tree/main) | 61 acts, 61 dated versions from 2009-05-30 to 2026-06-06; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | current |
 
 ## Jurisdictions in this folder

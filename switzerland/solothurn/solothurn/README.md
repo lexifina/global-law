@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-solothurn-city-law](https://github.com/lexifina/switzerland-solothurn-city-law/tree/main) | 96 acts, 100 dated versions from 1994-08-01 to 2026-08-18 | in-force | 2026-11-02 | current |
+| `acts` | [switzerland-solothurn-city-law](https://github.com/lexifina/switzerland-solothurn-city-law/tree/main) | 96 acts, 100 dated versions from 1994-08-01 to 2026-08-18 | in-force | 2026-11-02 | pending-change |

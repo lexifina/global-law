@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-florida-appellate-caselaw](https://github.com/lexifina/united-states-florida-appellate-caselaw/tree/main) | 265420 published decisions, one file each, dated the day decided: 264893 with their opinion text and 527 with CAP head matter only (CAP holds no opinion text for them); 490 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-florida-appellate-caselaw](https://github.com/lexifina/united-states-florida-appellate-caselaw/tree/main) | 265420 published decisions, one file each, dated the day decided: 264893 with their opinion text and 527 with CAP head matter only (CAP holds no opinion text for them); 490 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-florida-caselaw](https://github.com/lexifina/united-states-florida-caselaw/tree/main) | 58462 published decisions, one file each, dated the day decided: 57878 with their opinion text and 584 with CAP head matter only (CAP holds no opinion text for them); 84 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-florida-other-courts-caselaw](https://github.com/lexifina/united-states-florida-other-courts-caselaw/tree/main) | 5137 published decisions, one file each, dated the day decided: 5133 with their opinion text and 4 with CAP head matter only (CAP holds no opinion text for them); 10 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-florida-other-courts-caselaw](https://github.com/lexifina/united-states-florida-other-courts-caselaw/tree/main) | 5137 published decisions, one file each, dated the day decided: 5133 with their opinion text and 4 with CAP head matter only (CAP holds no opinion text for them); 10 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

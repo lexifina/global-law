@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [malaysia-sabah-law](https://github.com/lexifina/malaysia-sabah-law/tree/main) | 37 acts, 37 dated versions from 2010-07-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [malaysia-sabah-law](https://github.com/lexifina/malaysia-sabah-law/tree/main) | 37 acts, 37 dated versions from 2010-07-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |

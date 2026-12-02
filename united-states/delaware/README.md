@@ -16,7 +16,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `caselaw` | [united-states-delaware-caselaw](https://github.com/lexifina/united-states-delaware-caselaw/tree/main) | 7700 published decisions, one file each, dated the day decided: 6962 with their opinion text and 800 with CAP head matter only (CAP holds no opinion text for them); 49 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-delaware-other-courts-caselaw](https://github.com/lexifina/united-states-delaware-other-courts-caselaw/tree/main) | 9799 published decisions, one file each, dated the day decided: 9639 with their opinion text and 160 with CAP head matter only (CAP holds no opinion text for them); 75 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-delaware-other-courts-caselaw](https://github.com/lexifina/united-states-delaware-other-courts-caselaw/tree/main) | 9799 published decisions, one file each, dated the day decided: 9639 with their opinion text and 160 with CAP head matter only (CAP holds no opinion text for them); 75 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

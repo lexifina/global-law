@@ -3,7 +3,25 @@
   "level": "national",
   "iso_path": "nl/national",
   "path": "netherlands/national",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "netherlands/national/centrale-raad-van-beroep",
+    "netherlands/national/college-van-beroep",
+    "netherlands/national/gerechtshoven",
+    "netherlands/national/hoge-raad",
+    "netherlands/national/overige",
+    "netherlands/national/raad-van-state",
+    "netherlands/national/rechtbanken-amsterdam",
+    "netherlands/national/rechtbanken-den-haag",
+    "netherlands/national/rechtbanken-gelderland",
+    "netherlands/national/rechtbanken-limburg",
+    "netherlands/national/rechtbanken-midden-nederland",
+    "netherlands/national/rechtbanken-noord-holland",
+    "netherlands/national/rechtbanken-noord-nederland",
+    "netherlands/national/rechtbanken-oost-brabant",
+    "netherlands/national/rechtbanken-overijssel",
+    "netherlands/national/rechtbanken-rotterdam",
+    "netherlands/national/rechtbanken-zeeland-west-brabant"
+  ],
   "corpora": [
     "netherlands/national/acts"
   ],
@@ -16,6 +34,91 @@
       "path": "netherlands/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/netherlands-law"
+    },
+    {
+      "path": "netherlands/national/centrale-raad-van-beroep/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-centrale-raad-van-beroep-caselaw"
+    },
+    {
+      "path": "netherlands/national/college-van-beroep/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-college-van-beroep-caselaw"
+    },
+    {
+      "path": "netherlands/national/gerechtshoven/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-gerechtshoven-caselaw"
+    },
+    {
+      "path": "netherlands/national/hoge-raad/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-hoge-raad-caselaw"
+    },
+    {
+      "path": "netherlands/national/overige/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-overige-caselaw"
+    },
+    {
+      "path": "netherlands/national/raad-van-state/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-raad-van-state-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-amsterdam/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-amsterdam-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-den-haag/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-den-haag-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-gelderland/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-gelderland-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-limburg/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-limburg-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-midden-nederland/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-midden-nederland-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-noord-holland/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-noord-holland-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-noord-nederland/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-noord-nederland-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-oost-brabant/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-oost-brabant-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-overijssel/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-overijssel-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-rotterdam/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-rotterdam-caselaw"
+    },
+    {
+      "path": "netherlands/national/rechtbanken-zeeland-west-brabant/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/netherlands-rechtbanken-zeeland-west-brabant-caselaw"
     }
   ]
 }

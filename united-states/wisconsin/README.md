@@ -15,8 +15,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-wisconsin-appellate-caselaw](https://github.com/lexifina/united-states-wisconsin-appellate-caselaw/tree/main) | 10466 published decisions, one file each, dated the day decided: 10012 with their opinion text and 454 with CAP head matter only (CAP holds no opinion text for them); 171 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
-| `caselaw` | [united-states-wisconsin-caselaw](https://github.com/lexifina/united-states-wisconsin-caselaw/tree/main) | 39849 published decisions, one file each, dated the day decided: 38965 with their opinion text and 884 with CAP head matter only (CAP holds no opinion text for them); 147 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-wisconsin-appellate-caselaw](https://github.com/lexifina/united-states-wisconsin-appellate-caselaw/tree/main) | 10466 published decisions, one file each, dated the day decided: 10012 with their opinion text and 454 with CAP head matter only (CAP holds no opinion text for them); 171 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-wisconsin-caselaw](https://github.com/lexifina/united-states-wisconsin-caselaw/tree/main) | 39849 published decisions, one file each, dated the day decided: 38965 with their opinion text and 884 with CAP head matter only (CAP holds no opinion text for them); 147 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

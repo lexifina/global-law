@@ -9,8 +9,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-puebla-law](https://github.com/lexifina/mexico-puebla-law/tree/main) | 56 acts, 750 dated versions from 1917-10-05 to 2026-08-11 | in-force | 2026-10-30 | stale |
-| `puebla/acts` | [mexico-puebla-city-law](https://github.com/lexifina/mexico-puebla-city-law/tree/main) | 2 acts, 2 dated versions from 2021-12-07 to 2024-09-04; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |
+| `acts` | [mexico-puebla-law](https://github.com/lexifina/mexico-puebla-law/tree/main) | 56 acts, 750 dated versions from 1917-10-05 to 2026-08-11 | in-force | 2026-10-30 | pending-change |
+| `puebla/acts` | [mexico-puebla-city-law](https://github.com/lexifina/mexico-puebla-city-law/tree/main) | 2 acts, 2 dated versions from 2021-12-07 to 2024-09-04; current text only, as the publisher gave it | current-only | 2026-10-31 | pending-change |
 
 ## Jurisdictions in this folder
 

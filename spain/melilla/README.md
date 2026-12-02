@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-melilla-law](https://github.com/lexifina/spain-melilla-law/tree/main) | 1 acts, 1 dated versions from 1995-03-15 to 1995-03-15; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | current |
+| `acts` | [spain-melilla-law](https://github.com/lexifina/spain-melilla-law/tree/main) | 1 acts, 1 dated versions from 1995-03-15 to 1995-03-15; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | pending-change |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [lithuania-law](https://github.com/lexifina/lithuania-law/tree/main) | 1 acts, 16 dated versions from 1992-11-02 to 2022-05-22 | in-force | 2026-10-29 | current |
+| `acts` | [lithuania-law](https://github.com/lexifina/lithuania-law/tree/main) | 1 acts, 16 dated versions from 1992-11-02 to 2022-05-22 | in-force | 2026-10-29 | pending-change |

@@ -30,18 +30,6 @@
     "brazil/roraima",
     "brazil/santa-catarina",
     "brazil/sao-paulo",
-    "brazil/stj-corte-especial",
-    "brazil/stj-monocraticas-corte-especial-2021-2023",
-    "brazil/stj-monocraticas-corte-especial-2024-2026",
-    "brazil/stj-monocraticas-primeira-secao-2021-2023",
-    "brazil/stj-monocraticas-primeira-secao-2024-2026",
-    "brazil/stj-monocraticas-segunda-secao-2021-2023",
-    "brazil/stj-monocraticas-segunda-secao-2024-2026",
-    "brazil/stj-monocraticas-terceira-secao-2021-2023",
-    "brazil/stj-monocraticas-terceira-secao-2024-2026",
-    "brazil/stj-primeira-secao",
-    "brazil/stj-segunda-secao",
-    "brazil/stj-terceira-secao",
     "brazil/tocantins"
   ],
   "corpora": [],
@@ -201,6 +189,66 @@
       "path": "brazil/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/brazil-law"
+    },
+    {
+      "path": "brazil/national/stj/corte-especial-monocraticas-2021-2023/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-corte-especial-2021-2023-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/corte-especial-monocraticas-2024-2026/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-corte-especial-2024-2026-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/corte-especial/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-corte-especial-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/primeira-secao-monocraticas-2021-2023/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-primeira-secao-2021-2023-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/primeira-secao-monocraticas-2024-2026/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-primeira-secao-2024-2026-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/primeira-secao/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-primeira-secao-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/segunda-secao-monocraticas-2021-2023/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-segunda-secao-2021-2023-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/segunda-secao-monocraticas-2024-2026/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-segunda-secao-2024-2026-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/segunda-secao/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-segunda-secao-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/terceira-secao-monocraticas-2021-2023/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-terceira-secao-2021-2023-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/terceira-secao-monocraticas-2024-2026/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-terceira-secao-2024-2026-caselaw"
+    },
+    {
+      "path": "brazil/national/stj/terceira-secao/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brazil-stj-terceira-secao-caselaw"
     },
     {
       "path": "brazil/para/acts",
@@ -411,66 +459,6 @@
       "path": "brazil/sao-paulo/sao-vicente/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/brazil-sao-vicente-city-law"
-    },
-    {
-      "path": "brazil/stj-corte-especial/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-corte-especial-caselaw"
-    },
-    {
-      "path": "brazil/stj-monocraticas-corte-especial-2021-2023/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-corte-especial-2021-2023-caselaw"
-    },
-    {
-      "path": "brazil/stj-monocraticas-corte-especial-2024-2026/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-corte-especial-2024-2026-caselaw"
-    },
-    {
-      "path": "brazil/stj-monocraticas-primeira-secao-2021-2023/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-primeira-secao-2021-2023-caselaw"
-    },
-    {
-      "path": "brazil/stj-monocraticas-primeira-secao-2024-2026/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-primeira-secao-2024-2026-caselaw"
-    },
-    {
-      "path": "brazil/stj-monocraticas-segunda-secao-2021-2023/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-segunda-secao-2021-2023-caselaw"
-    },
-    {
-      "path": "brazil/stj-monocraticas-segunda-secao-2024-2026/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-segunda-secao-2024-2026-caselaw"
-    },
-    {
-      "path": "brazil/stj-monocraticas-terceira-secao-2021-2023/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-terceira-secao-2021-2023-caselaw"
-    },
-    {
-      "path": "brazil/stj-monocraticas-terceira-secao-2024-2026/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-monocraticas-terceira-secao-2024-2026-caselaw"
-    },
-    {
-      "path": "brazil/stj-primeira-secao/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-primeira-secao-caselaw"
-    },
-    {
-      "path": "brazil/stj-segunda-secao/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-segunda-secao-caselaw"
-    },
-    {
-      "path": "brazil/stj-terceira-secao/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/brazil-stj-terceira-secao-caselaw"
     },
     {
       "path": "brazil/tocantins/acts",

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-colorado-appellate-caselaw](https://github.com/lexifina/united-states-colorado-appellate-caselaw/tree/main) | 14276 published decisions, one file each, dated the day decided: 14276 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 236 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-colorado-appellate-caselaw](https://github.com/lexifina/united-states-colorado-appellate-caselaw/tree/main) | 14276 published decisions, one file each, dated the day decided: 14276 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 236 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-colorado-caselaw](https://github.com/lexifina/united-states-colorado-caselaw/tree/main) | 26368 published decisions, one file each, dated the day decided: 26348 with their opinion text and 20 with CAP head matter only (CAP holds no opinion text for them); 125 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

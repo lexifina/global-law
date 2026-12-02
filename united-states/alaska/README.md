@@ -15,8 +15,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-alaska-appellate-caselaw](https://github.com/lexifina/united-states-alaska-appellate-caselaw/tree/main) | 2610 published decisions, one file each, dated the day decided: 2610 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 4 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
-| `caselaw` | [united-states-alaska-caselaw](https://github.com/lexifina/united-states-alaska-caselaw/tree/main) | 7586 published decisions, one file each, dated the day decided: 7586 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 159 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-alaska-appellate-caselaw](https://github.com/lexifina/united-states-alaska-appellate-caselaw/tree/main) | 2610 published decisions, one file each, dated the day decided: 2610 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 4 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-alaska-caselaw](https://github.com/lexifina/united-states-alaska-caselaw/tree/main) | 7586 published decisions, one file each, dated the day decided: 7586 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 159 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

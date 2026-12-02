@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-general-villegas-city-law](https://github.com/lexifina/argentina-general-villegas-city-law/tree/main) | 253 acts, 253 dated versions from 2017-09-01 to 2026-04-16; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [argentina-general-villegas-city-law](https://github.com/lexifina/argentina-general-villegas-city-law/tree/main) | 253 acts, 253 dated versions from 2017-09-01 to 2026-04-16; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-sao-lourenco-da-mata-city-law](https://github.com/lexifina/brazil-sao-lourenco-da-mata-city-law/tree/main) | 14 acts, 22 dated versions from 2008-10-02 to 2024-12-19 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-sao-lourenco-da-mata-city-law](https://github.com/lexifina/brazil-sao-lourenco-da-mata-city-law/tree/main) | 14 acts, 22 dated versions from 2008-10-02 to 2024-12-19 | in-force | 2026-11-06 | pending-change |

@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `garissa/acts` | [kenya-garissa-law](https://github.com/lexifina/kenya-garissa-law/tree/main) | 6 acts, 6 dated versions from 2025-08-08 to 2026-11-03; current text only, as the publisher gave it | current-only | 2026-11-03 | current |
+| `garissa/acts` | [kenya-garissa-law](https://github.com/lexifina/kenya-garissa-law/tree/main) | 6 acts, 6 dated versions from 2025-08-08 to 2026-11-03; current text only, as the publisher gave it | current-only | 2026-11-03 | pending-change |
 | `taita-taveta/acts` | [kenya-taita-taveta-law](https://github.com/lexifina/kenya-taita-taveta-law/tree/main) | 4 acts, 4 dated versions from 2024-03-22 to 2024-03-22; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |
-| `tana-river/acts` | [kenya-tana-river-law](https://github.com/lexifina/kenya-tana-river-law/tree/main) | 6 acts, 6 dated versions from 2025-07-31 to 2026-03-05; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `tana-river/acts` | [kenya-tana-river-law](https://github.com/lexifina/kenya-tana-river-law/tree/main) | 6 acts, 6 dated versions from 2025-07-31 to 2026-03-05; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |
 
 ## Case law (1)
 

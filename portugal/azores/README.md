@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [portugal-azores-law](https://github.com/lexifina/portugal-azores-law/tree/main) | 134 acts, 366 dated versions from 1984-01-23 to 2026-10-30 | in-force | 2026-10-30 | stale |
+| `acts` | [portugal-azores-law](https://github.com/lexifina/portugal-azores-law/tree/main) | 134 acts, 366 dated versions from 1984-01-23 to 2026-10-30 | in-force | 2026-10-30 | pending-change |

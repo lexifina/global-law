@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-bonaduz-city-law](https://github.com/lexifina/switzerland-bonaduz-city-law/tree/main) | 30 acts, 37 dated versions from 1982-07-01 to 2026-05-01 | in-force | 2026-11-05 | current |
+| `acts` | [switzerland-bonaduz-city-law](https://github.com/lexifina/switzerland-bonaduz-city-law/tree/main) | 30 acts, 37 dated versions from 1982-07-01 to 2026-05-01 | in-force | 2026-11-05 | pending-change |

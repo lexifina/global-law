@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [sri-lanka-uva-law](https://github.com/lexifina/sri-lanka-uva-law/tree/main) | 27 acts, 27 dated versions from 2010-12-02 to 2016-11-09; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [sri-lanka-uva-law](https://github.com/lexifina/sri-lanka-uva-law/tree/main) | 27 acts, 27 dated versions from 2010-12-02 to 2016-11-09; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

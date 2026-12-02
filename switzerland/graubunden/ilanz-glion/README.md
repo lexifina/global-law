@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-ilanz-glion-city-law](https://github.com/lexifina/switzerland-ilanz-glion-city-law/tree/main) | 62 acts, 88 dated versions from 2013-05-01 to 2026-10-01 | in-force | 2026-11-01 | current |
+| `acts` | [switzerland-ilanz-glion-city-law](https://github.com/lexifina/switzerland-ilanz-glion-city-law/tree/main) | 62 acts, 88 dated versions from 2013-05-01 to 2026-10-01 | in-force | 2026-11-01 | pending-change |

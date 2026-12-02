@@ -10,7 +10,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [switzerland-aargau-law](https://github.com/lexifina/switzerland-aargau-law/tree/main) | 567 acts of Aargau with every dated version the source gives (1679 versions), in force from 1803-04-20 to 2026-11-05 | in-force | 2026-11-05 | current |
-| `ehrendingen/acts` | [switzerland-ehrendingen-city-law](https://github.com/lexifina/switzerland-ehrendingen-city-law/tree/main) | 38 acts, 44 dated versions from 1997-05-26 to 2026-01-01 | in-force | 2026-11-01 | current |
+| `ehrendingen/acts` | [switzerland-ehrendingen-city-law](https://github.com/lexifina/switzerland-ehrendingen-city-law/tree/main) | 38 acts, 44 dated versions from 1997-05-26 to 2026-01-01 | in-force | 2026-11-01 | pending-change |
 | `rheinfelden/acts` | [switzerland-rheinfelden-city-law](https://github.com/lexifina/switzerland-rheinfelden-city-law/tree/main) | 32 acts, 77 dated versions from 1993-12-07 to 2026-10-01 | in-force | 2026-11-02 | current |
 
 ## Case law (1)

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-paulo-afonso-city-law](https://github.com/lexifina/brazil-paulo-afonso-city-law/tree/main) | 4 acts, 4 dated versions from 2017-10-17 to 2020-07-12; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [brazil-paulo-afonso-city-law](https://github.com/lexifina/brazil-paulo-afonso-city-law/tree/main) | 4 acts, 4 dated versions from 2017-10-17 to 2020-07-12; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | pending-change |

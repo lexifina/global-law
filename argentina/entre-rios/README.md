@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-entre-rios-law](https://github.com/lexifina/argentina-entre-rios-law/tree/main) | 58 acts, 58 dated versions from 2008-11-01 to 2026-11-04; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [argentina-entre-rios-law](https://github.com/lexifina/argentina-entre-rios-law/tree/main) | 58 acts, 58 dated versions from 2008-11-01 to 2026-11-04; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |

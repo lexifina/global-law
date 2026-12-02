@@ -10,12 +10,12 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `barra-do-pirai/acts` | [brazil-barra-do-pirai-city-law](https://github.com/lexifina/brazil-barra-do-pirai-city-law/tree/main) | 107 acts, 107 dated versions from 2022-03-16 to 2026-09-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `barra-mansa/acts` | [brazil-barra-mansa-city-law](https://github.com/lexifina/brazil-barra-mansa-city-law/tree/main) | 29 acts, 60 dated versions from 1990-04-05 to 2026-09-03 | in-force | 2026-11-05 | current |
+| `barra-mansa/acts` | [brazil-barra-mansa-city-law](https://github.com/lexifina/brazil-barra-mansa-city-law/tree/main) | 29 acts, 60 dated versions from 1990-04-05 to 2026-09-03 | in-force | 2026-11-05 | pending-change |
 | `belford-roxo/acts` | [brazil-belford-roxo-city-law](https://github.com/lexifina/brazil-belford-roxo-city-law/tree/main) | 5 acts, 5 dated versions from 2021-08-11 to 2023-07-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
-| `municipal/acts` | [brazil-rio-de-janeiro-municipal-law](https://github.com/lexifina/brazil-rio-de-janeiro-municipal-law/tree/main) | 40 acts, 40 dated versions from 2026-05-11 to 2026-10-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `municipal/acts` | [brazil-rio-de-janeiro-municipal-law](https://github.com/lexifina/brazil-rio-de-janeiro-municipal-law/tree/main) | 40 acts, 40 dated versions from 2026-05-11 to 2026-10-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
 | `petropolis/acts` | [brazil-petropolis-city-law](https://github.com/lexifina/brazil-petropolis-city-law/tree/main) | 319 acts, 332 dated versions from 2012-12-10 to 2024-09-17 | in-force | 2026-11-06 | current |
 | `sao-joao-de-meriti/acts` | [brazil-sao-joao-de-meriti-city-law](https://github.com/lexifina/brazil-sao-joao-de-meriti-city-law/tree/main) | 303 acts, 303 dated versions from 2011-05-10 to 2026-08-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `volta-redonda/acts` | [brazil-volta-redonda-city-law](https://github.com/lexifina/brazil-volta-redonda-city-law/tree/main) | 8 acts, 69 dated versions from 1990-04-05 to 2026-10-01 | in-force | 2026-11-06 | current |
+| `volta-redonda/acts` | [brazil-volta-redonda-city-law](https://github.com/lexifina/brazil-volta-redonda-city-law/tree/main) | 8 acts, 69 dated versions from 1990-04-05 to 2026-10-01 | in-force | 2026-11-06 | pending-change |
 
 ## Jurisdictions in this folder
 

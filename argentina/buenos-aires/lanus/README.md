@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-lanus-city-law](https://github.com/lexifina/argentina-lanus-city-law/tree/main) | 108 acts, 112 dated versions from 2024-09-25 to 2026-06-26 | in-force | 2026-11-03 | current |
+| `acts` | [argentina-lanus-city-law](https://github.com/lexifina/argentina-lanus-city-law/tree/main) | 108 acts, 112 dated versions from 2024-09-25 to 2026-06-26 | in-force | 2026-11-03 | pending-change |

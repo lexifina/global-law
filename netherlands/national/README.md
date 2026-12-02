@@ -3,10 +3,9 @@
 
 [global-law](../../) / [Netherlands](../) / Netherlands: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+18 repositories under this folder (1 legislation, whole country, 17 case law): see [REPOSITORIES.md](REPOSITORIES.md).
 
-## Legislation, whole country (1)
+## More
 
-| Corpus | Repository | Coverage | History | Record to | Freshness |
-| --- | --- | --- | --- | --- | --- |
-| `acts` | [netherlands-law](https://github.com/lexifina/netherlands-law/tree/main) | 42436 acts, 63819 dated versions from 1815-02-13 to 2026-11-06 | in-force | 2026-11-05 | stale |
+- [REPOSITORIES.md](REPOSITORIES.md): all 18 repositories by kind (1 legislation, whole country, 17 case law), with coverage, history, how far each record runs, freshness and a link to its `main`
+- [JURISDICTIONS.md](JURISDICTIONS.md): the 17 jurisdictions in this folder, each with its own page

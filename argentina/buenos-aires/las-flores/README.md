@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-las-flores-city-law](https://github.com/lexifina/argentina-las-flores-city-law/tree/main) | 623 acts, 623 dated versions from 2018-02-17 to 2026-10-17; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-las-flores-city-law](https://github.com/lexifina/argentina-las-flores-city-law/tree/main) | 623 acts, 623 dated versions from 2018-02-17 to 2026-10-17; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

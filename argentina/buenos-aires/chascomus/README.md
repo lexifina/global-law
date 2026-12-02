@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-chascomus-city-law](https://github.com/lexifina/argentina-chascomus-city-law/tree/main) | 206 acts, 207 dated versions from 2017-09-06 to 2026-10-10 | in-force | 2026-11-05 | current |
+| `acts` | [argentina-chascomus-city-law](https://github.com/lexifina/argentina-chascomus-city-law/tree/main) | 206 acts, 207 dated versions from 2017-09-06 to 2026-10-10 | in-force | 2026-11-05 | pending-change |

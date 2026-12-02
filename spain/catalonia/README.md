@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-catalonia-law](https://github.com/lexifina/spain-catalonia-law/tree/main) | 378 acts, 1039 dated versions from 1980-10-04 to 2026-10-03 | in-force | 2026-10-30 | current |
+| `acts` | [spain-catalonia-law](https://github.com/lexifina/spain-catalonia-law/tree/main) | 378 acts, 1039 dated versions from 1980-10-04 to 2026-10-03 | in-force | 2026-10-30 | pending-change |

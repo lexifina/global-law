@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-arizona-appellate-caselaw](https://github.com/lexifina/united-states-arizona-appellate-caselaw/tree/main) | 15081 published decisions, one file each, dated the day decided: 15081 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 220 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-arizona-appellate-caselaw](https://github.com/lexifina/united-states-arizona-appellate-caselaw/tree/main) | 15081 published decisions, one file each, dated the day decided: 15081 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 220 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-arizona-caselaw](https://github.com/lexifina/united-states-arizona-caselaw/tree/main) | 13392 published decisions, one file each, dated the day decided: 13355 with their opinion text and 37 with CAP head matter only (CAP holds no opinion text for them); 56 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

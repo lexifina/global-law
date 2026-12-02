@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-brandsen-city-law](https://github.com/lexifina/argentina-brandsen-city-law/tree/main) | 212 acts, 212 dated versions from 2018-01-31 to 2026-10-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-brandsen-city-law](https://github.com/lexifina/argentina-brandsen-city-law/tree/main) | 212 acts, 212 dated versions from 2018-01-31 to 2026-10-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

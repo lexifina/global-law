@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-rapperswil-jona-city-law](https://github.com/lexifina/switzerland-rapperswil-jona-city-law/tree/main) | 90 acts, 109 dated versions from 1973-03-01 to 2026-09-01 | in-force | 2026-11-02 | current |
+| `acts` | [switzerland-rapperswil-jona-city-law](https://github.com/lexifina/switzerland-rapperswil-jona-city-law/tree/main) | 90 acts, 109 dated versions from 1973-03-01 to 2026-09-01 | in-force | 2026-11-02 | pending-change |

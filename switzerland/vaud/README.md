@@ -10,7 +10,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [switzerland-vaud-law](https://github.com/lexifina/switzerland-vaud-law/tree/main) | 594 acts, 2088 dated versions from 1831-12-06 to 2026-10-01 | in-force | 2026-10-30 | stale |
-| `lausanne/acts` | [switzerland-lausanne-city-law](https://github.com/lexifina/switzerland-lausanne-city-law/tree/main) | 54 acts, 54 dated versions from 1985-06-26 to 2026-07-01; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
+| `lausanne/acts` | [switzerland-lausanne-city-law](https://github.com/lexifina/switzerland-lausanne-city-law/tree/main) | 54 acts, 54 dated versions from 1985-06-26 to 2026-07-01; current text only, as the publisher gave it | current-only | 2026-11-02 | pending-change |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-la-rioja-law](https://github.com/lexifina/spain-la-rioja-law/tree/main) | 139 acts, 251 dated versions from 1982-07-09 to 2026-10-29 | in-force | 2026-10-30 | current |
+| `acts` | [spain-la-rioja-law](https://github.com/lexifina/spain-la-rioja-law/tree/main) | 139 acts, 251 dated versions from 1982-07-09 to 2026-10-29 | in-force | 2026-10-30 | pending-change |

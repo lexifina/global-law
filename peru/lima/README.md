@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-lima-law](https://github.com/lexifina/peru-lima-law/tree/main) | 208 acts, 208 dated versions from 2007-04-25 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |
+| `acts` | [peru-lima-law](https://github.com/lexifina/peru-lima-law/tree/main) | 208 acts, 208 dated versions from 2007-04-25 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | pending-change |

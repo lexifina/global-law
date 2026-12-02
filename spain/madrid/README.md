@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-madrid-law](https://github.com/lexifina/spain-madrid-law/tree/main) | 183 acts, 452 dated versions from 1983-03-01 to 2026-09-21 | in-force | 2026-10-30 | current |
+| `acts` | [spain-madrid-law](https://github.com/lexifina/spain-madrid-law/tree/main) | 183 acts, 452 dated versions from 1983-03-01 to 2026-09-21 | in-force | 2026-10-30 | pending-change |

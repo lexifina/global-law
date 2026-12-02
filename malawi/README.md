@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [malawi-law](https://github.com/lexifina/malawi-law/tree/main) | 36 acts, 42 dated versions from 2014-12-31 to 2025-09-05 | in-force | 2026-10-29 | stale |
+| `national/acts` | [malawi-law](https://github.com/lexifina/malawi-law/tree/main) | 36 acts, 42 dated versions from 2014-12-31 to 2025-09-05 | in-force | 2026-10-29 | pending-change |
 
 ## Case law (1)
 

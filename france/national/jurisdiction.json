@@ -3,7 +3,14 @@
   "level": "national",
   "iso_path": "fr/national",
   "path": "france/national",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "france/national/conseil-constitutionnel",
+    "france/national/conseil-d-etat",
+    "france/national/cour-de-cassation",
+    "france/national/cours-administratives-d-appel",
+    "france/national/cours-d-appel",
+    "france/national/tribunaux-administratifs"
+  ],
   "corpora": [
     "france/national/acts"
   ],
@@ -16,6 +23,36 @@
       "path": "france/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/france-law"
+    },
+    {
+      "path": "france/national/conseil-constitutionnel/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/france-conseil-constitutionnel-caselaw"
+    },
+    {
+      "path": "france/national/conseil-d-etat/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/france-conseil-d-etat-caselaw"
+    },
+    {
+      "path": "france/national/cour-de-cassation/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/france-cour-de-cassation-caselaw"
+    },
+    {
+      "path": "france/national/cours-administratives-d-appel/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/france-cours-administratives-d-appel-caselaw"
+    },
+    {
+      "path": "france/national/cours-d-appel/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/france-cours-d-appel-caselaw"
+    },
+    {
+      "path": "france/national/tribunaux-administratifs/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/france-tribunaux-administratifs-caselaw"
     }
   ]
 }

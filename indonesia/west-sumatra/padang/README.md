@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-padang-city-law](https://github.com/lexifina/indonesia-padang-city-law/tree/main) | 36 acts, 36 dated versions from 2005-09-15 to 2017-12-28; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | current |
+| `acts` | [indonesia-padang-city-law](https://github.com/lexifina/indonesia-padang-city-law/tree/main) | 36 acts, 36 dated versions from 2005-09-15 to 2017-12-28; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | pending-change |

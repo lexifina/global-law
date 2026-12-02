@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-campana-city-law](https://github.com/lexifina/argentina-campana-city-law/tree/main) | 208 acts, 208 dated versions from 2019-01-01 to 2026-10-08; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `acts` | [argentina-campana-city-law](https://github.com/lexifina/argentina-campana-city-law/tree/main) | 208 acts, 208 dated versions from 2019-01-01 to 2026-10-08; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |

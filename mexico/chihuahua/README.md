@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-chihuahua-law](https://github.com/lexifina/mexico-chihuahua-law/tree/main) | 149 acts, 1143 dated versions from 1950-06-20 to 2026-10-18 | in-force | 2026-10-30 | stale |
+| `acts` | [mexico-chihuahua-law](https://github.com/lexifina/mexico-chihuahua-law/tree/main) | 149 acts, 1143 dated versions from 1950-06-20 to 2026-10-18 | in-force | 2026-10-30 | pending-change |

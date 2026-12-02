@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-ohio-appellate-caselaw](https://github.com/lexifina/united-states-ohio-appellate-caselaw/tree/main) | 49621 published decisions, one file each, dated the day decided: 49510 with their opinion text and 111 with CAP head matter only (CAP holds no opinion text for them); 65 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-ohio-appellate-caselaw](https://github.com/lexifina/united-states-ohio-appellate-caselaw/tree/main) | 49621 published decisions, one file each, dated the day decided: 49510 with their opinion text and 111 with CAP head matter only (CAP holds no opinion text for them); 65 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-ohio-caselaw](https://github.com/lexifina/united-states-ohio-caselaw/tree/main) | 79498 published decisions, one file each, dated the day decided: 76600 with their opinion text and 2898 with CAP head matter only (CAP holds no opinion text for them); 63 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-ohio-other-courts-caselaw](https://github.com/lexifina/united-states-ohio-other-courts-caselaw/tree/main) | 20732 published decisions, one file each, dated the day decided: 20537 with their opinion text and 195 with CAP head matter only (CAP holds no opinion text for them); 8 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-ohio-other-courts-caselaw](https://github.com/lexifina/united-states-ohio-other-courts-caselaw/tree/main) | 20732 published decisions, one file each, dated the day decided: 20537 with their opinion text and 195 with CAP head matter only (CAP holds no opinion text for them); 8 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

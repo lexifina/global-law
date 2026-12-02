@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-ehrendingen-city-law](https://github.com/lexifina/switzerland-ehrendingen-city-law/tree/main) | 38 acts, 44 dated versions from 1997-05-26 to 2026-01-01 | in-force | 2026-11-01 | current |
+| `acts` | [switzerland-ehrendingen-city-law](https://github.com/lexifina/switzerland-ehrendingen-city-law/tree/main) | 38 acts, 44 dated versions from 1997-05-26 to 2026-01-01 | in-force | 2026-11-01 | pending-change |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-sao-paulo-law](https://github.com/lexifina/brazil-sao-paulo-law/tree/main) | 22923 acts, 22923 dated versions from 1865-03-28 to 2026-11-05; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-sao-paulo-law](https://github.com/lexifina/brazil-sao-paulo-law/tree/main) | 22923 acts, 22923 dated versions from 1865-03-28 to 2026-11-05; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
 | `birigui/acts` | [brazil-birigui-city-law](https://github.com/lexifina/brazil-birigui-city-law/tree/main) | 1 acts, 22 dated versions from 1990-04-05 to 2026-09-15 | in-force | 2026-11-05 | current |
 | `campinas/acts` | [brazil-campinas-city-law](https://github.com/lexifina/brazil-campinas-city-law/tree/main) | 885 acts, 885 dated versions from 2020-11-27 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
 | `municipal/acts` | [brazil-sao-paulo-municipal-law](https://github.com/lexifina/brazil-sao-paulo-municipal-law/tree/main) | 119 acts, 119 dated versions from 2025-04-04 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |

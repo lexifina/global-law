@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-quilmes-city-law](https://github.com/lexifina/argentina-quilmes-city-law/tree/main) | 261 acts, 261 dated versions from 2017-11-08 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `acts` | [argentina-quilmes-city-law](https://github.com/lexifina/argentina-quilmes-city-law/tree/main) | 261 acts, 261 dated versions from 2017-11-08 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |

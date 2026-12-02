@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-michigan-appellate-caselaw](https://github.com/lexifina/united-states-michigan-appellate-caselaw/tree/main) | 26814 published decisions, one file each, dated the day decided: 26814 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 373 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-michigan-appellate-caselaw](https://github.com/lexifina/united-states-michigan-appellate-caselaw/tree/main) | 26814 published decisions, one file each, dated the day decided: 26814 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 373 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-michigan-caselaw](https://github.com/lexifina/united-states-michigan-caselaw/tree/main) | 56084 published decisions, one file each, dated the day decided: 55870 with their opinion text and 214 with CAP head matter only (CAP holds no opinion text for them); 101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

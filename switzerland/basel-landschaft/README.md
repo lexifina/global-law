@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-basel-landschaft-law](https://github.com/lexifina/switzerland-basel-landschaft-law/tree/main) | 859 acts, 1612 dated versions from 1815-11-07 to 2026-10-01 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-basel-landschaft-law](https://github.com/lexifina/switzerland-basel-landschaft-law/tree/main) | 859 acts, 1612 dated versions from 1815-11-07 to 2026-10-01 | in-force | 2026-10-30 | pending-change |
 | `arlesheim/acts` | [switzerland-arlesheim-city-law](https://github.com/lexifina/switzerland-arlesheim-city-law/tree/main) | 62 acts, 120 dated versions from 1991-07-02 to 2026-10-01 | in-force | 2026-11-02 | current |
 | `birsfelden/acts` | [switzerland-birsfelden-city-law](https://github.com/lexifina/switzerland-birsfelden-city-law/tree/main) | 139 acts of Birsfelden (city) with every dated version the source gives (162 versions), in force from 1989-02-01 to 2026-11-04 | in-force | 2026-11-04 | current |
 | `ettingen/acts` | [switzerland-ettingen-city-law](https://github.com/lexifina/switzerland-ettingen-city-law/tree/main) | 51 acts of Ettingen (city) with every dated version the source gives (52 versions), in force from 1992-09-22 to 2026-11-04 | in-force | 2026-11-04 | current |

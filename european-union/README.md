@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `union/acts` | [european-union-law](https://github.com/lexifina/european-union-law/tree/main) | 10070 acts, 10627 dated versions from 1001-01-01 to 2026-11-02 | in-force | 2026-11-03 | stale |
+| `union/acts` | [european-union-law](https://github.com/lexifina/european-union-law/tree/main) | 10070 acts, 10627 dated versions from 1001-01-01 to 2026-11-02 | in-force | 2026-11-03 | pending-change |
 
 ## Jurisdictions in this folder
 

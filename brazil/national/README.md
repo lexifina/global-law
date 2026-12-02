@@ -3,10 +3,12 @@
 
 [global-law](../../) / [Brazil](../) / Brazil: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+13 repositories under this folder (1 legislation, whole country, 12 case law): see [REPOSITORIES.md](REPOSITORIES.md).
 
-## Legislation, whole country (1)
+## Jurisdictions in this folder
 
-| Corpus | Repository | Coverage | History | Record to | Freshness |
-| --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-law](https://github.com/lexifina/brazil-law/tree/main) | 5323 acts, 8015 dated versions from 1851-01-01 to 2026-10-16 | in-force | 2026-11-03 | stale |
+- [Superior Tribunal de Justiça (STJ)](stj/) (12 repositories)
+
+## More
+
+- [REPOSITORIES.md](REPOSITORIES.md): all 13 repositories by kind (1 legislation, whole country, 12 case law), with coverage, history, how far each record runs, freshness and a link to its `main`

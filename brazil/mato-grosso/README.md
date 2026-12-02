@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- | --- |
 | `caceres/acts` | [brazil-caceres-city-law](https://github.com/lexifina/brazil-caceres-city-law/tree/main) | 348 acts, 348 dated versions from 1997-11-27 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
 | `municipal/acts` | [brazil-mato-grosso-municipal-law](https://github.com/lexifina/brazil-mato-grosso-municipal-law/tree/main) | 2 acts, 2 dated versions from 2026-04-20 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `tangara-da-serra/acts` | [brazil-tangara-da-serra-city-law](https://github.com/lexifina/brazil-tangara-da-serra-city-law/tree/main) | 9 acts, 9 dated versions from 2025-01-23 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `tangara-da-serra/acts` | [brazil-tangara-da-serra-city-law](https://github.com/lexifina/brazil-tangara-da-serra-city-law/tree/main) | 9 acts, 9 dated versions from 2025-01-23 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
 
 ## Jurisdictions in this folder
 

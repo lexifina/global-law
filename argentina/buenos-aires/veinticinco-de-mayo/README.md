@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-veinticinco-de-mayo-city-law](https://github.com/lexifina/argentina-veinticinco-de-mayo-city-law/tree/main) | 253 acts, 291 dated versions from 2017-12-21 to 2026-11-04 | in-force | 2026-11-05 | current |
+| `acts` | [argentina-veinticinco-de-mayo-city-law](https://github.com/lexifina/argentina-veinticinco-de-mayo-city-law/tree/main) | 253 acts, 291 dated versions from 2017-12-21 to 2026-11-04 | in-force | 2026-11-05 | pending-change |

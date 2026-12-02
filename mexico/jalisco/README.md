@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-jalisco-law](https://github.com/lexifina/mexico-jalisco-law/tree/main) | 87 acts, 1073 dated versions from 1917-07-22 to 2026-09-22 | in-force | 2026-10-30 | stale |
+| `acts` | [mexico-jalisco-law](https://github.com/lexifina/mexico-jalisco-law/tree/main) | 87 acts, 1073 dated versions from 1917-07-22 to 2026-09-22 | in-force | 2026-10-30 | pending-change |
 | `guadalajara/acts` | [mexico-guadalajara-city-law](https://github.com/lexifina/mexico-guadalajara-city-law/tree/main) | 101 acts, 101 dated versions from 2001-02-27 to 2026-09-17; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |
 
 ## Jurisdictions in this folder

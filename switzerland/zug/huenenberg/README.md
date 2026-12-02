@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-huenenberg-city-law](https://github.com/lexifina/switzerland-huenenberg-city-law/tree/main) | 49 acts, 85 dated versions from 1972-09-11 to 2026-10-20 | in-force | 2026-11-01 | current |
+| `acts` | [switzerland-huenenberg-city-law](https://github.com/lexifina/switzerland-huenenberg-city-law/tree/main) | 49 acts, 85 dated versions from 1972-09-11 to 2026-10-20 | in-force | 2026-11-01 | pending-change |

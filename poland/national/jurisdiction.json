@@ -3,7 +3,22 @@
   "level": "national",
   "iso_path": "pl/national",
   "path": "poland/national",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "poland/national/krajowa-izba-odwolawcza",
+    "poland/national/sad-najwyzszy",
+    "poland/national/sady-powszechne-bialystok",
+    "poland/national/sady-powszechne-gdansk",
+    "poland/national/sady-powszechne-katowice",
+    "poland/national/sady-powszechne-krakow",
+    "poland/national/sady-powszechne-lodz",
+    "poland/national/sady-powszechne-lublin",
+    "poland/national/sady-powszechne-poznan",
+    "poland/national/sady-powszechne-rzeszow",
+    "poland/national/sady-powszechne-szczecin",
+    "poland/national/sady-powszechne-warszawa",
+    "poland/national/sady-powszechne-wroclaw",
+    "poland/national/trybunal-konstytucyjny"
+  ],
   "corpora": [
     "poland/national/acts"
   ],
@@ -16,6 +31,76 @@
       "path": "poland/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/poland-law"
+    },
+    {
+      "path": "poland/national/krajowa-izba-odwolawcza/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-krajowa-izba-odwolawcza-caselaw"
+    },
+    {
+      "path": "poland/national/sad-najwyzszy/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sad-najwyzszy-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-bialystok/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-bialystok-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-gdansk/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-gdansk-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-katowice/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-katowice-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-krakow/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-krakow-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-lodz/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-lodz-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-lublin/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-lublin-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-poznan/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-poznan-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-rzeszow/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-rzeszow-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-szczecin/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-szczecin-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-warszawa/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-warszawa-caselaw"
+    },
+    {
+      "path": "poland/national/sady-powszechne-wroclaw/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-sady-powszechne-wroclaw-caselaw"
+    },
+    {
+      "path": "poland/national/trybunal-konstytucyjny/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/poland-trybunal-konstytucyjny-caselaw"
     }
   ]
 }

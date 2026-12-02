@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-rio-de-janeiro-municipal-law](https://github.com/lexifina/brazil-rio-de-janeiro-municipal-law/tree/main) | 40 acts, 40 dated versions from 2026-05-11 to 2026-10-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-rio-de-janeiro-municipal-law](https://github.com/lexifina/brazil-rio-de-janeiro-municipal-law/tree/main) | 40 acts, 40 dated versions from 2026-05-11 to 2026-10-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |

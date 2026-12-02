@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-mexico-city-law](https://github.com/lexifina/mexico-mexico-city-law/tree/main) | 167 acts, 1028 dated versions from 1928-09-03 to 2026-10-21 | in-force | 2026-10-30 | stale |
+| `acts` | [mexico-mexico-city-law](https://github.com/lexifina/mexico-mexico-city-law/tree/main) | 167 acts, 1028 dated versions from 1928-09-03 to 2026-10-21 | in-force | 2026-10-30 | pending-change |

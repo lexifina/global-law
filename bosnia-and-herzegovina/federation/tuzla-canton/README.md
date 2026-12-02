@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bosnia-tuzla-canton-law](https://github.com/lexifina/bosnia-tuzla-canton-law/tree/main) | 73 acts, 73 dated versions from 2010-10-02 to 2026-07-18; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | current |
+| `acts` | [bosnia-tuzla-canton-law](https://github.com/lexifina/bosnia-tuzla-canton-law/tree/main) | 73 acts, 73 dated versions from 2010-10-02 to 2026-07-18; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | pending-change |

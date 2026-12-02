@@ -9,8 +9,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-goias-law](https://github.com/lexifina/brazil-goias-law/tree/main) | 2689 acts, 2689 dated versions from 1990-03-14 to 2026-11-04; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `formosa/acts` | [brazil-formosa-city-law](https://github.com/lexifina/brazil-formosa-city-law/tree/main) | 74 acts, 103 dated versions from 1990-04-05 to 2026-04-17 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-goias-law](https://github.com/lexifina/brazil-goias-law/tree/main) | 2689 acts, 2689 dated versions from 1990-03-14 to 2026-11-04; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
+| `formosa/acts` | [brazil-formosa-city-law](https://github.com/lexifina/brazil-formosa-city-law/tree/main) | 74 acts, 103 dated versions from 1990-04-05 to 2026-04-17 | in-force | 2026-11-06 | pending-change |
 
 ## Jurisdictions in this folder
 

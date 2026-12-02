@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [mexico-law](https://github.com/lexifina/mexico-law/tree/main) | 364 acts, 2483 dated versions from 1917-04-15 to 2026-10-08 | in-force | 2026-11-02 | stale |
+| `national/acts` | [mexico-law](https://github.com/lexifina/mexico-law/tree/main) | 364 acts, 2483 dated versions from 1917-04-15 to 2026-10-08 | in-force | 2026-11-02 | pending-change |
 
 ## Legislation, subdivisions (35)
 
@@ -19,25 +19,25 @@
 | `baja-california-sur/acts` | [mexico-baja-california-sur-law](https://github.com/lexifina/mexico-baja-california-sur-law/tree/main) | 136 acts, 540 dated versions from 1975-01-18 to 2026-10-21 | in-force | 2026-11-05 | current |
 | `baja-california/acts` | [mexico-baja-california-law](https://github.com/lexifina/mexico-baja-california-law/tree/main) | 165 acts, 1322 dated versions from 1953-08-16 to 2026-10-24 | in-force | 2026-11-05 | current |
 | `campeche/acts` | [mexico-campeche-law](https://github.com/lexifina/mexico-campeche-law/tree/main) | 143 acts, 841 dated versions from 1917-07-08 to 2026-10-14 | in-force | 2026-10-30 | stale |
-| `chiapas/acts` | [mexico-chiapas-law](https://github.com/lexifina/mexico-chiapas-law/tree/main) | 86 acts, 529 dated versions from 1921-02-06 to 2026-09-15 | in-force | 2026-10-30 | stale |
-| `chihuahua/acts` | [mexico-chihuahua-law](https://github.com/lexifina/mexico-chihuahua-law/tree/main) | 149 acts, 1143 dated versions from 1950-06-20 to 2026-10-18 | in-force | 2026-10-30 | stale |
+| `chiapas/acts` | [mexico-chiapas-law](https://github.com/lexifina/mexico-chiapas-law/tree/main) | 86 acts, 529 dated versions from 1921-02-06 to 2026-09-15 | in-force | 2026-10-30 | pending-change |
+| `chihuahua/acts` | [mexico-chihuahua-law](https://github.com/lexifina/mexico-chihuahua-law/tree/main) | 149 acts, 1143 dated versions from 1950-06-20 to 2026-10-18 | in-force | 2026-10-30 | pending-change |
 | `coahuila/acts` | [mexico-coahuila-law](https://github.com/lexifina/mexico-coahuila-law/tree/main) | 192 acts, 873 dated versions from 1918-02-22 to 2026-09-02 | in-force | 2026-10-30 | stale |
-| `colima/acts` | [mexico-colima-law](https://github.com/lexifina/mexico-colima-law/tree/main) | 102 acts, 659 dated versions from 1917-10-23 to 2026-10-11 | in-force | 2026-10-30 | stale |
-| `durango/acts` | [mexico-durango-law](https://github.com/lexifina/mexico-durango-law/tree/main) | 128 acts, 808 dated versions from 1917-11-04 to 2026-09-05 | in-force | 2026-10-30 | stale |
-| `guanajuato/acts` | [mexico-guanajuato-law](https://github.com/lexifina/mexico-guanajuato-law/tree/main) | 116 acts, 707 dated versions from 1917-10-21 to 2026-10-16 | in-force | 2026-10-30 | stale |
-| `guanajuato/leon/acts` | [mexico-leon-city-law](https://github.com/lexifina/mexico-leon-city-law/tree/main) | 97 acts, 97 dated versions from 1988-08-12 to 2026-01-07; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |
+| `colima/acts` | [mexico-colima-law](https://github.com/lexifina/mexico-colima-law/tree/main) | 102 acts, 659 dated versions from 1917-10-23 to 2026-10-11 | in-force | 2026-10-30 | pending-change |
+| `durango/acts` | [mexico-durango-law](https://github.com/lexifina/mexico-durango-law/tree/main) | 128 acts, 808 dated versions from 1917-11-04 to 2026-09-05 | in-force | 2026-10-30 | pending-change |
+| `guanajuato/acts` | [mexico-guanajuato-law](https://github.com/lexifina/mexico-guanajuato-law/tree/main) | 116 acts, 707 dated versions from 1917-10-21 to 2026-10-16 | in-force | 2026-10-30 | pending-change |
+| `guanajuato/leon/acts` | [mexico-leon-city-law](https://github.com/lexifina/mexico-leon-city-law/tree/main) | 97 acts, 97 dated versions from 1988-08-12 to 2026-01-07; current text only, as the publisher gave it | current-only | 2026-10-31 | pending-change |
 | `guerrero/acts` | [mexico-guerrero-law](https://github.com/lexifina/mexico-guerrero-law/tree/main) | 179 acts, 663 dated versions from 1917-11-03 to 2026-10-24 | in-force | 2026-11-05 | current |
-| `hidalgo/acts` | [mexico-hidalgo-law](https://github.com/lexifina/mexico-hidalgo-law/tree/main) | 143 acts, 773 dated versions from 1920-10-04 to 2026-10-23 | in-force | 2026-10-30 | stale |
-| `jalisco/acts` | [mexico-jalisco-law](https://github.com/lexifina/mexico-jalisco-law/tree/main) | 87 acts, 1073 dated versions from 1917-07-22 to 2026-09-22 | in-force | 2026-10-30 | stale |
+| `hidalgo/acts` | [mexico-hidalgo-law](https://github.com/lexifina/mexico-hidalgo-law/tree/main) | 143 acts, 773 dated versions from 1920-10-04 to 2026-10-23 | in-force | 2026-10-30 | pending-change |
+| `jalisco/acts` | [mexico-jalisco-law](https://github.com/lexifina/mexico-jalisco-law/tree/main) | 87 acts, 1073 dated versions from 1917-07-22 to 2026-09-22 | in-force | 2026-10-30 | pending-change |
 | `jalisco/guadalajara/acts` | [mexico-guadalajara-city-law](https://github.com/lexifina/mexico-guadalajara-city-law/tree/main) | 101 acts, 101 dated versions from 2001-02-27 to 2026-09-17; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |
-| `mexico-city/acts` | [mexico-mexico-city-law](https://github.com/lexifina/mexico-mexico-city-law/tree/main) | 167 acts, 1028 dated versions from 1928-09-03 to 2026-10-21 | in-force | 2026-10-30 | stale |
+| `mexico-city/acts` | [mexico-mexico-city-law](https://github.com/lexifina/mexico-mexico-city-law/tree/main) | 167 acts, 1028 dated versions from 1928-09-03 to 2026-10-21 | in-force | 2026-10-30 | pending-change |
 | `michoacan/acts` | [mexico-michoacan-law](https://github.com/lexifina/mexico-michoacan-law/tree/main) | 178 acts, 840 dated versions from 1918-02-10 to 2026-08-19 | in-force | 2026-11-05 | current |
 | `morelos/acts` | [mexico-morelos-law](https://github.com/lexifina/mexico-morelos-law/tree/main) | 123 acts, 998 dated versions from 1930-11-19 to 2026-10-11 | in-force | 2026-10-30 | stale |
-| `nayarit/acts` | [mexico-nayarit-law](https://github.com/lexifina/mexico-nayarit-law/tree/main) | 155 acts, 988 dated versions from 1918-02-17 to 2026-10-03 | in-force | 2026-10-30 | stale |
+| `nayarit/acts` | [mexico-nayarit-law](https://github.com/lexifina/mexico-nayarit-law/tree/main) | 155 acts, 988 dated versions from 1918-02-17 to 2026-10-03 | in-force | 2026-10-30 | pending-change |
 | `nuevo-leon/acts` | [mexico-nuevo-leon-law](https://github.com/lexifina/mexico-nuevo-leon-law/tree/main) | 192 acts, 1344 dated versions from 1917-12-16 to 2026-10-03 | in-force | 2026-11-05 | current |
 | `oaxaca/acts` | [mexico-oaxaca-law](https://github.com/lexifina/mexico-oaxaca-law/tree/main) | 63 acts, 760 dated versions from 1922-04-04 to 2026-08-02 | in-force | 2026-11-05 | current |
-| `puebla/acts` | [mexico-puebla-law](https://github.com/lexifina/mexico-puebla-law/tree/main) | 56 acts, 750 dated versions from 1917-10-05 to 2026-08-11 | in-force | 2026-10-30 | stale |
-| `puebla/puebla/acts` | [mexico-puebla-city-law](https://github.com/lexifina/mexico-puebla-city-law/tree/main) | 2 acts, 2 dated versions from 2021-12-07 to 2024-09-04; current text only, as the publisher gave it | current-only | 2026-10-31 | stale |
+| `puebla/acts` | [mexico-puebla-law](https://github.com/lexifina/mexico-puebla-law/tree/main) | 56 acts, 750 dated versions from 1917-10-05 to 2026-08-11 | in-force | 2026-10-30 | pending-change |
+| `puebla/puebla/acts` | [mexico-puebla-city-law](https://github.com/lexifina/mexico-puebla-city-law/tree/main) | 2 acts, 2 dated versions from 2021-12-07 to 2024-09-04; current text only, as the publisher gave it | current-only | 2026-10-31 | pending-change |
 | `queretaro/acts` | [mexico-queretaro-law](https://github.com/lexifina/mexico-queretaro-law/tree/main) | 152 acts, 683 dated versions from 1917-09-25 to 2026-07-16 | in-force | 2026-10-30 | stale |
 | `quintana-roo/acts` | [mexico-quintana-roo-law](https://github.com/lexifina/mexico-quintana-roo-law/tree/main) | 140 acts, 830 dated versions from 1975-01-12 to 2026-07-23 | in-force | 2026-10-30 | stale |
 | `san-luis-potosi/acts` | [mexico-san-luis-potosi-law](https://github.com/lexifina/mexico-san-luis-potosi-law/tree/main) | 79 acts, 981 dated versions from 1918-01-05 to 2026-10-22 | in-force | 2026-10-30 | stale |
@@ -49,4 +49,4 @@
 | `tlaxcala/acts` | [mexico-tlaxcala-law](https://github.com/lexifina/mexico-tlaxcala-law/tree/main) | 193 acts, 520 dated versions from 1918-10-03 to 2026-09-02 | in-force | 2026-11-05 | current |
 | `veracruz/acts` | [mexico-veracruz-law](https://github.com/lexifina/mexico-veracruz-law/tree/main) | 95 acts, 749 dated versions from 1917-09-28 to 2026-08-29 | in-force | 2026-10-30 | stale |
 | `yucatan/acts` | [mexico-yucatan-law](https://github.com/lexifina/mexico-yucatan-law/tree/main) | 104 acts, 538 dated versions from 1917-05-03 to 2026-10-20 | in-force | 2026-10-30 | stale |
-| `zacatecas/acts` | [mexico-zacatecas-law](https://github.com/lexifina/mexico-zacatecas-law/tree/main) | 99 acts, 511 dated versions from 1944-09-23 to 2026-10-01 | in-force | 2026-10-30 | stale |
+| `zacatecas/acts` | [mexico-zacatecas-law](https://github.com/lexifina/mexico-zacatecas-law/tree/main) | 99 acts, 511 dated versions from 1944-09-23 to 2026-10-01 | in-force | 2026-10-30 | pending-change |

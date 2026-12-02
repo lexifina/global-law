@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-bad-ragaz-city-law](https://github.com/lexifina/switzerland-bad-ragaz-city-law/tree/main) | 70 acts, 70 dated versions from 1979-05-14 to 2025-01-01; current text only, as the publisher gave it | current-only | 2026-11-01 | current |
+| `acts` | [switzerland-bad-ragaz-city-law](https://github.com/lexifina/switzerland-bad-ragaz-city-law/tree/main) | 70 acts, 70 dated versions from 1979-05-14 to 2025-01-01; current text only, as the publisher gave it | current-only | 2026-11-01 | pending-change |

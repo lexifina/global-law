@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-florentino-ameghino-city-law](https://github.com/lexifina/argentina-florentino-ameghino-city-law/tree/main) | 204 acts, 204 dated versions from 2017-12-29 to 2026-09-18; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-florentino-ameghino-city-law](https://github.com/lexifina/argentina-florentino-ameghino-city-law/tree/main) | 204 acts, 204 dated versions from 2017-12-29 to 2026-09-18; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | pending-change |

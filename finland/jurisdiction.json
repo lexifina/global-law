@@ -7,14 +7,7 @@
   "iso_path": "fi",
   "path": "finland",
   "jurisdictions": [
-    "finland/hallinto-oikeudet",
-    "finland/hovioikeudet",
-    "finland/korkein-hallinto-oikeus",
-    "finland/korkein-oikeus",
-    "finland/markkinaoikeus",
-    "finland/national",
-    "finland/tyotuomioistuin",
-    "finland/vakuutusoikeus"
+    "finland/national"
   ],
   "corpora": [],
   "histories": [
@@ -24,42 +17,42 @@
   "page": "https://github.com/lexifina/global-law/tree/main/finland",
   "repos": [
     {
-      "path": "finland/hallinto-oikeudet/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/finland-hallinto-oikeudet-caselaw"
-    },
-    {
-      "path": "finland/hovioikeudet/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/finland-hovioikeudet-caselaw"
-    },
-    {
-      "path": "finland/korkein-hallinto-oikeus/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/finland-korkein-hallinto-oikeus-caselaw"
-    },
-    {
-      "path": "finland/korkein-oikeus/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/finland-korkein-oikeus-caselaw"
-    },
-    {
-      "path": "finland/markkinaoikeus/caselaw",
-      "kind": "case law",
-      "repo": "https://github.com/lexifina/finland-markkinaoikeus-caselaw"
-    },
-    {
       "path": "finland/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/finland-law"
     },
     {
-      "path": "finland/tyotuomioistuin/caselaw",
+      "path": "finland/national/hallinto-oikeudet/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-hallinto-oikeudet-caselaw"
+    },
+    {
+      "path": "finland/national/hovioikeudet/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-hovioikeudet-caselaw"
+    },
+    {
+      "path": "finland/national/korkein-hallinto-oikeus/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-korkein-hallinto-oikeus-caselaw"
+    },
+    {
+      "path": "finland/national/korkein-oikeus/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-korkein-oikeus-caselaw"
+    },
+    {
+      "path": "finland/national/markkinaoikeus/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-markkinaoikeus-caselaw"
+    },
+    {
+      "path": "finland/national/tyotuomioistuin/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/finland-tyotuomioistuin-caselaw"
     },
     {
-      "path": "finland/vakuutusoikeus/caselaw",
+      "path": "finland/national/vakuutusoikeus/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/finland-vakuutusoikeus-caselaw"
     }

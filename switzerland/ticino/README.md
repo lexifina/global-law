@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-ticino-law](https://github.com/lexifina/switzerland-ticino-law/tree/main) | 439 acts, 1630 dated versions from 1988-02-23 to 2026-10-23 | in-force | 2026-10-30 | stale |
+| `acts` | [switzerland-ticino-law](https://github.com/lexifina/switzerland-ticino-law/tree/main) | 439 acts, 1630 dated versions from 1988-02-23 to 2026-10-23 | in-force | 2026-10-30 | pending-change |
 
 ## Case law (1)
 

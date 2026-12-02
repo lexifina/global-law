@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [kenya-garissa-law](https://github.com/lexifina/kenya-garissa-law/tree/main) | 6 acts, 6 dated versions from 2025-08-08 to 2026-11-03; current text only, as the publisher gave it | current-only | 2026-11-03 | current |
+| `acts` | [kenya-garissa-law](https://github.com/lexifina/kenya-garissa-law/tree/main) | 6 acts, 6 dated versions from 2025-08-08 to 2026-11-03; current text only, as the publisher gave it | current-only | 2026-11-03 | pending-change |

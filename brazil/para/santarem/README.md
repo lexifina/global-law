@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-santarem-city-law](https://github.com/lexifina/brazil-santarem-city-law/tree/main) | 2 acts, 35 dated versions from 1990-04-05 to 2025-09-22 | in-force | 2026-11-03 | current |
+| `acts` | [brazil-santarem-city-law](https://github.com/lexifina/brazil-santarem-city-law/tree/main) | 2 acts, 35 dated versions from 1990-04-05 to 2025-09-22 | in-force | 2026-11-03 | pending-change |

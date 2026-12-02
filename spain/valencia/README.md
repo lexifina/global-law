@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-valencia-law](https://github.com/lexifina/spain-valencia-law/tree/main) | 263 acts, 599 dated versions from 1982-07-10 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [spain-valencia-law](https://github.com/lexifina/spain-valencia-law/tree/main) | 263 acts, 599 dated versions from 1982-07-10 to 2026-10-30 | in-force | 2026-10-30 | pending-change |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-castile-and-leon-law](https://github.com/lexifina/spain-castile-and-leon-law/tree/main) | 196 acts, 375 dated versions from 1986-04-10 to 2026-03-12 | in-force | 2026-10-30 | current |
+| `acts` | [spain-castile-and-leon-law](https://github.com/lexifina/spain-castile-and-leon-law/tree/main) | 196 acts, 375 dated versions from 1986-04-10 to 2026-03-12 | in-force | 2026-10-30 | pending-change |

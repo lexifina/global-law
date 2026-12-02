@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `bojonegoro-regency/acts` | [indonesia-bojonegoro-regency-law](https://github.com/lexifina/indonesia-bojonegoro-regency-law/tree/main) | 3 acts, 3 dated versions from 2019-09-06 to 2020-11-20; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
-| `lamongan-regency/acts` | [indonesia-lamongan-regency-law](https://github.com/lexifina/indonesia-lamongan-regency-law/tree/main) | 19 acts, 19 dated versions from 2015-03-10 to 2026-04-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `bojonegoro-regency/acts` | [indonesia-bojonegoro-regency-law](https://github.com/lexifina/indonesia-bojonegoro-regency-law/tree/main) | 3 acts, 3 dated versions from 2019-09-06 to 2020-11-20; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |
+| `lamongan-regency/acts` | [indonesia-lamongan-regency-law](https://github.com/lexifina/indonesia-lamongan-regency-law/tree/main) | 19 acts, 19 dated versions from 2015-03-10 to 2026-04-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |
 | `regional/acts` | [indonesia-east-java-law](https://github.com/lexifina/indonesia-east-java-law/tree/main) | 80 acts, 80 dated versions from 2003-04-22 to 2018-09-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
-| `tulungagung-regency/acts` | [indonesia-tulungagung-regency-law](https://github.com/lexifina/indonesia-tulungagung-regency-law/tree/main) | 45 acts, 45 dated versions from 2009-09-29 to 2023-01-31; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `tulungagung-regency/acts` | [indonesia-tulungagung-regency-law](https://github.com/lexifina/indonesia-tulungagung-regency-law/tree/main) | 45 acts, 45 dated versions from 2009-09-29 to 2023-01-31; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |
 
 ## Jurisdictions in this folder
 

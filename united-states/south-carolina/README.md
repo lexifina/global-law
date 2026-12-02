@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-south-carolina-appellate-caselaw](https://github.com/lexifina/united-states-south-carolina-appellate-caselaw/tree/main) | 10645 published decisions, one file each, dated the day decided: 10638 with their opinion text and 7 with CAP head matter only (CAP holds no opinion text for them); 94 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-south-carolina-appellate-caselaw](https://github.com/lexifina/united-states-south-carolina-appellate-caselaw/tree/main) | 10645 published decisions, one file each, dated the day decided: 10638 with their opinion text and 7 with CAP head matter only (CAP holds no opinion text for them); 94 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-south-carolina-caselaw](https://github.com/lexifina/united-states-south-carolina-caselaw/tree/main) | 28067 published decisions, one file each, dated the day decided: 28062 with their opinion text and 5 with CAP head matter only (CAP holds no opinion text for them); 98 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-south-carolina-other-courts-caselaw](https://github.com/lexifina/united-states-south-carolina-other-courts-caselaw/tree/main) | 2924 published decisions, one file each, dated the day decided: 2921 with their opinion text and 3 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-south-carolina-other-courts-caselaw](https://github.com/lexifina/united-states-south-carolina-other-courts-caselaw/tree/main) | 2924 published decisions, one file each, dated the day decided: 2921 with their opinion text and 3 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

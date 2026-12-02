@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-formosa-law](https://github.com/lexifina/argentina-formosa-law/tree/main) | 2 acts, 2 dated versions from 2025-09-08 to 2026-11-05; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [argentina-formosa-law](https://github.com/lexifina/argentina-formosa-law/tree/main) | 2 acts, 2 dated versions from 2025-09-08 to 2026-11-05; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |

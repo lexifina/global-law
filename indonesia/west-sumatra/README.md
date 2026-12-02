@@ -9,8 +9,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `padang/acts` | [indonesia-padang-city-law](https://github.com/lexifina/indonesia-padang-city-law/tree/main) | 36 acts, 36 dated versions from 2005-09-15 to 2017-12-28; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | current |
-| `regional/acts` | [indonesia-west-sumatra-law](https://github.com/lexifina/indonesia-west-sumatra-law/tree/main) | 71 acts, 71 dated versions from 2009-01-07 to 2025-12-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `padang/acts` | [indonesia-padang-city-law](https://github.com/lexifina/indonesia-padang-city-law/tree/main) | 36 acts, 36 dated versions from 2005-09-15 to 2017-12-28; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | pending-change |
+| `regional/acts` | [indonesia-west-sumatra-law](https://github.com/lexifina/indonesia-west-sumatra-law/tree/main) | 71 acts, 71 dated versions from 2009-01-07 to 2025-12-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |
 
 ## Jurisdictions in this folder
 

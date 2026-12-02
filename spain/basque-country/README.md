@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-basque-country-law](https://github.com/lexifina/spain-basque-country-law/tree/main) | 200 acts, 442 dated versions from 1980-01-11 to 2026-07-07 | in-force | 2026-10-30 | current |
+| `acts` | [spain-basque-country-law](https://github.com/lexifina/spain-basque-country-law/tree/main) | 200 acts, 442 dated versions from 1980-01-11 to 2026-07-07 | in-force | 2026-10-30 | pending-change |

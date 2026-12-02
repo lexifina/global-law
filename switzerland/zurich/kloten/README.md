@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-kloten-city-law](https://github.com/lexifina/switzerland-kloten-city-law/tree/main) | 92 acts, 144 dated versions from 1968-05-30 to 2026-11-01 | in-force | 2026-11-01 | current |
+| `acts` | [switzerland-kloten-city-law](https://github.com/lexifina/switzerland-kloten-city-law/tree/main) | 92 acts, 144 dated versions from 1968-05-30 to 2026-11-01 | in-force | 2026-11-01 | pending-change |

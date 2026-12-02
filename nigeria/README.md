@@ -16,13 +16,13 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `akwa-ibom/acts` | [nigeria-akwa-ibom-law](https://github.com/lexifina/nigeria-akwa-ibom-law/tree/main) | 1 acts, 1 dated versions from 2025-01-27 to 2025-01-27; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
-| `anambra/acts` | [nigeria-anambra-law](https://github.com/lexifina/nigeria-anambra-law/tree/main) | 1 acts, 1 dated versions from 2025-01-17 to 2025-01-17; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
-| `ebonyi/acts` | [nigeria-ebonyi-law](https://github.com/lexifina/nigeria-ebonyi-law/tree/main) | 2 acts, 2 dated versions from 2021-11-11 to 2024-12-30; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
-| `kogi/acts` | [nigeria-kogi-law](https://github.com/lexifina/nigeria-kogi-law/tree/main) | 2 acts, 2 dated versions from 2024-01-24 to 2025-12-12; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `anambra/acts` | [nigeria-anambra-law](https://github.com/lexifina/nigeria-anambra-law/tree/main) | 1 acts, 1 dated versions from 2025-01-17 to 2025-01-17; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |
+| `ebonyi/acts` | [nigeria-ebonyi-law](https://github.com/lexifina/nigeria-ebonyi-law/tree/main) | 2 acts, 2 dated versions from 2021-11-11 to 2024-12-30; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |
+| `kogi/acts` | [nigeria-kogi-law](https://github.com/lexifina/nigeria-kogi-law/tree/main) | 2 acts, 2 dated versions from 2024-01-24 to 2025-12-12; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |
 | `lagos/acts` | [nigeria-lagos-law](https://github.com/lexifina/nigeria-lagos-law/tree/main) | 3 acts, 3 dated versions from 2009-05-18 to 2012-08-02; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
-| `nasarawa/acts` | [nigeria-nasarawa-law](https://github.com/lexifina/nigeria-nasarawa-law/tree/main) | 3 acts, 3 dated versions from 2017-05-21 to 2020-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
-| `niger/acts` | [nigeria-niger-law](https://github.com/lexifina/nigeria-niger-law/tree/main) | 1 acts, 1 dated versions from 2022-06-23 to 2022-06-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
-| `osun/acts` | [nigeria-osun-law](https://github.com/lexifina/nigeria-osun-law/tree/main) | 1 acts, 1 dated versions from 2015-02-10 to 2015-02-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `nasarawa/acts` | [nigeria-nasarawa-law](https://github.com/lexifina/nigeria-nasarawa-law/tree/main) | 3 acts, 3 dated versions from 2017-05-21 to 2020-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |
+| `niger/acts` | [nigeria-niger-law](https://github.com/lexifina/nigeria-niger-law/tree/main) | 1 acts, 1 dated versions from 2022-06-23 to 2022-06-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |
+| `osun/acts` | [nigeria-osun-law](https://github.com/lexifina/nigeria-osun-law/tree/main) | 1 acts, 1 dated versions from 2015-02-10 to 2015-02-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |
 
 ## Case law (1)
 

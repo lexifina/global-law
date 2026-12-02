@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-baradero-city-law](https://github.com/lexifina/argentina-baradero-city-law/tree/main) | 201 acts, 201 dated versions from 2017-08-09 to 2026-10-30; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-baradero-city-law](https://github.com/lexifina/argentina-baradero-city-law/tree/main) | 201 acts, 201 dated versions from 2017-08-09 to 2026-10-30; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

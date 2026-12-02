@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-chivilcoy-city-law](https://github.com/lexifina/argentina-chivilcoy-city-law/tree/main) | 209 acts, 209 dated versions from 2020-12-03 to 2026-10-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
+| `acts` | [argentina-chivilcoy-city-law](https://github.com/lexifina/argentina-chivilcoy-city-law/tree/main) | 209 acts, 209 dated versions from 2020-12-03 to 2026-10-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | pending-change |

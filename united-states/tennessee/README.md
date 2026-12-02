@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-tennessee-appellate-caselaw](https://github.com/lexifina/united-states-tennessee-appellate-caselaw/tree/main) | 12333 published decisions, one file each, dated the day decided: 12333 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 90 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/caselaw` | [united-states-tennessee-appellate-caselaw](https://github.com/lexifina/united-states-tennessee-appellate-caselaw/tree/main) | 12333 published decisions, one file each, dated the day decided: 12333 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 90 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `caselaw` | [united-states-tennessee-caselaw](https://github.com/lexifina/united-states-tennessee-caselaw/tree/main) | 25225 published decisions, one file each, dated the day decided: 25104 with their opinion text and 121 with CAP head matter only (CAP holds no opinion text for them); 87 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-tennessee-other-courts-caselaw](https://github.com/lexifina/united-states-tennessee-other-courts-caselaw/tree/main) | 609 published decisions, one file each, dated the day decided: 607 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-tennessee-other-courts-caselaw](https://github.com/lexifina/united-states-tennessee-other-courts-caselaw/tree/main) | 609 published decisions, one file each, dated the day decided: 607 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

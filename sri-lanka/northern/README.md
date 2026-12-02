@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [sri-lanka-northern-law](https://github.com/lexifina/sri-lanka-northern-law/tree/main) | 12 acts, 12 dated versions from 2014-11-27 to 2019-02-20; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [sri-lanka-northern-law](https://github.com/lexifina/sri-lanka-northern-law/tree/main) | 12 acts, 12 dated versions from 2014-11-27 to 2019-02-20; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-salto-city-law](https://github.com/lexifina/argentina-salto-city-law/tree/main) | 489 acts, 558 dated versions from 2017-01-01 to 2026-10-09 | in-force | 2026-11-05 | current |
+| `acts` | [argentina-salto-city-law](https://github.com/lexifina/argentina-salto-city-law/tree/main) | 489 acts, 558 dated versions from 2017-01-01 to 2026-10-09 | in-force | 2026-11-05 | pending-change |

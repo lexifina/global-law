@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [kenya-tana-river-law](https://github.com/lexifina/kenya-tana-river-law/tree/main) | 6 acts, 6 dated versions from 2025-07-31 to 2026-03-05; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [kenya-tana-river-law](https://github.com/lexifina/kenya-tana-river-law/tree/main) | 6 acts, 6 dated versions from 2025-07-31 to 2026-03-05; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

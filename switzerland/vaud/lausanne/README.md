@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-lausanne-city-law](https://github.com/lexifina/switzerland-lausanne-city-law/tree/main) | 54 acts, 54 dated versions from 1985-06-26 to 2026-07-01; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
+| `acts` | [switzerland-lausanne-city-law](https://github.com/lexifina/switzerland-lausanne-city-law/tree/main) | 54 acts, 54 dated versions from 1985-06-26 to 2026-07-01; current text only, as the publisher gave it | current-only | 2026-11-02 | pending-change |

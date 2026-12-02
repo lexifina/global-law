@@ -10,7 +10,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [brazil-parana-law](https://github.com/lexifina/brazil-parana-law/tree/main) | 66 acts, 66 dated versions from 2007-11-27 to 2026-06-30; each act as enacted, later changes not applied | as-enacted | 2026-11-03 | current |
-| `almirante-tamandare/acts` | [brazil-almirante-tamandare-city-law](https://github.com/lexifina/brazil-almirante-tamandare-city-law/tree/main) | 75 acts, 75 dated versions from 2013-07-12 to 2017-01-04; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `almirante-tamandare/acts` | [brazil-almirante-tamandare-city-law](https://github.com/lexifina/brazil-almirante-tamandare-city-law/tree/main) | 75 acts, 75 dated versions from 2013-07-12 to 2017-01-04; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | pending-change |
 | `apucarana/acts` | [brazil-apucarana-city-law](https://github.com/lexifina/brazil-apucarana-city-law/tree/main) | 2 acts, 17 dated versions from 1990-04-05 to 2026-02-10 | in-force | 2026-11-05 | current |
 | `araucaria/acts` | [brazil-araucaria-city-law](https://github.com/lexifina/brazil-araucaria-city-law/tree/main) | 603 acts, 603 dated versions from 2019-09-02 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
 | `foz-do-iguacu/acts` | [brazil-foz-do-iguacu-city-law](https://github.com/lexifina/brazil-foz-do-iguacu-city-law/tree/main) | 591 acts, 650 dated versions from 1990-04-06 to 2026-10-19 | in-force | 2026-11-06 | current |

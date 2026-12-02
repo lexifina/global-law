@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-tres-lomas-city-law](https://github.com/lexifina/argentina-tres-lomas-city-law/tree/main) | 201 acts, 201 dated versions from 2017-07-09 to 2026-09-30; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-tres-lomas-city-law](https://github.com/lexifina/argentina-tres-lomas-city-law/tree/main) | 201 acts, 201 dated versions from 2017-07-09 to 2026-09-30; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | pending-change |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-mar-chiquita-city-law](https://github.com/lexifina/argentina-mar-chiquita-city-law/tree/main) | 176 acts, 176 dated versions from 2018-06-13 to 2019-12-19; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-mar-chiquita-city-law](https://github.com/lexifina/argentina-mar-chiquita-city-law/tree/main) | 176 acts, 176 dated versions from 2018-06-13 to 2019-12-19; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

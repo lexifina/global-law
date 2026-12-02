@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-callao-law](https://github.com/lexifina/peru-callao-law/tree/main) | 190 acts, 190 dated versions from 2008-03-22 to 2026-10-29; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | stale |
+| `acts` | [peru-callao-law](https://github.com/lexifina/peru-callao-law/tree/main) | 190 acts, 190 dated versions from 2008-03-22 to 2026-10-29; each act as enacted, later changes not applied | as-enacted | 2026-10-31 | pending-change |

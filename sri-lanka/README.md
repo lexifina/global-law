@@ -16,8 +16,8 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `central/acts` | [sri-lanka-central-law](https://github.com/lexifina/sri-lanka-central-law/tree/main) | 5 acts, 5 dated versions from 2014-04-01 to 2018-10-08; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
-| `northern/acts` | [sri-lanka-northern-law](https://github.com/lexifina/sri-lanka-northern-law/tree/main) | 12 acts, 12 dated versions from 2014-11-27 to 2019-02-20; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
-| `uva/acts` | [sri-lanka-uva-law](https://github.com/lexifina/sri-lanka-uva-law/tree/main) | 27 acts, 27 dated versions from 2010-12-02 to 2016-11-09; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `northern/acts` | [sri-lanka-northern-law](https://github.com/lexifina/sri-lanka-northern-law/tree/main) | 12 acts, 12 dated versions from 2014-11-27 to 2019-02-20; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |
+| `uva/acts` | [sri-lanka-uva-law](https://github.com/lexifina/sri-lanka-uva-law/tree/main) | 27 acts, 27 dated versions from 2010-12-02 to 2016-11-09; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |
 
 ## Case law (1)
 

@@ -10,8 +10,8 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [switzerland-graubunden-law](https://github.com/lexifina/switzerland-graubunden-law/tree/main) | 402 acts of Graubünden with every dated version the source gives (985 versions), in force from 1955-10-13 to 2026-11-05 | in-force | 2026-11-05 | current |
-| `bonaduz/acts` | [switzerland-bonaduz-city-law](https://github.com/lexifina/switzerland-bonaduz-city-law/tree/main) | 30 acts, 37 dated versions from 1982-07-01 to 2026-05-01 | in-force | 2026-11-05 | current |
-| `ilanz-glion/acts` | [switzerland-ilanz-glion-city-law](https://github.com/lexifina/switzerland-ilanz-glion-city-law/tree/main) | 62 acts, 88 dated versions from 2013-05-01 to 2026-10-01 | in-force | 2026-11-01 | current |
+| `bonaduz/acts` | [switzerland-bonaduz-city-law](https://github.com/lexifina/switzerland-bonaduz-city-law/tree/main) | 30 acts, 37 dated versions from 1982-07-01 to 2026-05-01 | in-force | 2026-11-05 | pending-change |
+| `ilanz-glion/acts` | [switzerland-ilanz-glion-city-law](https://github.com/lexifina/switzerland-ilanz-glion-city-law/tree/main) | 62 acts, 88 dated versions from 2013-05-01 to 2026-10-01 | in-force | 2026-11-01 | pending-change |
 
 ## Case law (1)
 

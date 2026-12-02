@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-north-kalimantan-law](https://github.com/lexifina/indonesia-north-kalimantan-law/tree/main) | 7 acts, 7 dated versions from 2024-03-19 to 2025-12-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [indonesia-north-kalimantan-law](https://github.com/lexifina/indonesia-north-kalimantan-law/tree/main) | 7 acts, 7 dated versions from 2024-03-19 to 2025-12-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |

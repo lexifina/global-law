@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [vietnam-law](https://github.com/lexifina/vietnam-law/tree/main) | 162 acts, 369 dated versions from 2000-04-01 to 2026-10-01 | in-force | 2026-11-03 | stale |
+| `national/acts` | [vietnam-law](https://github.com/lexifina/vietnam-law/tree/main) | 162 acts, 369 dated versions from 2000-04-01 to 2026-10-01 | in-force | 2026-11-03 | pending-change |
 
 ## Jurisdictions in this folder
 

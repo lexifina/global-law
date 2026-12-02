@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-pinamar-city-law](https://github.com/lexifina/argentina-pinamar-city-law/tree/main) | 204 acts, 204 dated versions from 2017-05-31 to 2026-08-15; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-pinamar-city-law](https://github.com/lexifina/argentina-pinamar-city-law/tree/main) | 204 acts, 204 dated versions from 2017-05-31 to 2026-08-15; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [norway-law](https://github.com/lexifina/norway-law/tree/main) | 4055 acts, 4575 dated versions from 1899-12-16 to 2026-11-02 | in-force | 2026-11-02 | stale |
+| `national/acts` | [norway-law](https://github.com/lexifina/norway-law/tree/main) | 4055 acts, 4575 dated versions from 1899-12-16 to 2026-11-02 | in-force | 2026-11-02 | pending-change |
 
 ## Jurisdictions in this folder
 

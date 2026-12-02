@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-emilia-romagna-law](https://github.com/lexifina/italy-emilia-romagna-law/tree/main) | 636 acts, 820 dated versions from 1971-12-28 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [italy-emilia-romagna-law](https://github.com/lexifina/italy-emilia-romagna-law/tree/main) | 636 acts, 820 dated versions from 1971-12-28 to 2026-10-30 | in-force | 2026-10-30 | pending-change |

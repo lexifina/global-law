@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-cachoeiro-de-itapemirim-city-law](https://github.com/lexifina/brazil-cachoeiro-de-itapemirim-city-law/tree/main) | 174 acts, 174 dated versions from 2007-01-12 to 2020-06-23; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | current |
+| `acts` | [brazil-cachoeiro-de-itapemirim-city-law](https://github.com/lexifina/brazil-cachoeiro-de-itapemirim-city-law/tree/main) | 174 acts, 174 dated versions from 2007-01-12 to 2020-06-23; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | pending-change |

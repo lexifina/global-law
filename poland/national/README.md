@@ -3,10 +3,9 @@
 
 [global-law](../../) / [Poland](../) / Poland: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+15 repositories under this folder (1 legislation, whole country, 14 case law): see [REPOSITORIES.md](REPOSITORIES.md).
 
-## Legislation, whole country (1)
+## More
 
-| Corpus | Repository | Coverage | History | Record to | Freshness |
-| --- | --- | --- | --- | --- | --- |
-| `acts` | [poland-law](https://github.com/lexifina/poland-law/tree/main) | from 1997-10-17 | in-force | 2025-11-24 | current |
+- [REPOSITORIES.md](REPOSITORIES.md): all 15 repositories by kind (1 legislation, whole country, 14 case law), with coverage, history, how far each record runs, freshness and a link to its `main`
+- [JURISDICTIONS.md](JURISDICTIONS.md): the 14 jurisdictions in this folder, each with its own page

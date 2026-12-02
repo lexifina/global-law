@@ -3,11 +3,20 @@
   "level": "national",
   "iso_path": "fi/national",
   "path": "finland/national",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "finland/national/hallinto-oikeudet",
+    "finland/national/hovioikeudet",
+    "finland/national/korkein-hallinto-oikeus",
+    "finland/national/korkein-oikeus",
+    "finland/national/markkinaoikeus",
+    "finland/national/tyotuomioistuin",
+    "finland/national/vakuutusoikeus"
+  ],
   "corpora": [
     "finland/national/acts"
   ],
   "histories": [
+    "in-force",
     "replayed"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/finland/national",
@@ -16,6 +25,41 @@
       "path": "finland/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/finland-law"
+    },
+    {
+      "path": "finland/national/hallinto-oikeudet/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-hallinto-oikeudet-caselaw"
+    },
+    {
+      "path": "finland/national/hovioikeudet/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-hovioikeudet-caselaw"
+    },
+    {
+      "path": "finland/national/korkein-hallinto-oikeus/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-korkein-hallinto-oikeus-caselaw"
+    },
+    {
+      "path": "finland/national/korkein-oikeus/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-korkein-oikeus-caselaw"
+    },
+    {
+      "path": "finland/national/markkinaoikeus/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-markkinaoikeus-caselaw"
+    },
+    {
+      "path": "finland/national/tyotuomioistuin/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-tyotuomioistuin-caselaw"
+    },
+    {
+      "path": "finland/national/vakuutusoikeus/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/finland-vakuutusoikeus-caselaw"
     }
   ]
 }

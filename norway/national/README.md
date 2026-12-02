@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [norway-law](https://github.com/lexifina/norway-law/tree/main) | 4055 acts, 4575 dated versions from 1899-12-16 to 2026-11-02 | in-force | 2026-11-02 | stale |
+| `acts` | [norway-law](https://github.com/lexifina/norway-law/tree/main) | 4055 acts, 4575 dated versions from 1899-12-16 to 2026-11-02 | in-force | 2026-11-02 | pending-change |

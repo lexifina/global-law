@@ -3,10 +3,30 @@
 
 [global-law](../../) / [Germany](../) / Bund (federal law)
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+7 repositories under this folder (1 legislation, whole country, 6 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [germany-law](https://github.com/lexifina/germany-law/tree/main) | from 1949-05-24 | in-force | 2026-10-28 | current |
+
+## Case law (6)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `bag/caselaw` | [germany-bag-caselaw](https://github.com/lexifina/germany-bag-caselaw/tree/main) | 5624 published decisions of the Bundesarbeitsgericht, one file and one commit each, dated the day decided; 52302 citations of federal law linked to germany-law (6940 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2020-08-28 | current |
+| `bfh/caselaw` | [germany-bfh-caselaw](https://github.com/lexifina/germany-bfh-caselaw/tree/main) | 10885 published decisions of the Bundesfinanzhof, one file and one commit each, dated the day decided; 76530 citations of federal law linked to germany-law (25424 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-01-14 | current |
+| `bgh/caselaw` | [germany-bgh-caselaw](https://github.com/lexifina/germany-bgh-caselaw/tree/main) | 113604 published decisions of the Bundesgerichtshof, one file and one commit each, dated the day decided; 527538 citations of federal law linked to germany-law (134291 inside its record). | in-force | 2026-11-11 | current |
+| `bpatg/caselaw` | [germany-bpatg-caselaw](https://github.com/lexifina/germany-bpatg-caselaw/tree/main) | 31203 published decisions of the Bundespatentgericht, one file and one commit each, dated the day decided; 92410 citations of federal law linked to germany-law (19865 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-07-08 | stale |
+| `bverfg/caselaw` | [germany-bverfg-caselaw](https://github.com/lexifina/germany-bverfg-caselaw/tree/main) | 9301 published decisions of the Bundesverfassungsgericht, one file and one commit each, dated the day decided; 78498 citations of federal law linked to germany-law (35787 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2025-09-22 | stale |
+| `bverwg/caselaw` | [germany-bverwg-caselaw](https://github.com/lexifina/germany-bverwg-caselaw/tree/main) | 27200 published decisions of the Bundesverwaltungsgericht, one file and one commit each, dated the day decided; 237740 citations of federal law linked to germany-law (54973 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2024-03-13 | stale |
+
+## Jurisdictions in this folder
+
+- [Bag](bag/) (1 repository)
+- [Bfh](bfh/) (1 repository)
+- [Bgh](bgh/) (1 repository)
+- [Bpatg](bpatg/) (1 repository)
+- [Bverfg](bverfg/) (1 repository)
+- [Bverwg](bverwg/) (1 repository)

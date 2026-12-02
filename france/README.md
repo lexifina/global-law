@@ -25,19 +25,13 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `conseil-constitutionnel/caselaw` | [france-conseil-constitutionnel-caselaw](https://github.com/lexifina/france-conseil-constitutionnel-caselaw/tree/main) | 7423 decisions with text from the DILA base(s) CONSTIT, one file and one commit each, dated the day decided; 19381 citations of law linked to france-law. | in-force | 2026-11-05 | stale |
-| `conseil-d-etat/caselaw` | [france-conseil-d-etat-caselaw](https://github.com/lexifina/france-conseil-d-etat-caselaw/tree/main) | 169656 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 259439 citations of law linked to france-law. | in-force | 2026-11-10 | stale |
-| `cour-de-cassation/caselaw` | [france-cour-de-cassation-caselaw](https://github.com/lexifina/france-cour-de-cassation-caselaw/tree/main) | 530372 decisions with text from the DILA base(s) CASS (decisions published in the Bulletin) and INCA (unpublished decisions), one file and one commit each, dated the day decided; 1222610 citations of law linked to france-law. | in-force | 2026-11-05 | stale |
-| `cours-administratives-d-appel/caselaw` | [france-cours-administratives-d-appel-caselaw](https://github.com/lexifina/france-cours-administratives-d-appel-caselaw/tree/main) | 217534 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 456675 citations of law linked to france-law. | in-force | 2026-11-05 | stale |
-| `cours-d-appel/caselaw` | [france-cours-d-appel-caselaw](https://github.com/lexifina/france-cours-d-appel-caselaw/tree/main) | 72929 decisions with text from the DILA base(s) CAPP (decisions of the cours d'appel and of first-instance courts), one file and one commit each, dated the day decided; 262520 citations of law linked to france-law. | in-force | 2026-11-05 | stale |
-| `tribunaux-administratifs/caselaw` | [france-tribunaux-administratifs-caselaw](https://github.com/lexifina/france-tribunaux-administratifs-caselaw/tree/main) | 175843 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 675632 citations of law linked to france-law. | in-force | 2026-11-10 | stale |
+| `national/conseil-constitutionnel/caselaw` | [france-conseil-constitutionnel-caselaw](https://github.com/lexifina/france-conseil-constitutionnel-caselaw/tree/main) | 7423 decisions with text from the DILA base(s) CONSTIT, one file and one commit each, dated the day decided; 19381 citations of law linked to france-law. | in-force | 2026-11-05 | stale |
+| `national/conseil-d-etat/caselaw` | [france-conseil-d-etat-caselaw](https://github.com/lexifina/france-conseil-d-etat-caselaw/tree/main) | 169656 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 259439 citations of law linked to france-law. | in-force | 2026-11-10 | stale |
+| `national/cour-de-cassation/caselaw` | [france-cour-de-cassation-caselaw](https://github.com/lexifina/france-cour-de-cassation-caselaw/tree/main) | 530372 decisions with text from the DILA base(s) CASS (decisions published in the Bulletin) and INCA (unpublished decisions), one file and one commit each, dated the day decided; 1222610 citations of law linked to france-law. | in-force | 2026-11-05 | stale |
+| `national/cours-administratives-d-appel/caselaw` | [france-cours-administratives-d-appel-caselaw](https://github.com/lexifina/france-cours-administratives-d-appel-caselaw/tree/main) | 217534 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 456675 citations of law linked to france-law. | in-force | 2026-11-05 | stale |
+| `national/cours-d-appel/caselaw` | [france-cours-d-appel-caselaw](https://github.com/lexifina/france-cours-d-appel-caselaw/tree/main) | 72929 decisions with text from the DILA base(s) CAPP (decisions of the cours d'appel and of first-instance courts), one file and one commit each, dated the day decided; 262520 citations of law linked to france-law. | in-force | 2026-11-05 | stale |
+| `national/tribunaux-administratifs/caselaw` | [france-tribunaux-administratifs-caselaw](https://github.com/lexifina/france-tribunaux-administratifs-caselaw/tree/main) | 175843 decisions with text from the DILA base(s) JADE, one file and one commit each, dated the day decided; 675632 citations of law linked to france-law. | in-force | 2026-11-10 | stale |
 
 ## Jurisdictions in this folder
 
-- [Conseil Constitutionnel](conseil-constitutionnel/) (1 repository)
-- [Conseil D Etat](conseil-d-etat/) (1 repository)
-- [Cour De Cassation](cour-de-cassation/) (1 repository)
-- [Cours Administratives D Appel](cours-administratives-d-appel/) (1 repository)
-- [Cours D Appel](cours-d-appel/) (1 repository)
-- [France: national law](national/) (1 repository)
-- [Tribunaux Administratifs](tribunaux-administratifs/) (1 repository)
+- [France: national law](national/) (7 repositories)

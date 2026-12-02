@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [germany-bremen-law](https://github.com/lexifina/germany-bremen-law/tree/main) | 681 acts, 3412 dated versions from 1945-09-19 to 2026-10-23 | in-force | 2026-10-30 | current |
+| `acts` | [germany-bremen-law](https://github.com/lexifina/germany-bremen-law/tree/main) | 681 acts, 3412 dated versions from 1945-09-19 to 2026-10-23 | in-force | 2026-10-30 | pending-change |

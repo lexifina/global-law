@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-castile-la-mancha-law](https://github.com/lexifina/spain-castile-la-mancha-law/tree/main) | 161 acts, 347 dated versions from 1982-08-17 to 2026-01-01 | in-force | 2026-10-30 | current |
+| `acts` | [spain-castile-la-mancha-law](https://github.com/lexifina/spain-castile-la-mancha-law/tree/main) | 161 acts, 347 dated versions from 1982-08-17 to 2026-01-01 | in-force | 2026-10-30 | pending-change |

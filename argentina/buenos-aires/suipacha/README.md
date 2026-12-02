@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-suipacha-city-law](https://github.com/lexifina/argentina-suipacha-city-law/tree/main) | 199 acts, 199 dated versions from 2017-07-26 to 2026-08-06; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-suipacha-city-law](https://github.com/lexifina/argentina-suipacha-city-law/tree/main) | 199 acts, 199 dated versions from 2017-07-26 to 2026-08-06; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | pending-change |

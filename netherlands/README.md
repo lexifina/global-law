@@ -15,7 +15,10 @@ Strong coverage: netherlands-law holds every regulation in the Basiswettenbestan
 
 Shares are of what exists, not of what each repository says it holds; estimates are marked, with their method in [data/completeness.json](../data/completeness.json).
 
+## Jurisdictions in this folder
+
+- [Netherlands: national law](national/) (18 repositories)
+
 ## More
 
 - [REPOSITORIES.md](REPOSITORIES.md): all 18 repositories by kind (1 legislation, whole country, 17 case law), with coverage, history, how far each record runs, freshness and a link to its `main`
-- [JURISDICTIONS.md](JURISDICTIONS.md): the 18 jurisdictions in this folder, each with its own page

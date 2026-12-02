@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [sierra-leone-law](https://github.com/lexifina/sierra-leone-law/tree/main) | 7 acts, 7 dated versions from 2019-06-27 to 2023-05-11; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | stale |
+| `acts` | [sierra-leone-law](https://github.com/lexifina/sierra-leone-law/tree/main) | 7 acts, 7 dated versions from 2019-06-27 to 2023-05-11; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | pending-change |
 
 ## Case law (1)
 

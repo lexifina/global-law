@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-cacoal-city-law](https://github.com/lexifina/brazil-cacoal-city-law/tree/main) | 929 acts, 929 dated versions from 2020-04-07 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-cacoal-city-law](https://github.com/lexifina/brazil-cacoal-city-law/tree/main) | 929 acts, 929 dated versions from 2020-04-07 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-mar-del-plata-city-law](https://github.com/lexifina/argentina-mar-del-plata-city-law/tree/main) | 323 acts, 323 dated versions from 2019-06-02 to 2024-03-01; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-mar-del-plata-city-law](https://github.com/lexifina/argentina-mar-del-plata-city-law/tree/main) | 323 acts, 323 dated versions from 2019-06-02 to 2024-03-01; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | pending-change |

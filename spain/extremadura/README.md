@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [spain-extremadura-law](https://github.com/lexifina/spain-extremadura-law/tree/main) | 184 acts, 388 dated versions from 1985-02-20 to 2026-09-21 | in-force | 2026-10-30 | current |
+| `acts` | [spain-extremadura-law](https://github.com/lexifina/spain-extremadura-law/tree/main) | 184 acts, 388 dated versions from 1985-02-20 to 2026-09-21 | in-force | 2026-10-30 | pending-change |

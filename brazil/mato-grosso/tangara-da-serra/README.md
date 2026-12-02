@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-tangara-da-serra-city-law](https://github.com/lexifina/brazil-tangara-da-serra-city-law/tree/main) | 9 acts, 9 dated versions from 2025-01-23 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-tangara-da-serra-city-law](https://github.com/lexifina/brazil-tangara-da-serra-city-law/tree/main) | 9 acts, 9 dated versions from 2025-01-23 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
