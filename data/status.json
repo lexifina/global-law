@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T19:30:21Z",
+ "generated": "2026-12-02T19:31:43Z",
  "updates": "running",
- "last_pass": "2026-12-02T19:30:21Z",
+ "last_pass": "2026-12-02T19:31:43Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T19:30:21Z",
- "last_published": "2026-12-02T19:30:21Z",
+ "last_successful_pass": "2026-12-02T19:31:43Z",
+ "last_published": "2026-12-02T19:31:43Z",
  "published_last_24h": {
-  "commits": 1382,
+  "commits": 1384,
   "corpora_moved": 172,
   "corpora_added": 92
  },
@@ -21,7 +21,6 @@
   "italy-lombardy-law",
   "mexico-mexico-city-law",
   "montenegro-law",
-  "nigeria-ebonyi-law",
   "peru-pasco-law",
   "poland-sady-administracyjne-caselaw",
   "sierra-leone-law",
@@ -43,7 +42,6 @@
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
-  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
@@ -98,11 +96,6 @@
   },
   {
    "corpus": "montenegro-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "nigeria-ebonyi-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -212,11 +205,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-york-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-north-carolina-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -268,8 +256,8 @@
   }
  ],
  "freshness": {
-  "current": 546,
-  "pending-change": 51,
+  "current": 548,
+  "pending-change": 49,
   "stale": 399,
   "unverified": 94,
   "source-unavailable": 1
