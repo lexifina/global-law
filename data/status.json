@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T13:22:54Z",
+ "generated": "2026-12-02T13:23:32Z",
  "updates": "running",
- "last_pass": "2026-12-02T13:22:54Z",
+ "last_pass": "2026-12-02T13:23:32Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T13:22:54Z",
- "last_published": "2026-12-02T13:22:54Z",
+ "last_successful_pass": "2026-12-02T13:23:32Z",
+ "last_published": "2026-12-02T13:23:32Z",
  "published_last_24h": {
-  "commits": 894,
-  "corpora_moved": 169,
+  "commits": 897,
+  "corpora_moved": 167,
   "corpora_added": 87
  },
  "held_back": [
@@ -17,7 +17,6 @@
   "bahamas-law",
   "bahrain-law",
   "bolivia-law",
-  "brazil-stj-segunda-secao-caselaw",
   "burkina-faso-law",
   "cambodia-law-caselaw",
   "dominican-republic-law-caselaw",
@@ -105,11 +104,6 @@
   {
    "corpus": "bolivia-law",
    "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "brazil-stj-segunda-secao-caselaw",
-   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -425,8 +419,8 @@
  ],
  "freshness": {
   "current": 471,
-  "pending-change": 67,
-  "stale": 452,
+  "pending-change": 66,
+  "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
  },
