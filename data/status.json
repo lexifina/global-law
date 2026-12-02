@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T13:16:23Z",
+ "generated": "2026-12-02T13:18:36Z",
  "updates": "running",
- "last_pass": "2026-12-02T13:16:23Z",
+ "last_pass": "2026-12-02T13:18:36Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T13:16:23Z",
- "last_published": "2026-12-02T13:16:23Z",
+ "last_successful_pass": "2026-12-02T13:18:36Z",
+ "last_published": "2026-12-02T13:18:36Z",
  "published_last_24h": {
-  "commits": 858,
-  "corpora_moved": 153,
+  "commits": 866,
+  "corpora_moved": 152,
   "corpora_added": 75
  },
  "held_back": [
@@ -18,11 +18,9 @@
   "bahamas-law",
   "bahamas-law-caselaw",
   "bahrain-law",
-  "bermuda-law-caselaw",
   "bolivia-law",
   "brazil-stj-monocraticas-corte-especial-2021-2023-caselaw",
   "brazil-stj-monocraticas-segunda-secao-2024-2026-caselaw",
-  "brazil-stj-monocraticas-terceira-secao-2021-2023-caselaw",
   "brazil-stj-monocraticas-terceira-secao-2024-2026-caselaw",
   "brazil-stj-primeira-secao-caselaw",
   "brazil-stj-segunda-secao-caselaw",
@@ -30,7 +28,6 @@
   "british-virgin-islands-law-caselaw",
   "burkina-faso-law",
   "cambodia-law-caselaw",
-  "cameroon-law-caselaw",
   "central-african-republic-law-caselaw",
   "chad-law-caselaw",
   "comoros-law-caselaw",
@@ -57,11 +54,8 @@
   "lebanon-law",
   "liberia-law-caselaw",
   "libya-law-caselaw",
-  "madagascar-law-caselaw",
-  "malawi-law-caselaw",
   "mali-law-caselaw",
   "marshall-islands-caselaw",
-  "nepal-law-caselaw",
   "new-zealand-law-caselaw",
   "nicaragua-law-caselaw",
   "nigeria-law",
@@ -69,7 +63,6 @@
   "poland-sady-administracyjne-caselaw",
   "qatar-law",
   "rwanda-law-caselaw",
-  "saint-kitts-and-nevis-law-caselaw",
   "saint-vincent-and-the-grenadines-law-caselaw",
   "saudi-arabia-law",
   "senegal-caselaw",
@@ -155,11 +148,6 @@
    "since": "2026-11-26"
   },
   {
-   "corpus": "bermuda-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "bolivia-law",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -171,11 +159,6 @@
   },
   {
    "corpus": "brazil-stj-monocraticas-segunda-secao-2024-2026-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "brazil-stj-monocraticas-terceira-secao-2021-2023-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -211,11 +194,6 @@
   },
   {
    "corpus": "cambodia-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "cameroon-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -350,16 +328,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "madagascar-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "malawi-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "mali-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -367,11 +335,6 @@
   {
    "corpus": "marshall-islands-caselaw",
    "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "nepal-law-caselaw",
-   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -406,11 +369,6 @@
   },
   {
    "corpus": "rwanda-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "saint-kitts-and-nevis-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -677,8 +635,8 @@
  ],
  "freshness": {
   "current": 467,
-  "pending-change": 77,
-  "stale": 447,
+  "pending-change": 76,
+  "stale": 448,
   "unverified": 13,
   "source-unavailable": 1
  },
