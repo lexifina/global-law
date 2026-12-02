@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T03:14:43Z",
+ "generated": "2026-12-02T03:15:27Z",
  "updates": "running",
- "last_pass": "2026-12-02T03:14:43Z",
+ "last_pass": "2026-12-02T03:15:27Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T03:14:43Z",
- "last_published": "2026-12-02T03:14:43Z",
+ "last_successful_pass": "2026-12-02T03:15:27Z",
+ "last_published": "2026-12-02T03:15:27Z",
  "published_last_24h": {
-  "commits": 657,
-  "corpora_moved": 125,
+  "commits": 671,
+  "corpora_moved": 114,
   "corpora_added": 7
  },
  "held_back": [
@@ -130,22 +130,17 @@
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
   "united-states-delaware-session-laws-law",
-  "united-states-district-of-columbia-law",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
-  "united-states-florida-law",
   "united-states-florida-regulations-law",
   "united-states-florida-session-laws-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
-  "united-states-hawaii-law",
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
-  "united-states-maine-law",
   "united-states-missouri-law",
   "united-states-new-jersey-constitution-law",
-  "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
@@ -758,11 +753,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-district-of-columbia-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-district-of-columbia-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -771,11 +761,6 @@
    "corpus": "united-states-district-of-columbia-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-florida-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-florida-regulations-law",
@@ -798,11 +783,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-hawaii-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-indiana-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -818,11 +798,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-maine-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-missouri-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -831,11 +806,6 @@
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-new-jersey-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
@@ -934,8 +904,8 @@
   }
  ],
  "freshness": {
-  "current": 463,
-  "pending-change": 74,
+  "current": 466,
+  "pending-change": 71,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
