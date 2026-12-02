@@ -10,7 +10,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [brazil-alagoas-law](https://github.com/lexifina/brazil-alagoas-law/tree/main) | 37 acts, 38 dated versions from 1991-07-19 to 2026-05-22 | in-force | 2026-11-06 | current |
-| `maceio/acts` | [brazil-maceio-city-law](https://github.com/lexifina/brazil-maceio-city-law/tree/main) | 425 acts, 425 dated versions from 2018-10-25 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `maceio/acts` | [brazil-maceio-city-law](https://github.com/lexifina/brazil-maceio-city-law/tree/main) | 425 acts, 425 dated versions from 2018-10-25 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-rivadavia-city-law](https://github.com/lexifina/argentina-rivadavia-city-law/tree/main) | 202 acts, 202 dated versions from 2017-07-30 to 2026-08-02; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-rivadavia-city-law](https://github.com/lexifina/argentina-rivadavia-city-law/tree/main) | 202 acts, 202 dated versions from 2017-07-30 to 2026-08-02; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

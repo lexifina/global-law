@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-patagones-city-law](https://github.com/lexifina/argentina-patagones-city-law/tree/main) | 231 acts, 231 dated versions from 2024-11-08 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-patagones-city-law](https://github.com/lexifina/argentina-patagones-city-law/tree/main) | 231 acts, 231 dated versions from 2024-11-08 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

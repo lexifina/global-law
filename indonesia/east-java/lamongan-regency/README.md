@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-lamongan-regency-law](https://github.com/lexifina/indonesia-lamongan-regency-law/tree/main) | 19 acts, 19 dated versions from 2015-03-10 to 2026-04-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [indonesia-lamongan-regency-law](https://github.com/lexifina/indonesia-lamongan-regency-law/tree/main) | 19 acts, 19 dated versions from 2015-03-10 to 2026-04-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

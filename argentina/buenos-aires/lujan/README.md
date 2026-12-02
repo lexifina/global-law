@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-lujan-city-law](https://github.com/lexifina/argentina-lujan-city-law/tree/main) | 199 acts, 200 dated versions from 2020-09-18 to 2026-09-23 | in-force | 2026-11-01 | current |
+| `acts` | [argentina-lujan-city-law](https://github.com/lexifina/argentina-lujan-city-law/tree/main) | 199 acts, 200 dated versions from 2020-09-18 to 2026-09-23 | in-force | 2026-11-01 | stale |

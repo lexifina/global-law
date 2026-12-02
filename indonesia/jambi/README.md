@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `jambi/acts` | [indonesia-jambi-city-law](https://github.com/lexifina/indonesia-jambi-city-law/tree/main) | 31 acts, 31 dated versions from 2015-11-02 to 2025-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `jambi/acts` | [indonesia-jambi-city-law](https://github.com/lexifina/indonesia-jambi-city-law/tree/main) | 31 acts, 31 dated versions from 2015-11-02 to 2025-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
 
 ## Jurisdictions in this folder
 

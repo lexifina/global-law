@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-makassar-city-law](https://github.com/lexifina/indonesia-makassar-city-law/tree/main) | 36 acts, 36 dated versions from 2001-10-13 to 2026-08-06; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [indonesia-makassar-city-law](https://github.com/lexifina/indonesia-makassar-city-law/tree/main) | 36 acts, 36 dated versions from 2001-10-13 to 2026-08-06; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

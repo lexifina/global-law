@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-coronel-suarez-city-law](https://github.com/lexifina/argentina-coronel-suarez-city-law/tree/main) | 203 acts, 203 dated versions from 2019-07-26 to 2026-10-24; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-coronel-suarez-city-law](https://github.com/lexifina/argentina-coronel-suarez-city-law/tree/main) | 203 acts, 203 dated versions from 2019-07-26 to 2026-10-24; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

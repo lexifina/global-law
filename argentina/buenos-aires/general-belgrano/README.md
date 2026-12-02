@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-general-belgrano-city-law](https://github.com/lexifina/argentina-general-belgrano-city-law/tree/main) | 198 acts, 198 dated versions from 2018-05-27 to 2026-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-general-belgrano-city-law](https://github.com/lexifina/argentina-general-belgrano-city-law/tree/main) | 198 acts, 198 dated versions from 2018-05-27 to 2026-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

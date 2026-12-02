@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-northern-mariana-islands-law](https://github.com/lexifina/united-states-northern-mariana-islands-law/tree/main) | 3,407 dated versions of 9,514 files from 1974-07-15 to 2026-11-30: constitution 26 files; code 7,195 files; session laws 1,825 files, 1995-2026; administrative code 292 files; register 136 files, 2013-2026; court rules 40 files | current-only | 2026-11-30 | stale |
+| `acts` | [united-states-northern-mariana-islands-law](https://github.com/lexifina/united-states-northern-mariana-islands-law/tree/main) | 3,407 dated versions of 9,514 files from 1974-07-15 to 2026-11-30: constitution 26 files; code 7,195 files; session laws 1,825 files, 1995-2026; administrative code 292 files; register 136 files, 2013-2026; court rules 40 files | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-northern-mariana-islands-caselaw](https://github.com/lexifina/united-states-northern-mariana-islands-caselaw/tree/main) | 362 published decisions, one file each, dated the day decided: 362 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 8 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-northern-mariana-islands-caselaw](https://github.com/lexifina/united-states-northern-mariana-islands-caselaw/tree/main) | 362 published decisions, one file each, dated the day decided: 362 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 8 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |

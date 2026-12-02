@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-arizona-law](https://github.com/lexifina/united-states-arizona-law/tree/main) | 9,676 dated versions of 35,153 files from 1971-02-01 to 2026-12-01: constitution 353 files; code 25,911 files; session laws 2,574 files, 2018-2026; administrative code 355 files; register 2 files, 2007-2010; court rules 609 files; city codes (2 cities) 5,349 files | current-only | 2026-12-01 | unverified |
+| `acts` | [united-states-arizona-law](https://github.com/lexifina/united-states-arizona-law/tree/main) | 9,676 dated versions of 35,153 files from 1971-02-01 to 2026-12-01: constitution 353 files; code 25,911 files; session laws 2,574 files, 2018-2026; administrative code 355 files; register 2 files, 2007-2010; court rules 609 files; city codes (2 cities) 5,349 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-arrecifes-city-law](https://github.com/lexifina/argentina-arrecifes-city-law/tree/main) | 206 acts, 206 dated versions from 2018-01-05 to 2026-08-27; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-arrecifes-city-law](https://github.com/lexifina/argentina-arrecifes-city-law/tree/main) | 206 acts, 206 dated versions from 2018-01-05 to 2026-08-27; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-tulungagung-regency-law](https://github.com/lexifina/indonesia-tulungagung-regency-law/tree/main) | 45 acts, 45 dated versions from 2009-09-29 to 2023-01-31; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [indonesia-tulungagung-regency-law](https://github.com/lexifina/indonesia-tulungagung-regency-law/tree/main) | 45 acts, 45 dated versions from 2009-09-29 to 2023-01-31; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

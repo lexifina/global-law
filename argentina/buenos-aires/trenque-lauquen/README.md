@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-trenque-lauquen-city-law](https://github.com/lexifina/argentina-trenque-lauquen-city-law/tree/main) | 217 acts, 217 dated versions from 2018-08-26 to 2026-07-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-trenque-lauquen-city-law](https://github.com/lexifina/argentina-trenque-lauquen-city-law/tree/main) | 217 acts, 217 dated versions from 2018-08-26 to 2026-07-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

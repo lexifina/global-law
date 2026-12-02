@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-puerto-rico-law](https://github.com/lexifina/united-states-puerto-rico-law/tree/main) | 14,300 dated versions of 14,276 files from 1895-05-10 to 2026-12-01: constitution 11 files; code 3 files; session laws 6,726 files, 1895-2026; administrative code 706 files; register 248 files, 1957-2026; court rules 23 files; city codes (1 city) 6,559 files | in-force | 2026-12-01 | – |
+| `acts` | [united-states-puerto-rico-law](https://github.com/lexifina/united-states-puerto-rico-law/tree/main) | 14,300 dated versions of 14,276 files from 1895-05-10 to 2026-12-01: constitution 11 files; code 3 files; session laws 6,726 files, 1895-2026; administrative code 706 files; register 248 files, 1957-2026; court rules 23 files; city codes (1 city) 6,559 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

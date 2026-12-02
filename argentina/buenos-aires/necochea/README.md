@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-necochea-city-law](https://github.com/lexifina/argentina-necochea-city-law/tree/main) | 2 acts, 2 dated versions from 2025-02-16 to 2026-06-14; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-necochea-city-law](https://github.com/lexifina/argentina-necochea-city-law/tree/main) | 2 acts, 2 dated versions from 2025-02-16 to 2026-06-14; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

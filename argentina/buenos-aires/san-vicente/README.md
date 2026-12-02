@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-san-vicente-city-law](https://github.com/lexifina/argentina-san-vicente-city-law/tree/main) | 114 acts, 115 dated versions from 2022-01-01 to 2026-10-24 | in-force | 2026-11-01 | current |
+| `acts` | [argentina-san-vicente-city-law](https://github.com/lexifina/argentina-san-vicente-city-law/tree/main) | 114 acts, 115 dated versions from 2022-01-01 to 2026-10-24 | in-force | 2026-11-01 | stale |

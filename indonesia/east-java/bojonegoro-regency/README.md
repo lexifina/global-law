@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-bojonegoro-regency-law](https://github.com/lexifina/indonesia-bojonegoro-regency-law/tree/main) | 3 acts, 3 dated versions from 2019-09-06 to 2020-11-20; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [indonesia-bojonegoro-regency-law](https://github.com/lexifina/indonesia-bojonegoro-regency-law/tree/main) | 3 acts, 3 dated versions from 2019-09-06 to 2020-11-20; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `statutes` | [united-states-district-of-columbia-law](https://github.com/lexifina/united-states-district-of-columbia-law/tree/main) | 7,505 dated versions of 30,049 files from 1981-10-09 to 2026-12-01: code 24,401 files; session laws 2,604 files, 2015-2026; administrative code 1,926 files; register 1,062 files, 2017-2026; court rules 56 files | in-force | 2026-12-01 | unverified |
+| `statutes` | [united-states-district-of-columbia-law](https://github.com/lexifina/united-states-district-of-columbia-law/tree/main) | 7,505 dated versions of 30,049 files from 1981-10-09 to 2026-12-01: code 24,401 files; session laws 2,604 files, 2015-2026; administrative code 1,926 files; register 1,062 files, 2017-2026; court rules 56 files | in-force | 2026-12-01 | current |
 
 ## Case law (1)
 

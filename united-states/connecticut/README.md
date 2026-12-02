@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-connecticut-caselaw](https://github.com/lexifina/united-states-connecticut-caselaw/tree/main) | 33787 published decisions, one file each, dated the day decided: 32631 with their opinion text and 1156 with CAP head matter only (CAP holds no opinion text for them); 205 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-connecticut-caselaw](https://github.com/lexifina/united-states-connecticut-caselaw/tree/main) | 33787 published decisions, one file each, dated the day decided: 32631 with their opinion text and 1156 with CAP head matter only (CAP holds no opinion text for them); 205 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |

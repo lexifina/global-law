@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-kansas-caselaw](https://github.com/lexifina/united-states-kansas-caselaw/tree/main) | 41164 published decisions, one file each, dated the day decided: 41149 with their opinion text and 15 with CAP head matter only (CAP holds no opinion text for them); 151 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-kansas-caselaw](https://github.com/lexifina/united-states-kansas-caselaw/tree/main) | 41164 published decisions, one file each, dated the day decided: 41149 with their opinion text and 15 with CAP head matter only (CAP holds no opinion text for them); 151 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |

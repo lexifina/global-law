@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-new-mexico-law](https://github.com/lexifina/united-states-new-mexico-law/tree/main) | 9,002 dated versions of 8,881 files from 1911-01-21 to 2026-11-30: constitution 268 files; code 81 files; session laws 5,751 files, 1990-2026; administrative code 464 files; register 1,148 files, 2002-2026; court rules 42 files; city codes (1 city) 1,127 files | in-force | 2026-11-30 | – |
+| `acts` | [united-states-new-mexico-law](https://github.com/lexifina/united-states-new-mexico-law/tree/main) | 9,002 dated versions of 8,881 files from 1911-01-21 to 2026-11-30: constitution 268 files; code 81 files; session laws 5,751 files, 1990-2026; administrative code 464 files; register 1,148 files, 2002-2026; court rules 42 files; city codes (1 city) 1,127 files | in-force | 2026-11-30 | current |
 
 ## Case law (1)
 

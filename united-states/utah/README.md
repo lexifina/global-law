@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `statutes` | [united-states-utah-law](https://github.com/lexifina/united-states-utah-law/tree/main) | 8,332 dated versions of 36,221 files from 1986-12-31 to 2026-11-30: constitution 208 files; code 28,391 files; session laws 4,037 files, 2014-2026; administrative code 2,332 files; register 772 files, 2000-2026; court rules 481 files | in-force | 2026-11-30 | unverified |
+| `statutes` | [united-states-utah-law](https://github.com/lexifina/united-states-utah-law/tree/main) | 8,332 dated versions of 36,221 files from 1986-12-31 to 2026-11-30: constitution 208 files; code 28,391 files; session laws 4,037 files, 2014-2026; administrative code 2,332 files; register 772 files, 2000-2026; court rules 481 files | in-force | 2026-11-30 | pending-change |
 
 ## Case law (1)
 

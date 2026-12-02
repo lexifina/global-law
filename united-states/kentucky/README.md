@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-kentucky-law](https://github.com/lexifina/united-states-kentucky-law/tree/main) | 21,190 dated versions of 58,169 files from 1942-10-01 to 2026-11-30: constitution 299 files; code 37,163 files; session laws 5,827 files, 1998-2026; administrative code 10,714 files; register 175 files, 2010-2026; city codes (1 city) 3,991 files | current-only | 2026-11-30 | current |
+| `acts` | [united-states-kentucky-law](https://github.com/lexifina/united-states-kentucky-law/tree/main) | 21,190 dated versions of 58,169 files from 1942-10-01 to 2026-11-30: constitution 299 files; code 37,163 files; session laws 5,827 files, 1998-2026; administrative code 10,714 files; register 175 files, 2010-2026; city codes (1 city) 3,991 files | current-only | 2026-11-30 | pending-change |
 
 ## Case law (1)
 

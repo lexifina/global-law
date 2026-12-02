@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-general-viamonte-city-law](https://github.com/lexifina/argentina-general-viamonte-city-law/tree/main) | 72 acts, 72 dated versions from 2017-05-07 to 2018-12-16; current text only, as the publisher gave it | current-only | 2026-11-01 | current |
+| `acts` | [argentina-general-viamonte-city-law](https://github.com/lexifina/argentina-general-viamonte-city-law/tree/main) | 72 acts, 72 dated versions from 2017-05-07 to 2018-12-16; current text only, as the publisher gave it | current-only | 2026-11-01 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-villarino-city-law](https://github.com/lexifina/argentina-villarino-city-law/tree/main) | 221 acts, 221 dated versions from 2019-01-30 to 2026-10-31; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-villarino-city-law](https://github.com/lexifina/argentina-villarino-city-law/tree/main) | 221 acts, 221 dated versions from 2019-01-30 to 2026-10-31; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

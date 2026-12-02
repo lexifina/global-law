@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [nigeria-anambra-law](https://github.com/lexifina/nigeria-anambra-law/tree/main) | 1 acts, 1 dated versions from 2025-01-17 to 2025-01-17; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [nigeria-anambra-law](https://github.com/lexifina/nigeria-anambra-law/tree/main) | 1 acts, 1 dated versions from 2025-01-17 to 2025-01-17; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

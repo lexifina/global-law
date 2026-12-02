@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-mercedes-city-law](https://github.com/lexifina/argentina-mercedes-city-law/tree/main) | 196 acts, 196 dated versions from 2020-02-02 to 2026-10-24; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-mercedes-city-law](https://github.com/lexifina/argentina-mercedes-city-law/tree/main) | 196 acts, 196 dated versions from 2020-02-02 to 2026-10-24; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

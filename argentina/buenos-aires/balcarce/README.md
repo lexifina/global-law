@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-balcarce-city-law](https://github.com/lexifina/argentina-balcarce-city-law/tree/main) | 197 acts, 197 dated versions from 2019-09-26 to 2026-09-30; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-balcarce-city-law](https://github.com/lexifina/argentina-balcarce-city-law/tree/main) | 197 acts, 197 dated versions from 2019-09-26 to 2026-09-30; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

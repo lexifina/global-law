@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-arkansas-law](https://github.com/lexifina/united-states-arkansas-law/tree/main) | 25,740 dated versions of 26,025 files from 1874-10-30 to 2026-11-30: constitution 21 files; code 1,255 files; session laws 23,377 files, 1991-2026; administrative code 1,026 files; register 10 files, 2025-2026; court rules 23 files; city codes (1 city) 12 files; catalogue 301 files | current-only | 2026-11-30 | stale |
+| `acts` | [united-states-arkansas-law](https://github.com/lexifina/united-states-arkansas-law/tree/main) | 25,740 dated versions of 26,025 files from 1874-10-30 to 2026-11-30: constitution 21 files; code 1,255 files; session laws 23,377 files, 1991-2026; administrative code 1,026 files; register 10 files, 2025-2026; court rules 23 files; city codes (1 city) 12 files; catalogue 301 files | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 

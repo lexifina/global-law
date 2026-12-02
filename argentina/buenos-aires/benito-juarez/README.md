@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-benito-juarez-city-law](https://github.com/lexifina/argentina-benito-juarez-city-law/tree/main) | 201 acts, 201 dated versions from 2019-01-25 to 2026-10-24; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-benito-juarez-city-law](https://github.com/lexifina/argentina-benito-juarez-city-law/tree/main) | 201 acts, 201 dated versions from 2019-01-25 to 2026-10-24; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

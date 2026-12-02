@@ -22,6 +22,6 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `court-rules` | [united-states-federal-rules-law](https://github.com/lexifina/united-states-federal-rules-law/tree/main) | 491 dated versions of 491 files dated 2025-12-01: court rules 491 files | current-only | 2025-12-01 | – |
-| `federal-register` | [united-states-federal-register-law](https://github.com/lexifina/united-states-federal-register-law/tree/main) | 128,452 dated versions of 128,422 files from 1955-03-13 to 2026-12-01: register 119,255 files, 1955-2026; executive orders 9,167 files | in-force | 2026-12-01 | – |
-| `statutes-at-large` | [united-states-congress-law](https://github.com/lexifina/united-states-congress-law/tree/main) | 102,767 dated versions of 86,884 files from 1789-06-01 to 2026-11-10: session laws 86,884 files, 1789-2026 | in-force | 2026-11-10 | – |
+| `court-rules` | [united-states-federal-rules-law](https://github.com/lexifina/united-states-federal-rules-law/tree/main) | 491 dated versions of 491 files dated 2025-12-01: court rules 491 files | current-only | 2025-12-01 | current |
+| `federal-register` | [united-states-federal-register-law](https://github.com/lexifina/united-states-federal-register-law/tree/main) | 128,452 dated versions of 128,422 files from 1955-03-13 to 2026-12-01: register 119,255 files, 1955-2026; executive orders 9,167 files | in-force | 2026-12-01 | current |
+| `statutes-at-large` | [united-states-congress-law](https://github.com/lexifina/united-states-congress-law/tree/main) | 102,767 dated versions of 86,884 files from 1789-06-01 to 2026-11-10: session laws 86,884 files, 1789-2026 | in-force | 2026-11-10 | current |

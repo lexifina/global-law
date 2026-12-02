@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-bolivar-city-law](https://github.com/lexifina/argentina-bolivar-city-law/tree/main) | 60 acts, 60 dated versions from 2016-10-18 to 2018-02-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-bolivar-city-law](https://github.com/lexifina/argentina-bolivar-city-law/tree/main) | 60 acts, 60 dated versions from 2016-10-18 to 2018-02-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

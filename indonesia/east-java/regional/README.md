@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-east-java-law](https://github.com/lexifina/indonesia-east-java-law/tree/main) | 80 acts, 80 dated versions from 2003-04-22 to 2018-09-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [indonesia-east-java-law](https://github.com/lexifina/indonesia-east-java-law/tree/main) | 80 acts, 80 dated versions from 2003-04-22 to 2018-09-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

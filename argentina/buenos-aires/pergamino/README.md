@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-pergamino-city-law](https://github.com/lexifina/argentina-pergamino-city-law/tree/main) | 151 acts, 151 dated versions from 2023-12-31 to 2026-10-25; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-pergamino-city-law](https://github.com/lexifina/argentina-pergamino-city-law/tree/main) | 151 acts, 151 dated versions from 2023-12-31 to 2026-10-25; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

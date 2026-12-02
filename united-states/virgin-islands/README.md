@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-virgin-islands-law](https://github.com/lexifina/united-states-virgin-islands-law/tree/main) | 7 dated versions of 7 files from 2024-05-04 to 2026-11-30: administrative code 4 files; court rules 1 file; executive orders 2 files | current-only | 2026-11-30 | – |
+| `acts` | [united-states-virgin-islands-law](https://github.com/lexifina/united-states-virgin-islands-law/tree/main) | 7 dated versions of 7 files from 2024-05-04 to 2026-11-30: administrative code 4 files; court rules 1 file; executive orders 2 files | current-only | 2026-11-30 | current |
 
 ## Case law (1)
 

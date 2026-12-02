@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-maceio-city-law](https://github.com/lexifina/brazil-maceio-city-law/tree/main) | 425 acts, 425 dated versions from 2018-10-25 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [brazil-maceio-city-law](https://github.com/lexifina/brazil-maceio-city-law/tree/main) | 425 acts, 425 dated versions from 2018-10-25 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

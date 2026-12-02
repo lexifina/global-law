@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `statutes` | [united-states-indiana-law](https://github.com/lexifina/united-states-indiana-law/tree/main) | 11,838 dated versions of 98,608 files from 1851-11-01 to 2026-11-16: constitution 18 files; code 88,915 files; session laws 1,056 files, 2017-2025; administrative code 355 files; court rules 735 files; city codes (1 city) 7,529 files | in-force | 2026-11-16 | unverified |
+| `statutes` | [united-states-indiana-law](https://github.com/lexifina/united-states-indiana-law/tree/main) | 11,838 dated versions of 98,608 files from 1851-11-01 to 2026-11-16: constitution 18 files; code 88,915 files; session laws 1,056 files, 2017-2025; administrative code 355 files; court rules 735 files; city codes (1 city) 7,529 files | in-force | 2026-11-16 | current |
 
 ## Case law (1)
 

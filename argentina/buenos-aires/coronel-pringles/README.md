@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-coronel-pringles-city-law](https://github.com/lexifina/argentina-coronel-pringles-city-law/tree/main) | 203 acts, 203 dated versions from 2017-07-16 to 2026-10-01; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-coronel-pringles-city-law](https://github.com/lexifina/argentina-coronel-pringles-city-law/tree/main) | 203 acts, 203 dated versions from 2017-07-16 to 2026-10-01; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

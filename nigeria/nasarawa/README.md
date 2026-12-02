@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [nigeria-nasarawa-law](https://github.com/lexifina/nigeria-nasarawa-law/tree/main) | 3 acts, 3 dated versions from 2017-05-21 to 2020-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [nigeria-nasarawa-law](https://github.com/lexifina/nigeria-nasarawa-law/tree/main) | 3 acts, 3 dated versions from 2017-05-21 to 2020-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

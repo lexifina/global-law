@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-daireaux-city-law](https://github.com/lexifina/argentina-daireaux-city-law/tree/main) | 201 acts, 201 dated versions from 2017-12-23 to 2026-08-05; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-daireaux-city-law](https://github.com/lexifina/argentina-daireaux-city-law/tree/main) | 201 acts, 201 dated versions from 2017-12-23 to 2026-08-05; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

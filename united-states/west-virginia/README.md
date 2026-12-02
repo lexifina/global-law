@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-west-virginia-law](https://github.com/lexifina/united-states-west-virginia-law/tree/main) | 9,689 dated versions of 40,969 files from 1987-11-25 to 2026-11-30: constitution 238 files; code 33,694 files; session laws 6,972 files, 1995-2026; administrative code 43 files; court rules 22 files | in-force | 2026-11-30 | current |
+| `acts` | [united-states-west-virginia-law](https://github.com/lexifina/united-states-west-virginia-law/tree/main) | 9,689 dated versions of 40,969 files from 1987-11-25 to 2026-11-30: constitution 238 files; code 33,694 files; session laws 6,972 files, 1995-2026; administrative code 43 files; court rules 22 files | in-force | 2026-11-30 | pending-change |
 
 ## Case law (1)
 

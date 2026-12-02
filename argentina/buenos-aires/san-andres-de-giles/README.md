@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-san-andres-de-giles-city-law](https://github.com/lexifina/argentina-san-andres-de-giles-city-law/tree/main) | 102 acts, 102 dated versions from 2018-10-21 to 2019-10-19; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-san-andres-de-giles-city-law](https://github.com/lexifina/argentina-san-andres-de-giles-city-law/tree/main) | 102 acts, 102 dated versions from 2018-10-21 to 2019-10-19; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

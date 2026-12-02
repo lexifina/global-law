@@ -16,7 +16,7 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `alagoas/acts` | [brazil-alagoas-law](https://github.com/lexifina/brazil-alagoas-law/tree/main) | 37 acts, 38 dated versions from 1991-07-19 to 2026-05-22 | in-force | 2026-11-06 | current |
-| `alagoas/maceio/acts` | [brazil-maceio-city-law](https://github.com/lexifina/brazil-maceio-city-law/tree/main) | 425 acts, 425 dated versions from 2018-10-25 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `alagoas/maceio/acts` | [brazil-maceio-city-law](https://github.com/lexifina/brazil-maceio-city-law/tree/main) | 425 acts, 425 dated versions from 2018-10-25 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
 | `amapa/municipal/acts` | [brazil-amapa-municipal-law](https://github.com/lexifina/brazil-amapa-municipal-law/tree/main) | 14 acts, 14 dated versions from 2025-11-27 to 2026-09-15; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
 | `amazonas/municipal/acts` | [brazil-amazonas-municipal-law](https://github.com/lexifina/brazil-amazonas-municipal-law/tree/main) | 42 acts, 42 dated versions from 2026-05-04 to 2026-10-21; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
 | `bahia/acts` | [brazil-bahia-law](https://github.com/lexifina/brazil-bahia-law/tree/main) | 58 acts, 58 dated versions from 1989-07-19 to 2026-08-18; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

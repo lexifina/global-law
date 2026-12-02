@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-new-york-appellate-1714-1933-caselaw](https://github.com/lexifina/united-states-new-york-appellate-1714-1933-caselaw/tree/main) | 240729 published decisions, one file each, dated the day decided: 240658 with their opinion text and 71 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-new-york-appellate-1714-1933-caselaw](https://github.com/lexifina/united-states-new-york-appellate-1714-1933-caselaw/tree/main) | 240729 published decisions, one file each, dated the day decided: 240658 with their opinion text and 71 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |

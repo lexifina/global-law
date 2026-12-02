@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-semarang-regency-law](https://github.com/lexifina/indonesia-semarang-regency-law/tree/main) | 3 acts, 3 dated versions from 2025-02-12 to 2025-09-01; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [indonesia-semarang-regency-law](https://github.com/lexifina/indonesia-semarang-regency-law/tree/main) | 3 acts, 3 dated versions from 2025-02-12 to 2025-09-01; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

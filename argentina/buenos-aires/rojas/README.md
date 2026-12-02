@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-rojas-city-law](https://github.com/lexifina/argentina-rojas-city-law/tree/main) | 205 acts, 205 dated versions from 2017-05-03 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-rojas-city-law](https://github.com/lexifina/argentina-rojas-city-law/tree/main) | 205 acts, 205 dated versions from 2017-05-03 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

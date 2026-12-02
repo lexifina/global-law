@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-hawaii-law](https://github.com/lexifina/united-states-hawaii-law/tree/main) | 227 dated versions of 394 files from 1959-08-21 to 2026-12-01: constitution 336 files; administrative code 28 files; court rules 30 files | current-only | 2026-12-01 | stale |
+| `acts` | [united-states-hawaii-law](https://github.com/lexifina/united-states-hawaii-law/tree/main) | 227 dated versions of 394 files from 1959-08-21 to 2026-12-01: constitution 336 files; administrative code 28 files; court rules 30 files | current-only | 2026-12-01 | current |
 
 ## Case law (1)
 

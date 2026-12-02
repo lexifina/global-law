@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `regional/acts` | [indonesia-west-nusa-tenggara-law](https://github.com/lexifina/indonesia-west-nusa-tenggara-law/tree/main) | 35 acts, 35 dated versions from 2011-03-30 to 2020-09-14; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `regional/acts` | [indonesia-west-nusa-tenggara-law](https://github.com/lexifina/indonesia-west-nusa-tenggara-law/tree/main) | 35 acts, 35 dated versions from 2011-03-30 to 2020-09-14; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
 
 ## Jurisdictions in this folder
 

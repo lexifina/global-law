@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-berazategui-city-law](https://github.com/lexifina/argentina-berazategui-city-law/tree/main) | 52 acts, 52 dated versions from 2026-08-07 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-berazategui-city-law](https://github.com/lexifina/argentina-berazategui-city-law/tree/main) | 52 acts, 52 dated versions from 2026-08-07 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

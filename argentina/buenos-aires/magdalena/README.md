@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-magdalena-city-law](https://github.com/lexifina/argentina-magdalena-city-law/tree/main) | 193 acts, 193 dated versions from 2018-09-30 to 2026-08-29; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | current |
+| `acts` | [argentina-magdalena-city-law](https://github.com/lexifina/argentina-magdalena-city-law/tree/main) | 193 acts, 193 dated versions from 2018-09-30 to 2026-08-29; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |

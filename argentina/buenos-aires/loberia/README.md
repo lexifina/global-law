@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-loberia-city-law](https://github.com/lexifina/argentina-loberia-city-law/tree/main) | 962 acts, 962 dated versions from 2017-03-31 to 2026-11-01; current text only, as the publisher gave it | current-only | 2026-11-01 | current |
+| `acts` | [argentina-loberia-city-law](https://github.com/lexifina/argentina-loberia-city-law/tree/main) | 962 acts, 962 dated versions from 2017-03-31 to 2026-11-01; current text only, as the publisher gave it | current-only | 2026-11-01 | stale |
