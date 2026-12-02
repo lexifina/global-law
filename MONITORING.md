@@ -3,13 +3,13 @@
 This page moved to [monitoring/](monitoring/), with a short film of how it works.
 
 <!-- status-summary -->
-**Updates: running**: last published 2026-12-02 13:08 UTC; status refreshed 2026-12-02 13:08 UTC.
+**Updates: running**: last published 2026-12-02 13:09 UTC; status refreshed 2026-12-02 13:09 UTC.
 
 | | |
 | --- | --- |
-| Last 24 hours | 829 commits: 133 corpus updates, 71 corpora added |
-| Last successful pass | 2026-12-02 13:08 UTC |
-| Not pinned yet | `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26), `france-law` (it failed a check, since 2026-11-26), `iran-law` (it failed a check, since 2026-11-26), `iraq-law` (it failed a check, since 2026-11-26), `israel-law` (it failed a check, since 2026-11-26), `jordan-law` (it failed a check, since 2026-11-26), `lebanon-law` (it failed a check, since 2026-11-26) and 139 more |
+| Last 24 hours | 832 commits: 135 corpus updates, 71 corpora added |
+| Last successful pass | 2026-12-02 13:09 UTC |
+| Not pinned yet | `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26), `france-law` (it failed a check, since 2026-11-26), `iran-law` (it failed a check, since 2026-11-26), `iraq-law` (it failed a check, since 2026-11-26), `israel-law` (it failed a check, since 2026-11-26), `jordan-law` (it failed a check, since 2026-11-26), `lebanon-law` (it failed a check, since 2026-11-26) and 133 more |
 | Official sources not answering | Portalul legislativ (legislatie.just.ro), Ministerul Justiției (`romania/national/acts`, since 2026-11-08) |
-| Freshness | 467 of 1005 corpora current, 442 stale, 10 unverified ([FRESHNESS.md](FRESHNESS.md)) |
+| Freshness | 467 of 1005 corpora current, 444 stale, 10 unverified ([FRESHNESS.md](FRESHNESS.md)) |
 <!-- /status-summary -->
