@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T19:07:22Z",
+ "generated": "2026-12-02T19:09:27Z",
  "updates": "running",
- "last_pass": "2026-12-02T19:07:22Z",
+ "last_pass": "2026-12-02T19:09:27Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T19:07:22Z",
- "last_published": "2026-12-02T19:07:22Z",
+ "last_successful_pass": "2026-12-02T19:09:27Z",
+ "last_published": "2026-12-02T19:09:27Z",
  "published_last_24h": {
-  "commits": 1305,
-  "corpora_moved": 176,
+  "commits": 1311,
+  "corpora_moved": 178,
   "corpora_added": 92
  },
  "held_back": [
@@ -24,8 +24,6 @@
   "argentina-las-flores-city-law",
   "argentina-loberia-city-law",
   "argentina-mar-chiquita-city-law",
-  "argentina-mar-del-plata-city-law",
-  "argentina-quilmes-city-law",
   "argentina-saavedra-city-law",
   "argentina-san-vicente-city-law",
   "argentina-veinticinco-de-mayo-city-law",
@@ -37,14 +35,11 @@
   "brazil-caruaru-city-law",
   "brazil-goias-law",
   "brazil-jequie-city-law",
-  "brazil-rio-de-janeiro-municipal-law",
-  "brazil-salvador-city-law",
   "brazil-santa-catarina-law",
   "brazil-vitoria-da-conquista-city-law",
   "brazil-volta-redonda-city-law",
   "france-law",
   "germany-bremen-law",
-  "greece-law",
   "indonesia-central-java-law",
   "indonesia-east-kalimantan-law",
   "indonesia-lamongan-regency-law",
@@ -67,8 +62,6 @@
   "netherlands-law",
   "nigeria-anambra-law",
   "nigeria-ebonyi-law",
-  "nigeria-nasarawa-law",
-  "nigeria-niger-law",
   "norway-law",
   "oman-law",
   "pakistan-balochistan-law",
@@ -84,8 +77,6 @@
   "spain-castile-and-leon-law",
   "spain-castile-la-mancha-law",
   "spain-catalonia-law",
-  "spain-madrid-law",
-  "spain-melilla-law",
   "switzerland-bad-ragaz-city-law",
   "switzerland-bonaduz-city-law",
   "switzerland-solothurn-city-law",
@@ -186,16 +177,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "argentina-mar-del-plata-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "argentina-quilmes-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "argentina-saavedra-city-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -251,16 +232,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "brazil-rio-de-janeiro-municipal-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "brazil-salvador-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "brazil-santa-catarina-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -282,11 +253,6 @@
   },
   {
    "corpus": "germany-bremen-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "greece-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -401,16 +367,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "nigeria-nasarawa-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "nigeria-niger-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "norway-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -482,16 +438,6 @@
   },
   {
    "corpus": "spain-catalonia-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "spain-madrid-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "spain-melilla-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -682,9 +628,9 @@
   }
  ],
  "freshness": {
-  "current": 509,
-  "pending-change": 120,
-  "stale": 367,
+  "current": 513,
+  "pending-change": 112,
+  "stale": 371,
   "unverified": 94,
   "source-unavailable": 1
  },
