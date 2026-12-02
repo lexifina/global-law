@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T19:05:04Z",
+ "generated": "2026-12-02T19:07:22Z",
  "updates": "running",
- "last_pass": "2026-12-02T19:05:04Z",
+ "last_pass": "2026-12-02T19:07:22Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T19:05:04Z",
- "last_published": "2026-12-02T19:05:04Z",
+ "last_successful_pass": "2026-12-02T19:07:22Z",
+ "last_published": "2026-12-02T19:07:22Z",
  "published_last_24h": {
-  "commits": 1303,
-  "corpora_moved": 172,
+  "commits": 1305,
+  "corpora_moved": 176,
   "corpora_added": 92
  },
  "held_back": [
@@ -23,7 +23,6 @@
   "argentina-lanus-city-law",
   "argentina-las-flores-city-law",
   "argentina-loberia-city-law",
-  "argentina-lujan-city-law",
   "argentina-mar-chiquita-city-law",
   "argentina-mar-del-plata-city-law",
   "argentina-quilmes-city-law",
@@ -48,7 +47,6 @@
   "greece-law",
   "indonesia-central-java-law",
   "indonesia-east-kalimantan-law",
-  "indonesia-jakarta-law",
   "indonesia-lamongan-regency-law",
   "indonesia-west-nusa-tenggara-law",
   "indonesia-yogyakarta-law",
@@ -58,7 +56,6 @@
   "italy-sardinia-law",
   "lesotho-law",
   "malawi-law",
-  "malaysia-sarawak-law",
   "mexico-chihuahua-law",
   "mexico-durango-law",
   "mexico-jalisco-law",
@@ -66,7 +63,6 @@
   "mexico-nayarit-law",
   "mexico-puebla-city-law",
   "mexico-puebla-law",
-  "moldova-gagauzia-law",
   "montenegro-law",
   "netherlands-law",
   "nigeria-anambra-law",
@@ -92,7 +88,6 @@
   "spain-melilla-law",
   "switzerland-bad-ragaz-city-law",
   "switzerland-bonaduz-city-law",
-  "switzerland-geneva-city-law",
   "switzerland-solothurn-city-law",
   "switzerland-ticino-law",
   "tajikistan-law",
@@ -125,7 +120,6 @@
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
-  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
   "vietnam-law"
@@ -183,11 +177,6 @@
   },
   {
    "corpus": "argentina-loberia-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "argentina-lujan-city-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -312,11 +301,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "indonesia-jakarta-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "indonesia-lamongan-regency-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -362,11 +346,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "malaysia-sarawak-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "mexico-chihuahua-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -398,11 +377,6 @@
   },
   {
    "corpus": "mexico-puebla-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "moldova-gagauzia-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -528,11 +502,6 @@
   },
   {
    "corpus": "switzerland-bonaduz-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-geneva-city-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -697,11 +666,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-utah-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-utah-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -718,9 +682,9 @@
   }
  ],
  "freshness": {
-  "current": 506,
-  "pending-change": 126,
-  "stale": 364,
+  "current": 509,
+  "pending-change": 120,
+  "stale": 367,
   "unverified": 94,
   "source-unavailable": 1
  },
