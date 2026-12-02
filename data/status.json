@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T00:21:36Z",
+ "generated": "2026-12-02T00:24:22Z",
  "updates": "running",
- "last_pass": "2026-12-02T00:21:36Z",
+ "last_pass": "2026-12-02T00:24:22Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T00:21:36Z",
- "last_published": "2026-12-02T00:21:36Z",
+ "last_successful_pass": "2026-12-02T00:24:22Z",
+ "last_published": "2026-12-02T00:24:22Z",
  "published_last_24h": {
-  "commits": 564,
-  "corpora_moved": 14,
+  "commits": 565,
+  "corpora_moved": 15,
   "corpora_added": 7
  },
  "held_back": [
@@ -137,14 +137,12 @@
   "united-states-delaware-session-laws-law",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
-  "united-states-florida-appellate-caselaw",
   "united-states-florida-regulations-law",
   "united-states-florida-session-laws-law",
   "united-states-georgia-appellate-caselaw",
   "united-states-guam-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
-  "united-states-hawaii-caselaw",
   "united-states-idaho-appellate-caselaw",
   "united-states-illinois-other-courts-caselaw",
   "united-states-indiana-appellate-caselaw",
@@ -304,7 +302,7 @@
   },
   {
    "corpus": "burkina-faso-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -339,7 +337,7 @@
   },
   {
    "corpus": "chad-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -504,7 +502,7 @@
   },
   {
    "corpus": "madagascar-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -599,7 +597,7 @@
   },
   {
    "corpus": "panama-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -624,7 +622,7 @@
   },
   {
    "corpus": "russia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -818,11 +816,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-florida-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
    "corpus": "united-states-florida-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -850,11 +843,6 @@
   {
    "corpus": "united-states-guam-session-laws-law",
    "reason": "held-by-maintainers",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-hawaii-caselaw",
-   "reason": "check-running",
    "since": "2026-12-01"
   },
   {
@@ -1084,9 +1072,9 @@
   }
  ],
  "freshness": {
-  "current": 455,
-  "pending-change": 100,
-  "stale": 435,
+  "current": 456,
+  "pending-change": 97,
+  "stale": 437,
   "unverified": 14,
   "source-unavailable": 1
  },
