@@ -3,13 +3,13 @@
 This page moved to [monitoring/](monitoring/), with a short film of how it works.
 
 <!-- status-summary -->
-**Updates: running**: last published 2026-12-02 02:34 UTC; status refreshed 2026-12-02 02:34 UTC.
+**Updates: running**: last published 2026-12-02 02:36 UTC; status refreshed 2026-12-02 02:36 UTC.
 
 | | |
 | --- | --- |
-| Last 24 hours | 641 commits: 112 corpus updates, 7 corpora added |
-| Last successful pass | 2026-12-02 02:34 UTC |
+| Last 24 hours | 642 commits: 112 corpus updates, 7 corpora added |
+| Last successful pass | 2026-12-02 02:36 UTC |
 | Not pinned yet | `austria-bundesverwaltungsgericht-caselaw` (held by the maintainers, since 2026-11-07), `austria-justiz-caselaw` (held by the maintainers, since 2026-11-07), `austria-landesverwaltungsgerichte-caselaw` (held by the maintainers, since 2026-11-07), `austria-oberster-gerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verfassungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `austria-verwaltungsgerichtshof-caselaw` (held by the maintainers, since 2026-11-07), `bahrain-law` (it failed a check, since 2026-11-26), `egypt-law` (it failed a check, since 2026-11-26) and 137 more |
 | Official sources not answering | Portalul legislativ (legislatie.just.ro), Ministerul Justiției (`romania/national/acts`, since 2026-11-08) |
-| Freshness | 469 of 1005 corpora current, 453 stale, 14 unverified ([FRESHNESS.md](FRESHNESS.md)) |
+| Freshness | 470 of 1005 corpora current, 453 stale, 14 unverified ([FRESHNESS.md](FRESHNESS.md)) |
 <!-- /status-summary -->
