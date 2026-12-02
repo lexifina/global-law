@@ -1,32 +1,47 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T12:54:02Z",
+ "generated": "2026-12-02T12:56:55Z",
  "updates": "running",
- "last_pass": "2026-12-02T12:54:02Z",
+ "last_pass": "2026-12-02T12:56:55Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T12:54:02Z",
- "last_published": "2026-12-02T12:54:02Z",
+ "last_successful_pass": "2026-12-02T12:56:55Z",
+ "last_published": "2026-12-02T12:56:55Z",
  "published_last_24h": {
-  "commits": 800,
-  "corpora_moved": 115,
+  "commits": 803,
+  "corpora_moved": 116,
   "corpora_added": 13
  },
  "held_back": [
+  "algeria-law-caselaw",
+  "angola-law-caselaw",
   "antigua-and-barbuda-law",
   "austria-bundesverwaltungsgericht-caselaw",
+  "azerbaijan-law-caselaw",
   "bahamas-law",
+  "bahamas-law-caselaw",
   "bahrain-law",
+  "bangladesh-law-caselaw",
+  "barbados-law-caselaw",
+  "benin-law-caselaw",
   "bolivia-law",
-  "brazil-stj-monocraticas-primeira-secao-2021-2023-caselaw",
-  "brazil-stj-monocraticas-terceira-secao-2021-2023-caselaw",
-  "brazil-stj-monocraticas-terceira-secao-2024-2026-caselaw",
-  "brazil-stj-primeira-secao-caselaw",
   "brazil-stj-segunda-secao-caselaw",
-  "brazil-stj-terceira-secao-caselaw",
+  "british-virgin-islands-law-caselaw",
   "burkina-faso-law",
+  "burkina-faso-law-caselaw",
+  "burundi-law-caselaw",
+  "cambodia-law-caselaw",
+  "cameroon-law-caselaw",
+  "chad-law-caselaw",
+  "dominican-republic-law-caselaw",
+  "dr-congo-law-caselaw",
   "egypt-law",
   "france-law",
+  "gabon-law-caselaw",
+  "gambia-law-caselaw",
   "greece-law",
+  "guatemala-law-caselaw",
+  "guernsey-law-caselaw",
+  "iceland-law-caselaw",
   "indonesia-banten-law",
   "indonesia-east-java-law",
   "indonesia-east-nusa-tenggara-law",
@@ -36,22 +51,50 @@
   "indonesia-west-sumatra-law",
   "iran-law",
   "iraq-law",
+  "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
+  "japan-law-caselaw",
   "jordan-law",
+  "kenya-law-caselaw",
+  "kiribati-law-caselaw",
   "lebanon-law",
+  "liberia-law-caselaw",
+  "libya-law-caselaw",
+  "malawi-law-caselaw",
+  "mali-law-caselaw",
+  "marshall-islands-caselaw",
+  "mauritius-law-caselaw",
+  "morocco-law-caselaw",
+  "new-zealand-law-caselaw",
+  "nicaragua-law-caselaw",
+  "niger-law-caselaw",
   "nigeria-law",
   "oman-law",
+  "palau-law-caselaw",
+  "panama-law-caselaw",
+  "philippines-law-caselaw",
   "poland-sady-administracyjne-caselaw",
+  "puerto-rico-law-caselaw",
   "qatar-law",
+  "rwanda-law-caselaw",
+  "saint-kitts-and-nevis-law-caselaw",
+  "saint-lucia-law-caselaw",
+  "saint-vincent-and-the-grenadines-law-caselaw",
   "saudi-arabia-law",
+  "senegal-caselaw",
+  "south-africa-law-caselaw",
   "switzerland-baar-city-law",
   "switzerland-menzingen-city-law",
   "syria-law",
+  "timor-leste-law-caselaw",
+  "togo-law-caselaw",
   "turkmenistan-law",
   "uae-abu-dhabi-law",
   "uae-dubai-law",
+  "uganda-law-caselaw",
   "ukraine-law",
+  "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -81,9 +124,22 @@
   "united-states-utah-constitution-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
-  "yemen-law"
+  "uruguay-law-caselaw",
+  "yemen-law",
+  "zambia-law-caselaw",
+  "zimbabwe-law-caselaw"
  ],
  "holds": [
+  {
+   "corpus": "algeria-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "angola-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
   {
    "corpus": "antigua-and-barbuda-law",
    "reason": "check-failed",
@@ -95,8 +151,18 @@
    "since": "2026-12-02"
   },
   {
+   "corpus": "azerbaijan-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "bahamas-law",
    "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "bahamas-law-caselaw",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -105,28 +171,23 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "bangladesh-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "barbados-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "benin-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "bolivia-law",
    "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "brazil-stj-monocraticas-primeira-secao-2021-2023-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "brazil-stj-monocraticas-terceira-secao-2021-2023-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "brazil-stj-monocraticas-terceira-secao-2024-2026-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "brazil-stj-primeira-secao-caselaw",
-   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -135,13 +196,48 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "brazil-stj-terceira-secao-caselaw",
+   "corpus": "british-virgin-islands-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
   {
    "corpus": "burkina-faso-law",
    "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "burkina-faso-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "burundi-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "cambodia-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "cameroon-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "chad-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "dominican-republic-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "dr-congo-law-caselaw",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -155,9 +251,34 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "gabon-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "gambia-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "greece-law",
    "reason": "check-failed",
    "since": "2026-11-30"
+  },
+  {
+   "corpus": "guatemala-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "guernsey-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "iceland-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "indonesia-banten-law",
@@ -205,6 +326,11 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "isle-of-man-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "israel-law",
    "reason": "check-failed",
    "since": "2026-11-26"
@@ -215,14 +341,79 @@
    "since": "2026-12-02"
   },
   {
+   "corpus": "japan-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "jordan-law",
    "reason": "check-failed",
    "since": "2026-11-26"
   },
   {
+   "corpus": "kenya-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "kiribati-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "lebanon-law",
    "reason": "check-failed",
    "since": "2026-11-26"
+  },
+  {
+   "corpus": "liberia-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "libya-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "malawi-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "mali-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "marshall-islands-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "mauritius-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "morocco-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "new-zealand-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "nicaragua-law-caselaw",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "niger-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "nigeria-law",
@@ -235,8 +426,28 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "palau-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "panama-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "philippines-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "puerto-rico-law-caselaw",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -245,9 +456,39 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "rwanda-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "saint-kitts-and-nevis-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "saint-lucia-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "saint-vincent-and-the-grenadines-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "saudi-arabia-law",
    "reason": "check-failed",
    "since": "2026-11-26"
+  },
+  {
+   "corpus": "senegal-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "south-africa-law-caselaw",
+   "reason": "check-failed",
+   "since": "2026-12-02"
   },
   {
    "corpus": "switzerland-baar-city-law",
@@ -265,6 +506,16 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "timor-leste-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "togo-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "turkmenistan-law",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -280,7 +531,17 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "uganda-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "ukraine-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "ukraine-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
   },
@@ -430,15 +691,30 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "uruguay-law-caselaw",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "yemen-law",
    "reason": "check-failed",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "zambia-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "zimbabwe-law-caselaw",
+   "reason": "check-running",
+   "since": "2026-12-02"
   }
  ],
  "freshness": {
   "current": 467,
-  "pending-change": 79,
-  "stale": 444,
+  "pending-change": 74,
+  "stale": 449,
   "unverified": 14,
   "source-unavailable": 1
  },
