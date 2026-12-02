@@ -1,21 +1,19 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T11:25:20Z",
+ "generated": "2026-12-02T11:26:21Z",
  "updates": "running",
- "last_pass": "2026-12-02T11:25:20Z",
+ "last_pass": "2026-12-02T11:26:21Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T11:25:20Z",
- "last_published": "2026-12-02T11:25:20Z",
+ "last_successful_pass": "2026-12-02T11:26:21Z",
+ "last_published": "2026-12-02T11:26:21Z",
  "published_last_24h": {
   "commits": 772,
-  "corpora_moved": 112,
+  "corpora_moved": 111,
   "corpora_added": 11
  },
  "held_back": [
   "antigua-and-barbuda-law",
   "austria-bundesverwaltungsgericht-caselaw",
-  "austria-oberster-gerichtshof-caselaw",
-  "austria-verwaltungsgerichtshof-caselaw",
   "bahamas-law",
   "bahrain-law",
   "bolivia-law",
@@ -62,7 +60,6 @@
   "united-states-new-york-city-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
-  "united-states-north-dakota-law",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
@@ -81,16 +78,6 @@
   },
   {
    "corpus": "austria-bundesverwaltungsgericht-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "austria-oberster-gerichtshof-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "austria-verwaltungsgerichtshof-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -323,11 +310,6 @@
    "corpus": "united-states-north-carolina-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-north-dakota-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-northern-mariana-islands-constitution-law",
