@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T06:30:43Z",
+ "generated": "2026-12-02T06:33:12Z",
  "updates": "running",
- "last_pass": "2026-12-02T06:30:43Z",
+ "last_pass": "2026-12-02T06:33:12Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T06:30:43Z",
- "last_published": "2026-12-02T06:30:43Z",
+ "last_successful_pass": "2026-12-02T06:33:12Z",
+ "last_published": "2026-12-02T06:33:12Z",
  "published_last_24h": {
-  "commits": 793,
-  "corpora_moved": 114,
+  "commits": 795,
+  "corpora_moved": 116,
   "corpora_added": 7
  },
  "held_back": [
@@ -108,6 +108,7 @@
   "seychelles-law-caselaw",
   "south-africa-law-caselaw",
   "south-korea-law-caselaw",
+  "spain-aragon-law",
   "sri-lanka-law-caselaw",
   "suriname-law-caselaw",
   "switzerland-baar-city-law",
@@ -639,6 +640,11 @@
    "since": "2026-12-02"
   },
   {
+   "corpus": "spain-aragon-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "sri-lanka-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -880,8 +886,8 @@
   }
  ],
  "freshness": {
-  "current": 471,
-  "pending-change": 66,
+  "current": 470,
+  "pending-change": 67,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
