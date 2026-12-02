@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T14:14:45Z",
+ "generated": "2026-12-02T14:19:54Z",
  "updates": "running",
- "last_pass": "2026-12-02T14:14:45Z",
+ "last_pass": "2026-12-02T14:19:54Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T14:14:45Z",
- "last_published": "2026-12-02T14:14:45Z",
+ "last_successful_pass": "2026-12-02T14:19:54Z",
+ "last_published": "2026-12-02T14:19:54Z",
  "published_last_24h": {
-  "commits": 907,
+  "commits": 908,
   "corpora_moved": 170,
   "corpora_added": 90
  },
@@ -49,7 +49,6 @@
   "united-states-delaware-session-laws-law",
   "united-states-district-of-columbia-regulations-law",
   "united-states-district-of-columbia-session-laws-law",
-  "united-states-florida-law",
   "united-states-florida-regulations-law",
   "united-states-florida-session-laws-law",
   "united-states-guam-regulations-law",
@@ -260,11 +259,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-florida-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-florida-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -376,8 +370,8 @@
   }
  ],
  "freshness": {
-  "current": 470,
-  "pending-change": 67,
+  "current": 471,
+  "pending-change": 66,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
