@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T06:26:39Z",
+ "generated": "2026-12-02T06:28:56Z",
  "updates": "running",
- "last_pass": "2026-12-02T06:26:39Z",
+ "last_pass": "2026-12-02T06:28:56Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T06:26:39Z",
- "last_published": "2026-12-02T06:26:39Z",
+ "last_successful_pass": "2026-12-02T06:28:56Z",
+ "last_published": "2026-12-02T06:28:56Z",
  "published_last_24h": {
-  "commits": 783,
+  "commits": 785,
   "corpora_moved": 115,
   "corpora_added": 7
  },
@@ -102,10 +102,6 @@
   "russia-novosibirsk-law",
   "russia-omsk-law",
   "russia-oryol-law",
-  "russia-sakha-law",
-  "russia-saratov-law",
-  "russia-smolensk-law",
-  "russia-stavropol-law",
   "russia-tatarstan-law",
   "russia-tomsk-law",
   "rwanda-law-caselaw",
@@ -134,6 +130,7 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-california-constitution-law",
+  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -619,26 +616,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "russia-sakha-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "russia-saratov-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "russia-smolensk-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "russia-stavropol-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "russia-tatarstan-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -777,6 +754,11 @@
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-california-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-california-regulations-law",
@@ -940,8 +922,8 @@
   }
  ],
  "freshness": {
-  "current": 461,
-  "pending-change": 76,
+  "current": 464,
+  "pending-change": 73,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
