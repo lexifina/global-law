@@ -1,18 +1,17 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T16:07:29Z",
+ "generated": "2026-12-02T16:09:49Z",
  "updates": "running",
- "last_pass": "2026-12-02T16:07:29Z",
+ "last_pass": "2026-12-02T16:09:49Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T16:07:29Z",
- "last_published": "2026-12-02T16:07:29Z",
+ "last_successful_pass": "2026-12-02T16:09:49Z",
+ "last_published": "2026-12-02T16:09:49Z",
  "published_last_24h": {
-  "commits": 953,
-  "corpora_moved": 176,
+  "commits": 958,
+  "corpora_moved": 172,
   "corpora_added": 93
  },
  "held_back": [
-  "antigua-and-barbuda-law",
   "bahamas-law",
   "bolivia-law",
   "burkina-faso-law",
@@ -56,15 +55,9 @@
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
   "united-states-utah-regulations-law",
-  "united-states-utah-session-laws-law",
-  "united-states-washington-law"
+  "united-states-utah-session-laws-law"
  ],
  "holds": [
-  {
-   "corpus": "antigua-and-barbuda-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
   {
    "corpus": "bahamas-law",
    "reason": "check-failed",
@@ -72,12 +65,12 @@
   },
   {
    "corpus": "bolivia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
    "corpus": "burkina-faso-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -284,17 +277,12 @@
    "corpus": "united-states-utah-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-washington-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
   }
  ],
  "freshness": {
   "current": 470,
-  "pending-change": 55,
-  "stale": 470,
+  "pending-change": 54,
+  "stale": 471,
   "unverified": 92,
   "source-unavailable": 1
  },
