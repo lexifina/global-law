@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T03:19:53Z",
+ "generated": "2026-12-02T03:23:19Z",
  "updates": "running",
- "last_pass": "2026-12-02T03:19:53Z",
+ "last_pass": "2026-12-02T03:23:19Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T03:19:53Z",
- "last_published": "2026-12-02T03:19:53Z",
+ "last_successful_pass": "2026-12-02T03:23:19Z",
+ "last_published": "2026-12-02T03:23:19Z",
  "published_last_24h": {
-  "commits": 677,
+  "commits": 678,
   "corpora_moved": 112,
   "corpora_added": 7
  },
@@ -136,10 +136,14 @@
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
   "united-states-indiana-constitution-law",
+  "united-states-indiana-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
   "united-states-missouri-law",
+  "united-states-montana-law",
+  "united-states-nebraska-law",
   "united-states-new-jersey-constitution-law",
+  "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
@@ -151,8 +155,10 @@
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
+  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
+  "united-states-vermont-law",
   "uruguay-law-caselaw",
   "yemen-law",
   "zambia-law-caselaw",
@@ -780,6 +786,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-indiana-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-indiana-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -791,13 +802,28 @@
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-failed",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "united-states-montana-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "united-states-nebraska-law",
+   "reason": "not-fast-forward",
    "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-jersey-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
@@ -855,6 +881,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-utah-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-utah-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -863,6 +894,11 @@
    "corpus": "united-states-utah-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-vermont-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
   },
   {
    "corpus": "uruguay-law-caselaw",
@@ -886,8 +922,8 @@
   }
  ],
  "freshness": {
-  "current": 465,
-  "pending-change": 72,
+  "current": 459,
+  "pending-change": 78,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
