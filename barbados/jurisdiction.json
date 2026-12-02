@@ -11,7 +11,8 @@
   ],
   "corpora": [],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/barbados",
   "repos": [
@@ -19,6 +20,11 @@
       "path": "barbados/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/barbados-law"
+    },
+    {
+      "path": "barbados/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/barbados-law-caselaw"
     }
   ]
 }

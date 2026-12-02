@@ -5,7 +5,8 @@
   "path": "nigeria/national",
   "jurisdictions": [],
   "corpora": [
-    "nigeria/national/acts"
+    "nigeria/national/acts",
+    "nigeria/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "nigeria/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/nigeria-law"
+    },
+    {
+      "path": "nigeria/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/nigeria-law-caselaw"
     }
   ]
 }

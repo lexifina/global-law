@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-mississippi-law](https://github.com/lexifina/united-states-mississippi-law/tree/main) | 16,260 dated versions of 19,582 files from 1931-05-13 to 2026-11-30: constitution 315 files; code 5,378 files; session laws 13,022 files, 1984-2026; administrative code 809 files; court rules 58 files | current-only | 2026-11-30 | pending-change |
+| `acts` | [united-states-mississippi-law](https://github.com/lexifina/united-states-mississippi-law/tree/main) | 16,260 dated versions of 19,582 files from 1931-05-13 to 2026-11-30: constitution 315 files; code 5,378 files; session laws 13,022 files, 1984-2026; administrative code 809 files; court rules 58 files | current-only | 2026-11-30 | current |
 
 ## Case law (2)
 

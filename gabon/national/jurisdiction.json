@@ -6,7 +6,8 @@
   "path": "gabon/national",
   "jurisdictions": [],
   "corpora": [
-    "gabon/national/acts"
+    "gabon/national/acts",
+    "gabon/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "gabon/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/gabon-law"
+    },
+    {
+      "path": "gabon/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/gabon-law-caselaw"
     }
   ]
 }

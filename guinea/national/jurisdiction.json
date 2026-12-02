@@ -5,10 +5,12 @@
   "path": "guinea/national",
   "jurisdictions": [],
   "corpora": [
-    "guinea/national/acts"
+    "guinea/national/acts",
+    "guinea/national/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/guinea/national",
   "repos": [
@@ -16,6 +18,11 @@
       "path": "guinea/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/guinea-law"
+    },
+    {
+      "path": "guinea/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/guinea-law-caselaw"
     }
   ]
 }

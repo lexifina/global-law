@@ -6,10 +6,12 @@
   "path": "equatorial-guinea/national",
   "jurisdictions": [],
   "corpora": [
-    "equatorial-guinea/national/acts"
+    "equatorial-guinea/national/acts",
+    "equatorial-guinea/national/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/equatorial-guinea/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "equatorial-guinea/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/equatorial-guinea-law"
+    },
+    {
+      "path": "equatorial-guinea/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/equatorial-guinea-law-caselaw"
     }
   ]
 }

@@ -3,7 +3,7 @@
 
 [global-law](../) / Nepal
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [nepal-law](https://github.com/lexifina/nepal-law/tree/main) | 224 acts, 224 dated versions from 1956-09-06 to 2024-09-01; current text only, as the publisher gave it | current-only | 2026-11-03 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [nepal-law-caselaw](https://github.com/lexifina/nepal-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Nepal](national/) (1 repository)
+- [Nepal](national/) (2 repositories)

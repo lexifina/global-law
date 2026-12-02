@@ -4,10 +4,12 @@
   "path": "andorra/national",
   "jurisdictions": [],
   "corpora": [
-    "andorra/national/acts"
+    "andorra/national/acts",
+    "andorra/national/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/andorra/national",
   "repos": [
@@ -15,6 +17,11 @@
       "path": "andorra/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/andorra-law"
+    },
+    {
+      "path": "andorra/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/andorra-law-caselaw"
     }
   ]
 }

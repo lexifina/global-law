@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Togo](../) / Togo: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [togo-law](https://github.com/lexifina/togo-law/tree/main) | 3 acts, 4 dated versions from 2019-10-30 to 2024-05-06 | in-force | 2026-10-29 | pending-change |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [togo-law-caselaw](https://github.com/lexifina/togo-law-caselaw/tree/main) | 272 decisions, one file and one commit each, dated the day decided | in-force | – | – |

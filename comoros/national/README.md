@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Comoros](../) / Comoros
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [comoros-law](https://github.com/lexifina/comoros-law/tree/main) | 4 acts, 108 dated versions from 1844-07-05 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 10 decisions, one file and one commit each, dated the day decided | in-force | – | – |

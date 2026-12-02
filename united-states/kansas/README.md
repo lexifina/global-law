@@ -15,8 +15,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-kansas-appellate-caselaw](https://github.com/lexifina/united-states-kansas-appellate-caselaw/tree/main) | 9011 published decisions, one file each, dated the day decided: 7635 with their opinion text and 1376 with CAP head matter only (CAP holds no opinion text for them); 116 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
-| `caselaw` | [united-states-kansas-caselaw](https://github.com/lexifina/united-states-kansas-caselaw/tree/main) | 41164 published decisions, one file each, dated the day decided: 41149 with their opinion text and 15 with CAP head matter only (CAP holds no opinion text for them); 151 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `appellate/caselaw` | [united-states-kansas-appellate-caselaw](https://github.com/lexifina/united-states-kansas-appellate-caselaw/tree/main) | 9011 published decisions, one file each, dated the day decided: 7635 with their opinion text and 1376 with CAP head matter only (CAP holds no opinion text for them); 116 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-kansas-caselaw](https://github.com/lexifina/united-states-kansas-caselaw/tree/main) | 41164 published decisions, one file each, dated the day decided: 41149 with their opinion text and 15 with CAP head matter only (CAP holds no opinion text for them); 151 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-ca9-caselaw](https://github.com/lexifina/united-states-ca9-caselaw/tree/main) | 154783 published decisions, one file each, dated the day decided: 154772 with their opinion text and 11 with CAP head matter only (CAP holds no opinion text for them); 14506 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-06 | pending-change |
+| `caselaw` | [united-states-ca9-caselaw](https://github.com/lexifina/united-states-ca9-caselaw/tree/main) | 154783 published decisions, one file each, dated the day decided: 154772 with their opinion text and 11 with CAP head matter only (CAP holds no opinion text for them); 14506 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-06 | stale |

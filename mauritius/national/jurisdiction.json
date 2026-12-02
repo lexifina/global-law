@@ -6,7 +6,8 @@
   "path": "mauritius/national",
   "jurisdictions": [],
   "corpora": [
-    "mauritius/national/acts"
+    "mauritius/national/acts",
+    "mauritius/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "mauritius/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/mauritius-law"
+    },
+    {
+      "path": "mauritius/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/mauritius-law-caselaw"
     }
   ]
 }

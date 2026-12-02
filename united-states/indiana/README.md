@@ -15,9 +15,9 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-indiana-appellate-caselaw](https://github.com/lexifina/united-states-indiana-appellate-caselaw/tree/main) | 45239 published decisions, one file each, dated the day decided: 44532 with their opinion text and 707 with CAP head matter only (CAP holds no opinion text for them); 312 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `appellate/caselaw` | [united-states-indiana-appellate-caselaw](https://github.com/lexifina/united-states-indiana-appellate-caselaw/tree/main) | 45239 published decisions, one file each, dated the day decided: 44532 with their opinion text and 707 with CAP head matter only (CAP holds no opinion text for them); 312 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-indiana-caselaw](https://github.com/lexifina/united-states-indiana-caselaw/tree/main) | 46686 published decisions, one file each, dated the day decided: 46460 with their opinion text and 226 with CAP head matter only (CAP holds no opinion text for them); 68 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-indiana-other-courts-caselaw](https://github.com/lexifina/united-states-indiana-other-courts-caselaw/tree/main) | 782 published decisions, one file each, dated the day decided: 782 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 29 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `other-courts/caselaw` | [united-states-indiana-other-courts-caselaw](https://github.com/lexifina/united-states-indiana-other-courts-caselaw/tree/main) | 782 published decisions, one file each, dated the day decided: 782 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 29 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

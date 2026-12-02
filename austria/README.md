@@ -3,7 +3,7 @@
 
 [global-law](../) / Austria
 
-2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+7 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions, 5 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -27,7 +27,22 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `burgenland/acts` | [austria-burgenland-law](https://github.com/lexifina/austria-burgenland-law/tree/main) | Burgenland provincial law (Landesrecht Burgenland konsolidiert): 1,429 acts and ordinances | in-force | 2026-11-05 | current |
 
+## Case law (5)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `justiz/caselaw` | [austria-justiz-caselaw](https://github.com/lexifina/austria-justiz-caselaw/tree/main) | 23255 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 540 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | – |
+| `landesverwaltungsgerichte/caselaw` | [austria-landesverwaltungsgerichte-caselaw](https://github.com/lexifina/austria-landesverwaltungsgerichte-caselaw/tree/main) | 45186 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 63636 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | – |
+| `oberster-gerichtshof/caselaw` | [austria-oberster-gerichtshof-caselaw](https://github.com/lexifina/austria-oberster-gerichtshof-caselaw/tree/main) | 145586 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 5318 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | – |
+| `verfassungsgerichtshof/caselaw` | [austria-verfassungsgerichtshof-caselaw](https://github.com/lexifina/austria-verfassungsgerichtshof-caselaw/tree/main) | 25810 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 33091 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | – |
+| `verwaltungsgerichtshof/caselaw` | [austria-verwaltungsgerichtshof-caselaw](https://github.com/lexifina/austria-verwaltungsgerichtshof-caselaw/tree/main) | 141418 decision texts (Entscheidungstexte) from RIS, one file and one commit each, dated the day decided; 49773 citations of the B-VG and the DSG linked to austria-law. | in-force | 2026-11-07 | – |
+
 ## Jurisdictions in this folder
 
 - [Austria: bund law](bund/) (1 repository)
 - [Burgenland](burgenland/) (1 repository)
+- [Justiz](justiz/) (1 repository)
+- [Landesverwaltungsgerichte](landesverwaltungsgerichte/) (1 repository)
+- [Oberster Gerichtshof](oberster-gerichtshof/) (1 repository)
+- [Verfassungsgerichtshof](verfassungsgerichtshof/) (1 repository)
+- [Verwaltungsgerichtshof](verwaltungsgerichtshof/) (1 repository)

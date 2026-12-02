@@ -5,7 +5,8 @@
   "path": "malawi/national",
   "jurisdictions": [],
   "corpora": [
-    "malawi/national/acts"
+    "malawi/national/acts",
+    "malawi/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "malawi/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/malawi-law"
+    },
+    {
+      "path": "malawi/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/malawi-law-caselaw"
     }
   ]
 }

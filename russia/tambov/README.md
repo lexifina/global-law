@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-tambov-law](https://github.com/lexifina/russia-tambov-law/tree/main) | 13 acts of Tambov Oblast with every dated version the source gives (261 versions), in force from 2014-10-02 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-tambov-law](https://github.com/lexifina/russia-tambov-law/tree/main) | 13 acts of Tambov Oblast with every dated version the source gives (262 versions), in force from 2014-10-02 to 2026-10-30 | in-force | 2026-10-30 | current |

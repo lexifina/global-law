@@ -5,7 +5,8 @@
   "path": "nicaragua/national",
   "jurisdictions": [],
   "corpora": [
-    "nicaragua/national/acts"
+    "nicaragua/national/acts",
+    "nicaragua/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "nicaragua/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/nicaragua-law"
+    },
+    {
+      "path": "nicaragua/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/nicaragua-law-caselaw"
     }
   ]
 }

@@ -6,10 +6,12 @@
   "path": "british-virgin-islands/national",
   "jurisdictions": [],
   "corpora": [
-    "british-virgin-islands/national/acts"
+    "british-virgin-islands/national/acts",
+    "british-virgin-islands/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/british-virgin-islands/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "british-virgin-islands/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/british-virgin-islands-law"
+    },
+    {
+      "path": "british-virgin-islands/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/british-virgin-islands-law-caselaw"
     }
   ]
 }

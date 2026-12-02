@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Malaysia](../) / Malaysia: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [malaysia-law](https://github.com/lexifina/malaysia-law/tree/main) | 3 acts, 11 dated versions from 2013-11-15 to 2025-11-30 | in-force | 2026-11-03 | pending-change |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [malaysia-law-caselaw](https://github.com/lexifina/malaysia-law-caselaw/tree/main) | 84 decisions, one file and one commit each, dated the day decided | in-force | – | – |

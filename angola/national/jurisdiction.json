@@ -5,10 +5,12 @@
   "path": "angola/national",
   "jurisdictions": [],
   "corpora": [
-    "angola/national/acts"
+    "angola/national/acts",
+    "angola/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/angola/national",
   "repos": [
@@ -16,6 +18,11 @@
       "path": "angola/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/angola-law"
+    },
+    {
+      "path": "angola/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/angola-law-caselaw"
     }
   ]
 }

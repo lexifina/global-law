@@ -5,7 +5,8 @@
   "path": "zimbabwe/national",
   "jurisdictions": [],
   "corpora": [
-    "zimbabwe/national/acts"
+    "zimbabwe/national/acts",
+    "zimbabwe/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "zimbabwe/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/zimbabwe-law"
+    },
+    {
+      "path": "zimbabwe/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/zimbabwe-law-caselaw"
     }
   ]
 }

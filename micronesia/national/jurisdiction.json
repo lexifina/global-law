@@ -5,7 +5,8 @@
   "path": "micronesia/national",
   "jurisdictions": [],
   "corpora": [
-    "micronesia/national/acts"
+    "micronesia/national/acts",
+    "micronesia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "micronesia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/micronesia-law"
+    },
+    {
+      "path": "micronesia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/micronesia-law-caselaw"
     }
   ]
 }

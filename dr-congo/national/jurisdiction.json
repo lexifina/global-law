@@ -5,7 +5,8 @@
   "path": "dr-congo/national",
   "jurisdictions": [],
   "corpora": [
-    "dr-congo/national/acts"
+    "dr-congo/national/acts",
+    "dr-congo/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "dr-congo/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/dr-congo-law"
+    },
+    {
+      "path": "dr-congo/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/dr-congo-law-caselaw"
     }
   ]
 }

@@ -3,7 +3,7 @@
 
 [global-law](../) / Azerbaijan
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, whole country, 1 regulations and guidance, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,6 +21,18 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [azerbaijan-law](https://github.com/lexifina/azerbaijan-law/tree/main) | from 1961-03-01 | in-force | 2026-10-27 | stale |
 
+## Regulations and guidance (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/sublaws` | [azerbaijan-sublaws](https://github.com/lexifina/azerbaijan-sublaws/tree/main) | Normative sub-laws of the Republic of Azerbaijan (decrees of the President, decisions of the Cabinet of Ministers, normative legal acts of central executive bodies) | in-force | 2026-10-28 | – |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [azerbaijan-law-caselaw](https://github.com/lexifina/azerbaijan-law-caselaw/tree/main) | 644 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Azerbaijan: national law](national/) (1 repository)
+- [Azerbaijan: national law](national/) (3 repositories)

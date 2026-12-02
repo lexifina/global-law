@@ -4,17 +4,32 @@
   "code": "HU",
   "iso_path": "hu",
   "path": "hungary/national",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "hungary/national/alkotmanybirosag",
+    "hungary/national/kuria"
+  ],
   "corpora": [
     "hungary/national/acts"
   ],
-  "histories": [],
+  "histories": [
+    "in-force"
+  ],
   "page": "https://github.com/lexifina/global-law/tree/main/hungary/national",
   "repos": [
     {
       "path": "hungary/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/hungary-law"
+    },
+    {
+      "path": "hungary/national/alkotmanybirosag/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/hungary-alkotmanybirosag-caselaw"
+    },
+    {
+      "path": "hungary/national/kuria/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/hungary-kuria-caselaw"
     }
   ]
 }

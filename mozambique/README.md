@@ -3,7 +3,7 @@
 
 [global-law](../) / Mozambique
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [mozambique-law](https://github.com/lexifina/mozambique-law/tree/main) | 3 acts, 6 dated versions from 2005-01-21 to 2024-02-21 | in-force | 2026-11-06 | pending-change |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [mozambique-law-caselaw](https://github.com/lexifina/mozambique-law-caselaw/tree/main) | 175 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Mozambique](national/) (1 repository)
+- [Mozambique](national/) (2 repositories)

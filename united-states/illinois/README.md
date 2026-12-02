@@ -17,7 +17,7 @@
 | --- | --- | --- | --- | --- | --- |
 | `appellate/caselaw` | [united-states-illinois-appellate-caselaw](https://github.com/lexifina/united-states-illinois-appellate-caselaw/tree/main) | 124880 published decisions, one file each, dated the day decided: 124679 with their opinion text and 201 with CAP head matter only (CAP holds no opinion text for them); 725 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-illinois-caselaw](https://github.com/lexifina/united-states-illinois-caselaw/tree/main) | 51638 published decisions, one file each, dated the day decided: 49414 with their opinion text and 2224 with CAP head matter only (CAP holds no opinion text for them); 117 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-illinois-other-courts-caselaw](https://github.com/lexifina/united-states-illinois-other-courts-caselaw/tree/main) | 10036 published decisions, one file each, dated the day decided: 10023 with their opinion text and 13 with CAP head matter only (CAP holds no opinion text for them); 5 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `other-courts/caselaw` | [united-states-illinois-other-courts-caselaw](https://github.com/lexifina/united-states-illinois-other-courts-caselaw/tree/main) | 10036 published decisions, one file each, dated the day decided: 10023 with their opinion text and 13 with CAP head matter only (CAP holds no opinion text for them); 5 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

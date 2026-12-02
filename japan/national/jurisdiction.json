@@ -5,7 +5,8 @@
   "path": "japan/national",
   "jurisdictions": [],
   "corpora": [
-    "japan/national/acts"
+    "japan/national/acts",
+    "japan/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "japan/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/japan-law"
+    },
+    {
+      "path": "japan/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/japan-law-caselaw"
     }
   ]
 }

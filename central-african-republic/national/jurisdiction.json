@@ -6,10 +6,12 @@
   "path": "central-african-republic/national",
   "jurisdictions": [],
   "corpora": [
-    "central-african-republic/national/acts"
+    "central-african-republic/national/acts",
+    "central-african-republic/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/central-african-republic/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "central-african-republic/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/central-african-republic-law"
+    },
+    {
+      "path": "central-african-republic/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/central-african-republic-law-caselaw"
     }
   ]
 }

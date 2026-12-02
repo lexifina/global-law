@@ -6,10 +6,12 @@
   "path": "burkina-faso/national",
   "jurisdictions": [],
   "corpora": [
-    "burkina-faso/national/acts"
+    "burkina-faso/national/acts",
+    "burkina-faso/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/burkina-faso/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "burkina-faso/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/burkina-faso-law"
+    },
+    {
+      "path": "burkina-faso/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/burkina-faso-law-caselaw"
     }
   ]
 }

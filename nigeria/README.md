@@ -3,7 +3,7 @@
 
 [global-law](../) / Nigeria
 
-9 repositories under this folder (1 legislation, whole country, 8 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+10 repositories under this folder (1 legislation, whole country, 8 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -24,6 +24,12 @@
 | `niger/acts` | [nigeria-niger-law](https://github.com/lexifina/nigeria-niger-law/tree/main) | 1 acts, 1 dated versions from 2022-06-23 to 2022-06-23; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
 | `osun/acts` | [nigeria-osun-law](https://github.com/lexifina/nigeria-osun-law/tree/main) | 1 acts, 1 dated versions from 2015-02-10 to 2015-02-10; each act as enacted, later changes not applied | as-enacted | 2026-11-01 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [nigeria-law-caselaw](https://github.com/lexifina/nigeria-law-caselaw/tree/main) | 167 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
 - [Akwa Ibom State](akwa-ibom/) (1 repository)
@@ -32,6 +38,6 @@
 - [Kogi State](kogi/) (1 repository)
 - [Lagos State](lagos/) (1 repository)
 - [Nasarawa State](nasarawa/) (1 repository)
-- [Nigeria: national law](national/) (1 repository)
+- [Nigeria: national law](national/) (2 repositories)
 - [Niger State](niger/) (1 repository)
 - [State of Osun](osun/) (1 repository)

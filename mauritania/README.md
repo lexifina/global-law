@@ -3,7 +3,7 @@
 
 [global-law](../) / Mauritania
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [mauritania-law](https://github.com/lexifina/mauritania-law/tree/main) | 5 acts, 10 dated versions from 1984-02-29 to 2021-05-14 | in-force | 2026-11-03 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [mauritania-law-caselaw](https://github.com/lexifina/mauritania-law-caselaw/tree/main) | 67 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Mauritania](national/) (1 repository)
+- [Mauritania](national/) (2 repositories)

@@ -6,10 +6,12 @@
   "path": "philippines/national",
   "jurisdictions": [],
   "corpora": [
-    "philippines/national/acts"
+    "philippines/national/acts",
+    "philippines/national/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/philippines/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "philippines/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/philippines-law"
+    },
+    {
+      "path": "philippines/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/philippines-law-caselaw"
     }
   ]
 }

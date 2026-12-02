@@ -49,7 +49,7 @@ The 59 jurisdictions in this folder. Back to [United States](README.md).
 - [Oklahoma](oklahoma/) (3 repositories)
 - [United States (Oregon)](oregon/) (4 repositories)
 - [Pennsylvania](pennsylvania/) (4 repositories)
-- [Puerto Rico](puerto-rico/) (3 repositories)
+- [Puerto Rico](puerto-rico/) (4 repositories)
 - [Rhode Island](rhode-island/) (3 repositories)
 - [South Carolina](south-carolina/) (4 repositories)
 - [South Dakota](south-dakota/) (2 repositories)

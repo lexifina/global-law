@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Mali](../) / Mali: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [mali-law](https://github.com/lexifina/mali-law/tree/main) | 4 acts, 5 dated versions from 2013-06-28 to 2024-12-13 | in-force | 2026-10-29 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [mali-law-caselaw](https://github.com/lexifina/mali-law-caselaw/tree/main) | 98 decisions, one file and one commit each, dated the day decided | in-force | – | – |

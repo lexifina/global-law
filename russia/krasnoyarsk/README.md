@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-krasnoyarsk-law](https://github.com/lexifina/russia-krasnoyarsk-law/tree/main) | 12 acts of Krasnoyarsk Krai with every dated version the source gives (250 versions), in force from 2015-10-23 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-krasnoyarsk-law](https://github.com/lexifina/russia-krasnoyarsk-law/tree/main) | 12 acts of Krasnoyarsk Krai with every dated version the source gives (251 versions), in force from 2015-10-23 to 2026-10-30 | in-force | 2026-10-30 | current |

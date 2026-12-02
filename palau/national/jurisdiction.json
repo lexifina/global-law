@@ -5,7 +5,8 @@
   "path": "palau/national",
   "jurisdictions": [],
   "corpora": [
-    "palau/national/acts"
+    "palau/national/acts",
+    "palau/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "palau/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/palau-law"
+    },
+    {
+      "path": "palau/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/palau-law-caselaw"
     }
   ]
 }

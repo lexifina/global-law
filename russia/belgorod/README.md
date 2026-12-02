@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-belgorod-law](https://github.com/lexifina/russia-belgorod-law/tree/main) | 13 acts of Belgorod Oblast with every dated version the source gives (286 versions), in force from 2014-12-30 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-belgorod-law](https://github.com/lexifina/russia-belgorod-law/tree/main) | 13 acts of Belgorod Oblast with every dated version the source gives (287 versions), in force from 2014-12-30 to 2026-10-30 | in-force | 2026-10-30 | current |

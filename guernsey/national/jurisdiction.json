@@ -6,7 +6,8 @@
   "path": "guernsey/national",
   "jurisdictions": [],
   "corpora": [
-    "guernsey/national/acts"
+    "guernsey/national/acts",
+    "guernsey/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "guernsey/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/guernsey-law"
+    },
+    {
+      "path": "guernsey/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/guernsey-law-caselaw"
     }
   ]
 }

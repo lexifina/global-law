@@ -7,24 +7,24 @@
   "iso_path": "dm",
   "path": "dominica",
   "jurisdictions": [
-    "dominica/law-caselaw",
     "dominica/national"
   ],
   "corpora": [],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/dominica",
   "repos": [
     {
-      "path": "dominica/law-caselaw/acts",
-      "kind": "legislation, subdivisions",
-      "repo": "https://github.com/lexifina/dominica-law-caselaw"
-    },
-    {
       "path": "dominica/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/dominica-law"
+    },
+    {
+      "path": "dominica/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/dominica-law-caselaw"
     }
   ]
 }

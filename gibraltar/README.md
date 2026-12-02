@@ -3,7 +3,7 @@
 
 [global-law](../) / Gibraltar
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,6 +21,12 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [gibraltar-law](https://github.com/lexifina/gibraltar-law/tree/main) | from 2006-01-12 | in-force | 2024-12-23 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [gibraltar-law-caselaw](https://github.com/lexifina/gibraltar-law-caselaw/tree/main) | 642 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Gibraltar: national law](national/) (1 repository)
+- [Gibraltar: national law](national/) (2 repositories)

@@ -3,7 +3,7 @@
 
 [global-law](../) / Timor-Leste
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [timor-leste-law](https://github.com/lexifina/timor-leste-law/tree/main) | from 2002-05-20 | in-force | 2026-11-26 | current |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [timor-leste-law-caselaw](https://github.com/lexifina/timor-leste-law-caselaw/tree/main) | 5 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Timor-Leste: national law](national/) (1 repository)
+- [Timor-Leste: national law](national/) (2 repositories)

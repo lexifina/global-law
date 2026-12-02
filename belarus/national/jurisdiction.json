@@ -4,15 +4,23 @@
   "path": "belarus/national",
   "jurisdictions": [],
   "corpora": [
-    "belarus/national/acts"
+    "belarus/national/acts",
+    "belarus/national/caselaw"
   ],
-  "histories": [],
+  "histories": [
+    "in-force"
+  ],
   "page": "https://github.com/lexifina/global-law/tree/main/belarus/national",
   "repos": [
     {
       "path": "belarus/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/belarus-law"
+    },
+    {
+      "path": "belarus/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/belarus-caselaw"
     }
   ]
 }

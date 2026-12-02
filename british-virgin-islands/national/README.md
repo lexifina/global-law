@@ -3,10 +3,16 @@
 
 [global-law](../../) / [British Virgin Islands](../) / British Virgin Islands
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [british-virgin-islands-law](https://github.com/lexifina/british-virgin-islands-law/tree/main) | 2 acts, 2 dated versions from 2007-06-15 to 2026-10-18; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [british-virgin-islands-law-caselaw](https://github.com/lexifina/british-virgin-islands-law-caselaw/tree/main) | 1,276 decisions, one file and one commit each, dated the day decided | in-force | – | – |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-krasnodar-law](https://github.com/lexifina/russia-krasnodar-law/tree/main) | 12 acts of Krasnodar Krai with every dated version the source gives (270 versions), in force from 2015-02-09 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-krasnodar-law](https://github.com/lexifina/russia-krasnodar-law/tree/main) | 12 acts of Krasnodar Krai with every dated version the source gives (271 versions), in force from 2015-02-09 to 2026-10-30 | in-force | 2026-10-30 | current |

@@ -6,7 +6,8 @@
   "path": "algeria/national",
   "jurisdictions": [],
   "corpora": [
-    "algeria/national/acts"
+    "algeria/national/acts",
+    "algeria/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "algeria/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/algeria-law"
+    },
+    {
+      "path": "algeria/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/algeria-law-caselaw"
     }
   ]
 }

@@ -6,7 +6,8 @@
   "path": "south-korea/national",
   "jurisdictions": [],
   "corpora": [
-    "south-korea/national/acts"
+    "south-korea/national/acts",
+    "south-korea/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "south-korea/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/south-korea-law"
+    },
+    {
+      "path": "south-korea/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/south-korea-law-caselaw"
     }
   ]
 }

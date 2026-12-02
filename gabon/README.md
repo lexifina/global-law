@@ -3,7 +3,7 @@
 
 [global-law](../) / Gabon
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [gabon-law](https://github.com/lexifina/gabon-law/tree/main) | 3 acts, 5 dated versions from 2017-08-03 to 2021-09-16 | in-force | 2026-10-30 | pending-change |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [gabon-law-caselaw](https://github.com/lexifina/gabon-law-caselaw/tree/main) | 8,066 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Gabon](national/) (1 repository)
+- [Gabon](national/) (2 repositories)

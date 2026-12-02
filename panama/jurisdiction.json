@@ -11,7 +11,8 @@
   ],
   "corpora": [],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/panama",
   "repos": [
@@ -19,6 +20,11 @@
       "path": "panama/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/panama-law"
+    },
+    {
+      "path": "panama/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/panama-law-caselaw"
     }
   ]
 }

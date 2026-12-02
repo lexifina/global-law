@@ -3,7 +3,7 @@
 
 [global-law](../) / Equatorial Guinea
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [equatorial-guinea-law](https://github.com/lexifina/equatorial-guinea-law/tree/main) | 2 acts, 2 dated versions from 2012-02-16 to 2022-03-02; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | pending-change |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [equatorial-guinea-law-caselaw](https://github.com/lexifina/equatorial-guinea-law-caselaw/tree/main) | 7 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Equatorial Guinea](national/) (1 repository)
+- [Equatorial Guinea](national/) (2 repositories)

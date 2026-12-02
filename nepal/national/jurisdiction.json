@@ -6,10 +6,12 @@
   "path": "nepal/national",
   "jurisdictions": [],
   "corpora": [
-    "nepal/national/acts"
+    "nepal/national/acts",
+    "nepal/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/nepal/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "nepal/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/nepal-law"
+    },
+    {
+      "path": "nepal/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/nepal-law-caselaw"
     }
   ]
 }

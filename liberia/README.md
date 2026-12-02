@@ -3,7 +3,7 @@
 
 [global-law](../) / Liberia
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [liberia-law](https://github.com/lexifina/liberia-law/tree/main) | 5 acts, 12 dated versions from 1977-01-03 to 2010-10-07 | in-force | 2026-10-30 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [liberia-law-caselaw](https://github.com/lexifina/liberia-law-caselaw/tree/main) | 401 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Liberia: national law](national/) (1 repository)
+- [Liberia: national law](national/) (2 repositories)

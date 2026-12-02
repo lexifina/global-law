@@ -5,10 +5,12 @@
   "path": "sierra-leone/national",
   "jurisdictions": [],
   "corpora": [
-    "sierra-leone/national/acts"
+    "sierra-leone/national/acts",
+    "sierra-leone/national/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/sierra-leone/national",
   "repos": [
@@ -16,6 +18,11 @@
       "path": "sierra-leone/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/sierra-leone-law"
+    },
+    {
+      "path": "sierra-leone/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/sierra-leone-law-caselaw"
     }
   ]
 }

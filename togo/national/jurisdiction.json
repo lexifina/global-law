@@ -5,7 +5,8 @@
   "path": "togo/national",
   "jurisdictions": [],
   "corpora": [
-    "togo/national/acts"
+    "togo/national/acts",
+    "togo/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "togo/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/togo-law"
+    },
+    {
+      "path": "togo/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/togo-law-caselaw"
     }
   ]
 }

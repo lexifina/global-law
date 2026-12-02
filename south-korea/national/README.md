@@ -3,10 +3,16 @@
 
 [global-law](../../) / [South Korea](../) / South Korea
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [south-korea-law](https://github.com/lexifina/south-korea-law/tree/main) | Every act in force on law.go.kr (5,634 on 2026-11-27: Constitution, 법률, 대통령령, 총리령·부령, rules of constitutional bodies), each with every dated version; being built act by act: 19 acts with full history on 2026-11-27, the others of the earlier build one current text each. | in-force | 2026-11-27 | current |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [south-korea-law-caselaw](https://github.com/lexifina/south-korea-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | – |

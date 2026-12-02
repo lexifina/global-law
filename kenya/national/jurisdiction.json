@@ -5,7 +5,8 @@
   "path": "kenya/national",
   "jurisdictions": [],
   "corpora": [
-    "kenya/national/acts"
+    "kenya/national/acts",
+    "kenya/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "kenya/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/kenya-law"
+    },
+    {
+      "path": "kenya/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/kenya-law-caselaw"
     }
   ]
 }

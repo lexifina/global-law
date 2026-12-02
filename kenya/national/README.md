@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Kenya](../) / Kenya: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [kenya-law](https://github.com/lexifina/kenya-law/tree/main) | 9 acts, 128 dated versions from 1963-06-12 to 2025-12-11 | in-force | 2026-10-29 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [kenya-law-caselaw](https://github.com/lexifina/kenya-law-caselaw/tree/main) | 761 decisions, one file and one commit each, dated the day decided | in-force | – | – |

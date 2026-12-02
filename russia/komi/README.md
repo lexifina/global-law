@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-komi-law](https://github.com/lexifina/russia-komi-law/tree/main) | 12 acts of Komi Republic with every dated version the source gives (185 versions), in force from 2015-02-24 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-komi-law](https://github.com/lexifina/russia-komi-law/tree/main) | 12 acts of Komi Republic with every dated version the source gives (186 versions), in force from 2015-02-24 to 2026-10-30 | in-force | 2026-10-30 | current |

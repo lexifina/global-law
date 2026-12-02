@@ -3,7 +3,7 @@
 
 [global-law](../) / Burkina Faso
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [burkina-faso-law](https://github.com/lexifina/burkina-faso-law/tree/main) | 1 acts, 1 dated versions from 2015-11-26 to 2015-11-26; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [burkina-faso-law-caselaw](https://github.com/lexifina/burkina-faso-law-caselaw/tree/main) | 364 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Burkina Faso](national/) (1 repository)
+- [Burkina Faso](national/) (2 repositories)

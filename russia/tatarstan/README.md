@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-tatarstan-law](https://github.com/lexifina/russia-tatarstan-law/tree/main) | 12 acts of Republic of Tatarstan with every dated version the source gives (312 versions), in force from 2015-06-15 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-tatarstan-law](https://github.com/lexifina/russia-tatarstan-law/tree/main) | 12 acts of Republic of Tatarstan with every dated version the source gives (313 versions), in force from 2015-06-15 to 2026-10-30 | in-force | 2026-10-30 | current |

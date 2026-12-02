@@ -8,7 +8,12 @@
   "path": "austria",
   "jurisdictions": [
     "austria/bund",
-    "austria/burgenland"
+    "austria/burgenland",
+    "austria/justiz",
+    "austria/landesverwaltungsgerichte",
+    "austria/oberster-gerichtshof",
+    "austria/verfassungsgerichtshof",
+    "austria/verwaltungsgerichtshof"
   ],
   "corpora": [],
   "histories": [
@@ -25,6 +30,31 @@
       "path": "austria/burgenland/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/austria-burgenland-law"
+    },
+    {
+      "path": "austria/justiz/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-justiz-caselaw"
+    },
+    {
+      "path": "austria/landesverwaltungsgerichte/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-landesverwaltungsgerichte-caselaw"
+    },
+    {
+      "path": "austria/oberster-gerichtshof/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-oberster-gerichtshof-caselaw"
+    },
+    {
+      "path": "austria/verfassungsgerichtshof/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-verfassungsgerichtshof-caselaw"
+    },
+    {
+      "path": "austria/verwaltungsgerichtshof/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/austria-verwaltungsgerichtshof-caselaw"
     }
   ]
 }

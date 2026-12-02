@@ -5,7 +5,8 @@
   "path": "bahamas/national",
   "jurisdictions": [],
   "corpora": [
-    "bahamas/national/acts"
+    "bahamas/national/acts",
+    "bahamas/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "bahamas/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/bahamas-law"
+    },
+    {
+      "path": "bahamas/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/bahamas-law-caselaw"
     }
   ]
 }

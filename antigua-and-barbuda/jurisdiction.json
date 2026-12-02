@@ -11,7 +11,8 @@
   ],
   "corpora": [],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/antigua-and-barbuda",
   "repos": [
@@ -19,6 +20,11 @@
       "path": "antigua-and-barbuda/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/antigua-and-barbuda-law"
+    },
+    {
+      "path": "antigua-and-barbuda/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/antigua-and-barbuda-law-caselaw"
     }
   ]
 }

@@ -5,7 +5,8 @@
   "path": "madagascar/national",
   "jurisdictions": [],
   "corpora": [
-    "madagascar/national/acts"
+    "madagascar/national/acts",
+    "madagascar/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "madagascar/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/madagascar-law"
+    },
+    {
+      "path": "madagascar/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/madagascar-law-caselaw"
     }
   ]
 }

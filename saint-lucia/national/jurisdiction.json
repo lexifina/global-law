@@ -6,10 +6,12 @@
   "path": "saint-lucia/national",
   "jurisdictions": [],
   "corpora": [
-    "saint-lucia/national/acts"
+    "saint-lucia/national/acts",
+    "saint-lucia/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/saint-lucia/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "saint-lucia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/saint-lucia-law"
+    },
+    {
+      "path": "saint-lucia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/saint-lucia-law-caselaw"
     }
   ]
 }

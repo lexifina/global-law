@@ -6,7 +6,8 @@
   "path": "sri-lanka/national",
   "jurisdictions": [],
   "corpora": [
-    "sri-lanka/national/acts"
+    "sri-lanka/national/acts",
+    "sri-lanka/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "sri-lanka/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/sri-lanka-law"
+    },
+    {
+      "path": "sri-lanka/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/sri-lanka-law-caselaw"
     }
   ]
 }

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-louisiana-appellate-caselaw](https://github.com/lexifina/united-states-louisiana-appellate-caselaw/tree/main) | 115874 published decisions, one file each, dated the day decided: 115864 with their opinion text and 10 with CAP head matter only (CAP holds no opinion text for them); 551 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `appellate/caselaw` | [united-states-louisiana-appellate-caselaw](https://github.com/lexifina/united-states-louisiana-appellate-caselaw/tree/main) | 115874 published decisions, one file each, dated the day decided: 115864 with their opinion text and 10 with CAP head matter only (CAP holds no opinion text for them); 551 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-louisiana-caselaw](https://github.com/lexifina/united-states-louisiana-caselaw/tree/main) | 185473 published decisions, one file each, dated the day decided: 183686 with their opinion text and 1787 with CAP head matter only (CAP holds no opinion text for them); 148 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
 ## Jurisdictions in this folder

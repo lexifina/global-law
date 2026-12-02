@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-magadan-law](https://github.com/lexifina/russia-magadan-law/tree/main) | 13 acts of Magadan Oblast with every dated version the source gives (340 versions), in force from 2014-12-30 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-magadan-law](https://github.com/lexifina/russia-magadan-law/tree/main) | 13 acts of Magadan Oblast with every dated version the source gives (341 versions), in force from 2014-12-30 to 2026-10-30 | in-force | 2026-10-30 | current |

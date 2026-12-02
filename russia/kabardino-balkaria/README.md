@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-kabardino-balkaria-law](https://github.com/lexifina/russia-kabardino-balkaria-law/tree/main) | 12 acts of Kabardino-Balkarian Republic with every dated version the source gives (240 versions), in force from 2015-02-11 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-kabardino-balkaria-law](https://github.com/lexifina/russia-kabardino-balkaria-law/tree/main) | 12 acts of Kabardino-Balkarian Republic with every dated version the source gives (241 versions), in force from 2015-02-11 to 2026-10-30 | in-force | 2026-10-30 | current |

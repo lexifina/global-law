@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-leningrad-oblast-law](https://github.com/lexifina/russia-leningrad-oblast-law/tree/main) | 13 acts of Leningrad Oblast with every dated version the source gives (395 versions), in force from 2014-10-10 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-leningrad-oblast-law](https://github.com/lexifina/russia-leningrad-oblast-law/tree/main) | 13 acts of Leningrad Oblast with every dated version the source gives (396 versions), in force from 2014-10-10 to 2026-10-30 | in-force | 2026-10-30 | current |

@@ -3,7 +3,7 @@
 
 [global-law](../) / Antigua and Barbuda
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [antigua-and-barbuda-law](https://github.com/lexifina/antigua-and-barbuda-law/tree/main) | 9 acts, 9 dated versions from 1992-01-01 to 2026-09-01; current text only, as the publisher gave it | current-only | 2026-11-03 | pending-change |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [antigua-and-barbuda-law-caselaw](https://github.com/lexifina/antigua-and-barbuda-law-caselaw/tree/main) | 1,126 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Antigua and Barbuda](national/) (1 repository)
+- [Antigua and Barbuda](national/) (2 repositories)

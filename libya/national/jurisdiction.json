@@ -6,7 +6,8 @@
   "path": "libya/national",
   "jurisdictions": [],
   "corpora": [
-    "libya/national/acts"
+    "libya/national/acts",
+    "libya/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "libya/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/libya-law"
+    },
+    {
+      "path": "libya/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/libya-law-caselaw"
     }
   ]
 }

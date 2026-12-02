@@ -9,15 +9,15 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-north-carolina-law](https://github.com/lexifina/united-states-north-carolina-law/tree/main) | 30,102 dated versions of 71,771 files from 1917-03-05 to 2026-12-01: constitution 155 files; code 41,942 files; session laws 8,742 files, 1917-2026; administrative code 490 files; register 19,319 files, 1977-2026; court rules 3 files; city codes (3 cities) 1,120 files | in-force | 2026-12-01 | pending-change |
+| `acts` | [united-states-north-carolina-law](https://github.com/lexifina/united-states-north-carolina-law/tree/main) | 30,102 dated versions of 71,771 files from 1917-03-05 to 2026-12-01: constitution 155 files; code 41,942 files; session laws 8,742 files, 1917-2026; administrative code 490 files; register 19,319 files, 1977-2026; court rules 3 files; city codes (3 cities) 1,120 files | in-force | 2026-12-01 | current |
 
 ## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-north-carolina-appellate-caselaw](https://github.com/lexifina/united-states-north-carolina-appellate-caselaw/tree/main) | 38320 published decisions, one file each, dated the day decided: 31804 with their opinion text and 6516 with CAP head matter only (CAP holds no opinion text for them); 262 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `appellate/caselaw` | [united-states-north-carolina-appellate-caselaw](https://github.com/lexifina/united-states-north-carolina-appellate-caselaw/tree/main) | 38320 published decisions, one file each, dated the day decided: 31804 with their opinion text and 6516 with CAP head matter only (CAP holds no opinion text for them); 262 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-north-carolina-caselaw](https://github.com/lexifina/united-states-north-carolina-caselaw/tree/main) | 77852 published decisions, one file each, dated the day decided: 74392 with their opinion text and 3460 with CAP head matter only (CAP holds no opinion text for them); 61 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-north-carolina-other-courts-caselaw](https://github.com/lexifina/united-states-north-carolina-other-courts-caselaw/tree/main) | 1009 published decisions, one file each, dated the day decided: 1005 with their opinion text and 4 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `other-courts/caselaw` | [united-states-north-carolina-other-courts-caselaw](https://github.com/lexifina/united-states-north-carolina-other-courts-caselaw/tree/main) | 1009 published decisions, one file each, dated the day decided: 1005 with their opinion text and 4 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

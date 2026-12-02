@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-missouri-appellate-caselaw](https://github.com/lexifina/united-states-missouri-appellate-caselaw/tree/main) | 97850 published decisions, one file each, dated the day decided: 97839 with their opinion text and 11 with CAP head matter only (CAP holds no opinion text for them); 490 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `caselaw` | [united-states-missouri-appellate-caselaw](https://github.com/lexifina/united-states-missouri-appellate-caselaw/tree/main) | 97850 published decisions, one file each, dated the day decided: 97839 with their opinion text and 11 with CAP head matter only (CAP holds no opinion text for them); 490 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

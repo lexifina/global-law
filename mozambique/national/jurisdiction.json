@@ -6,7 +6,8 @@
   "path": "mozambique/national",
   "jurisdictions": [],
   "corpora": [
-    "mozambique/national/acts"
+    "mozambique/national/acts",
+    "mozambique/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "mozambique/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/mozambique-law"
+    },
+    {
+      "path": "mozambique/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/mozambique-law-caselaw"
     }
   ]
 }

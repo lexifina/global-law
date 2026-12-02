@@ -3,7 +3,7 @@
 
 [global-law](../) / Malaysia
 
-3 repositories under this folder (1 legislation, whole country, 2 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, whole country, 2 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -18,8 +18,14 @@
 | `sabah/acts` | [malaysia-sabah-law](https://github.com/lexifina/malaysia-sabah-law/tree/main) | 37 acts, 37 dated versions from 2010-07-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
 | `sarawak/acts` | [malaysia-sarawak-law](https://github.com/lexifina/malaysia-sarawak-law/tree/main) | 73 acts, 73 dated versions from 2004-01-01 to 2026-06-30; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [malaysia-law-caselaw](https://github.com/lexifina/malaysia-law-caselaw/tree/main) | 84 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Malaysia: national law](national/) (1 repository)
+- [Malaysia: national law](national/) (2 repositories)
 - [Sabah](sabah/) (1 repository)
 - [Sarawak](sarawak/) (1 repository)

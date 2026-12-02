@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-altai-krai-law](https://github.com/lexifina/russia-altai-krai-law/tree/main) | 13 acts of Altai Krai with every dated version the source gives (327 versions), in force from 2014-09-10 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-altai-krai-law](https://github.com/lexifina/russia-altai-krai-law/tree/main) | 13 acts of Altai Krai with every dated version the source gives (328 versions), in force from 2014-09-10 to 2026-10-30 | in-force | 2026-10-30 | current |

@@ -4,10 +4,12 @@
   "path": "bangladesh/national",
   "jurisdictions": [],
   "corpora": [
-    "bangladesh/national/acts"
+    "bangladesh/national/acts",
+    "bangladesh/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/bangladesh/national",
   "repos": [
@@ -15,6 +17,11 @@
       "path": "bangladesh/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/bangladesh-law"
+    },
+    {
+      "path": "bangladesh/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/bangladesh-law-caselaw"
     }
   ]
 }

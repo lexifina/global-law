@@ -6,7 +6,8 @@
   "path": "russia/national",
   "jurisdictions": [],
   "corpora": [
-    "russia/national/acts"
+    "russia/national/acts",
+    "russia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "russia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/russia-law"
+    },
+    {
+      "path": "russia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/russia-law-caselaw"
     }
   ]
 }

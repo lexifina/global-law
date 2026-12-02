@@ -3,7 +3,7 @@
 
 [global-law](../) / DR Congo
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [dr-congo-law](https://github.com/lexifina/dr-congo-law/tree/main) | 4 acts, 6 dated versions from 2002-10-03 to 2024-03-12 | in-force | 2026-10-30 | pending-change |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [dr-congo-law-caselaw](https://github.com/lexifina/dr-congo-law-caselaw/tree/main) | 81 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [DR Congo: national law](national/) (1 repository)
+- [DR Congo: national law](national/) (2 repositories)

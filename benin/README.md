@@ -3,7 +3,7 @@
 
 [global-law](../) / Benin
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [benin-law](https://github.com/lexifina/benin-law/tree/main) | 1 acts, 3 dated versions from 1990-12-11 to 2019-11-07 | in-force | 2026-10-30 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [benin-law-caselaw](https://github.com/lexifina/benin-law-caselaw/tree/main) | 6,185 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Benin](national/) (1 repository)
+- [Benin](national/) (2 repositories)

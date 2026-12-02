@@ -5,7 +5,8 @@
   "path": "zambia/national",
   "jurisdictions": [],
   "corpora": [
-    "zambia/national/acts"
+    "zambia/national/acts",
+    "zambia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "zambia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/zambia-law"
+    },
+    {
+      "path": "zambia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/zambia-law-caselaw"
     }
   ]
 }

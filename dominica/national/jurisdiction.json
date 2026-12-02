@@ -6,10 +6,12 @@
   "path": "dominica/national",
   "jurisdictions": [],
   "corpora": [
-    "dominica/national/acts"
+    "dominica/national/acts",
+    "dominica/national/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/dominica/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "dominica/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/dominica-law"
+    },
+    {
+      "path": "dominica/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/dominica-law-caselaw"
     }
   ]
 }

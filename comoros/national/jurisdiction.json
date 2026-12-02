@@ -6,9 +6,11 @@
   "path": "comoros/national",
   "jurisdictions": [],
   "corpora": [
-    "comoros/national/acts"
+    "comoros/national/acts",
+    "comoros/national/caselaw"
   ],
   "histories": [
+    "in-force",
     "metadata-only"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/comoros/national",
@@ -17,6 +19,11 @@
       "path": "comoros/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/comoros-law"
+    },
+    {
+      "path": "comoros/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/comoros-law-caselaw"
     }
   ]
 }

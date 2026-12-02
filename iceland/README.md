@@ -3,7 +3,7 @@
 
 [global-law](../) / Iceland
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,6 +21,12 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [iceland-law](https://github.com/lexifina/iceland-law/tree/main) | 10 acts, 153 dated versions from 1995-10-01 to 2026-06-27 | in-force | 2026-10-30 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [iceland-law-caselaw](https://github.com/lexifina/iceland-law-caselaw/tree/main) | 6,390 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Iceland](national/) (1 repository)
+- [Iceland](national/) (2 repositories)

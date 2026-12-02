@@ -6,10 +6,12 @@
   "path": "niger/national",
   "jurisdictions": [],
   "corpora": [
-    "niger/national/acts"
+    "niger/national/acts",
+    "niger/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/niger/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "niger/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/niger-law"
+    },
+    {
+      "path": "niger/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/niger-law-caselaw"
     }
   ]
 }

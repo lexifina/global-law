@@ -3,10 +3,22 @@
 
 [global-law](../../) / [Hungary](../) / Hungary
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, whole country, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [hungary-law](https://github.com/lexifina/hungary-law/tree/main) | Hungary | – | – | pending-change |
+
+## Case law (2)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `alkotmanybirosag/caselaw` | [hungary-alkotmanybirosag-caselaw](https://github.com/lexifina/hungary-alkotmanybirosag-caselaw/tree/main) | 12960 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | current |
+| `kuria/caselaw` | [hungary-kuria-caselaw](https://github.com/lexifina/hungary-kuria-caselaw/tree/main) | 52700 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | current |
+
+## Jurisdictions in this folder
+
+- [Alkotmánybíróság (Constitutional Court of Hungary)](alkotmanybirosag/) (1 repository)
+- [Kúria (Supreme Court of Hungary)](kuria/) (1 repository)

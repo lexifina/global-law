@@ -6,9 +6,11 @@
   "path": "jamaica/national",
   "jurisdictions": [],
   "corpora": [
-    "jamaica/national/acts"
+    "jamaica/national/acts",
+    "jamaica/national/caselaw"
   ],
   "histories": [
+    "in-force",
     "metadata-only"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/jamaica/national",
@@ -17,6 +19,11 @@
       "path": "jamaica/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/jamaica-law"
+    },
+    {
+      "path": "jamaica/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/jamaica-law-caselaw"
     }
   ]
 }

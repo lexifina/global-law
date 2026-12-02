@@ -5,7 +5,8 @@
   "path": "cote-divoire/national",
   "jurisdictions": [],
   "corpora": [
-    "cote-divoire/national/acts"
+    "cote-divoire/national/acts",
+    "cote-divoire/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "cote-divoire/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/cote-divoire-law"
+    },
+    {
+      "path": "cote-divoire/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/cote-divoire-law-caselaw"
     }
   ]
 }

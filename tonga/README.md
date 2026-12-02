@@ -3,7 +3,7 @@
 
 [global-law](../) / Tonga
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [tonga-law](https://github.com/lexifina/tonga-law/tree/main) | 2 acts, 35 dated versions from 1988-12-31 to 2020-12-04 | in-force | 2026-10-30 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [tonga-law-caselaw](https://github.com/lexifina/tonga-law-caselaw/tree/main) | 1,271 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Tonga](national/) (1 repository)
+- [Tonga](national/) (2 repositories)

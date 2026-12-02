@@ -3,7 +3,7 @@
 
 [global-law](../) / Sri Lanka
 
-4 repositories under this folder (1 legislation, whole country, 3 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+5 repositories under this folder (1 legislation, whole country, 3 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -19,9 +19,15 @@
 | `northern/acts` | [sri-lanka-northern-law](https://github.com/lexifina/sri-lanka-northern-law/tree/main) | 12 acts, 12 dated versions from 2014-11-27 to 2019-02-20; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
 | `uva/acts` | [sri-lanka-uva-law](https://github.com/lexifina/sri-lanka-uva-law/tree/main) | 27 acts, 27 dated versions from 2010-12-02 to 2016-11-09; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [sri-lanka-law-caselaw](https://github.com/lexifina/sri-lanka-law-caselaw/tree/main) | 3,717 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
 - [Central Province (Sri Lanka)](central/) (1 repository)
-- [Sri Lanka](national/) (1 repository)
+- [Sri Lanka](national/) (2 repositories)
 - [Northern Province (Sri Lanka)](northern/) (1 repository)
 - [Uva Province (Sri Lanka)](uva/) (1 repository)

@@ -3,10 +3,16 @@
 
 [global-law](../../) / [South Africa](../) / South Africa: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [south-africa-law](https://github.com/lexifina/south-africa-law/tree/main) | 195 acts, 233 dated versions from 1993-07-02 to 2026-06-26 | in-force | 2026-11-04 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [south-africa-law-caselaw](https://github.com/lexifina/south-africa-law-caselaw/tree/main) | 935 decisions, one file and one commit each, dated the day decided | in-force | – | – |

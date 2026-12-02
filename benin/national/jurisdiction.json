@@ -6,7 +6,8 @@
   "path": "benin/national",
   "jurisdictions": [],
   "corpora": [
-    "benin/national/acts"
+    "benin/national/acts",
+    "benin/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "benin/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/benin-law"
+    },
+    {
+      "path": "benin/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/benin-law-caselaw"
     }
   ]
 }

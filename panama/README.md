@@ -3,7 +3,7 @@
 
 [global-law](../) / Panama
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [panama-law](https://github.com/lexifina/panama-law/tree/main) | 781 acts, 781 dated versions from 1932-12-30 to 2019-12-11; each act as enacted, later changes not applied | as-enacted | 2026-11-03 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [panama-law-caselaw](https://github.com/lexifina/panama-law-caselaw/tree/main) | 11 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Panama](national/) (1 repository)
+- [Panama](national/) (2 repositories)

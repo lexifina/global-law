@@ -9,6 +9,7 @@
   ],
   "corpora": [],
   "histories": [
+    "in-force",
     "replayed"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/aland",
@@ -17,6 +18,11 @@
       "path": "aland/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/aland-law"
+    },
+    {
+      "path": "aland/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/aland-caselaw"
     }
   ]
 }

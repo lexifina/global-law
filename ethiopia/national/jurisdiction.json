@@ -6,10 +6,12 @@
   "path": "ethiopia/national",
   "jurisdictions": [],
   "corpora": [
-    "ethiopia/national/acts"
+    "ethiopia/national/acts",
+    "ethiopia/national/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/ethiopia/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "ethiopia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/ethiopia-law"
+    },
+    {
+      "path": "ethiopia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/ethiopia-law-caselaw"
     }
   ]
 }

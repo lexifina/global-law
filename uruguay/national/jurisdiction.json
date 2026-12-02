@@ -5,7 +5,8 @@
   "path": "uruguay/national",
   "jurisdictions": [],
   "corpora": [
-    "uruguay/national/acts"
+    "uruguay/national/acts",
+    "uruguay/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "uruguay/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/uruguay-law"
+    },
+    {
+      "path": "uruguay/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/uruguay-law-caselaw"
     }
   ]
 }

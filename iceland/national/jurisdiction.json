@@ -6,7 +6,8 @@
   "path": "iceland/national",
   "jurisdictions": [],
   "corpora": [
-    "iceland/national/acts"
+    "iceland/national/acts",
+    "iceland/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "iceland/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/iceland-law"
+    },
+    {
+      "path": "iceland/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/iceland-law-caselaw"
     }
   ]
 }

@@ -6,7 +6,8 @@
   "path": "cabo-verde/national",
   "jurisdictions": [],
   "corpora": [
-    "cabo-verde/national/acts"
+    "cabo-verde/national/acts",
+    "cabo-verde/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "cabo-verde/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/cabo-verde-law"
+    },
+    {
+      "path": "cabo-verde/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/cabo-verde-law-caselaw"
     }
   ]
 }

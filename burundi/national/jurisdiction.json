@@ -6,7 +6,8 @@
   "path": "burundi/national",
   "jurisdictions": [],
   "corpora": [
-    "burundi/national/acts"
+    "burundi/national/acts",
+    "burundi/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "burundi/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/burundi-law"
+    },
+    {
+      "path": "burundi/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/burundi-law-caselaw"
     }
   ]
 }

@@ -3,7 +3,7 @@
 
 [global-law](../) / Zimbabwe
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [zimbabwe-law](https://github.com/lexifina/zimbabwe-law/tree/main) | 23 acts, 38 dated versions from 2013-05-22 to 2026-07-28 | in-force | 2026-10-29 | pending-change |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [zimbabwe-law-caselaw](https://github.com/lexifina/zimbabwe-law-caselaw/tree/main) | 428 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Zimbabwe: national law](national/) (1 repository)
+- [Zimbabwe: national law](national/) (2 repositories)

@@ -5,7 +5,8 @@
   "path": "mali/national",
   "jurisdictions": [],
   "corpora": [
-    "mali/national/acts"
+    "mali/national/acts",
+    "mali/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "mali/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/mali-law"
+    },
+    {
+      "path": "mali/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/mali-law-caselaw"
     }
   ]
 }

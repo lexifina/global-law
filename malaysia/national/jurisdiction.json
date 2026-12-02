@@ -5,7 +5,8 @@
   "path": "malaysia/national",
   "jurisdictions": [],
   "corpora": [
-    "malaysia/national/acts"
+    "malaysia/national/acts",
+    "malaysia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "malaysia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/malaysia-law"
+    },
+    {
+      "path": "malaysia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/malaysia-law-caselaw"
     }
   ]
 }

@@ -3,7 +3,7 @@
 
 [global-law](../) / Bermuda
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [bermuda-law](https://github.com/lexifina/bermuda-law/tree/main) | Laws of Bermuda (consolidated laws from Bermuda Laws Online) | current-only | 2026-11-26 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [bermuda-law-caselaw](https://github.com/lexifina/bermuda-law-caselaw/tree/main) | 367 decisions, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [National](national/) (1 repository)
+- [National](national/) (2 repositories)

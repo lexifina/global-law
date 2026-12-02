@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Kuwait](../) / Kuwait
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [kuwait-law](https://github.com/lexifina/kuwait-law/tree/main) | 1 acts, 1 dated versions from 2015-07-07 to 2015-07-07; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [kuwait-law-caselaw](https://github.com/lexifina/kuwait-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | – |

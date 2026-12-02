@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-ingushetia-law](https://github.com/lexifina/russia-ingushetia-law/tree/main) | 12 acts, 193 dated versions from 2015-06-01 to 2026-10-05; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-ingushetia-law](https://github.com/lexifina/russia-ingushetia-law/tree/main) | 12 acts of Republic of Ingushetia with every dated version the source gives (194 versions), in force from 2015-06-01 to 2026-10-30 | in-force | 2026-10-30 | current |

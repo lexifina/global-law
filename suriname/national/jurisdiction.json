@@ -5,7 +5,8 @@
   "path": "suriname/national",
   "jurisdictions": [],
   "corpora": [
-    "suriname/national/acts"
+    "suriname/national/acts",
+    "suriname/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "suriname/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/suriname-law"
+    },
+    {
+      "path": "suriname/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/suriname-law-caselaw"
     }
   ]
 }

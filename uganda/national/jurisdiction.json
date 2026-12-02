@@ -5,7 +5,8 @@
   "path": "uganda/national",
   "jurisdictions": [],
   "corpora": [
-    "uganda/national/acts"
+    "uganda/national/acts",
+    "uganda/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "uganda/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/uganda-law"
+    },
+    {
+      "path": "uganda/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/uganda-law-caselaw"
     }
   ]
 }
