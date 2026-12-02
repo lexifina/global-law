@@ -1,18 +1,17 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T13:05:06Z",
+ "generated": "2026-12-02T13:06:06Z",
  "updates": "running",
- "last_pass": "2026-12-02T13:05:06Z",
+ "last_pass": "2026-12-02T13:06:06Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T13:05:06Z",
- "last_published": "2026-12-02T13:05:06Z",
+ "last_successful_pass": "2026-12-02T13:06:06Z",
+ "last_published": "2026-12-02T13:06:06Z",
  "published_last_24h": {
-  "commits": 818,
-  "corpora_moved": 130,
-  "corpora_added": 68
+  "commits": 825,
+  "corpora_moved": 134,
+  "corpora_added": 71
  },
  "held_back": [
-  "algeria-law-caselaw",
   "antigua-and-barbuda-law",
   "austria-bundesverwaltungsgericht-caselaw",
   "azerbaijan-law-caselaw",
@@ -61,7 +60,6 @@
   "greece-law",
   "guatemala-law-caselaw",
   "guernsey-law-caselaw",
-  "guinea-bissau-law-caselaw",
   "guinea-law-caselaw",
   "hong-kong-law-caselaw",
   "hungary-alkotmanybirosag-caselaw",
@@ -99,7 +97,6 @@
   "nicaragua-law-caselaw",
   "niger-law-caselaw",
   "nigeria-law",
-  "nigeria-law-caselaw",
   "oman-law",
   "palau-law-caselaw",
   "philippines-law-caselaw",
@@ -112,9 +109,7 @@
   "saint-vincent-and-the-grenadines-law-caselaw",
   "saudi-arabia-law",
   "senegal-caselaw",
-  "seychelles-law-caselaw",
   "sierra-leone-law-caselaw",
-  "singapore-caselaw",
   "south-africa-law-caselaw",
   "south-korea-law-caselaw",
   "suriname-law-caselaw",
@@ -168,11 +163,6 @@
   "zimbabwe-law-caselaw"
  ],
  "holds": [
-  {
-   "corpus": "algeria-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
   {
    "corpus": "antigua-and-barbuda-law",
    "reason": "check-failed",
@@ -414,11 +404,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "guinea-bissau-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "guinea-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -604,11 +589,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "nigeria-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "oman-law",
    "reason": "check-failed",
    "since": "2026-11-26"
@@ -669,18 +649,8 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "seychelles-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "sierra-leone-law-caselaw",
    "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "singapore-caselaw",
-   "reason": "not-fast-forward",
    "since": "2026-12-02"
   },
   {
