@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T11:37:24Z",
+ "generated": "2026-12-02T11:41:25Z",
  "updates": "running",
- "last_pass": "2026-12-02T11:37:24Z",
+ "last_pass": "2026-12-02T11:41:25Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T11:37:24Z",
- "last_published": "2026-12-02T11:37:24Z",
+ "last_successful_pass": "2026-12-02T11:41:25Z",
+ "last_published": "2026-12-02T11:41:25Z",
  "published_last_24h": {
-  "commits": 775,
-  "corpora_moved": 114,
+  "commits": 778,
+  "corpora_moved": 112,
   "corpora_added": 13
  },
  "held_back": [
@@ -78,7 +78,7 @@
   },
   {
    "corpus": "austria-bundesverwaltungsgericht-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -358,8 +358,8 @@
   }
  ],
  "freshness": {
-  "current": 470,
-  "pending-change": 67,
+  "current": 471,
+  "pending-change": 66,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
