@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T01:52:59Z",
+ "generated": "2026-12-02T01:53:51Z",
  "updates": "running",
- "last_pass": "2026-12-02T01:52:59Z",
+ "last_pass": "2026-12-02T01:53:51Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T01:52:59Z",
- "last_published": "2026-12-02T01:52:59Z",
+ "last_successful_pass": "2026-12-02T01:53:51Z",
+ "last_published": "2026-12-02T01:53:51Z",
  "published_last_24h": {
-  "commits": 588,
-  "corpora_moved": 116,
+  "commits": 593,
+  "corpora_moved": 115,
   "corpora_added": 7
  },
  "held_back": [
@@ -139,11 +139,8 @@
   "united-states-indiana-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
-  "united-states-kentucky-law",
   "united-states-missouri-law",
-  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
-  "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
@@ -155,7 +152,6 @@
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
-  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
   "uruguay-law-caselaw",
@@ -800,29 +796,14 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-kentucky-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-missouri-law",
    "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-states-new-hampshire-law",
-   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-new-jersey-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
@@ -880,11 +861,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-utah-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-utah-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -916,8 +892,8 @@
   }
  ],
  "freshness": {
-  "current": 465,
-  "pending-change": 72,
+  "current": 469,
+  "pending-change": 68,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
