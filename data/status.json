@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T06:05:43Z",
+ "generated": "2026-12-02T06:12:14Z",
  "updates": "running",
- "last_pass": "2026-12-02T06:05:43Z",
+ "last_pass": "2026-12-02T06:12:14Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T06:05:43Z",
- "last_published": "2026-12-02T06:05:43Z",
+ "last_successful_pass": "2026-12-02T06:12:14Z",
+ "last_published": "2026-12-02T06:12:14Z",
  "published_last_24h": {
-  "commits": 718,
-  "corpora_moved": 113,
+  "commits": 715,
+  "corpora_moved": 114,
   "corpora_added": 7
  },
  "held_back": [
@@ -95,6 +95,7 @@
   "palau-law-caselaw",
   "panama-law-caselaw",
   "philippines-law-caselaw",
+  "poland-law",
   "puerto-rico-law-caselaw",
   "qatar-law",
   "republic-of-congo-law-caselaw",
@@ -125,6 +126,7 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-california-constitution-law",
+  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -574,6 +576,11 @@
    "since": "2026-12-02"
   },
   {
+   "corpus": "poland-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "puerto-rico-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -722,6 +729,11 @@
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-california-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-california-regulations-law",
@@ -880,8 +892,8 @@
   }
  ],
  "freshness": {
-  "current": 471,
-  "pending-change": 66,
+  "current": 469,
+  "pending-change": 68,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
