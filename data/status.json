@@ -1,17 +1,18 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T19:41:11Z",
+ "generated": "2026-12-02T19:52:44Z",
  "updates": "running",
- "last_pass": "2026-12-02T19:41:11Z",
+ "last_pass": "2026-12-02T19:52:44Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T19:41:11Z",
- "last_published": "2026-12-02T19:41:11Z",
+ "last_successful_pass": "2026-12-02T19:52:44Z",
+ "last_published": "2026-12-02T19:52:44Z",
  "published_last_24h": {
-  "commits": 1395,
-  "corpora_moved": 173,
+  "commits": 1397,
+  "corpora_moved": 171,
   "corpora_added": 92
  },
  "held_back": [
+  "bulgaria-law",
   "israel-law",
   "italy-lombardy-law",
   "poland-sady-administracyjne-caselaw",
@@ -45,6 +46,11 @@
   "united-states-utah-session-laws-law"
  ],
  "holds": [
+  {
+   "corpus": "bulgaria-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
   {
    "corpus": "israel-law",
    "reason": "check-failed",
@@ -203,8 +209,8 @@
  ],
  "freshness": {
   "current": 551,
-  "pending-change": 40,
-  "stale": 405,
+  "pending-change": 41,
+  "stale": 404,
   "unverified": 94,
   "source-unavailable": 1
  },
