@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T06:43:14Z",
+ "generated": "2026-12-02T06:50:32Z",
  "updates": "running",
- "last_pass": "2026-12-02T06:43:14Z",
+ "last_pass": "2026-12-02T06:50:32Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T06:43:14Z",
- "last_published": "2026-12-02T06:43:14Z",
+ "last_successful_pass": "2026-12-02T06:50:32Z",
+ "last_published": "2026-12-02T06:50:32Z",
  "published_last_24h": {
-  "commits": 819,
-  "corpora_moved": 114,
+  "commits": 806,
+  "corpora_moved": 112,
   "corpora_added": 7
  },
  "held_back": [
@@ -53,6 +53,7 @@
   "france-law",
   "gabon-law-caselaw",
   "gambia-law-caselaw",
+  "germany-law",
   "gibraltar-law-caselaw",
   "greece-law",
   "guatemala-law-caselaw",
@@ -361,6 +362,11 @@
   {
    "corpus": "gambia-law-caselaw",
    "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "germany-law",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -880,8 +886,8 @@
   }
  ],
  "freshness": {
-  "current": 471,
-  "pending-change": 66,
+  "current": 470,
+  "pending-change": 67,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
