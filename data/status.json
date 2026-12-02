@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T05:18:47Z",
+ "generated": "2026-12-02T05:23:52Z",
  "updates": "running",
- "last_pass": "2026-12-02T05:18:47Z",
+ "last_pass": "2026-12-02T05:23:52Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T05:18:47Z",
- "last_published": "2026-12-02T05:18:47Z",
+ "last_successful_pass": "2026-12-02T05:23:52Z",
+ "last_published": "2026-12-02T05:23:52Z",
  "published_last_24h": {
-  "commits": 714,
-  "corpora_moved": 112,
+  "commits": 713,
+  "corpora_moved": 114,
   "corpora_added": 7
  },
  "held_back": [
@@ -49,6 +49,7 @@
   "dr-congo-law-caselaw",
   "egypt-law",
   "equatorial-guinea-law-caselaw",
+  "estonia-law",
   "ethiopia-law-caselaw",
   "france-law",
   "gabon-law-caselaw",
@@ -74,6 +75,7 @@
   "lebanon-law",
   "liberia-law-caselaw",
   "libya-law-caselaw",
+  "luxembourg-law",
   "madagascar-law-caselaw",
   "malawi-law-caselaw",
   "malaysia-law-caselaw",
@@ -95,6 +97,7 @@
   "palau-law-caselaw",
   "panama-law-caselaw",
   "philippines-law-caselaw",
+  "poland-law",
   "puerto-rico-law-caselaw",
   "qatar-law",
   "republic-of-congo-law-caselaw",
@@ -344,6 +347,11 @@
    "since": "2026-12-02"
   },
   {
+   "corpus": "estonia-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "ethiopia-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -469,6 +477,11 @@
    "since": "2026-12-02"
   },
   {
+   "corpus": "luxembourg-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "madagascar-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -571,6 +584,11 @@
   {
    "corpus": "philippines-law-caselaw",
    "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "poland-law",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -880,8 +898,8 @@
   }
  ],
  "freshness": {
-  "current": 471,
-  "pending-change": 66,
+  "current": 468,
+  "pending-change": 69,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
