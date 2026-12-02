@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T16:38:48Z",
+ "generated": "2026-12-02T16:42:21Z",
  "updates": "running",
- "last_pass": "2026-12-02T16:38:48Z",
+ "last_pass": "2026-12-02T16:42:21Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T16:38:48Z",
- "last_published": "2026-12-02T16:38:48Z",
+ "last_successful_pass": "2026-12-02T16:42:21Z",
+ "last_published": "2026-12-02T16:42:21Z",
  "published_last_24h": {
-  "commits": 975,
-  "corpora_moved": 175,
+  "commits": 981,
+  "corpora_moved": 172,
   "corpora_added": 93
  },
  "held_back": [
@@ -28,7 +28,6 @@
   "united-states-florida-session-laws-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
-  "united-states-hawaii-law",
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
@@ -129,11 +128,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-hawaii-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-indiana-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -220,10 +214,10 @@
   }
  ],
  "freshness": {
-  "current": 474,
+  "current": 545,
   "pending-change": 43,
-  "stale": 478,
-  "unverified": 92,
+  "stale": 408,
+  "unverified": 94,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
