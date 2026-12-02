@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T00:14:46Z",
+ "generated": "2026-12-02T00:18:30Z",
  "updates": "running",
- "last_pass": "2026-12-02T00:14:46Z",
+ "last_pass": "2026-12-02T00:18:30Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T00:14:46Z",
- "last_published": "2026-12-02T00:14:46Z",
+ "last_successful_pass": "2026-12-02T00:18:30Z",
+ "last_published": "2026-12-02T00:18:30Z",
  "published_last_24h": {
-  "commits": 560,
-  "corpora_moved": 14,
+  "commits": 561,
+  "corpora_moved": 15,
   "corpora_added": 7
  },
  "held_back": [
@@ -128,7 +128,6 @@
   "united-states-american-samoa-law",
   "united-states-bankruptcy-caselaw",
   "united-states-ca9-caselaw",
-  "united-states-ca9-district-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -684,7 +683,7 @@
   },
   {
    "corpus": "suriname-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -744,7 +743,7 @@
   },
   {
    "corpus": "ukraine-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -769,16 +768,11 @@
   },
   {
    "corpus": "united-states-bankruptcy-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
+   "reason": "check-failed",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-ca9-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-ca9-district-caselaw",
    "reason": "check-running",
    "since": "2026-12-01"
   },
@@ -854,8 +848,8 @@
   },
   {
    "corpus": "united-states-georgia-law",
-   "reason": "check-running",
-   "since": "2026-12-01"
+   "reason": "check-failed",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-guam-law",
@@ -934,23 +928,23 @@
   },
   {
    "corpus": "united-states-louisiana-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
+   "reason": "check-failed",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-maryland-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
+   "reason": "check-failed",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-massachusetts-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
+   "reason": "check-failed",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-michigan-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-01"
+   "reason": "check-failed",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-minnesota-appellate-caselaw",
@@ -1094,7 +1088,7 @@
   },
   {
    "corpus": "uruguay-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -1114,9 +1108,9 @@
   }
  ],
  "freshness": {
-  "current": 453,
-  "pending-change": 105,
-  "stale": 432,
+  "current": 454,
+  "pending-change": 102,
+  "stale": 434,
   "unverified": 14,
   "source-unavailable": 1
  },
