@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T19:23:37Z",
+ "generated": "2026-12-02T19:25:12Z",
  "updates": "running",
- "last_pass": "2026-12-02T19:23:37Z",
+ "last_pass": "2026-12-02T19:25:12Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T19:23:37Z",
- "last_published": "2026-12-02T19:23:37Z",
+ "last_successful_pass": "2026-12-02T19:25:12Z",
+ "last_published": "2026-12-02T19:25:12Z",
  "published_last_24h": {
-  "commits": 1366,
+  "commits": 1371,
   "corpora_moved": 175,
   "corpora_added": 92
  },
@@ -20,14 +20,10 @@
   "israel-law",
   "italy-lombardy-law",
   "mexico-chihuahua-law",
-  "mexico-durango-law",
   "mexico-jalisco-law",
   "mexico-mexico-city-law",
   "montenegro-law",
-  "nigeria-anambra-law",
   "nigeria-ebonyi-law",
-  "norway-law",
-  "oman-law",
   "peru-pasco-law",
   "poland-sady-administracyjne-caselaw",
   "sierra-leone-law",
@@ -37,7 +33,6 @@
   "switzerland-solothurn-city-law",
   "switzerland-ticino-law",
   "united-states-california-constitution-law",
-  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -109,11 +104,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "mexico-durango-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "mexico-jalisco-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -129,22 +119,7 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "nigeria-anambra-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "nigeria-ebonyi-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "norway-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "oman-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -192,11 +167,6 @@
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-california-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-california-regulations-law",
@@ -340,9 +310,9 @@
   }
  ],
  "freshness": {
-  "current": 541,
-  "pending-change": 63,
-  "stale": 392,
+  "current": 542,
+  "pending-change": 58,
+  "stale": 396,
   "unverified": 94,
   "source-unavailable": 1
  },
