@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T05:23:52Z",
+ "generated": "2026-12-02T05:24:38Z",
  "updates": "running",
- "last_pass": "2026-12-02T05:23:52Z",
+ "last_pass": "2026-12-02T05:24:38Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T05:23:52Z",
- "last_published": "2026-12-02T05:23:52Z",
+ "last_successful_pass": "2026-12-02T05:24:38Z",
+ "last_published": "2026-12-02T05:24:38Z",
  "published_last_24h": {
-  "commits": 713,
-  "corpora_moved": 114,
+  "commits": 714,
+  "corpora_moved": 112,
   "corpora_added": 7
  },
  "held_back": [
@@ -75,7 +75,6 @@
   "lebanon-law",
   "liberia-law-caselaw",
   "libya-law-caselaw",
-  "luxembourg-law",
   "madagascar-law-caselaw",
   "malawi-law-caselaw",
   "malaysia-law-caselaw",
@@ -474,11 +473,6 @@
   {
    "corpus": "libya-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "luxembourg-law",
-   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -898,8 +892,8 @@
   }
  ],
  "freshness": {
-  "current": 468,
-  "pending-change": 69,
+  "current": 469,
+  "pending-change": 68,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
