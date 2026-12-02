@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T02:52:23Z",
+ "generated": "2026-12-02T02:54:48Z",
  "updates": "running",
- "last_pass": "2026-12-02T02:52:23Z",
+ "last_pass": "2026-12-02T02:54:48Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T02:52:23Z",
- "last_published": "2026-12-02T02:52:23Z",
+ "last_successful_pass": "2026-12-02T02:54:48Z",
+ "last_published": "2026-12-02T02:54:48Z",
  "published_last_24h": {
-  "commits": 640,
-  "corpora_moved": 115,
+  "commits": 644,
+  "corpora_moved": 118,
   "corpora_added": 7
  },
  "held_back": [
@@ -124,8 +124,8 @@
   "ukraine-law",
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
+  "united-states-arizona-law",
   "united-states-california-constitution-law",
-  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -136,23 +136,29 @@
   "united-states-florida-session-laws-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
+  "united-states-illinois-law",
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
+  "united-states-maine-law",
+  "united-states-missouri-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
+  "united-states-north-carolina-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
+  "united-states-tennessee-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
+  "united-states-washington-law",
   "uruguay-law-caselaw",
   "yemen-law",
   "zambia-law-caselaw",
@@ -720,14 +726,14 @@
    "since": "2026-11-26"
   },
   {
+   "corpus": "united-states-arizona-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-california-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-california-regulations-law",
@@ -780,6 +786,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-illinois-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-indiana-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -793,6 +804,16 @@
    "corpus": "united-states-indiana-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-maine-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "united-states-missouri-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-constitution-law",
@@ -813,6 +834,11 @@
    "corpus": "united-states-new-york-city-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-north-carolina-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-north-carolina-regulations-law",
@@ -840,6 +866,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-tennessee-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-texas-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -865,6 +896,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-washington-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "uruguay-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -886,8 +922,8 @@
   }
  ],
  "freshness": {
-  "current": 453,
-  "pending-change": 84,
+  "current": 460,
+  "pending-change": 77,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
