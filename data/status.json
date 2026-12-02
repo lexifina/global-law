@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T02:56:11Z",
+ "generated": "2026-12-02T02:59:00Z",
  "updates": "running",
- "last_pass": "2026-12-02T02:56:11Z",
+ "last_pass": "2026-12-02T02:59:00Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T02:56:11Z",
- "last_published": "2026-12-02T02:56:11Z",
+ "last_successful_pass": "2026-12-02T02:59:00Z",
+ "last_published": "2026-12-02T02:59:00Z",
  "published_last_24h": {
-  "commits": 651,
-  "corpora_moved": 116,
+  "commits": 656,
+  "corpora_moved": 112,
   "corpora_added": 7
  },
  "held_back": [
@@ -124,7 +124,6 @@
   "ukraine-law",
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
-  "united-states-arizona-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -139,9 +138,7 @@
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
-  "united-states-maine-law",
   "united-states-missouri-law",
-  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
@@ -151,8 +148,6 @@
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
-  "united-states-oklahoma-law",
-  "united-states-tennessee-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
@@ -725,11 +720,6 @@
    "since": "2026-11-26"
   },
   {
-   "corpus": "united-states-arizona-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -800,18 +790,8 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-maine-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-missouri-law",
    "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-states-new-hampshire-law",
-   "reason": "not-fast-forward",
    "since": "2026-12-02"
   },
   {
@@ -860,16 +840,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-oklahoma-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-states-tennessee-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-texas-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -916,8 +886,8 @@
   }
  ],
  "freshness": {
-  "current": 464,
-  "pending-change": 73,
+  "current": 465,
+  "pending-change": 72,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
