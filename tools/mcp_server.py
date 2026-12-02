@@ -4191,7 +4191,14 @@ def act_year(path: str) -> int:
 CASE_NAME = re.compile(r'(?i)(?<=[^\W\d_])\s+(?:v|vs|versus)\.?\s+(?=[^\W\d_])|^\s*(?:in\s+re|ex\s+parte|in\s+the\s+matter\s+of|re)\s+\w')
 CASE_NAME_WORDS = {'v', 'vs', 'versus', 'et', 'al', 'the', 'of', 'in', 're', 'ex', 'parte', 'and', 'matter', 'inc', 'co', 'no'}
 CASE_NAME_NEAR = 0.6  # the share of words two names have in common from which they are taken for one case
-LOWER_COURTS = ('-appellate', '-district', '-other-courts', '/bankruptcy', '-trial', '-special')
+LOWER_COURTS = ('-appellate', '-district', '-other-courts', '/bankruptcy', '-trial', '-special',
+                '/appellate/', '/other-courts/')  # 2026-12-02: US courts under their state (united-states/<state>/appellate/caselaw)
+
+
+def court_rank(corpus: str) -> int:
+    """0 a supreme court, 1 a state's or a federal court of last resort below it, 2 a lower court: the order case-name
+    search reads courts in (the old flat paths, united-states/alabama-appellate/caselaw, read the same)."""
+    return 0 if 'supreme-court' in corpus else 2 if any(x in corpus for x in LOWER_COURTS) else 1
 
 
 def case_name_words(text: str) -> set[str]:
@@ -4220,7 +4227,7 @@ def decisions_by_name(query: str, scope: str) -> list[dict] | None:
     if not corpora:
         return []  # (a case's name where no case law is served: said so, not handed to the heading search)
     inner = scope.rstrip('/') + '/' if scope else ''
-    court_of = lambda corpus: 0 if 'supreme-court' in corpus else 2 if any(x in corpus for x in LOWER_COURTS) else 1  # noqa: E731
+    court_of = court_rank
     rows, answered, failed = [], False, False
     for part in ([c for c in corpora if court_of(c) == 0], [c for c in corpora if court_of(c) != 0]):
         hits = index_cases(query, part) if part else []

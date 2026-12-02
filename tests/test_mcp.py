@@ -868,6 +868,24 @@ class McpServer(unittest.TestCase):
         self.assertLess(time.time() - start, 30)  # six reads; generous so a busy machine does not fail it
 
 
+class CourtRank(unittest.TestCase):
+    """The order case-name search reads US courts in, for the paths of 2026-12-02 and the flat ones before."""
+
+    def test_rank(self):
+        sys.path.insert(0, str(ROOT / 'tools'))
+        sys.dont_write_bytecode = True
+        import mcp_server
+        rank = mcp_server.court_rank
+        for path, want in (('united-states/federal/supreme-court/caselaw', 0), ('united-states/supreme-court/caselaw', 0),
+                           ('united-states/alabama/caselaw', 1), ('united-states/federal/ca1/caselaw', 1),
+                           ('united-states/federal/tax-court/caselaw', 1),
+                           ('united-states/alabama/appellate/caselaw', 2), ('united-states/alabama-appellate/caselaw', 2),
+                           ('united-states/new-york/appellate/1714-1933/caselaw', 2),
+                           ('united-states/california/other-courts/caselaw', 2), ('united-states/federal/ca1-district/caselaw', 2),
+                           ('united-states/federal/bankruptcy/caselaw', 2), ('united-states/federal/federal-special/caselaw', 2)):
+            self.assertEqual(rank(path), want, path)
+
+
 class ScopeRules(unittest.TestCase):
     """The applicability rules on their own, with the record's own trailer format (no corpus has it yet)."""
 
