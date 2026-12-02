@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T18:56:54Z",
+ "generated": "2026-12-02T18:59:27Z",
  "updates": "running",
- "last_pass": "2026-12-02T18:56:54Z",
+ "last_pass": "2026-12-02T18:59:27Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T18:56:54Z",
- "last_published": "2026-12-02T18:56:54Z",
+ "last_successful_pass": "2026-12-02T18:59:27Z",
+ "last_published": "2026-12-02T18:59:27Z",
  "published_last_24h": {
-  "commits": 1288,
-  "corpora_moved": 175,
+  "commits": 1293,
+  "corpora_moved": 173,
   "corpora_added": 92
  },
  "held_back": [
@@ -33,7 +33,6 @@
   "argentina-san-vicente-city-law",
   "argentina-veinticinco-de-mayo-city-law",
   "belgium-flanders-law",
-  "belgium-law",
   "bosnia-tuzla-canton-law",
   "brazil-amapa-municipal-law",
   "brazil-bahia-law",
@@ -84,7 +83,6 @@
   "pakistan-balochistan-law",
   "peru-apurimac-law",
   "peru-law",
-  "peru-lima-law",
   "peru-loreto-law",
   "peru-moquegua-law",
   "peru-pasco-law",
@@ -98,7 +96,6 @@
   "spain-catalonia-law",
   "spain-madrid-law",
   "spain-melilla-law",
-  "sri-lanka-northern-law",
   "switzerland-bad-ragaz-city-law",
   "switzerland-bonaduz-city-law",
   "switzerland-geneva-city-law",
@@ -127,6 +124,7 @@
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
+  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
@@ -242,11 +240,6 @@
   },
   {
    "corpus": "belgium-flanders-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "belgium-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -501,11 +494,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "peru-lima-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "peru-loreto-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -567,11 +555,6 @@
   },
   {
    "corpus": "spain-melilla-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "sri-lanka-northern-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -716,6 +699,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-new-york-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-north-carolina-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -773,8 +761,8 @@
  ],
  "freshness": {
   "current": 502,
-  "pending-change": 135,
-  "stale": 359,
+  "pending-change": 133,
+  "stale": 361,
   "unverified": 94,
   "source-unavailable": 1
  },
