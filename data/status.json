@@ -1,18 +1,17 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T13:00:59Z",
+ "generated": "2026-12-02T13:01:51Z",
  "updates": "running",
- "last_pass": "2026-12-02T13:00:59Z",
+ "last_pass": "2026-12-02T13:01:51Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T13:00:59Z",
- "last_published": "2026-12-02T13:00:59Z",
+ "last_successful_pass": "2026-12-02T13:01:51Z",
+ "last_published": "2026-12-02T13:01:51Z",
  "published_last_24h": {
-  "commits": 815,
+  "commits": 816,
   "corpora_moved": 123,
-  "corpora_added": 60
+  "corpora_added": 64
  },
  "held_back": [
-  "algeria-law-caselaw",
   "angola-law-caselaw",
   "antigua-and-barbuda-law",
   "austria-bundesverwaltungsgericht-caselaw",
@@ -31,7 +30,6 @@
   "france-law",
   "gabon-law-caselaw",
   "greece-law",
-  "guatemala-law-caselaw",
   "iceland-law-caselaw",
   "indonesia-banten-law",
   "indonesia-east-java-law",
@@ -44,7 +42,6 @@
   "jordan-law",
   "kiribati-law-caselaw",
   "lebanon-law",
-  "malawi-law-caselaw",
   "mali-law-caselaw",
   "marshall-islands-caselaw",
   "morocco-law-caselaw",
@@ -54,7 +51,6 @@
   "nigeria-law",
   "oman-law",
   "panama-law-caselaw",
-  "philippines-law-caselaw",
   "poland-sady-administracyjne-caselaw",
   "puerto-rico-law-caselaw",
   "qatar-law",
@@ -106,11 +102,6 @@
   "zimbabwe-law-caselaw"
  ],
  "holds": [
-  {
-   "corpus": "algeria-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
   {
    "corpus": "angola-law-caselaw",
    "reason": "check-running",
@@ -202,11 +193,6 @@
    "since": "2026-11-30"
   },
   {
-   "corpus": "guatemala-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "iceland-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -267,11 +253,6 @@
    "since": "2026-11-26"
   },
   {
-   "corpus": "malawi-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "mali-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -313,11 +294,6 @@
   },
   {
    "corpus": "panama-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "philippines-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
