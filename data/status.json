@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T19:03:27Z",
+ "generated": "2026-12-02T19:05:04Z",
  "updates": "running",
- "last_pass": "2026-12-02T19:03:27Z",
+ "last_pass": "2026-12-02T19:05:04Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T19:03:27Z",
- "last_published": "2026-12-02T19:03:27Z",
+ "last_successful_pass": "2026-12-02T19:05:04Z",
+ "last_published": "2026-12-02T19:05:04Z",
  "published_last_24h": {
-  "commits": 1300,
-  "corpora_moved": 173,
+  "commits": 1303,
+  "corpora_moved": 172,
   "corpora_added": 92
  },
  "held_back": [
@@ -93,12 +93,12 @@
   "switzerland-bad-ragaz-city-law",
   "switzerland-bonaduz-city-law",
   "switzerland-geneva-city-law",
-  "switzerland-lausanne-city-law",
   "switzerland-solothurn-city-law",
   "switzerland-ticino-law",
   "tajikistan-law",
   "uae-dubai-law",
   "united-states-california-constitution-law",
+  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-cfr-law",
@@ -117,7 +117,6 @@
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
-  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
@@ -126,6 +125,7 @@
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
+  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
   "vietnam-law"
@@ -537,11 +537,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "switzerland-lausanne-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "switzerland-solothurn-city-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -565,6 +560,11 @@
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-california-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-california-regulations-law",
@@ -657,11 +657,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-york-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-north-carolina-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -700,6 +695,11 @@
    "corpus": "united-states-utah-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-utah-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-utah-regulations-law",
