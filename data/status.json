@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T02:33:34Z",
+ "generated": "2026-12-02T02:34:32Z",
  "updates": "running",
- "last_pass": "2026-12-02T02:33:34Z",
+ "last_pass": "2026-12-02T02:34:32Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T02:33:34Z",
- "last_published": "2026-12-02T02:33:34Z",
+ "last_successful_pass": "2026-12-02T02:34:32Z",
+ "last_published": "2026-12-02T02:34:32Z",
  "published_last_24h": {
-  "commits": 636,
-  "corpora_moved": 116,
+  "commits": 641,
+  "corpora_moved": 112,
   "corpora_added": 7
  },
  "held_back": [
@@ -139,7 +139,6 @@
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
   "united-states-missouri-law",
-  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
@@ -149,7 +148,6 @@
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
-  "united-states-oklahoma-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
@@ -797,11 +795,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "united-states-new-hampshire-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -845,11 +838,6 @@
    "corpus": "united-states-northern-mariana-islands-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-oklahoma-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-texas-regulations-law",
@@ -898,8 +886,8 @@
   }
  ],
  "freshness": {
-  "current": 468,
-  "pending-change": 69,
+  "current": 469,
+  "pending-change": 68,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
