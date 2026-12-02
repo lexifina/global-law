@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T06:42:32Z",
+ "generated": "2026-12-02T06:43:14Z",
  "updates": "running",
- "last_pass": "2026-12-02T06:42:32Z",
+ "last_pass": "2026-12-02T06:43:14Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T06:42:32Z",
- "last_published": "2026-12-02T06:42:32Z",
+ "last_successful_pass": "2026-12-02T06:43:14Z",
+ "last_published": "2026-12-02T06:43:14Z",
  "published_last_24h": {
-  "commits": 815,
-  "corpora_moved": 115,
+  "commits": 819,
+  "corpora_moved": 114,
   "corpora_added": 7
  },
  "held_back": [
@@ -108,13 +108,10 @@
   "seychelles-law-caselaw",
   "south-africa-law-caselaw",
   "south-korea-law-caselaw",
-  "spain-ceuta-law",
   "sri-lanka-law-caselaw",
   "suriname-law-caselaw",
   "switzerland-baar-city-law",
   "switzerland-menzingen-city-law",
-  "switzerland-st-gallen-city-law",
-  "switzerland-weesen-city-law",
   "syria-law",
   "tanzania-law-caselaw",
   "timor-leste-law-caselaw",
@@ -642,11 +639,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "spain-ceuta-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "sri-lanka-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -663,17 +655,7 @@
   },
   {
    "corpus": "switzerland-menzingen-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-st-gallen-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-weesen-city-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -898,8 +880,8 @@
   }
  ],
  "freshness": {
-  "current": 468,
-  "pending-change": 69,
+  "current": 471,
+  "pending-change": 66,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
