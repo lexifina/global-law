@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T00:03:54Z",
+ "generated": "2026-12-02T00:07:54Z",
  "updates": "running",
- "last_pass": "2026-12-02T00:03:54Z",
+ "last_pass": "2026-12-02T00:07:54Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T00:03:54Z",
- "last_published": "2026-12-02T00:03:54Z",
+ "last_successful_pass": "2026-12-02T00:07:54Z",
+ "last_published": "2026-12-02T00:07:54Z",
  "published_last_24h": {
-  "commits": 557,
-  "corpora_moved": 15,
+  "commits": 560,
+  "corpora_moved": 14,
   "corpora_added": 7
  },
  "held_back": [
@@ -265,7 +265,7 @@
   },
   {
    "corpus": "azerbaijan-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -440,7 +440,7 @@
   },
   {
    "corpus": "hong-kong-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -475,7 +475,7 @@
   },
   {
    "corpus": "japan-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -505,7 +505,7 @@
   },
   {
    "corpus": "liberia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -725,7 +725,7 @@
   },
   {
    "corpus": "tonga-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -1150,8 +1150,8 @@
   }
  ],
  "freshness": {
-  "current": 448,
-  "pending-change": 111,
+  "current": 450,
+  "pending-change": 109,
   "stale": 431,
   "unverified": 14,
   "source-unavailable": 1
