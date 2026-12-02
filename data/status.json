@@ -1,15 +1,15 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T13:21:43Z",
+ "generated": "2026-12-02T13:22:54Z",
  "updates": "running",
- "last_pass": "2026-12-02T13:21:43Z",
+ "last_pass": "2026-12-02T13:22:54Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T13:21:43Z",
- "last_published": "2026-12-02T13:21:43Z",
+ "last_successful_pass": "2026-12-02T13:22:54Z",
+ "last_published": "2026-12-02T13:22:54Z",
  "published_last_24h": {
-  "commits": 888,
-  "corpora_moved": 166,
-  "corpora_added": 83
+  "commits": 894,
+  "corpora_moved": 169,
+  "corpora_added": 87
  },
  "held_back": [
   "antigua-and-barbuda-law",
@@ -17,11 +17,9 @@
   "bahamas-law",
   "bahrain-law",
   "bolivia-law",
-  "brazil-stj-monocraticas-corte-especial-2021-2023-caselaw",
   "brazil-stj-segunda-secao-caselaw",
   "burkina-faso-law",
   "cambodia-law-caselaw",
-  "central-african-republic-law-caselaw",
   "dominican-republic-law-caselaw",
   "egypt-law",
   "france-law",
@@ -47,7 +45,6 @@
   "switzerland-baar-city-law",
   "switzerland-menzingen-city-law",
   "syria-law",
-  "tajikistan-caselaw",
   "turkmenistan-law",
   "uae-abu-dhabi-law",
   "uae-dubai-law",
@@ -72,7 +69,6 @@
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
-  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
@@ -112,11 +108,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "brazil-stj-monocraticas-corte-especial-2021-2023-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "brazil-stj-segunda-secao-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -129,11 +120,6 @@
   {
    "corpus": "cambodia-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "central-african-republic-law-caselaw",
-   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -168,7 +154,7 @@
   },
   {
    "corpus": "isle-of-man-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -260,11 +246,6 @@
    "corpus": "syria-law",
    "reason": "check-failed",
    "since": "2026-11-26"
-  },
-  {
-   "corpus": "tajikistan-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "turkmenistan-law",
@@ -387,11 +368,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-york-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-north-carolina-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -448,10 +424,10 @@
   }
  ],
  "freshness": {
-  "current": 470,
-  "pending-change": 69,
+  "current": 471,
+  "pending-change": 67,
   "stale": 452,
-  "unverified": 13,
+  "unverified": 14,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
