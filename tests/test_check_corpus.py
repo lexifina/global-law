@@ -141,6 +141,15 @@ class RecordStandard(unittest.TestCase):
         self.assertFalse([f for f in fatal if check_corpus.is_refusal(f)], fatal)
         self.assertTrue(any(w.startswith('record standard (advisory') and 'kind' in w for w in warn), warn)
 
+    def test_corpus_id_three_or_four_parts(self):
+        # Zug's cities (ch/zug/baar/acts) were refused while four-part paths were already in use (2026-12-02).
+        for cid, ok in (('ch/zug/baar/acts', True), ('xx/national/acts', True), ('xx/acts', False),
+                        ('ch/zug/baar/x/acts', False)):
+            c = self.corpus({'corpus': cid, 'history': 'in-force'})
+            c.commit('Register', {'a/s1.md': 'one\n'}, In_force='2001-01-01')
+            fatal, _ = check_corpus.problems(c.path, UNTIL, None)
+            self.assertEqual(not any('is not <iso>/<level>' in f for f in fatal), ok, (cid, fatal))
+
     def corpus(self, corpus_json: dict | None = None, repo_json: dict | None = None) -> Corpus:
         c = Corpus(self.d / f'repo{len(list(self.d.iterdir()))}')
         files = {'REPRODUCE.md': 'x\n'}
