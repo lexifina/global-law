@@ -44,6 +44,10 @@ Judgments go in `judgments/<the provision's path, without .md>.jsonl`, one per l
 server reads only committed files, so commit before trying a judgment with `case_check`. To suggest a court's
 official source, open an issue naming it.
 
+### OCR
+
+Official law published only as scans waits in public OCR queues: [OCR-BACKLOG.md](OCR-BACKLOG.md) lists them and how to send checked text back.
+
 ### Builders and scrapers
 
 - Use the publisher's own site, API or bulk download. Follow its terms of use, `robots.txt` and rate limits, and never

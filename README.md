@@ -82,6 +82,7 @@ whether the text a decision applied is still in force, and
 
 - [FEATURES.md](FEATURES.md): every feature, and what every corpus here must support (`git blame`, `law.py`, the MCP tools)
 - [FAQ.md](FAQ.md): questions and answers · [CONTRIBUTING.md](CONTRIBUTING.md): proposing changes · [MCP.md](MCP.md): the MCP server · [REPRODUCE.md](REPRODUCE.md): how it was built · [CHANGELOG.md](CHANGELOG.md)
+- [OCR-BACKLOG.md](OCR-BACKLOG.md): official law published only as scans, waiting for OCR: open to contributors
 - [FRESHNESS.md](FRESHNESS.md): how current each corpus is · [Monitoring](monitoring/): whether updates are running · [WATCHING.md](WATCHING.md): how each official source is watched for changes
 - [Performance](performance/): how fast the tools answer on your own clone, a one-time indicator · [Tests](tests/): what is checked, run with `python -m unittest discover -s tests`
 - [Visualisations](visualisations/): charts and bridges across the world's law
