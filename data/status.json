@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T19:25:12Z",
+ "generated": "2026-12-02T19:26:43Z",
  "updates": "running",
- "last_pass": "2026-12-02T19:25:12Z",
+ "last_pass": "2026-12-02T19:26:43Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T19:25:12Z",
- "last_published": "2026-12-02T19:25:12Z",
+ "last_successful_pass": "2026-12-02T19:26:43Z",
+ "last_published": "2026-12-02T19:26:43Z",
  "published_last_24h": {
-  "commits": 1371,
-  "corpora_moved": 175,
+  "commits": 1376,
+  "corpora_moved": 173,
   "corpora_added": 92
  },
  "held_back": [
@@ -29,9 +29,7 @@
   "sierra-leone-law",
   "spain-balearic-islands-law",
   "spain-castile-and-leon-law",
-  "spain-castile-la-mancha-law",
   "switzerland-solothurn-city-law",
-  "switzerland-ticino-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -59,8 +57,7 @@
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
   "united-states-utah-regulations-law",
-  "united-states-utah-session-laws-law",
-  "united-states-vermont-law"
+  "united-states-utah-session-laws-law"
  ],
  "holds": [
   {
@@ -149,17 +146,7 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "spain-castile-la-mancha-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "switzerland-solothurn-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-ticino-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -302,17 +289,12 @@
    "corpus": "united-states-utah-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-vermont-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   }
  ],
  "freshness": {
-  "current": 542,
-  "pending-change": 58,
-  "stale": 396,
+  "current": 544,
+  "pending-change": 55,
+  "stale": 397,
   "unverified": 94,
   "source-unavailable": 1
  },
