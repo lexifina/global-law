@@ -1,15 +1,15 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T11:23:51Z",
+ "generated": "2026-12-02T11:25:20Z",
  "updates": "running",
- "last_pass": "2026-12-02T11:23:51Z",
+ "last_pass": "2026-12-02T11:25:20Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T11:23:51Z",
- "last_published": "2026-12-02T11:23:51Z",
+ "last_successful_pass": "2026-12-02T11:25:20Z",
+ "last_published": "2026-12-02T11:25:20Z",
  "published_last_24h": {
-  "commits": 770,
-  "corpora_moved": 111,
-  "corpora_added": 8
+  "commits": 772,
+  "corpora_moved": 112,
+  "corpora_added": 11
  },
  "held_back": [
   "antigua-and-barbuda-law",
@@ -62,6 +62,7 @@
   "united-states-new-york-city-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
+  "united-states-north-dakota-law",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
@@ -324,6 +325,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-north-dakota-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-northern-mariana-islands-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -370,8 +376,8 @@
   }
  ],
  "freshness": {
-  "current": 471,
-  "pending-change": 66,
+  "current": 470,
+  "pending-change": 67,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
