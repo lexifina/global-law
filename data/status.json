@@ -1,17 +1,18 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T22:08:08Z",
+ "generated": "2026-12-02T22:25:12Z",
  "updates": "running",
- "last_pass": "2026-12-02T22:08:08Z",
+ "last_pass": "2026-12-02T22:25:12Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T22:08:08Z",
- "last_published": "2026-12-02T22:08:08Z",
+ "last_successful_pass": "2026-12-02T22:25:12Z",
+ "last_published": "2026-12-02T22:25:12Z",
  "published_last_24h": {
-  "commits": 1316,
-  "corpora_moved": 160,
+  "commits": 1313,
+  "corpora_moved": 162,
   "corpora_added": 86
  },
  "held_back": [
+  "comoros-ndzuwani-law",
   "israel-law",
   "italy-lombardy-law",
   "poland-sady-administracyjne-caselaw",
@@ -45,6 +46,11 @@
   "united-states-utah-session-laws-law"
  ],
  "holds": [
+  {
+   "corpus": "comoros-ndzuwani-law",
+   "reason": "check-failed",
+   "since": "2026-12-02"
+  },
   {
    "corpus": "israel-law",
    "reason": "check-failed",
