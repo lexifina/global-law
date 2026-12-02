@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T06:41:20Z",
+ "generated": "2026-12-02T06:42:32Z",
  "updates": "running",
- "last_pass": "2026-12-02T06:41:20Z",
+ "last_pass": "2026-12-02T06:42:32Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T06:41:20Z",
- "last_published": "2026-12-02T06:41:20Z",
+ "last_successful_pass": "2026-12-02T06:42:32Z",
+ "last_published": "2026-12-02T06:42:32Z",
  "published_last_24h": {
-  "commits": 806,
-  "corpora_moved": 120,
+  "commits": 815,
+  "corpora_moved": 115,
   "corpora_added": 7
  },
  "held_back": [
@@ -109,13 +109,9 @@
   "south-africa-law-caselaw",
   "south-korea-law-caselaw",
   "spain-ceuta-law",
-  "spain-navarre-law",
   "sri-lanka-law-caselaw",
   "suriname-law-caselaw",
   "switzerland-baar-city-law",
-  "switzerland-basel-stadt-law",
-  "switzerland-ettingen-city-law",
-  "switzerland-fribourg-law",
   "switzerland-menzingen-city-law",
   "switzerland-st-gallen-city-law",
   "switzerland-weesen-city-law",
@@ -651,11 +647,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "spain-navarre-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "sri-lanka-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -668,21 +659,6 @@
   {
    "corpus": "switzerland-baar-city-law",
    "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-basel-stadt-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-ettingen-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "switzerland-fribourg-law",
-   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -922,8 +898,8 @@
   }
  ],
  "freshness": {
-  "current": 464,
-  "pending-change": 73,
+  "current": 468,
+  "pending-change": 69,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
