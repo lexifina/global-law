@@ -1,25 +1,22 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T19:32:53Z",
+ "generated": "2026-12-02T19:34:47Z",
  "updates": "running",
- "last_pass": "2026-12-02T19:32:53Z",
+ "last_pass": "2026-12-02T19:34:47Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T19:32:53Z",
- "last_published": "2026-12-02T19:32:53Z",
+ "last_successful_pass": "2026-12-02T19:34:47Z",
+ "last_published": "2026-12-02T19:34:47Z",
  "published_last_24h": {
-  "commits": 1386,
-  "corpora_moved": 174,
+  "commits": 1390,
+  "corpora_moved": 173,
   "corpora_added": 92
  },
  "held_back": [
-  "brazil-santa-catarina-law",
   "france-law",
   "germany-bremen-law",
   "israel-law",
   "italy-lombardy-law",
-  "mexico-mexico-city-law",
   "poland-sady-administracyjne-caselaw",
-  "sierra-leone-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -51,11 +48,6 @@
  ],
  "holds": [
   {
-   "corpus": "brazil-santa-catarina-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "france-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -76,18 +68,8 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "mexico-mexico-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "sierra-leone-law",
-   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -232,9 +214,9 @@
   }
  ],
  "freshness": {
-  "current": 548,
-  "pending-change": 45,
-  "stale": 403,
+  "current": 549,
+  "pending-change": 42,
+  "stale": 405,
   "unverified": 94,
   "source-unavailable": 1
  },
