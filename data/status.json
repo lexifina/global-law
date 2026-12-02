@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T01:27:10Z",
+ "generated": "2026-12-02T01:29:18Z",
  "updates": "running",
- "last_pass": "2026-12-02T01:27:10Z",
+ "last_pass": "2026-12-02T01:29:18Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T01:27:10Z",
- "last_published": "2026-12-02T01:27:10Z",
+ "last_successful_pass": "2026-12-02T01:29:18Z",
+ "last_published": "2026-12-02T01:29:18Z",
  "published_last_24h": {
-  "commits": 564,
-  "corpora_moved": 112,
+  "commits": 565,
+  "corpora_moved": 114,
   "corpora_added": 7
  },
  "held_back": [
@@ -124,7 +124,6 @@
   "ukraine-law",
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
-  "united-states-arizona-law",
   "united-states-ca1-district-caselaw",
   "united-states-ca10-district-caselaw",
   "united-states-ca11-caselaw",
@@ -141,7 +140,6 @@
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-colorado-appellate-caselaw",
-  "united-states-connecticut-appellate-caselaw",
   "united-states-connecticut-other-courts-caselaw",
   "united-states-delaware-other-courts-caselaw",
   "united-states-delaware-regulations-law",
@@ -158,24 +156,19 @@
   "united-states-guam-session-laws-law",
   "united-states-hawaii-law",
   "united-states-indiana-constitution-law",
-  "united-states-indiana-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
   "united-states-iowa-appellate-caselaw",
   "united-states-kansas-appellate-caselaw",
-  "united-states-kentucky-law",
   "united-states-louisiana-appellate-caselaw",
-  "united-states-maine-law",
   "united-states-maryland-appellate-caselaw",
   "united-states-maryland-other-courts-caselaw",
   "united-states-minnesota-appellate-caselaw",
   "united-states-mississippi-appellate-caselaw",
   "united-states-missouri-appellate-caselaw",
   "united-states-nebraska-appellate-caselaw",
-  "united-states-new-hampshire-law",
   "united-states-new-jersey-appellate-caselaw",
   "united-states-new-jersey-constitution-law",
-  "united-states-new-jersey-law",
   "united-states-new-jersey-other-courts-caselaw",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
@@ -195,9 +188,7 @@
   "united-states-pennsylvania-appellate-caselaw",
   "united-states-pennsylvania-other-courts-caselaw",
   "united-states-puerto-rico-appellate-caselaw",
-  "united-states-rhode-island-other-courts-caselaw",
   "united-states-south-carolina-appellate-caselaw",
-  "united-states-south-carolina-other-courts-caselaw",
   "united-states-supreme-court-caselaw",
   "united-states-tennessee-appellate-caselaw",
   "united-states-tennessee-other-courts-caselaw",
@@ -206,10 +197,8 @@
   "united-states-texas-session-laws-law",
   "united-states-utah-appellate-caselaw",
   "united-states-utah-constitution-law",
-  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
-  "united-states-vermont-law",
   "united-states-virginia-other-courts-caselaw",
   "united-states-washington-appellate-caselaw",
   "united-states-washington-law",
@@ -780,11 +769,6 @@
    "since": "2026-11-26"
   },
   {
-   "corpus": "united-states-arizona-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-ca1-district-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -861,11 +845,6 @@
   },
   {
    "corpus": "united-states-colorado-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-states-connecticut-appellate-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -950,11 +929,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-indiana-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-indiana-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -975,17 +949,7 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "united-states-kentucky-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-louisiana-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-states-maine-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -1020,11 +984,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "united-states-new-hampshire-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-new-jersey-appellate-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -1033,11 +992,6 @@
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-new-jersey-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-other-courts-caselaw",
@@ -1135,17 +1089,7 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "united-states-rhode-island-other-courts-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-south-carolina-appellate-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-states-south-carolina-other-courts-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -1190,11 +1134,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-utah-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-utah-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -1203,11 +1142,6 @@
    "corpus": "united-states-utah-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-vermont-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-virginia-other-courts-caselaw",
@@ -1246,8 +1180,8 @@
   }
  ],
  "freshness": {
-  "current": 460,
-  "pending-change": 77,
+  "current": 463,
+  "pending-change": 74,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
