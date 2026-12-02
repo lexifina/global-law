@@ -1,30 +1,28 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T16:12:01Z",
+ "generated": "2026-12-02T16:14:01Z",
  "updates": "running",
- "last_pass": "2026-12-02T16:12:01Z",
+ "last_pass": "2026-12-02T16:14:01Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T16:12:01Z",
- "last_published": "2026-12-02T16:12:01Z",
+ "last_successful_pass": "2026-12-02T16:14:01Z",
+ "last_published": "2026-12-02T16:14:01Z",
  "published_last_24h": {
-  "commits": 959,
-  "corpora_moved": 174,
+  "commits": 961,
+  "corpora_moved": 176,
   "corpora_added": 93
  },
  "held_back": [
-  "bahamas-law",
   "bolivia-law",
-  "burkina-faso-law",
   "france-law",
   "greece-law",
   "israel-law",
   "italy-lombardy-law",
   "lebanon-law",
-  "nigeria-law",
   "poland-sady-administracyjne-caselaw",
-  "turkmenistan-law",
   "ukraine-law",
+  "united-states-arizona-law",
   "united-states-california-constitution-law",
+  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -35,7 +33,6 @@
   "united-states-florida-session-laws-law",
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
-  "united-states-illinois-law",
   "united-states-indiana-constitution-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
@@ -43,6 +40,7 @@
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
+  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
@@ -56,18 +54,8 @@
  ],
  "holds": [
   {
-   "corpus": "bahamas-law",
-   "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "bolivia-law",
-   "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "burkina-faso-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -96,29 +84,29 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "nigeria-law",
-   "reason": "check-failed",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
   },
   {
-   "corpus": "turkmenistan-law",
-   "reason": "check-failed",
+   "corpus": "ukraine-law",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
-   "corpus": "ukraine-law",
-   "reason": "check-failed",
+   "corpus": "united-states-arizona-law",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
    "corpus": "united-states-california-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-california-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-california-regulations-law",
@@ -171,11 +159,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-illinois-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-indiana-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -209,6 +192,11 @@
    "corpus": "united-states-new-york-city-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-york-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-north-carolina-regulations-law",
@@ -262,9 +250,9 @@
   }
  ],
  "freshness": {
-  "current": 473,
-  "pending-change": 51,
-  "stale": 471,
+  "current": 471,
+  "pending-change": 49,
+  "stale": 475,
   "unverified": 92,
   "source-unavailable": 1
  },
