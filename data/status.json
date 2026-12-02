@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T01:51:42Z",
+ "generated": "2026-12-02T01:52:59Z",
  "updates": "running",
- "last_pass": "2026-12-02T01:51:42Z",
+ "last_pass": "2026-12-02T01:52:59Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T01:51:42Z",
- "last_published": "2026-12-02T01:51:42Z",
+ "last_successful_pass": "2026-12-02T01:52:59Z",
+ "last_published": "2026-12-02T01:52:59Z",
  "published_last_24h": {
-  "commits": 585,
-  "corpora_moved": 114,
+  "commits": 588,
+  "corpora_moved": 116,
   "corpora_added": 7
  },
  "held_back": [
@@ -125,7 +125,6 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-california-constitution-law",
-  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -140,6 +139,7 @@
   "united-states-indiana-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
+  "united-states-kentucky-law",
   "united-states-missouri-law",
   "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
@@ -147,14 +147,11 @@
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
-  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
-  "united-states-tennessee-law",
-  "united-states-texas-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
@@ -733,11 +730,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-california-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-california-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -808,6 +800,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-kentucky-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-missouri-law",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -843,11 +840,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-new-york-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-north-carolina-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -871,16 +863,6 @@
    "corpus": "united-states-northern-mariana-islands-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-tennessee-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-states-texas-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-texas-regulations-law",
@@ -934,8 +916,8 @@
   }
  ],
  "freshness": {
-  "current": 460,
-  "pending-change": 77,
+  "current": 465,
+  "pending-change": 72,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
