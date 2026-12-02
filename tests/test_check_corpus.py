@@ -211,6 +211,20 @@ class RecordStandard(unittest.TestCase):
         self.assertTrue(any(f.startswith("refused (history): data/repo.json history 'publisher'")
                             for f in self.refusals(odd)[0]))
 
+    # 2026-12-01: a corpus moved into its standard layout (data/layout-moves.tsv) must not get its old folders back.
+    def test_layout_regression(self):
+        c = self.corpus({'history': 'in-force'})
+        c.commit('Act 1 of 2000', {'title-1/s1.md': 'one\n'}, In_force='2000-01-01', Kind='law')
+        c.commit('Lexifina', {'title-1/s1.md': None, 'code/title-1/s1.md': 'one\n',
+                              'data/layout-moves.tsv': 'old\tnew\ntitle-1\tcode/title-1\n'}, Kind='documentation')
+        fatal, _ = check_corpus.problems(c.path, UNTIL, None)
+        self.assertFalse([f for f in fatal if 'layout-moves' in f], fatal)
+        c.commit('Act 2 of 2001', {'title-1/s2.md': 'two\n'}, In_force='2001-01-01', Kind='law')
+        fatal, _ = check_corpus.problems(c.path, UNTIL, None)
+        hits = [f for f in fatal if 'layout-moves' in f]
+        self.assertEqual(len(hits), 1, fatal)
+        self.assertIn('title-1 (moved to code/title-1)', hits[0])
+
     # Row 80: a listing page's view and download counters, or its posting date, in an act folder's name.
     def test_path_furniture(self):
         c = self.corpus({'history': 'as-enacted'})

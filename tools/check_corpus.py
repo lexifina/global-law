@@ -89,6 +89,18 @@ def path_furniture(repo: Path) -> list[str]:
     return [f for f in folders if PATH_FURNITURE.search(f.rsplit('/', 1)[-1].strip('"').lower())]
 
 
+def layout_regressions(repo: Path) -> list[str]:
+    """Folders a layout move took away that are back at HEAD: data/layout-moves.tsv (old<TAB>new, written by the
+    documentation commit that moved a corpus into its standard layout, as the US state corpora on 2026-12-01) names
+    each old top-level folder; a tool still writing the old layout would recreate it beside the new one."""
+    shown = git('show', 'HEAD:data/layout-moves.tsv', cwd=repo)
+    if shown.returncode:
+        return []
+    moved = dict(line.split('\t', 1) for line in shown.stdout.splitlines()[1:] if '\t' in line)
+    top = set(git('ls-tree', '-d', '--name-only', 'HEAD', cwd=repo).stdout.splitlines())
+    return [f'{old} (moved to {moved[old].strip()})' for old in sorted(moved) if old in top]
+
+
 def since_pin(repo: Path, pin: str | None) -> set[str] | None:
     """The commits on main added since the pin; None when there is no pin to measure from (every commit is new)."""
     if not pin or git('merge-base', '--is-ancestor', pin, 'HEAD', cwd=repo).returncode:
@@ -472,6 +484,10 @@ def problems(repo: Path, until: str, pin: str | None = None, corpus_json: dict |
             fatal.append(f'history rewritten: the pinned commit {pin[:7]} is not an ancestor of main (main must be append-only)')
         elif reader() is not None:
             fatal.extend(act_ends_lost(repo, pin))
+    back = layout_regressions(repo)
+    if back:  # a plain failure, not an advisory refusal: the corpus would hold the same law in two layouts
+        fatal.append(f'{len(back)} folder(s) that data/layout-moves.tsv moved into the standard layout are back at HEAD, '
+                     f'e.g. {back[0]}: a tool still writes the old layout; write to the new folder and remove these')
     if not STRICT:   # advisory by default: reported, never holding a pin (fast pinning comes first, Alan 2026-11-06)
         warn += [f'record standard (advisory; --strict refuses): {p[len(REFUSED) + 1:]}' for p in fatal if is_refusal(p)]
         fatal = [p for p in fatal if not is_refusal(p)]
