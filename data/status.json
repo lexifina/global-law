@@ -1,15 +1,15 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T18:07:55Z",
+ "generated": "2026-12-02T18:14:54Z",
  "updates": "running",
- "last_pass": "2026-12-02T18:07:55Z",
+ "last_pass": "2026-12-02T18:14:54Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T18:07:55Z",
- "last_published": "2026-12-02T18:07:55Z",
+ "last_successful_pass": "2026-12-02T18:14:54Z",
+ "last_published": "2026-12-02T18:14:54Z",
  "published_last_24h": {
-  "commits": 1200,
-  "corpora_moved": 196,
-  "corpora_added": 93
+  "commits": 1221,
+  "corpora_moved": 175,
+  "corpora_added": 92
  },
  "held_back": [
   "argentina-baradero-city-law",
@@ -26,7 +26,6 @@
   "argentina-general-guido-city-law",
   "argentina-general-lavalle-city-law",
   "argentina-general-villegas-city-law",
-  "argentina-la-plata-city-law",
   "argentina-lanus-city-law",
   "argentina-las-flores-city-law",
   "argentina-lincoln-city-law",
@@ -39,7 +38,6 @@
   "argentina-pilar-city-law",
   "argentina-pinamar-city-law",
   "argentina-quilmes-city-law",
-  "argentina-rio-negro-law",
   "argentina-roque-perez-city-law",
   "argentina-saavedra-city-law",
   "argentina-saladillo-city-law",
@@ -91,7 +89,6 @@
   "indonesia-jakarta-law",
   "indonesia-lamongan-regency-law",
   "indonesia-makassar-city-law",
-  "indonesia-maluku-law",
   "indonesia-north-kalimantan-law",
   "indonesia-padang-city-law",
   "indonesia-tulungagung-regency-law",
@@ -114,7 +111,6 @@
   "mexico-chihuahua-law",
   "mexico-colima-law",
   "mexico-durango-law",
-  "mexico-guadalajara-city-law",
   "mexico-guanajuato-law",
   "mexico-hidalgo-law",
   "mexico-jalisco-law",
@@ -288,11 +284,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "argentina-la-plata-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "argentina-lanus-city-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -349,11 +340,6 @@
   },
   {
    "corpus": "argentina-quilmes-city-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "argentina-rio-negro-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -613,11 +599,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "indonesia-maluku-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "indonesia-north-kalimantan-law",
    "reason": "check-running",
    "since": "2026-12-02"
@@ -649,7 +630,7 @@
   },
   {
    "corpus": "israel-law",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -724,11 +705,6 @@
   },
   {
    "corpus": "mexico-durango-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "mexico-guadalajara-city-law",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -1235,8 +1211,8 @@
  ],
  "freshness": {
   "current": 453,
-  "pending-change": 212,
-  "stale": 331,
+  "pending-change": 207,
+  "stale": 336,
   "unverified": 94,
   "source-unavailable": 1
  },
