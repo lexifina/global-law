@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T06:50:32Z",
+ "generated": "2026-12-02T07:01:43Z",
  "updates": "running",
- "last_pass": "2026-12-02T06:50:32Z",
+ "last_pass": "2026-12-02T07:01:43Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T06:50:32Z",
- "last_published": "2026-12-02T06:50:32Z",
+ "last_successful_pass": "2026-12-02T07:01:43Z",
+ "last_published": "2026-12-02T07:01:43Z",
  "published_last_24h": {
-  "commits": 806,
+  "commits": 791,
   "corpora_moved": 112,
   "corpora_added": 7
  },
@@ -44,6 +44,7 @@
   "chad-law-caselaw",
   "comoros-law-caselaw",
   "cote-divoire-law-caselaw",
+  "czechia-law",
   "djibouti-law-caselaw",
   "dominican-republic-law-caselaw",
   "dr-congo-law-caselaw",
@@ -317,6 +318,11 @@
   {
    "corpus": "cote-divoire-law-caselaw",
    "reason": "check-failed",
+   "since": "2026-12-02"
+  },
+  {
+   "corpus": "czechia-law",
+   "reason": "check-running",
    "since": "2026-12-02"
   },
   {
@@ -886,8 +892,8 @@
   }
  ],
  "freshness": {
-  "current": 470,
-  "pending-change": 67,
+  "current": 469,
+  "pending-change": 68,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
