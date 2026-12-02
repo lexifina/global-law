@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T05:11:12Z",
+ "generated": "2026-12-02T05:17:05Z",
  "updates": "running",
- "last_pass": "2026-12-02T05:11:12Z",
+ "last_pass": "2026-12-02T05:17:05Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T05:11:12Z",
- "last_published": "2026-12-02T05:11:12Z",
+ "last_successful_pass": "2026-12-02T05:17:05Z",
+ "last_published": "2026-12-02T05:17:05Z",
  "published_last_24h": {
-  "commits": 713,
-  "corpora_moved": 112,
+  "commits": 712,
+  "corpora_moved": 114,
   "corpora_added": 7
  },
  "held_back": [
@@ -125,6 +125,7 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-california-constitution-law",
+  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -724,6 +725,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-california-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-california-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -880,8 +886,8 @@
   }
  ],
  "freshness": {
-  "current": 471,
-  "pending-change": 66,
+  "current": 470,
+  "pending-change": 67,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
