@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T05:28:52Z",
+ "generated": "2026-12-02T05:30:31Z",
  "updates": "running",
- "last_pass": "2026-12-02T05:28:52Z",
+ "last_pass": "2026-12-02T05:30:31Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T05:28:52Z",
- "last_published": "2026-12-02T05:28:52Z",
+ "last_successful_pass": "2026-12-02T05:30:31Z",
+ "last_published": "2026-12-02T05:30:31Z",
  "published_last_24h": {
-  "commits": 715,
-  "corpora_moved": 114,
+  "commits": 716,
+  "corpora_moved": 112,
   "corpora_added": 7
  },
  "held_back": [
@@ -78,7 +78,6 @@
   "malawi-law-caselaw",
   "malaysia-law-caselaw",
   "mali-law-caselaw",
-  "malta-law",
   "marshall-islands-caselaw",
   "mauritania-law-caselaw",
   "mauritius-law-caselaw",
@@ -126,7 +125,6 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-california-constitution-law",
-  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -491,11 +489,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "malta-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "marshall-islands-caselaw",
    "reason": "check-failed",
    "since": "2026-12-02"
@@ -731,11 +724,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-california-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-california-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -892,8 +880,8 @@
   }
  ],
  "freshness": {
-  "current": 470,
-  "pending-change": 67,
+  "current": 471,
+  "pending-change": 66,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
