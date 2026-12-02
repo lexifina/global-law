@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T15:51:55Z",
+ "generated": "2026-12-02T15:55:37Z",
  "updates": "running",
- "last_pass": "2026-12-02T15:51:55Z",
+ "last_pass": "2026-12-02T15:55:37Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T15:51:55Z",
- "last_published": "2026-12-02T15:51:55Z",
+ "last_successful_pass": "2026-12-02T15:55:37Z",
+ "last_published": "2026-12-02T15:55:37Z",
  "published_last_24h": {
-  "commits": 932,
+  "commits": 933,
   "corpora_moved": 172,
   "corpora_added": 93
  },
@@ -40,6 +40,7 @@
   "ukraine-law",
   "united-arab-emirates-law",
   "united-states-california-constitution-law",
+  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -51,12 +52,16 @@
   "united-states-guam-regulations-law",
   "united-states-guam-session-laws-law",
   "united-states-indiana-constitution-law",
+  "united-states-indiana-law",
   "united-states-indiana-regulations-law",
   "united-states-indiana-session-laws-law",
+  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
+  "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
+  "united-states-new-york-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
@@ -211,6 +216,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-california-law",
+   "reason": "check-running",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-california-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -266,6 +276,11 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-indiana-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-indiana-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -276,9 +291,19 @@
    "since": "2026-12-01"
   },
   {
+   "corpus": "united-states-new-hampshire-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
+  },
+  {
    "corpus": "united-states-new-jersey-constitution-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-jersey-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
@@ -294,6 +319,11 @@
    "corpus": "united-states-new-york-city-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
+  },
+  {
+   "corpus": "united-states-new-york-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-north-carolina-regulations-law",
@@ -352,8 +382,8 @@
   }
  ],
  "freshness": {
-  "current": 472,
-  "pending-change": 65,
+  "current": 467,
+  "pending-change": 70,
   "stale": 459,
   "unverified": 91,
   "source-unavailable": 1
