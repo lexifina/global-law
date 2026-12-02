@@ -4,7 +4,9 @@
   "code": "US-MO",
   "iso_path": "us/mo",
   "path": "united-states/missouri",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/missouri/appellate"
+  ],
   "corpora": [
     "united-states/missouri/acts",
     "united-states/missouri/caselaw"
@@ -18,6 +20,11 @@
       "path": "united-states/missouri/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-missouri-law"
+    },
+    {
+      "path": "united-states/missouri/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-missouri-appellate-caselaw"
     },
     {
       "path": "united-states/missouri/caselaw",

@@ -3,16 +3,23 @@
 
 [global-law](../../) / [United States](../) / United States: new-jersey law
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `statutes` | [united-states-new-jersey-law](https://github.com/lexifina/united-states-new-jersey-law/tree/main) | 9,664 dated versions of 65,081 files from 1948-01-01 to 2026-11-30: constitution 13 files; code 56,605 files; session laws 8,131 files, 1996-2026; administrative code 332 files | in-force | 2026-11-30 | current |
+| `acts` | [united-states-new-jersey-law](https://github.com/lexifina/united-states-new-jersey-law/tree/main) | 9,664 dated versions of 65,081 files from 1948-01-01 to 2026-11-30: constitution 13 files; code 56,605 files; session laws 8,131 files, 1996-2026; administrative code 332 files | in-force | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-new-jersey-appellate-caselaw](https://github.com/lexifina/united-states-new-jersey-appellate-caselaw/tree/main) | 20752 published decisions, one file each, dated the day decided: 20752 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 419 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-new-jersey-caselaw](https://github.com/lexifina/united-states-new-jersey-caselaw/tree/main) | 72591 published decisions, one file each, dated the day decided: 71364 with their opinion text and 1227 with CAP head matter only (CAP holds no opinion text for them); 226 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-new-jersey-other-courts-caselaw](https://github.com/lexifina/united-states-new-jersey-other-courts-caselaw/tree/main) | 21683 published decisions, one file each, dated the day decided: 21683 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 223 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of New Jersey](appellate/) (1 repository)
+- [Trial and other courts of New Jersey](other-courts/) (1 repository)

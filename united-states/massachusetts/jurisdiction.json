@@ -4,7 +4,10 @@
   "code": "US-MA",
   "iso_path": "us-ma",
   "path": "united-states/massachusetts",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/massachusetts/appellate",
+    "united-states/massachusetts/other-courts"
+  ],
   "corpora": [
     "united-states/massachusetts/acts",
     "united-states/massachusetts/caselaw"
@@ -20,9 +23,19 @@
       "repo": "https://github.com/lexifina/united-states-massachusetts-law"
     },
     {
+      "path": "united-states/massachusetts/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-massachusetts-appellate-caselaw"
+    },
+    {
       "path": "united-states/massachusetts/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-massachusetts-caselaw"
+    },
+    {
+      "path": "united-states/massachusetts/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-massachusetts-other-courts-caselaw"
     }
   ]
 }

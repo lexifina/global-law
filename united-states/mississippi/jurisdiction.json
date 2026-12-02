@@ -4,7 +4,9 @@
   "code": "US-MS",
   "iso_path": "us-ms",
   "path": "united-states/mississippi",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/mississippi/appellate"
+  ],
   "corpora": [
     "united-states/mississippi/acts",
     "united-states/mississippi/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/mississippi/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-mississippi-law"
+    },
+    {
+      "path": "united-states/mississippi/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-mississippi-appellate-caselaw"
     },
     {
       "path": "united-states/mississippi/caselaw",

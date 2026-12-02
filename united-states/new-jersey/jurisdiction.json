@@ -3,10 +3,13 @@
   "level": "subdivision",
   "iso_path": "us/new-jersey",
   "path": "united-states/new-jersey",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/new-jersey/appellate",
+    "united-states/new-jersey/other-courts"
+  ],
   "corpora": [
-    "united-states/new-jersey/caselaw",
-    "united-states/new-jersey/statutes"
+    "united-states/new-jersey/acts",
+    "united-states/new-jersey/caselaw"
   ],
   "code": "US-NJ",
   "histories": [
@@ -15,14 +18,24 @@
   "page": "https://github.com/lexifina/global-law/tree/main/united-states/new-jersey",
   "repos": [
     {
+      "path": "united-states/new-jersey/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/united-states-new-jersey-law"
+    },
+    {
+      "path": "united-states/new-jersey/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-new-jersey-appellate-caselaw"
+    },
+    {
       "path": "united-states/new-jersey/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-new-jersey-caselaw"
     },
     {
-      "path": "united-states/new-jersey/statutes",
-      "kind": "legislation, subdivisions",
-      "repo": "https://github.com/lexifina/united-states-new-jersey-law"
+      "path": "united-states/new-jersey/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-new-jersey-other-courts-caselaw"
     }
   ]
 }

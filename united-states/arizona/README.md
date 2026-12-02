@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Arizona
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-arizona-law](https://github.com/lexifina/united-states-arizona-law/tree/main) | 9,676 dated versions of 35,153 files from 1971-02-01 to 2026-12-01: constitution 353 files; code 25,911 files; session laws 2,574 files, 2018-2026; administrative code 355 files; register 2 files, 2007-2010; court rules 609 files; city codes (2 cities) 5,349 files | current-only | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-arizona-appellate-caselaw](https://github.com/lexifina/united-states-arizona-appellate-caselaw/tree/main) | 15081 published decisions, one file each, dated the day decided: 15081 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 220 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-arizona-caselaw](https://github.com/lexifina/united-states-arizona-caselaw/tree/main) | 13392 published decisions, one file each, dated the day decided: 13355 with their opinion text and 37 with CAP head matter only (CAP holds no opinion text for them); 56 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Arizona](appellate/) (1 repository)

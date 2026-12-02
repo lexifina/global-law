@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Florida
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,15 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-florida-law](https://github.com/lexifina/united-states-florida-law/tree/main) | 16,138 dated versions of 41,345 files from 1888-08-07 to 2026-11-30: constitution 215 files; code 25,680 files; session laws 7,243 files, 1989-2026; administrative code 2,391 files; court rules 10 files; city codes (1 city) 5,806 files | in-force | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-florida-appellate-caselaw](https://github.com/lexifina/united-states-florida-appellate-caselaw/tree/main) | 265420 published decisions, one file each, dated the day decided: 264893 with their opinion text and 527 with CAP head matter only (CAP holds no opinion text for them); 490 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-florida-caselaw](https://github.com/lexifina/united-states-florida-caselaw/tree/main) | 58462 published decisions, one file each, dated the day decided: 57878 with their opinion text and 584 with CAP head matter only (CAP holds no opinion text for them); 84 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-florida-other-courts-caselaw](https://github.com/lexifina/united-states-florida-other-courts-caselaw/tree/main) | 5137 published decisions, one file each, dated the day decided: 5133 with their opinion text and 4 with CAP head matter only (CAP holds no opinion text for them); 10 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Florida](appellate/) (1 repository)
+- [Trial and other courts of Florida](other-courts/) (1 repository)

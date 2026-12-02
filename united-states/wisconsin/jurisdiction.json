@@ -2,7 +2,9 @@
   "name": "Wisconsin",
   "level": "subdivision",
   "path": "united-states/wisconsin",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/wisconsin/appellate"
+  ],
   "corpora": [
     "united-states/wisconsin/acts",
     "united-states/wisconsin/caselaw"
@@ -16,6 +18,11 @@
       "path": "united-states/wisconsin/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-wisconsin-law"
+    },
+    {
+      "path": "united-states/wisconsin/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-wisconsin-appellate-caselaw"
     },
     {
       "path": "united-states/wisconsin/caselaw",

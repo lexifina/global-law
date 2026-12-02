@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / United States (West Virginia)
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-west-virginia-law](https://github.com/lexifina/united-states-west-virginia-law/tree/main) | 9,689 dated versions of 40,969 files from 1987-11-25 to 2026-11-30: constitution 238 files; code 33,694 files; session laws 6,972 files, 1995-2026; administrative code 43 files; court rules 22 files | in-force | 2026-11-30 | pending-change |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `caselaw` | [united-states-west-virginia-caselaw](https://github.com/lexifina/united-states-west-virginia-caselaw/tree/main) | 22570 published decisions, one file each, dated the day decided: 22570 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 186 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-west-virginia-other-courts-caselaw](https://github.com/lexifina/united-states-west-virginia-other-courts-caselaw/tree/main) | 5205 published decisions, one file each, dated the day decided: 5205 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Trial and other courts of West Virginia](other-courts/) (1 repository)

@@ -4,7 +4,10 @@
   "code": "US-IL",
   "iso_path": "us/il",
   "path": "united-states/illinois",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/illinois/appellate",
+    "united-states/illinois/other-courts"
+  ],
   "corpora": [
     "united-states/illinois/acts",
     "united-states/illinois/caselaw"
@@ -20,9 +23,19 @@
       "repo": "https://github.com/lexifina/united-states-illinois-law"
     },
     {
+      "path": "united-states/illinois/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-illinois-appellate-caselaw"
+    },
+    {
       "path": "united-states/illinois/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-illinois-caselaw"
+    },
+    {
+      "path": "united-states/illinois/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-illinois-other-courts-caselaw"
     }
   ]
 }

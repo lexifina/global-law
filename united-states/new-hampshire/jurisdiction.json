@@ -2,7 +2,9 @@
   "name": "New Hampshire",
   "level": "subdivision",
   "path": "united-states/new-hampshire",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/new-hampshire/other-courts"
+  ],
   "corpora": [
     "united-states/new-hampshire/acts",
     "united-states/new-hampshire/caselaw"
@@ -22,6 +24,11 @@
       "path": "united-states/new-hampshire/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-new-hampshire-caselaw"
+    },
+    {
+      "path": "united-states/new-hampshire/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-new-hampshire-other-courts-caselaw"
     }
   ]
 }

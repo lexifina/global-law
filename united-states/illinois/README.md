@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / United States (Illinois)
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,15 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-illinois-law](https://github.com/lexifina/united-states-illinois-law/tree/main) | 36,757 dated versions of 102,595 files from 1919-07-21 to 2026-11-30: constitution 155 files; code 69,230 files; session laws 13,076 files, 2003-2026; administrative code 2,748 files; court rules 417 files; city codes (1 city) 16,969 files | in-force | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-illinois-appellate-caselaw](https://github.com/lexifina/united-states-illinois-appellate-caselaw/tree/main) | 124880 published decisions, one file each, dated the day decided: 124679 with their opinion text and 201 with CAP head matter only (CAP holds no opinion text for them); 725 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-illinois-caselaw](https://github.com/lexifina/united-states-illinois-caselaw/tree/main) | 51638 published decisions, one file each, dated the day decided: 49414 with their opinion text and 2224 with CAP head matter only (CAP holds no opinion text for them); 117 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-illinois-other-courts-caselaw](https://github.com/lexifina/united-states-illinois-other-courts-caselaw/tree/main) | 10036 published decisions, one file each, dated the day decided: 10023 with their opinion text and 13 with CAP head matter only (CAP holds no opinion text for them); 5 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Illinois](appellate/) (1 repository)
+- [Trial and other courts of Illinois](other-courts/) (1 repository)

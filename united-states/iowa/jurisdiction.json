@@ -4,7 +4,9 @@
   "code": "US-IA",
   "iso_path": "us-ia",
   "path": "united-states/iowa",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/iowa/appellate"
+  ],
   "corpora": [
     "united-states/iowa/acts",
     "united-states/iowa/caselaw"
@@ -18,6 +20,11 @@
       "path": "united-states/iowa/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-iowa-law"
+    },
+    {
+      "path": "united-states/iowa/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-iowa-appellate-caselaw"
     },
     {
       "path": "united-states/iowa/caselaw",

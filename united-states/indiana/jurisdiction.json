@@ -3,10 +3,13 @@
   "level": "subdivision",
   "iso_path": "us/indiana",
   "path": "united-states/indiana",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/indiana/appellate",
+    "united-states/indiana/other-courts"
+  ],
   "corpora": [
-    "united-states/indiana/caselaw",
-    "united-states/indiana/statutes"
+    "united-states/indiana/acts",
+    "united-states/indiana/caselaw"
   ],
   "code": "US-IN",
   "histories": [
@@ -15,14 +18,24 @@
   "page": "https://github.com/lexifina/global-law/tree/main/united-states/indiana",
   "repos": [
     {
+      "path": "united-states/indiana/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/united-states-indiana-law"
+    },
+    {
+      "path": "united-states/indiana/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-indiana-appellate-caselaw"
+    },
+    {
       "path": "united-states/indiana/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-indiana-caselaw"
     },
     {
-      "path": "united-states/indiana/statutes",
-      "kind": "legislation, subdivisions",
-      "repo": "https://github.com/lexifina/united-states-indiana-law"
+      "path": "united-states/indiana/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-indiana-other-courts-caselaw"
     }
   ]
 }

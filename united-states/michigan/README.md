@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / United States (Michigan)
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-michigan-law](https://github.com/lexifina/united-states-michigan-law/tree/main) | 23,025 dated versions of 66,700 files from 1915-12-28 to 2026-11-30: constitution 14 files; code 46,087 files; session laws 11,158 files, 1991-2026; administrative code 769 files; register 113 files, 2024-2026; court rules 11 files; city codes (2 cities) 8,548 files | in-force | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-michigan-appellate-caselaw](https://github.com/lexifina/united-states-michigan-appellate-caselaw/tree/main) | 26814 published decisions, one file each, dated the day decided: 26814 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 373 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
 | `caselaw` | [united-states-michigan-caselaw](https://github.com/lexifina/united-states-michigan-caselaw/tree/main) | 56084 published decisions, one file each, dated the day decided: 55870 with their opinion text and 214 with CAP head matter only (CAP holds no opinion text for them); 101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Michigan](appellate/) (1 repository)

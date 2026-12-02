@@ -4,7 +4,9 @@
   "code": "US-AL",
   "iso_path": "united-states/alabama",
   "path": "united-states/alabama",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/alabama/appellate"
+  ],
   "corpora": [
     "united-states/alabama/acts",
     "united-states/alabama/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/alabama/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-alabama-law"
+    },
+    {
+      "path": "united-states/alabama/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-alabama-appellate-caselaw"
     },
     {
       "path": "united-states/alabama/caselaw",

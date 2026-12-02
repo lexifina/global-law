@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Colorado
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-colorado-law](https://github.com/lexifina/united-states-colorado-law/tree/main) | 10,838 dated versions of 44,049 files from 1902-11-04 to 2026-12-01: constitution 355 files; code 30,107 files; session laws 6,532 files, 2019-2026; administrative code 905 files; register 1,419 files, 2014-2026; court rules 23 files; city codes (2 cities) 4,708 files | in-force | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-colorado-appellate-caselaw](https://github.com/lexifina/united-states-colorado-appellate-caselaw/tree/main) | 14276 published decisions, one file each, dated the day decided: 14276 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 236 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-colorado-caselaw](https://github.com/lexifina/united-states-colorado-caselaw/tree/main) | 26368 published decisions, one file each, dated the day decided: 26348 with their opinion text and 20 with CAP head matter only (CAP holds no opinion text for them); 125 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Colorado](appellate/) (1 repository)

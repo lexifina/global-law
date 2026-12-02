@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Kansas
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-kansas-law](https://github.com/lexifina/united-states-kansas-law/tree/main) | 15,541 dated versions of 63,042 files from 1941-01-27 to 2026-12-01: constitution 153 files; code 47,370 files; session laws 648 files, 2018-2026; administrative code 9,953 files; register 1,057 files, 2021-2026; court rules 112 files; city codes (3 cities) 3,749 files | current-only | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-kansas-appellate-caselaw](https://github.com/lexifina/united-states-kansas-appellate-caselaw/tree/main) | 9011 published decisions, one file each, dated the day decided: 7635 with their opinion text and 1376 with CAP head matter only (CAP holds no opinion text for them); 116 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
 | `caselaw` | [united-states-kansas-caselaw](https://github.com/lexifina/united-states-kansas-caselaw/tree/main) | 41164 published decisions, one file each, dated the day decided: 41149 with their opinion text and 15 with CAP head matter only (CAP holds no opinion text for them); 151 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Kansas](appellate/) (1 repository)

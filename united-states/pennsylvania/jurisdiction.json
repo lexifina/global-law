@@ -4,7 +4,10 @@
   "code": "US-PA",
   "iso_path": "us-pa",
   "path": "united-states/pennsylvania",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/pennsylvania/appellate",
+    "united-states/pennsylvania/other-courts"
+  ],
   "corpora": [
     "united-states/pennsylvania/acts",
     "united-states/pennsylvania/caselaw"
@@ -20,9 +23,19 @@
       "repo": "https://github.com/lexifina/united-states-pennsylvania-law"
     },
     {
+      "path": "united-states/pennsylvania/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-pennsylvania-appellate-caselaw"
+    },
+    {
       "path": "united-states/pennsylvania/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-pennsylvania-caselaw"
+    },
+    {
+      "path": "united-states/pennsylvania/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-pennsylvania-other-courts-caselaw"
     }
   ]
 }

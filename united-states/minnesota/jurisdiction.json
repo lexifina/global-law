@@ -4,7 +4,9 @@
   "code": "US-MN",
   "iso_path": "us-mn",
   "path": "united-states/minnesota",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/minnesota/appellate"
+  ],
   "corpora": [
     "united-states/minnesota/acts",
     "united-states/minnesota/caselaw"
@@ -18,6 +20,11 @@
       "path": "united-states/minnesota/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-minnesota-law"
+    },
+    {
+      "path": "united-states/minnesota/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-minnesota-appellate-caselaw"
     },
     {
       "path": "united-states/minnesota/caselaw",

@@ -2,7 +2,10 @@
   "name": "New York",
   "level": "subdivision",
   "path": "united-states/new-york",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/new-york/appellate",
+    "united-states/new-york/other-courts"
+  ],
   "corpora": [
     "united-states/new-york/acts",
     "united-states/new-york/caselaw"
@@ -18,9 +21,29 @@
       "repo": "https://github.com/lexifina/united-states-new-york-law"
     },
     {
+      "path": "united-states/new-york/appellate/1714-1933/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-new-york-appellate-1714-1933-caselaw"
+    },
+    {
+      "path": "united-states/new-york/appellate/1934-1991/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-new-york-appellate-1934-1991-caselaw"
+    },
+    {
+      "path": "united-states/new-york/appellate/1992-2018/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-new-york-appellate-1992-2018-caselaw"
+    },
+    {
       "path": "united-states/new-york/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-new-york-caselaw"
+    },
+    {
+      "path": "united-states/new-york/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-new-york-other-courts-caselaw"
     }
   ],
   "iso_path": "us-ny",

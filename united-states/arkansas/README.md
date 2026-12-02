@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / United States (Arkansas)
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-arkansas-law](https://github.com/lexifina/united-states-arkansas-law/tree/main) | 25,740 dated versions of 26,025 files from 1874-10-30 to 2026-11-30: constitution 21 files; code 1,255 files; session laws 23,377 files, 1991-2026; administrative code 1,026 files; register 10 files, 2025-2026; court rules 23 files; city codes (1 city) 12 files; catalogue 301 files | current-only | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-arkansas-appellate-caselaw](https://github.com/lexifina/united-states-arkansas-appellate-caselaw/tree/main) | 9198 published decisions, one file each, dated the day decided: 9158 with their opinion text and 40 with CAP head matter only (CAP holds no opinion text for them); 94 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-arkansas-caselaw](https://github.com/lexifina/united-states-arkansas-caselaw/tree/main) | 51190 published decisions, one file each, dated the day decided: 51168 with their opinion text and 22 with CAP head matter only (CAP holds no opinion text for them); 118 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Arkansas](appellate/) (1 repository)

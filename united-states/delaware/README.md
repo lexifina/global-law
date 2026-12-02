@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / United States (Delaware)
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-delaware-law](https://github.com/lexifina/united-states-delaware-law/tree/main) | 9,818 dated versions of 33,749 files from 1967-02-02 to 2026-12-01: constitution 226 files; code 24,843 files; session laws 7,152 files, 1995-2026; administrative code 961 files; register 500 files, 2004-2026; court rules 12 files; city codes (55 cities) 55 files | current-only | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `caselaw` | [united-states-delaware-caselaw](https://github.com/lexifina/united-states-delaware-caselaw/tree/main) | 7700 published decisions, one file each, dated the day decided: 6962 with their opinion text and 800 with CAP head matter only (CAP holds no opinion text for them); 49 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-delaware-other-courts-caselaw](https://github.com/lexifina/united-states-delaware-other-courts-caselaw/tree/main) | 9799 published decisions, one file each, dated the day decided: 9639 with their opinion text and 160 with CAP head matter only (CAP holds no opinion text for them); 75 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+
+## Jurisdictions in this folder
+
+- [Trial and other courts of Delaware](other-courts/) (1 repository)

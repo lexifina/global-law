@@ -4,7 +4,10 @@
   "code": "US-FL",
   "iso_path": "us-fl",
   "path": "united-states/florida",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/florida/appellate",
+    "united-states/florida/other-courts"
+  ],
   "corpora": [
     "united-states/florida/acts",
     "united-states/florida/caselaw"
@@ -20,9 +23,19 @@
       "repo": "https://github.com/lexifina/united-states-florida-law"
     },
     {
+      "path": "united-states/florida/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-florida-appellate-caselaw"
+    },
+    {
       "path": "united-states/florida/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-florida-caselaw"
+    },
+    {
+      "path": "united-states/florida/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-florida-other-courts-caselaw"
     }
   ]
 }

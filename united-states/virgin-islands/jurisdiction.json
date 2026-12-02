@@ -2,7 +2,9 @@
   "name": "Virgin Islands",
   "level": "subdivision",
   "path": "united-states/virgin-islands",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/virgin-islands/other-courts"
+  ],
   "corpora": [
     "united-states/virgin-islands/acts",
     "united-states/virgin-islands/caselaw"
@@ -22,6 +24,11 @@
       "path": "united-states/virgin-islands/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-virgin-islands-caselaw"
+    },
+    {
+      "path": "united-states/virgin-islands/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-virgin-islands-other-courts-caselaw"
     }
   ]
 }

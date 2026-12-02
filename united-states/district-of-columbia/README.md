@@ -3,16 +3,23 @@
 
 [global-law](../../) / [United States](../) / United States: district-of-columbia law
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `statutes` | [united-states-district-of-columbia-law](https://github.com/lexifina/united-states-district-of-columbia-law/tree/main) | 7,505 dated versions of 30,049 files from 1981-10-09 to 2026-12-01: code 24,401 files; session laws 2,604 files, 2015-2026; administrative code 1,926 files; register 1,062 files, 2017-2026; court rules 56 files | in-force | 2026-12-01 | current |
+| `acts` | [united-states-district-of-columbia-law](https://github.com/lexifina/united-states-district-of-columbia-law/tree/main) | 7,505 dated versions of 30,049 files from 1981-10-09 to 2026-12-01: code 24,401 files; session laws 2,604 files, 2015-2026; administrative code 1,926 files; register 1,062 files, 2017-2026; court rules 56 files | in-force | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-district-of-columbia-appellate-caselaw](https://github.com/lexifina/united-states-district-of-columbia-appellate-caselaw/tree/main) | 2463 published decisions, one file each, dated the day decided: 2463 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 4 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-district-of-columbia-caselaw](https://github.com/lexifina/united-states-district-of-columbia-caselaw/tree/main) | 17787 published decisions, one file each, dated the day decided: 17987 with their opinion text and 126 with CAP head matter only (CAP holds no opinion text for them); 253 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-district-of-columbia-other-courts-caselaw](https://github.com/lexifina/united-states-district-of-columbia-other-courts-caselaw/tree/main) | 1335 published decisions, one file each, dated the day decided: 1317 with their opinion text and 18 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of District of Columbia](appellate/) (1 repository)
+- [Trial and other courts of District of Columbia](other-courts/) (1 repository)

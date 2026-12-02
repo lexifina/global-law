@@ -4,7 +4,10 @@
   "code": "US-VA",
   "iso_path": "united-states/virginia",
   "path": "united-states/virginia",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/virginia/appellate",
+    "united-states/virginia/other-courts"
+  ],
   "corpora": [
     "united-states/virginia/acts",
     "united-states/virginia/caselaw"
@@ -20,9 +23,19 @@
       "repo": "https://github.com/lexifina/united-states-virginia-law"
     },
     {
+      "path": "united-states/virginia/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-virginia-appellate-caselaw"
+    },
+    {
       "path": "united-states/virginia/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-virginia-caselaw"
+    },
+    {
+      "path": "united-states/virginia/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-virginia-other-courts-caselaw"
     }
   ]
 }

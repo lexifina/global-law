@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / United States (Hawaii)
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-hawaii-law](https://github.com/lexifina/united-states-hawaii-law/tree/main) | 227 dated versions of 394 files from 1959-08-21 to 2026-12-01: constitution 336 files; administrative code 28 files; court rules 30 files | current-only | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-hawaii-appellate-caselaw](https://github.com/lexifina/united-states-hawaii-appellate-caselaw/tree/main) | 7314 published decisions, one file each, dated the day decided: 6879 with their opinion text and 435 with CAP head matter only (CAP holds no opinion text for them); 50 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-hawaii-caselaw](https://github.com/lexifina/united-states-hawaii-caselaw/tree/main) | 11527 published decisions, one file each, dated the day decided: 11515 with their opinion text and 12 with CAP head matter only (CAP holds no opinion text for them); 70 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Hawaii](appellate/) (1 repository)

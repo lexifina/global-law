@@ -198,4 +198,4 @@ Totals are the publishers' own counts where they exist (eCFR, the Federal Regist
 ## More
 
 - [REPOSITORIES.md](REPOSITORIES.md): all 214 repositories by kind (1 legislation, whole country, 56 legislation, subdivisions, 2 regulations and guidance, 152 case law, 3 other records), with coverage, history, how far each record runs, freshness and a link to its `main`
-- [JURISDICTIONS.md](JURISDICTIONS.md): the 153 jurisdictions in this folder, each with its own page
+- [JURISDICTIONS.md](JURISDICTIONS.md): the 59 jurisdictions in this folder, each with its own page

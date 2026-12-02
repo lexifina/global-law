@@ -4,7 +4,9 @@
   "code": "US-WA",
   "iso_path": "us-wa",
   "path": "united-states/washington",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/washington/appellate"
+  ],
   "corpora": [
     "united-states/washington/acts",
     "united-states/washington/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/washington/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-washington-law"
+    },
+    {
+      "path": "united-states/washington/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-washington-appellate-caselaw"
     },
     {
       "path": "united-states/washington/caselaw",

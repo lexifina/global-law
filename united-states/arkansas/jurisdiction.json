@@ -4,7 +4,9 @@
   "code": "US-AR",
   "iso_path": "us/ar",
   "path": "united-states/arkansas",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/arkansas/appellate"
+  ],
   "corpora": [
     "united-states/arkansas/acts",
     "united-states/arkansas/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/arkansas/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-arkansas-law"
+    },
+    {
+      "path": "united-states/arkansas/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-arkansas-appellate-caselaw"
     },
     {
       "path": "united-states/arkansas/caselaw",

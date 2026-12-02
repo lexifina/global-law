@@ -4,7 +4,9 @@
   "code": "US-MI",
   "iso_path": "us/mi",
   "path": "united-states/michigan",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/michigan/appellate"
+  ],
   "corpora": [
     "united-states/michigan/acts",
     "united-states/michigan/caselaw"
@@ -18,6 +20,11 @@
       "path": "united-states/michigan/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-michigan-law"
+    },
+    {
+      "path": "united-states/michigan/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-michigan-appellate-caselaw"
     },
     {
       "path": "united-states/michigan/caselaw",

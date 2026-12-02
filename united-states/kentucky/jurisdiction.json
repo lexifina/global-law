@@ -4,7 +4,9 @@
   "code": "US-KY",
   "iso_path": "us/ky",
   "path": "united-states/kentucky",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/kentucky/appellate"
+  ],
   "corpora": [
     "united-states/kentucky/acts",
     "united-states/kentucky/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/kentucky/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-kentucky-law"
+    },
+    {
+      "path": "united-states/kentucky/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-kentucky-appellate-caselaw"
     },
     {
       "path": "united-states/kentucky/caselaw",

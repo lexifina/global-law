@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Idaho
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-idaho-law](https://github.com/lexifina/united-states-idaho-law/tree/main) | 14,770 dated versions of 20,053 files from 1977-07-01 to 2026-11-30: constitution 229 files; code 6,948 files; session laws 11,763 files, 1995-2026; administrative code 370 files; register 11 files; court rules 731 files; city codes (1 city) 1 file | current-only | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-idaho-appellate-caselaw](https://github.com/lexifina/united-states-idaho-appellate-caselaw/tree/main) | 4118 published decisions, one file each, dated the day decided: 4117 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 30 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-idaho-caselaw](https://github.com/lexifina/united-states-idaho-caselaw/tree/main) | 15282 published decisions, one file each, dated the day decided: 15281 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 148 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Idaho](appellate/) (1 repository)

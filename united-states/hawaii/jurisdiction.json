@@ -4,7 +4,9 @@
   "code": "US-HI",
   "iso_path": "united-states/hawaii",
   "path": "united-states/hawaii",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/hawaii/appellate"
+  ],
   "corpora": [
     "united-states/hawaii/acts",
     "united-states/hawaii/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/hawaii/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-hawaii-law"
+    },
+    {
+      "path": "united-states/hawaii/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-hawaii-appellate-caselaw"
     },
     {
       "path": "united-states/hawaii/caselaw",

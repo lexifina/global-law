@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Pennsylvania
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,15 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-pennsylvania-law](https://github.com/lexifina/united-states-pennsylvania-law/tree/main) | 24,507 dated versions of 79,184 files from 1859-03-30 to 2026-11-30: constitution 238 files; code 31,074 files; session laws 33,106 files, 1903-2026; administrative code 2,546 files; register 2,845 files, 1962-2026; court rules 33 files; city codes (1 city) 9,342 files | in-force | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-pennsylvania-appellate-caselaw](https://github.com/lexifina/united-states-pennsylvania-appellate-caselaw/tree/main) | 115406 published decisions, one file each, dated the day decided: 106607 with their opinion text and 8799 with CAP head matter only (CAP holds no opinion text for them); 621 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-pennsylvania-caselaw](https://github.com/lexifina/united-states-pennsylvania-caselaw/tree/main) | 89271 published decisions, one file each, dated the day decided: 88776 with their opinion text and 495 with CAP head matter only (CAP holds no opinion text for them); 173 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-pennsylvania-other-courts-caselaw](https://github.com/lexifina/united-states-pennsylvania-other-courts-caselaw/tree/main) | 38589 published decisions, one file each, dated the day decided: 38584 with their opinion text and 5 with CAP head matter only (CAP holds no opinion text for them); 155 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Pennsylvania](appellate/) (1 repository)
+- [Trial and other courts of Pennsylvania](other-courts/) (1 repository)

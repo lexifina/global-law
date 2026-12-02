@@ -4,7 +4,10 @@
   "code": "US-TN",
   "iso_path": "us/tn",
   "path": "united-states/tennessee",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/tennessee/appellate",
+    "united-states/tennessee/other-courts"
+  ],
   "corpora": [
     "united-states/tennessee/acts",
     "united-states/tennessee/caselaw"
@@ -20,9 +23,19 @@
       "repo": "https://github.com/lexifina/united-states-tennessee-law"
     },
     {
+      "path": "united-states/tennessee/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-tennessee-appellate-caselaw"
+    },
+    {
       "path": "united-states/tennessee/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-tennessee-caselaw"
+    },
+    {
+      "path": "united-states/tennessee/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-tennessee-other-courts-caselaw"
     }
   ]
 }

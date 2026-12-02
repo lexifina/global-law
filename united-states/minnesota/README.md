@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Minnesota
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-minnesota-law](https://github.com/lexifina/united-states-minnesota-law/tree/main) | 35,344 dated versions of 59,094 files from 1930-07-10 to 2026-12-01: constitution 138 files; code 48,804 files; session laws 4,766 files, 1930-2026; administrative code 832 files; register 2,103 files, 1995-2026; court rules 1,128 files; city codes (4 cities) 1,323 files | in-force | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-minnesota-appellate-caselaw](https://github.com/lexifina/united-states-minnesota-appellate-caselaw/tree/main) | 12278 published decisions, one file each, dated the day decided: 12275 with their opinion text and 3 with CAP head matter only (CAP holds no opinion text for them); 164 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-minnesota-caselaw](https://github.com/lexifina/united-states-minnesota-caselaw/tree/main) | 43689 published decisions, one file each, dated the day decided: 43665 with their opinion text and 24 with CAP head matter only (CAP holds no opinion text for them); 149 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Minnesota](appellate/) (1 repository)

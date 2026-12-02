@@ -5,7 +5,37 @@
   "note": "States go beside this by ISO 3166-2 code, for example us/ca.",
   "iso_path": "us/federal",
   "path": "united-states/federal",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/federal/bankruptcy",
+    "united-states/federal/ca1",
+    "united-states/federal/ca1-district",
+    "united-states/federal/ca10",
+    "united-states/federal/ca10-district",
+    "united-states/federal/ca11",
+    "united-states/federal/ca11-district",
+    "united-states/federal/ca2",
+    "united-states/federal/ca2-district",
+    "united-states/federal/ca3",
+    "united-states/federal/ca3-district",
+    "united-states/federal/ca4",
+    "united-states/federal/ca4-district",
+    "united-states/federal/ca5",
+    "united-states/federal/ca5-district",
+    "united-states/federal/ca6",
+    "united-states/federal/ca6-district",
+    "united-states/federal/ca7",
+    "united-states/federal/ca7-district",
+    "united-states/federal/ca8",
+    "united-states/federal/ca8-district",
+    "united-states/federal/ca9",
+    "united-states/federal/ca9-district",
+    "united-states/federal/cadc",
+    "united-states/federal/cadc-district",
+    "united-states/federal/cafc",
+    "united-states/federal/federal-special",
+    "united-states/federal/supreme-court",
+    "united-states/federal/tax-court"
+  ],
   "corpora": [
     "united-states/federal/cfr",
     "united-states/federal/court-rules",
@@ -22,6 +52,136 @@
   "page": "https://github.com/lexifina/global-law/tree/main/united-states/federal",
   "repos": [
     {
+      "path": "united-states/federal/bankruptcy/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-bankruptcy-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca1-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca1-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca1/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca1-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca10-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca10-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca10/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca10-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca11-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca11-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca11/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca11-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca2-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca2-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca2/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca2-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca3-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca3-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca3/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca3-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca4-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca4-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca4/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca4-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca5-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca5-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca5/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca5-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca6-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca6-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca6/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca6-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca7-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca7-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca7/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca7-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca8-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca8-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca8/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca8-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca9-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca9-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/ca9/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ca9-caselaw"
+    },
+    {
+      "path": "united-states/federal/cadc-district/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-cadc-district-caselaw"
+    },
+    {
+      "path": "united-states/federal/cadc/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-cadc-caselaw"
+    },
+    {
+      "path": "united-states/federal/cafc/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-cafc-caselaw"
+    },
+    {
       "path": "united-states/federal/cfr",
       "kind": "regulations and guidance",
       "repo": "https://github.com/lexifina/united-states-cfr-law"
@@ -37,6 +197,11 @@
       "repo": "https://github.com/lexifina/united-states-federal-register-law"
     },
     {
+      "path": "united-states/federal/federal-special/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-federal-special-caselaw"
+    },
+    {
       "path": "united-states/federal/irs-guidance",
       "kind": "regulations and guidance",
       "repo": "https://github.com/lexifina/united-states-irs-guidance-law"
@@ -45,6 +210,16 @@
       "path": "united-states/federal/statutes-at-large",
       "kind": "other records",
       "repo": "https://github.com/lexifina/united-states-congress-law"
+    },
+    {
+      "path": "united-states/federal/supreme-court/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-supreme-court-caselaw"
+    },
+    {
+      "path": "united-states/federal/tax-court/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-tax-court-caselaw"
     },
     {
       "path": "united-states/federal/usc",

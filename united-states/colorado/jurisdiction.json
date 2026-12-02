@@ -4,7 +4,9 @@
   "code": "US-CO",
   "iso_path": "us-co",
   "path": "united-states/colorado",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/colorado/appellate"
+  ],
   "corpora": [
     "united-states/colorado/acts",
     "united-states/colorado/caselaw"
@@ -18,6 +20,11 @@
       "path": "united-states/colorado/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-colorado-law"
+    },
+    {
+      "path": "united-states/colorado/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-colorado-appellate-caselaw"
     },
     {
       "path": "united-states/colorado/caselaw",

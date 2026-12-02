@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / New York
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+6 repositories under this folder (1 legislation, subdivisions, 5 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,17 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-new-york-law](https://github.com/lexifina/united-states-new-york-law/tree/main) | 20,732 dated versions of 70,152 files from 1985-07-01 to 2026-12-01: constitution 207 files; code 43,763 files; session laws 14,873 files, 1999-2026; administrative code 323 files; register 648 files, 2015-2026; court rules 307 files; city codes (11 cities) 10,031 files | in-force | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (5)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/1714-1933/caselaw` | [united-states-new-york-appellate-1714-1933-caselaw](https://github.com/lexifina/united-states-new-york-appellate-1714-1933-caselaw/tree/main) | 240729 published decisions, one file each, dated the day decided: 240658 with their opinion text and 71 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `appellate/1934-1991/caselaw` | [united-states-new-york-appellate-1934-1991-caselaw](https://github.com/lexifina/united-states-new-york-appellate-1934-1991-caselaw/tree/main) | 250800 published decisions, one file each, dated the day decided: 250271 with their opinion text and 529 with CAP head matter only (CAP holds no opinion text for them); 230 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `appellate/1992-2018/caselaw` | [united-states-new-york-appellate-1992-2018-caselaw](https://github.com/lexifina/united-states-new-york-appellate-1992-2018-caselaw/tree/main) | 251671 published decisions, one file each, dated the day decided: 251304 with their opinion text and 367 with CAP head matter only (CAP holds no opinion text for them); 685 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-new-york-caselaw](https://github.com/lexifina/united-states-new-york-caselaw/tree/main) | 111440 published decisions, one file each, dated the day decided: 110403 with their opinion text and 1037 with CAP head matter only (CAP holds no opinion text for them); 115 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-new-york-other-courts-caselaw](https://github.com/lexifina/united-states-new-york-other-courts-caselaw/tree/main) | 207417 published decisions, one file each, dated the day decided: 207196 with their opinion text and 221 with CAP head matter only (CAP holds no opinion text for them); 453 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Appellate](appellate/) (3 repositories)
+- [Trial and other courts of New York](other-courts/) (1 repository)

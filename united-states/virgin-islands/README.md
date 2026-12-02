@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Virgin Islands
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-virgin-islands-law](https://github.com/lexifina/united-states-virgin-islands-law/tree/main) | 7 dated versions of 7 files from 2024-05-04 to 2026-11-30: administrative code 4 files; court rules 1 file; executive orders 2 files | current-only | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `caselaw` | [united-states-virgin-islands-caselaw](https://github.com/lexifina/united-states-virgin-islands-caselaw/tree/main) | 476 published decisions, one file each, dated the day decided: 476 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 49 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-virgin-islands-other-courts-caselaw](https://github.com/lexifina/united-states-virgin-islands-other-courts-caselaw/tree/main) | 2991 published decisions, one file each, dated the day decided: 2991 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 194 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Trial and other courts of Virgin Islands](other-courts/) (1 repository)

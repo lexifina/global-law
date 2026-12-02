@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / South Carolina
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,15 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-south-carolina-law](https://github.com/lexifina/united-states-south-carolina-law/tree/main) | 7,585 dated versions of 39,132 files from 1979-04-13 to 2026-11-27: constitution 229 files; code 32,529 files; session laws 5,723 files, 1995-2026; administrative code 313 files; register 329 files, 1999-2026; court rules 9 files | current-only | 2026-11-27 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-south-carolina-appellate-caselaw](https://github.com/lexifina/united-states-south-carolina-appellate-caselaw/tree/main) | 10645 published decisions, one file each, dated the day decided: 10638 with their opinion text and 7 with CAP head matter only (CAP holds no opinion text for them); 94 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-south-carolina-caselaw](https://github.com/lexifina/united-states-south-carolina-caselaw/tree/main) | 28067 published decisions, one file each, dated the day decided: 28062 with their opinion text and 5 with CAP head matter only (CAP holds no opinion text for them); 98 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-south-carolina-other-courts-caselaw](https://github.com/lexifina/united-states-south-carolina-other-courts-caselaw/tree/main) | 2924 published decisions, one file each, dated the day decided: 2921 with their opinion text and 3 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of South Carolina](appellate/) (1 repository)
+- [Trial and other courts of South Carolina](other-courts/) (1 repository)

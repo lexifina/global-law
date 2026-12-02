@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / United States (Alabama)
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-alabama-law](https://github.com/lexifina/united-states-alabama-law/tree/main) | 20,883 dated versions of 70,519 files from 1914-05-08 to 2026-11-30: constitution 1,168 files; code 48,565 files; session laws 15,374 files, 1914-2026; administrative code 2,174 files; register 2,502 files, 2023-2026; court rules 736 files | current-only | 2026-11-30 | pending-change |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-alabama-appellate-caselaw](https://github.com/lexifina/united-states-alabama-appellate-caselaw/tree/main) | 58993 published decisions, one file each, dated the day decided: 58478 with their opinion text and 515 with CAP head matter only (CAP holds no opinion text for them); 255 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-alabama-caselaw](https://github.com/lexifina/united-states-alabama-caselaw/tree/main) | 72204 published decisions, one file each, dated the day decided: 72080 with their opinion text and 124 with CAP head matter only (CAP holds no opinion text for them); 689 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Alabama](appellate/) (1 repository)

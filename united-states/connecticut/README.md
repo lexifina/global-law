@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Connecticut
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,15 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-connecticut-law](https://github.com/lexifina/united-states-connecticut-law/tree/main) | 25,875 dated versions of 54,414 files from 1858-06-07 to 2026-11-30: constitution 16 files; code 28,651 files; session laws 7,722 files, 1858-2026; administrative code 17,672 files; register 246 files, 2015-2026; court rules 93 files; city codes (1 city) 14 files | in-force | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-connecticut-appellate-caselaw](https://github.com/lexifina/united-states-connecticut-appellate-caselaw/tree/main) | 16576 published decisions, one file each, dated the day decided: 16576 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 180 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-connecticut-caselaw](https://github.com/lexifina/united-states-connecticut-caselaw/tree/main) | 33787 published decisions, one file each, dated the day decided: 32631 with their opinion text and 1156 with CAP head matter only (CAP holds no opinion text for them); 205 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+| `other-courts/caselaw` | [united-states-connecticut-other-courts-caselaw](https://github.com/lexifina/united-states-connecticut-other-courts-caselaw/tree/main) | 6873 published decisions, one file each, dated the day decided: 6872 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 39 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Connecticut](appellate/) (1 repository)
+- [Trial and other courts of Connecticut](other-courts/) (1 repository)

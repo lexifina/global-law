@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Alaska
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-alaska-law](https://github.com/lexifina/united-states-alaska-law/tree/main) | 3,366 dated versions of 24,616 files from 1986-06-15 to 2026-12-01: constitution 219 files; code 21,078 files; session laws 3,025 files, 1995-2026; administrative code 277 files; court rules 17 files | current-only | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-alaska-appellate-caselaw](https://github.com/lexifina/united-states-alaska-appellate-caselaw/tree/main) | 2610 published decisions, one file each, dated the day decided: 2610 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 4 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-alaska-caselaw](https://github.com/lexifina/united-states-alaska-caselaw/tree/main) | 7586 published decisions, one file each, dated the day decided: 7586 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 159 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Alaska](appellate/) (1 repository)

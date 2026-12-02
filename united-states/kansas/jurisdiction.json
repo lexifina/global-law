@@ -4,7 +4,9 @@
   "code": "US-KS",
   "iso_path": "us-ks",
   "path": "united-states/kansas",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/kansas/appellate"
+  ],
   "corpora": [
     "united-states/kansas/acts",
     "united-states/kansas/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/kansas/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-kansas-law"
+    },
+    {
+      "path": "united-states/kansas/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-kansas-appellate-caselaw"
     },
     {
       "path": "united-states/kansas/caselaw",

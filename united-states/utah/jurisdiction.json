@@ -3,10 +3,12 @@
   "level": "subdivision",
   "iso_path": "us/utah",
   "path": "united-states/utah",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/utah/appellate"
+  ],
   "corpora": [
-    "united-states/utah/caselaw",
-    "united-states/utah/statutes"
+    "united-states/utah/acts",
+    "united-states/utah/caselaw"
   ],
   "code": "US-UT",
   "histories": [
@@ -15,14 +17,19 @@
   "page": "https://github.com/lexifina/global-law/tree/main/united-states/utah",
   "repos": [
     {
+      "path": "united-states/utah/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/united-states-utah-law"
+    },
+    {
+      "path": "united-states/utah/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-utah-appellate-caselaw"
+    },
+    {
       "path": "united-states/utah/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-utah-caselaw"
-    },
-    {
-      "path": "united-states/utah/statutes",
-      "kind": "legislation, subdivisions",
-      "repo": "https://github.com/lexifina/united-states-utah-law"
     }
   ]
 }

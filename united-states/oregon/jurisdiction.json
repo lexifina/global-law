@@ -4,7 +4,10 @@
   "code": "US-OR",
   "iso_path": "united-states/oregon",
   "path": "united-states/oregon",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/oregon/appellate",
+    "united-states/oregon/other-courts"
+  ],
   "corpora": [
     "united-states/oregon/acts",
     "united-states/oregon/caselaw"
@@ -21,9 +24,19 @@
       "repo": "https://github.com/lexifina/united-states-oregon-law"
     },
     {
+      "path": "united-states/oregon/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-oregon-appellate-caselaw"
+    },
+    {
       "path": "united-states/oregon/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-oregon-caselaw"
+    },
+    {
+      "path": "united-states/oregon/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-oregon-other-courts-caselaw"
     }
   ]
 }

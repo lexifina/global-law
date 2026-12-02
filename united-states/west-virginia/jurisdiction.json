@@ -4,7 +4,9 @@
   "code": "US-WV",
   "iso_path": "us/wv",
   "path": "united-states/west-virginia",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/west-virginia/other-courts"
+  ],
   "corpora": [
     "united-states/west-virginia/acts",
     "united-states/west-virginia/caselaw"
@@ -23,6 +25,11 @@
       "path": "united-states/west-virginia/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-west-virginia-caselaw"
+    },
+    {
+      "path": "united-states/west-virginia/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-west-virginia-other-courts-caselaw"
     }
   ]
 }

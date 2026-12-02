@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Rhode Island
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-rhode-island-law](https://github.com/lexifina/united-states-rhode-island-law/tree/main) | 13,953 dated versions of 15,912 files from 1955-07-01 to 2026-12-01: constitution 135 files; code 4,824 files; session laws 10,824 files, 1989-2026; administrative code 101 files; court rules 28 files | current-only | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `caselaw` | [united-states-rhode-island-caselaw](https://github.com/lexifina/united-states-rhode-island-caselaw/tree/main) | 24376 published decisions, one file each, dated the day decided: 24375 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 85 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-rhode-island-other-courts-caselaw](https://github.com/lexifina/united-states-rhode-island-other-courts-caselaw/tree/main) | 2306 published decisions, one file each, dated the day decided: 2289 with their opinion text and 17 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Trial and other courts of Rhode Island](other-courts/) (1 repository)

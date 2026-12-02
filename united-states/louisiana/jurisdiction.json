@@ -4,7 +4,9 @@
   "code": "US-LA",
   "iso_path": "us-la",
   "path": "united-states/louisiana",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/louisiana/appellate"
+  ],
   "corpora": [
     "united-states/louisiana/acts",
     "united-states/louisiana/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/louisiana/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-louisiana-law"
+    },
+    {
+      "path": "united-states/louisiana/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-louisiana-appellate-caselaw"
     },
     {
       "path": "united-states/louisiana/caselaw",

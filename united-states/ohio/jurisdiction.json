@@ -4,7 +4,10 @@
   "code": "US-OH",
   "iso_path": "us-oh",
   "path": "united-states/ohio",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/ohio/appellate",
+    "united-states/ohio/other-courts"
+  ],
   "corpora": [
     "united-states/ohio/acts",
     "united-states/ohio/caselaw"
@@ -21,9 +24,19 @@
       "repo": "https://github.com/lexifina/united-states-ohio-law"
     },
     {
+      "path": "united-states/ohio/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ohio-appellate-caselaw"
+    },
+    {
       "path": "united-states/ohio/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-ohio-caselaw"
+    },
+    {
+      "path": "united-states/ohio/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-ohio-other-courts-caselaw"
     }
   ]
 }

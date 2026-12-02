@@ -4,7 +4,9 @@
   "code": "US-OK",
   "iso_path": "us-ok",
   "path": "united-states/oklahoma",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/oklahoma/appellate"
+  ],
   "corpora": [
     "united-states/oklahoma/acts",
     "united-states/oklahoma/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/oklahoma/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-oklahoma-law"
+    },
+    {
+      "path": "united-states/oklahoma/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-oklahoma-appellate-caselaw"
     },
     {
       "path": "united-states/oklahoma/caselaw",

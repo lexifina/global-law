@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / United States (Virginia)
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,15 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-virginia-law](https://github.com/lexifina/united-states-virginia-law/tree/main) | 32,122 dated versions of 68,307 files from 1786-01-03 to 2026-12-01: constitution 142 files; code 38,693 files; session laws 23,884 files, 1954-2026; administrative code 1,997 files; register 1,095 files, 1984-2026; court rules 23 files; city codes (2 cities) 2,473 files | in-force | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-virginia-appellate-caselaw](https://github.com/lexifina/united-states-virginia-appellate-caselaw/tree/main) | 6262 published decisions, one file each, dated the day decided: 6250 with their opinion text and 12 with CAP head matter only (CAP holds no opinion text for them); 52 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-virginia-caselaw](https://github.com/lexifina/united-states-virginia-caselaw/tree/main) | 22827 published decisions, one file each, dated the day decided: 22901 with their opinion text and 64 with CAP head matter only (CAP holds no opinion text for them); 68 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-virginia-other-courts-caselaw](https://github.com/lexifina/united-states-virginia-other-courts-caselaw/tree/main) | 11434 published decisions, one file each, dated the day decided: 11433 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 107 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Virginia](appellate/) (1 repository)
+- [Trial and other courts of Virginia](other-courts/) (1 repository)

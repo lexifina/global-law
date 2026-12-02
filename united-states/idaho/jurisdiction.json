@@ -4,7 +4,9 @@
   "code": "US-ID",
   "iso_path": "us-id",
   "path": "united-states/idaho",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/idaho/appellate"
+  ],
   "corpora": [
     "united-states/idaho/acts",
     "united-states/idaho/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/idaho/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-idaho-law"
+    },
+    {
+      "path": "united-states/idaho/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-idaho-appellate-caselaw"
     },
     {
       "path": "united-states/idaho/caselaw",

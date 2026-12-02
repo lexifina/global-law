@@ -2,7 +2,9 @@
   "name": "Arizona",
   "level": "subdivision",
   "path": "united-states/arizona",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/arizona/appellate"
+  ],
   "corpora": [
     "united-states/arizona/acts",
     "united-states/arizona/caselaw"
@@ -18,6 +20,11 @@
       "path": "united-states/arizona/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-arizona-law"
+    },
+    {
+      "path": "united-states/arizona/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-arizona-appellate-caselaw"
     },
     {
       "path": "united-states/arizona/caselaw",

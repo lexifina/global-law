@@ -2,7 +2,9 @@
   "name": "Alaska",
   "level": "subdivision",
   "path": "united-states/alaska",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/alaska/appellate"
+  ],
   "corpora": [
     "united-states/alaska/acts",
     "united-states/alaska/caselaw"
@@ -17,6 +19,11 @@
       "path": "united-states/alaska/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-alaska-law"
+    },
+    {
+      "path": "united-states/alaska/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-alaska-appellate-caselaw"
     },
     {
       "path": "united-states/alaska/caselaw",

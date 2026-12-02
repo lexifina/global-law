@@ -2,7 +2,9 @@
   "name": "Puerto Rico",
   "level": "subdivision",
   "path": "united-states/puerto-rico",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/puerto-rico/appellate"
+  ],
   "corpora": [
     "united-states/puerto-rico/acts",
     "united-states/puerto-rico/caselaw"
@@ -16,6 +18,11 @@
       "path": "united-states/puerto-rico/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-puerto-rico-law"
+    },
+    {
+      "path": "united-states/puerto-rico/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-puerto-rico-appellate-caselaw"
     },
     {
       "path": "united-states/puerto-rico/caselaw",

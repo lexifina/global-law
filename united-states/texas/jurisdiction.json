@@ -4,7 +4,9 @@
   "code": "US-TX",
   "iso_path": "us-tx",
   "path": "united-states/texas",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/texas/appellate"
+  ],
   "corpora": [
     "united-states/texas/acts",
     "united-states/texas/caselaw"
@@ -18,6 +20,11 @@
       "path": "united-states/texas/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-texas-law"
+    },
+    {
+      "path": "united-states/texas/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-texas-appellate-caselaw"
     },
     {
       "path": "united-states/texas/caselaw",

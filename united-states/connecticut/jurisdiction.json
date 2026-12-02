@@ -4,7 +4,10 @@
   "code": "US-CT",
   "iso_path": "us-ct",
   "path": "united-states/connecticut",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/connecticut/appellate",
+    "united-states/connecticut/other-courts"
+  ],
   "corpora": [
     "united-states/connecticut/acts",
     "united-states/connecticut/caselaw"
@@ -20,9 +23,19 @@
       "repo": "https://github.com/lexifina/united-states-connecticut-law"
     },
     {
+      "path": "united-states/connecticut/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-connecticut-appellate-caselaw"
+    },
+    {
       "path": "united-states/connecticut/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-connecticut-caselaw"
+    },
+    {
+      "path": "united-states/connecticut/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-connecticut-other-courts-caselaw"
     }
   ]
 }

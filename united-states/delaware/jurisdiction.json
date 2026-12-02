@@ -4,7 +4,9 @@
   "code": "US-DE",
   "iso_path": "us/de",
   "path": "united-states/delaware",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/delaware/other-courts"
+  ],
   "corpora": [
     "united-states/delaware/acts",
     "united-states/delaware/caselaw"
@@ -24,6 +26,11 @@
       "path": "united-states/delaware/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-delaware-caselaw"
+    },
+    {
+      "path": "united-states/delaware/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-delaware-other-courts-caselaw"
     }
   ]
 }

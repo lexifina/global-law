@@ -4,7 +4,10 @@
   "code": "US-SC",
   "iso_path": "us-sc",
   "path": "united-states/south-carolina",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/south-carolina/appellate",
+    "united-states/south-carolina/other-courts"
+  ],
   "corpora": [
     "united-states/south-carolina/acts",
     "united-states/south-carolina/caselaw"
@@ -21,9 +24,19 @@
       "repo": "https://github.com/lexifina/united-states-south-carolina-law"
     },
     {
+      "path": "united-states/south-carolina/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-south-carolina-appellate-caselaw"
+    },
+    {
       "path": "united-states/south-carolina/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-south-carolina-caselaw"
+    },
+    {
+      "path": "united-states/south-carolina/other-courts/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-south-carolina-other-courts-caselaw"
     }
   ]
 }

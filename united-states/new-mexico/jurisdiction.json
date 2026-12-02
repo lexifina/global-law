@@ -2,7 +2,9 @@
   "name": "New Mexico",
   "level": "subdivision",
   "path": "united-states/new-mexico",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/new-mexico/appellate"
+  ],
   "corpora": [
     "united-states/new-mexico/acts",
     "united-states/new-mexico/caselaw"
@@ -16,6 +18,11 @@
       "path": "united-states/new-mexico/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-new-mexico-law"
+    },
+    {
+      "path": "united-states/new-mexico/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-new-mexico-appellate-caselaw"
     },
     {
       "path": "united-states/new-mexico/caselaw",

@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Ohio
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (1 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,15 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-ohio-law](https://github.com/lexifina/united-states-ohio-law/tree/main) | 29,887 dated versions of 71,403 files from 1912-10-29 to 2026-11-30: constitution 245 files; code 46,315 files; session laws 451 files, 2019-2026; administrative code 19,359 files; court rules 18 files; city codes (1 city) 5,015 files | current-only | 2026-11-30 | current |
 
-## Case law (1)
+## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-ohio-appellate-caselaw](https://github.com/lexifina/united-states-ohio-appellate-caselaw/tree/main) | 49621 published decisions, one file each, dated the day decided: 49510 with their opinion text and 111 with CAP head matter only (CAP holds no opinion text for them); 65 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-ohio-caselaw](https://github.com/lexifina/united-states-ohio-caselaw/tree/main) | 79498 published decisions, one file each, dated the day decided: 76600 with their opinion text and 2898 with CAP head matter only (CAP holds no opinion text for them); 63 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `other-courts/caselaw` | [united-states-ohio-other-courts-caselaw](https://github.com/lexifina/united-states-ohio-other-courts-caselaw/tree/main) | 20732 published decisions, one file each, dated the day decided: 20537 with their opinion text and 195 with CAP head matter only (CAP holds no opinion text for them); 8 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Ohio](appellate/) (1 repository)
+- [Trial and other courts of Ohio](other-courts/) (1 repository)

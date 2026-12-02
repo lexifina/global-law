@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / Iowa
 
-2 repositories under this folder (1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, subdivisions, 2 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, subdivisions (1)
 
@@ -11,8 +11,13 @@
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-iowa-law](https://github.com/lexifina/united-states-iowa-law/tree/main) | 16,711 dated versions of 23,080 files from 1845-03-03 to 2026-12-01: constitution 193 files; code 8,520 files; session laws 5,830 files, 1845-2026; administrative code 1,772 files; register 6,448 files, 2008-2026; court rules 49 files; executive orders 236 files; city codes (1 city) 32 files | in-force | 2026-12-01 | current |
 
-## Case law (1)
+## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
+| `appellate/caselaw` | [united-states-iowa-appellate-caselaw](https://github.com/lexifina/united-states-iowa-appellate-caselaw/tree/main) | 5903 published decisions, one file each, dated the day decided: 5853 with their opinion text and 50 with CAP head matter only (CAP holds no opinion text for them); 26 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 | `caselaw` | [united-states-iowa-caselaw](https://github.com/lexifina/united-states-iowa-caselaw/tree/main) | 51757 published decisions, one file each, dated the day decided: 51744 with their opinion text and 13 with CAP head matter only (CAP holds no opinion text for them); 170 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | pending-change |
+
+## Jurisdictions in this folder
+
+- [Intermediate appellate courts of Iowa](appellate/) (1 repository)

@@ -4,7 +4,9 @@
   "code": "US-NE",
   "iso_path": "us-ne",
   "path": "united-states/nebraska",
-  "jurisdictions": [],
+  "jurisdictions": [
+    "united-states/nebraska/appellate"
+  ],
   "corpora": [
     "united-states/nebraska/acts",
     "united-states/nebraska/caselaw"
@@ -19,6 +21,11 @@
       "path": "united-states/nebraska/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/united-states-nebraska-law"
+    },
+    {
+      "path": "united-states/nebraska/appellate/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-states-nebraska-appellate-caselaw"
     },
     {
       "path": "united-states/nebraska/caselaw",
