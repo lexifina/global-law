@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T13:10:06Z",
+ "generated": "2026-12-02T13:12:01Z",
  "updates": "running",
- "last_pass": "2026-12-02T13:10:06Z",
+ "last_pass": "2026-12-02T13:12:01Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T13:10:06Z",
- "last_published": "2026-12-02T13:10:06Z",
+ "last_successful_pass": "2026-12-02T13:12:01Z",
+ "last_published": "2026-12-02T13:12:01Z",
  "published_last_24h": {
-  "commits": 837,
-  "corpora_moved": 132,
+  "commits": 839,
+  "corpora_moved": 134,
   "corpora_added": 71
  },
  "held_back": [
@@ -26,7 +26,6 @@
   "bolivia-law",
   "brazil-stj-monocraticas-corte-especial-2021-2023-caselaw",
   "brazil-stj-monocraticas-corte-especial-2024-2026-caselaw",
-  "brazil-stj-monocraticas-segunda-secao-2021-2023-caselaw",
   "brazil-stj-monocraticas-segunda-secao-2024-2026-caselaw",
   "brazil-stj-monocraticas-terceira-secao-2021-2023-caselaw",
   "brazil-stj-monocraticas-terceira-secao-2024-2026-caselaw",
@@ -93,14 +92,11 @@
   "palau-law-caselaw",
   "poland-sady-administracyjne-caselaw",
   "qatar-law",
-  "russia-law-caselaw",
   "rwanda-law-caselaw",
   "saint-kitts-and-nevis-law-caselaw",
-  "saint-lucia-law-caselaw",
   "saint-vincent-and-the-grenadines-law-caselaw",
   "saudi-arabia-law",
   "senegal-caselaw",
-  "sierra-leone-law-caselaw",
   "south-africa-law-caselaw",
   "south-korea-law-caselaw",
   "suriname-law-caselaw",
@@ -221,11 +217,6 @@
   },
   {
    "corpus": "brazil-stj-monocraticas-corte-especial-2024-2026-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "brazil-stj-monocraticas-segunda-secao-2021-2023-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -560,22 +551,12 @@
    "since": "2026-11-26"
   },
   {
-   "corpus": "russia-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "rwanda-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
   {
    "corpus": "saint-kitts-and-nevis-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "saint-lucia-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -591,11 +572,6 @@
   },
   {
    "corpus": "senegal-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
-   "corpus": "sierra-leone-law-caselaw",
    "reason": "check-running",
    "since": "2026-12-02"
   },
@@ -857,9 +833,9 @@
  ],
  "freshness": {
   "current": 467,
-  "pending-change": 82,
-  "stale": 445,
-  "unverified": 10,
+  "pending-change": 80,
+  "stale": 446,
+  "unverified": 11,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
