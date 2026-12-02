@@ -4,17 +4,17 @@ Law changes after a corpus is built. Every corpus here records when it was last 
 so an answer about today's law can say how current it is.
 
 <!-- freshness-summary -->
-**466 of 1088 corpora current** on 2026-12-02: 20.4% checked against their official source in the last 7 days, 66.2% in the last 30.
+**470 of 1088 corpora current** on 2026-12-02: 20.4% checked against their official source in the last 7 days, 66.2% in the last 30.
 
 | | Corpora | Current | Pending a change | Stale | Unverified | Checked in 7 days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 1088 | 466 | 71 | 459 | 91 | 20.4% |
-| National | 481 | 25 | 62 | 302 | 91 | 5.6% |
-| Subnational | 607 | 441 | 9 | 157 | 0 | 32.1% |
+| All | 1088 | 470 | 56 | 469 | 92 | 20.4% |
+| National | 481 | 25 | 51 | 312 | 92 | 5.6% |
+| Subnational | 607 | 445 | 5 | 157 | 0 | 32.1% |
 
 National law longest since a check: `angola/national/acts` (2026-10-28), `armenia/national/acts` (2026-10-28), `azerbaijan/national/acts` (2026-10-28), `bermuda/national/acts` (2026-10-28), `china/national/acts` (2026-10-28), `fiji/national/acts` (2026-10-28).
 
-Never checked: `algeria/national/caselaw`, `andorra/national/acts`, `andorra/national/caselaw`, `angola/national/caselaw`, `antigua-and-barbuda/national/caselaw`, `azerbaijan/national/caselaw`, `bahamas/national/caselaw`, `bangladesh/national/acts` and 83 more.
+Never checked: `algeria/national/caselaw`, `andorra/national/acts`, `andorra/national/caselaw`, `angola/national/caselaw`, `antigua-and-barbuda/national/caselaw`, `azerbaijan/national/caselaw`, `bahamas/national/caselaw`, `bangladesh/national/acts` and 84 more.
 <!-- /freshness-summary -->
 
 ## Check one

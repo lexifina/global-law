@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T16:01:35Z",
+ "generated": "2026-12-02T16:04:16Z",
  "updates": "running",
- "last_pass": "2026-12-02T16:01:35Z",
+ "last_pass": "2026-12-02T16:04:16Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T16:01:35Z",
- "last_published": "2026-12-02T16:01:35Z",
+ "last_successful_pass": "2026-12-02T16:04:16Z",
+ "last_published": "2026-12-02T16:04:16Z",
  "published_last_24h": {
-  "commits": 935,
-  "corpora_moved": 173,
+  "commits": 937,
+  "corpora_moved": 186,
   "corpora_added": 93
  },
  "held_back": [
@@ -17,28 +17,17 @@
   "bahrain-law",
   "bolivia-law",
   "burkina-faso-law",
-  "egypt-law",
   "france-law",
   "greece-law",
-  "iran-law",
-  "iraq-law",
   "israel-law",
   "italy-lombardy-law",
-  "jordan-law",
   "lebanon-law",
   "nigeria-law",
-  "oman-law",
   "poland-sady-administracyjne-caselaw",
-  "qatar-law",
-  "saudi-arabia-law",
   "switzerland-baar-city-law",
   "switzerland-menzingen-city-law",
-  "syria-law",
   "turkmenistan-law",
-  "uae-abu-dhabi-law",
-  "uae-dubai-law",
   "ukraine-law",
-  "united-arab-emirates-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -66,8 +55,7 @@
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
   "united-states-utah-regulations-law",
-  "united-states-utah-session-laws-law",
-  "yemen-law"
+  "united-states-utah-session-laws-law"
  ],
  "holds": [
   {
@@ -82,8 +70,8 @@
   },
   {
    "corpus": "bahrain-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "bolivia-law",
@@ -96,34 +84,19 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "egypt-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
-  },
-  {
    "corpus": "france-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "greece-law",
-   "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "iran-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
-  },
-  {
-   "corpus": "iraq-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "israel-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "italy-lombardy-law",
@@ -131,14 +104,9 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "jordan-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
-  },
-  {
    "corpus": "lebanon-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
+   "reason": "check-running",
+   "since": "2026-12-02"
   },
   {
    "corpus": "nigeria-law",
@@ -146,24 +114,9 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "oman-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
-  },
-  {
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
-  },
-  {
-   "corpus": "qatar-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
-  },
-  {
-   "corpus": "saudi-arabia-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
   },
   {
    "corpus": "switzerland-baar-city-law",
@@ -176,34 +129,14 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "syria-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
-  },
-  {
    "corpus": "turkmenistan-law",
    "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
-   "corpus": "uae-abu-dhabi-law",
-   "reason": "check-failed",
-   "since": "2026-11-30"
-  },
-  {
-   "corpus": "uae-dubai-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
-  },
-  {
    "corpus": "ukraine-law",
    "reason": "check-failed",
    "since": "2026-12-02"
-  },
-  {
-   "corpus": "united-arab-emirates-law",
-   "reason": "check-failed",
-   "since": "2026-11-26"
   },
   {
    "corpus": "united-states-california-constitution-law",
@@ -344,18 +277,13 @@
    "corpus": "united-states-utah-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "yemen-law",
-   "reason": "check-failed",
-   "since": "2026-12-01"
   }
  ],
  "freshness": {
-  "current": 466,
-  "pending-change": 71,
-  "stale": 459,
-  "unverified": 91,
+  "current": 470,
+  "pending-change": 56,
+  "stale": 469,
+  "unverified": 92,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
