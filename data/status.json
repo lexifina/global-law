@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-02T03:15:27Z",
+ "generated": "2026-12-02T03:17:06Z",
  "updates": "running",
- "last_pass": "2026-12-02T03:15:27Z",
+ "last_pass": "2026-12-02T03:17:06Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-02T03:15:27Z",
- "last_published": "2026-12-02T03:15:27Z",
+ "last_successful_pass": "2026-12-02T03:17:06Z",
+ "last_published": "2026-12-02T03:17:06Z",
  "published_last_24h": {
-  "commits": 671,
+  "commits": 674,
   "corpora_moved": 114,
   "corpora_added": 7
  },
@@ -125,7 +125,6 @@
   "ukraine-law-caselaw",
   "united-arab-emirates-law",
   "united-states-california-constitution-law",
-  "united-states-california-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
   "united-states-delaware-regulations-law",
@@ -144,13 +143,11 @@
   "united-states-new-jersey-regulations-law",
   "united-states-new-jersey-session-laws-law",
   "united-states-new-york-city-law",
-  "united-states-north-carolina-law",
   "united-states-north-carolina-regulations-law",
   "united-states-north-carolina-session-laws-law",
   "united-states-northern-mariana-islands-constitution-law",
   "united-states-northern-mariana-islands-regulations-law",
   "united-states-northern-mariana-islands-session-laws-law",
-  "united-states-oklahoma-law",
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
@@ -728,11 +725,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-california-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
-  },
-  {
    "corpus": "united-states-california-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -799,7 +791,7 @@
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-02"
   },
   {
@@ -821,11 +813,6 @@
    "corpus": "united-states-new-york-city-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-north-carolina-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-north-carolina-regulations-law",
@@ -851,11 +838,6 @@
    "corpus": "united-states-northern-mariana-islands-session-laws-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
-  },
-  {
-   "corpus": "united-states-oklahoma-law",
-   "reason": "check-running",
-   "since": "2026-12-02"
   },
   {
    "corpus": "united-states-texas-regulations-law",
@@ -904,8 +886,8 @@
   }
  ],
  "freshness": {
-  "current": 466,
-  "pending-change": 71,
+  "current": 469,
+  "pending-change": 68,
   "stale": 453,
   "unverified": 14,
   "source-unavailable": 1
