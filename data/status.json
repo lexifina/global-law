@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T22:30:56Z",
+ "generated": "2026-12-03T23:21:12Z",
  "updates": "running",
- "last_pass": "2026-12-03T22:30:56Z",
+ "last_pass": "2026-12-03T23:21:12Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T22:30:56Z",
- "last_published": "2026-12-03T22:30:56Z",
+ "last_successful_pass": "2026-12-03T23:21:12Z",
+ "last_published": "2026-12-03T23:21:12Z",
  "published_last_24h": {
-  "commits": 246,
-  "corpora_moved": 1,
+  "commits": 248,
+  "corpora_moved": 0,
   "corpora_added": 0
  },
  "held_back": [
@@ -23,6 +23,7 @@
   "italy-lombardy-law",
   "kiribati-law-caselaw",
   "poland-sady-administracyjne-caselaw",
+  "sao-tome-and-principe-law",
   "sao-tome-and-principe-law-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -108,6 +109,11 @@
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
+  },
+  {
+   "corpus": "sao-tome-and-principe-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
   },
   {
    "corpus": "sao-tome-and-principe-law-caselaw",
