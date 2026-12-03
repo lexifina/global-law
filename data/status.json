@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T06:17:51Z",
+ "generated": "2026-12-03T06:20:39Z",
  "updates": "running",
- "last_pass": "2026-12-03T06:17:51Z",
+ "last_pass": "2026-12-03T06:20:39Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T06:17:51Z",
- "last_published": "2026-12-03T06:17:51Z",
+ "last_successful_pass": "2026-12-03T06:20:39Z",
+ "last_published": "2026-12-03T06:20:39Z",
  "published_last_24h": {
-  "commits": 912,
-  "corpora_moved": 78,
+  "commits": 921,
+  "corpora_moved": 66,
   "corpora_added": 86
  },
  "held_back": [
@@ -21,21 +21,16 @@
   "italy-lombardy-law",
   "poland-law",
   "poland-sady-administracyjne-caselaw",
-  "russia-altai-republic-law",
   "russia-arkhangelsk-law",
   "russia-astrakhan-law",
   "russia-bryansk-law",
   "russia-chechnya-law",
-  "russia-chukotka-law",
   "russia-ingushetia-law",
-  "russia-ivanovo-law",
-  "russia-kabardino-balkaria-law",
   "russia-kaluga-law",
   "russia-kamchatka-law",
   "russia-karachay-cherkessia-law",
   "russia-khabarovsk-law",
   "russia-voronezh-law",
-  "russia-yamalo-nenets-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -112,11 +107,6 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "russia-altai-republic-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
    "corpus": "russia-arkhangelsk-law",
    "reason": "check-running",
    "since": "2026-12-03"
@@ -137,22 +127,7 @@
    "since": "2026-12-03"
   },
   {
-   "corpus": "russia-chukotka-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
    "corpus": "russia-ingushetia-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-ivanovo-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-kabardino-balkaria-law",
    "reason": "check-running",
    "since": "2026-12-03"
   },
@@ -178,11 +153,6 @@
   },
   {
    "corpus": "russia-voronezh-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-yamalo-nenets-law",
    "reason": "check-running",
    "since": "2026-12-03"
   },
@@ -328,8 +298,8 @@
   }
  ],
  "freshness": {
-  "current": 501,
-  "pending-change": 59,
+  "current": 506,
+  "pending-change": 54,
   "stale": 436,
   "unverified": 94,
   "source-unavailable": 1
