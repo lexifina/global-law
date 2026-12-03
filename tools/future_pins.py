@@ -99,7 +99,7 @@ def read_pins(tree_ref: str, pins_tsv: str | None) -> dict[str, str]:
     for line in git('ls-tree', '-r', '-d', tree_ref).splitlines():
         meta, path = line.split('\t', 1)
         mode, kind, sha = meta.split()
-        if mode == '160000' and kind == 'commit':
+        if mode == '160000' and kind == 'commit' and not path.startswith('lean-proofs/'):  # not law (law.NOT_LAW_PINS)
             pins[path] = sha
     return pins
 

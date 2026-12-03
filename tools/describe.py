@@ -239,6 +239,8 @@ def pins() -> dict[str, tuple[str, str]]:
     url_of = {p: urls.get(n, '') for n, p in names.items()}
     out = {}
     for path, sha in links.items():
+        if path.startswith('lean-proofs/'):  # the Lean work's own repositories: not law (law.NOT_LAW_PINS)
+            continue
         url = url_of.get(path, '').removesuffix('.git').rstrip('/')
         out[path] = (sha, '/'.join(url.split('/')[-2:]))
     return out

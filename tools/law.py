@@ -196,6 +196,10 @@ def manifest() -> dict:
 _whole_manifest = manifest
 
 
+# Repositories global-law pins that are not law (the Lean work's own repositories, under lean-proofs/): never a corpus.
+NOT_LAW_PINS = ('lean-proofs/',)
+
+
 def with_unlisted(m: dict) -> dict:
     """manifest.json with every corpus the tree pins but does not list. Since 2 November 2026 the tree only adds
     submodules and moves pins, and manifest.json is no longer rewritten, so most corpora are in .gitmodules alone
@@ -211,7 +215,7 @@ def with_unlisted(m: dict) -> dict:
     url_of = {p: urls.get(n, '') for n, p in paths.items()}
     extra = []
     for path in pins:
-        if path in listed:
+        if path in listed or path.startswith(NOT_LAW_PINS):
             continue
         folders = path.split('/')
         entry = {'path': path, 'name': ', '.join(f.replace('-', ' ').title() for f in folders[:2]), 'language': '',
