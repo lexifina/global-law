@@ -1,18 +1,17 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T10:28:24Z",
+ "generated": "2026-12-03T11:19:05Z",
  "updates": "running",
- "last_pass": "2026-12-03T10:28:24Z",
+ "last_pass": "2026-12-03T11:19:05Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T10:28:24Z",
- "last_published": "2026-12-03T10:28:24Z",
+ "last_successful_pass": "2026-12-03T11:19:05Z",
+ "last_published": "2026-12-03T11:19:05Z",
  "published_last_24h": {
-  "commits": 895,
+  "commits": 886,
   "corpora_moved": 61,
-  "corpora_added": 86
+  "corpora_added": 85
  },
  "held_back": [
-  "comoros-law",
   "comoros-mwali-law",
   "comoros-ndzuwani-law",
   "comoros-ngazidja-law",
@@ -52,11 +51,6 @@
   "united-states-utah-session-laws-law"
  ],
  "holds": [
-  {
-   "corpus": "comoros-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
-  },
   {
    "corpus": "comoros-mwali-law",
    "reason": "check-failed",
@@ -245,8 +239,8 @@
  ],
  "freshness": {
   "current": 517,
-  "pending-change": 42,
-  "stale": 437,
+  "pending-change": 43,
+  "stale": 436,
   "unverified": 94,
   "source-unavailable": 1
  },
