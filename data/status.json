@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T17:47:01Z",
+ "generated": "2026-12-03T18:07:54Z",
  "updates": "running",
- "last_pass": "2026-12-03T17:47:01Z",
+ "last_pass": "2026-12-03T18:07:54Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T17:47:01Z",
- "last_published": "2026-12-03T17:47:01Z",
+ "last_successful_pass": "2026-12-03T18:07:54Z",
+ "last_published": "2026-12-03T18:07:54Z",
  "published_last_24h": {
-  "commits": 579,
+  "commits": 462,
   "corpora_moved": 1,
   "corpora_added": 0
  },
@@ -18,11 +18,11 @@
   "comoros-ngazidja-law",
   "france-law",
   "germany-law",
-  "guernsey-law",
   "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
   "kiribati-law-caselaw",
+  "palestine-law",
   "poland-sady-administracyjne-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -56,7 +56,7 @@
  "holds": [
   {
    "corpus": "comoros-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-12-03"
   },
   {
@@ -85,11 +85,6 @@
    "since": "2026-12-03"
   },
   {
-   "corpus": "guernsey-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
-  },
-  {
    "corpus": "isle-of-man-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-03"
@@ -107,6 +102,11 @@
   {
    "corpus": "kiribati-law-caselaw",
    "reason": "check-failed",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "palestine-law",
+   "reason": "not-fast-forward",
    "since": "2026-12-03"
   },
   {
