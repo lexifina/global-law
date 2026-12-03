@@ -1,8 +1,8 @@
 # Data of US case law in Lean, version 2
 
 Inputs, outputs and checks of `../../law/LegalProofs/CaseLaw2/`. What it is, the results and how to run it are in
-[../../caselaw/caselaw2/README.md](../../caselaw/caselaw2/README.md); the table formats are in
-[../../caselaw/caselaw2/SCHEMA.md](../../caselaw/caselaw2/SCHEMA.md); the scripts are in `../../tools/caselaw2/`. Decision ids are the
+[../../caselaw/README.md](../../caselaw/README.md); the table formats are in
+[../../caselaw/SCHEMA.md](../../caselaw/SCHEMA.md); the scripts are in `../../tools/caselaw2/`. Decision ids are the
 node ids of the version 1 citation graph (`tools/caselaw/graph.py`). Files ending `.gz` are gzip-compressed TSV.
 
 ## How each table was made

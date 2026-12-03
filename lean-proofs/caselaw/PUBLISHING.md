@@ -68,7 +68,7 @@ In a Linux file system (WSL on Windows), on a copy of the release:
 
 ```sh
 lake build LegalProofs LegalProofs.CaseLaw2 TaxCode      # plus any standalone module being published
-python3 caselaw/caselaw2/audit/audit.py check                     # statement lock, axioms, no sorry
+python3 caselaw/audit/audit.py check                     # statement lock, axioms, no sorry
 ```
 
 Files that `gen.py` scripts stitch together (`common.lean`, `tail_*.lean`) are fragments, not modules. Compile

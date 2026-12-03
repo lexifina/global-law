@@ -1,4 +1,4 @@
-"""Replace a user's home paths in the files of a release (see caselaw/caselaw2/PUBLISHING.md, section 3).
+"""Replace a user's home paths in the files of a release (see caselaw/PUBLISHING.md, section 3).
 
     python3 -I sanitize.py --user NAME FILELIST     # FILELIST: one path per line, e.g. from `git diff --cached --name-only`
 

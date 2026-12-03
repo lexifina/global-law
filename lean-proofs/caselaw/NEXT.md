@@ -125,7 +125,7 @@ This is the protocol of rounds 5–13. `benchmarks/CONTRACT.md` is the binding v
 5. **Freeze.** Hash every file of the build into `FREEZE.md` before any sealed score.
 6. **Check:**
    - `lake build LegalProofs.CaseLaw2`;
-   - `python3 caselaw/caselaw2/audit/audit.py check` (statement lock, no `sorry`, `axiom` or `native_decide`);
+   - `python3 caselaw/audit/audit.py check` (statement lock, no `sorry`, `axiom` or `native_decide`);
    - the Python reference (`tools/caselaw2/ref/precedent_ref.py`) with 0 disagreements in every table.
 7. **Sealed run once,** logged in `SEALED_LOG.md`. Nothing is re-tuned afterwards.
 8. **Write up** in `ROUNDn.md`: scores before and after with n, what moved and why, what was left.

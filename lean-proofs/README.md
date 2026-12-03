@@ -15,7 +15,7 @@ lake env lean law/Axioms.lean   # lists the axioms each headline theorem uses
 | Folder | What it holds |
 |---|---|
 | [law/](law/) | the proofs about law in general (`LegalProofs`, `Axioms.lean`), and the US tax and case-law proofs built on them |
-| [caselaw/](caselaw/) | US case law, version 2 (`caselaw2`) |
+| [caselaw/](caselaw/) | US case law (version 2 of the precedent model) |
 | [tax/](tax/README.md) | the tax work: the US Code and French models, the 2025 global models, the IRS audit and the checks of official tax code |
 | [data/](data/) | the inputs and outputs behind every figure |
 | [tools/](tools/) | the scripts that generate, run and report |
@@ -319,7 +319,7 @@ pipeline: [data/caselaw/README.md](data/caselaw/README.md); tools: [tools/casela
 courts, treatments admitted only with a certificate that Lean checks against the decision's text, status per holding
 and per line of courts, circuit splits, and 305 theorems with locked statements (round 13), tested against an
 independent reference and scored on twelve blind answer keys. Results, how to build and run it, the trust inventory and where everything lives:
-[caselaw/caselaw2/README.md](caselaw/caselaw2/README.md).
+[caselaw/README.md](caselaw/README.md).
 
     lake build LegalProofs.USCaseLaw LegalProofs.CaseLaw2
 

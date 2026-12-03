@@ -1,9 +1,9 @@
 # US case law in Lean, version 2: precedent at the level of holdings
 
 The second formalisation of the doctrine of precedent over the US case law of global-law (6,892,454 decisions in 152
-case-law repositories). Version 1 ([../../law/LegalProofs/USCaseLaw/](../../law/LegalProofs/USCaseLaw), data in
-[../data/caselaw/](../../data/caselaw)) modelled the court hierarchy and whole-decision overruling. Version 2
-([../../law/LegalProofs/CaseLaw2/](../../law/LegalProofs/CaseLaw2), Lean namespace `CaseLaw2`) works on holdings:
+case-law repositories). Version 1 ([../law/LegalProofs/USCaseLaw/](../law/LegalProofs/USCaseLaw), data in
+[../data/caselaw/](../data/caselaw)) modelled the court hierarchy and whole-decision overruling. Version 2
+([../law/LegalProofs/CaseLaw2/](../law/LegalProofs/CaseLaw2), Lean namespace `CaseLaw2`) works on holdings:
 
 - **authority**: which decision binds which court on which day, from dated court epochs, successions, adoptions and
   per-system rules, each row with its source;
@@ -21,7 +21,7 @@ table and figure is [report/caselaw-lean-2.html](report/caselaw-lean-2.html).
 ## Results
 
 After four rounds (12 November 2026; [ROUND2.md](ROUND2.md), [ROUND3.md](ROUND3.md), [ROUND4.md](ROUND4.md)); the
-scores are in [../data/caselaw2/eval/score_final.txt](../../data/caselaw2/eval/score_final.txt).
+scores are in [../data/caselaw2/eval/score_final.txt](../data/caselaw2/eval/score_final.txt).
 
 | Measure | Result |
 |---|---|
@@ -76,7 +76,7 @@ Every round's notes, scripts, audits, agent briefs and scores are in `round5/` t
 The frozen round-13 build is `v13a`. It has 305 theorems with locked statements (`audit/statements.lock`) and 89
 deliberately broken versions, each caught by the properties. It shows 0 disagreements with the Python reference in
 every table (status 532,639 rows, findings 329,990, certificates 498,507). Its outputs are in
-[../data/caselaw2/out_v13a/](../../data/caselaw2/out_v13a/).
+[../data/caselaw2/out_v13a/](../data/caselaw2/out_v13a/).
 
 **Recall and precision on the sealed half of each blind answer key, v13a:**
 
@@ -118,7 +118,7 @@ Lean 4.35.0, core library only (the toolchain is pinned in `../lean-toolchain`).
 ```sh
 cd lean-proofs
 lake build LegalProofs.CaseLaw2 LegalProofs.USCaseLaw   # model, proofs, 223 #guard checks, mutation matrix, statement lock
-python3 caselaw/caselaw2/audit/audit.py check                    # 305 theorems (round 13); 0 statement changes; 0 problems
+python3 caselaw/audit/audit.py check                    # 305 theorems (round 13); 0 statement changes; 0 problems
 cd caselaw2
 bash run_lean.sh 2 fixtures/data fixtures/edges /tmp/fx  # the runner on the fixtures (compare with fixtures/out; summary.tsv also carries timings)
 python3 ../tools/caselaw2/ref/precedent_ref.py run --data fixtures/data --edges fixtures/edges --out /tmp/fxref
@@ -140,16 +140,16 @@ layout of the time (a `us-caselaw-lean-work/caselaw-lean-2` folder beside the cl
 |---|---|
 | `law/LegalProofs/CaseLaw2.lean`, `law/LegalProofs/CaseLaw2/` | the Lean: types, `Spec/` (authority, status, splits, lines, Horty, findings), certificates, the executable refinement (`Exec/`), runner (`Run`), examples, mutants, `Hunt`, and the generated `Registry`, `Audit`, `CueTable`. Module map in [LEAN.md](LEAN.md) |
 | `law/LegalProofs/USCaseLaw/` | version 1, the statute text model and the statute uses |
-| `caselaw/caselaw2/` (here) | [DESIGN.md](DESIGN.md), [SCHEMA.md](SCHEMA.md) (the tables the runner reads), [LEAN.md](LEAN.md), [TRUST.md](TRUST.md), [DEVIATIONS.md](DEVIATIONS.md), [DIFFTEST.md](DIFFTEST.md), [FUZZ.md](FUZZ.md), [FUZZ_BUGS.md](FUZZ_BUGS.md), [LIMITS.md](LIMITS.md), the round logs, [STATEMENTS.log](STATEMENTS.log) |
-| `caselaw/caselaw2/research/` | the doctrine notes the model was written from, prior art, other formalisms, the data audit |
-| `caselaw/caselaw2/audit/` | `audit.py` (statement lock and axiom check), `statements.lock` |
-| `caselaw/caselaw2/runner/` | the lake package that compiles the runner natively; `run_lean.sh` drives it in shards |
-| `caselaw/caselaw2/fixtures/` | a small universe with expected Lean and reference outputs; `regress.tar.gz` holds the 118 regression universes (`tar -xzf`) |
-| `caselaw/caselaw2/difftest/` | summaries of the differential runs (the full outputs are not kept) |
-| `caselaw/caselaw2/report/` | `make_report.py`, the heatmaps (PNG and SVG) with their series, the v1/v2 declaration map, and the built report |
+| `caselaw/` (here) | [DESIGN.md](DESIGN.md), [SCHEMA.md](SCHEMA.md) (the tables the runner reads), [LEAN.md](LEAN.md), [TRUST.md](TRUST.md), [DEVIATIONS.md](DEVIATIONS.md), [DIFFTEST.md](DIFFTEST.md), [FUZZ.md](FUZZ.md), [FUZZ_BUGS.md](FUZZ_BUGS.md), [LIMITS.md](LIMITS.md), the round logs, [STATEMENTS.log](STATEMENTS.log) |
+| `caselaw/research/` | the doctrine notes the model was written from, prior art, other formalisms, the data audit |
+| `caselaw/audit/` | `audit.py` (statement lock and axiom check), `statements.lock` |
+| `caselaw/runner/` | the lake package that compiles the runner natively; `run_lean.sh` drives it in shards |
+| `caselaw/fixtures/` | a small universe with expected Lean and reference outputs; `regress.tar.gz` holds the 118 regression universes (`tar -xzf`) |
+| `caselaw/difftest/` | summaries of the differential runs (the full outputs are not kept) |
+| `caselaw/report/` | `make_report.py`, the heatmaps (PNG and SVG) with their series, the v1/v2 declaration map, and the built report |
 | `tools/caselaw2/` | `scan.py`, `reader/` (treatments and history), `holdings/` (holdings, issues, splits), `factors/`, `statutes/` (law changes and supersessions), courts and decisions builders, `ref/` (the Python reference, generator and differ), `fuzz/`, `eval/` (gold and scoring), `hunt/` |
 | `tools/CaseLawAnatomy.lean`, `tools/LawAnatomy.lean`, `tools/caselaw/` | declaration maps; the version 1 tools |
-| `data/caselaw2/` | the tables, Lean outputs, scores, gold, hunt results and audits: see its [README](../../data/caselaw2/README.md) |
+| `data/caselaw2/` | the tables, Lean outputs, scores, gold, hunt results and audits: see its [README](../data/caselaw2/README.md) |
 | `media/video/caselaw2_film*.html`, `media/video/render_caselaw2.py`, `media/video/caselaw2_data.json` | the film sources (no rendered video) |
 
 ## What is not in the repository
@@ -171,5 +171,5 @@ steps call an Azure OpenAI deployment; the endpoint and key are read from the en
 `~/Documents/us-caselaw-lean-work/`; set that up, or change the constant at the top of the script.
 
 Third-party material is not copied where its licence does not allow it: see
-[../data/caselaw2/gold/README.md](../../data/caselaw2/gold/README.md) (Supreme Court Database, CC BY-NC; law-review
+[../data/caselaw2/gold/README.md](../data/caselaw2/gold/README.md) (Supreme Court Database, CC BY-NC; law-review
 appendices).
