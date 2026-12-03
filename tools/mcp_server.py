@@ -1277,8 +1277,9 @@ def page(text: str, args: dict) -> tuple[str, dict, str]:
         raise UserError('offset is a number of characters, 0 or more.')
     most = max(PAGE_LEAST, num(args, 'max_chars', PAGE_CHARS, PAGE_MOST))  # 0 by mistake would give 1-character parts
     total = len(text)
-    if offset and offset >= total:
-        raise UserError(f'offset {offset} is past the end: the text has {total} characters.')
+    if offset and offset >= total:  # one step past the last part (9 refusals a week): an empty last part
+        return '', {'chars': total, 'offset': offset, 'next_offset': None}, \
+            f'Part: offset {offset:,} is past the end of the text ({total:,} characters); the parts before held all of it.'
     end = min(total, offset + most)
     if end < total:
         cut = text.rfind('\n', offset + most // 2, end)
@@ -5891,6 +5892,14 @@ def read_many(date: str, paths: list[str], args: dict, folder: str = '', held: i
 def t_read_law(args: dict) -> tuple[str, dict]:
     date = date_arg(args.get('date'))
     many = args.get('paths')
+    # paths as clients send it (13 refusals a week, 3 December 2026): empty is no paths, a string is a list of one,
+    # and a path that paths already holds is not a second request.
+    if many in ([], ''):
+        many = None
+    elif isinstance(many, str):
+        many = [many]
+    if isinstance(many, list) and args.get('path') not in (None, '') and args['path'] in many:
+        args = {k: v for k, v in args.items() if k != 'path'}
     if many is not None:
         if args.get('path') not in (None, ''):
             raise UserError('Give path or paths, not both.')
@@ -7320,7 +7329,15 @@ def t_list_provisions(args: dict) -> tuple[str, dict]:
                      {p[len(base):].strip('/').split('/')[0] for p in items if '/' in p[len(base):].strip('/')},
                      key=lambda f: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', f)])
     offset = offset_arg(args)
-    if folders and (args.get('by_folder') or partial or len(items) > limit) and args.get('by_folder') is not False:
+    by_folder = bool(folders and (args.get('by_folder') or partial or len(items) > limit) and args.get('by_folder') is not False)
+    total = len(folders) if by_folder else len(items)
+    if offset and total and offset >= total:  # one step past the last part: an empty last part, not a refusal
+        what = 'folders' if by_folder else 'provision files'
+        return (f'{total} {what} under {prefix} in force on {date}; offset {offset} is past the end, so this part is '
+                'empty: the parts before held all of them.'), {
+            'date': date, 'corpus': corpus, 'count': len(items), 'folders': [] if by_folder else folders,
+            'page': page_of(total, 0, offset), 'provisions': []}
+    if by_folder:
         past_end(offset, len(folders))
         text, data = list_folders(corpus, sha, base, items, folders, date, prefix, limit, offset, whole)
         place = page_of(len(folders), len(data['folders']), offset)
@@ -11997,13 +12014,23 @@ def law_name_forms(name: str) -> list[str]:
     us = re.fullmatch(r'(?i)\s*(?:public\s+law|pub\.?\s*l\.?|p\.?\s*l\.?)\s*(?:no\.?\s*)?(\d+)\s*[-\u2013]\s*(\d+)\s*', name)
     if us:
         forms.append(f'Pub. L. {us.group(1)}-{us.group(2)}')
+    # "z\u00e1kon 262/2006", "zakon c. 262/2006 Sb.", "262/2006 Sb.": the Czech record writes "Z\u00e1kon \u010d. 262/2006 Sb.".
+    cz = re.fullmatch(r'(?i)\s*(z[a\u00e1]kon(?:\s+[\u010dc]\.)?\s+)?(\d{1,4})\s*/\s*(\d{4})(\s*sb\.?)?\s*', name.replace('\u00a0', ' '))
+    if cz and (cz.group(1) or cz.group(4)):
+        forms.append(f'Z\u00e1kon \u010d. {cz.group(2)}/{cz.group(3)} Sb.')
     numbered = re.fullmatch(r'\s*(.*?[^\d\s./])\s+(\d+)\s*/\s*(\d{4})\s*', name)
-    if numbered and not re.search(r'(?i)\b(?:nr|no|n[\u00b0\u00ba])\.?$', numbered.group(1)):
+    if numbered and not (cz and cz.group(1)) and not re.search(r'(?i)\b(?:nr|no|n[\u00b0\u00ba])\.?$', numbered.group(1)):
         forms.append(f'{numbered.group(1)} nr. {numbered.group(2)}/{numbered.group(3)}')
     fr = re.fullmatch(r'(?i)\s*(loi(?:\s+organique)?|d[e\u00e9]cret(?:-loi)?|ordonnance|arr[e\u00ea]t[e\u00e9])\s+(?:n[o\u00b0\u00ba]?\.?\s*)?(\d{2,4}-\d+)\s*', name)
     if fr:
         kind = ' '.join(_ACCENTED.get(w.lower(), w) for w in fr.group(1).split())
         forms.append(f'{kind} n\u00b0 {fr.group(2)}')
+    # "Ley 19628", "Ley N\u00b0 19.628": Chile and Argentina record "Ley 19.628" (a dot every three digits), Peru "Ley
+    # 32354"; both are tried. "Ley 19628" was not found, 12 times for one caller over two days (3 December 2026).
+    es = re.fullmatch(r'(?i)\s*ley\s+(?:n(?:[\u00b0\u00ba.]|o\.?|ro\.?|[u\u00fa]mero)?\s*)?(\d{1,3}(?:\.\d{3})+|\d+)\s*', name)
+    if es:
+        digits = es.group(1).replace('.', '')
+        forms += [f'Ley {int(digits):,}'.replace(',', '.'), f'Ley {digits}']
     return list(dict.fromkeys(forms))
 
 
@@ -12018,6 +12045,16 @@ def authors_in_rows(corpus: str, pin: str, forms: list[str], check, most: int) -
     gazette, BGBl.), so the index gave up and git read all 6.7 million commits (20 s, the call's limit, 23 November
     2026). None ("ask git"): the commits are not read in place, the index is not of this pin or has merges, or a
     form is not plain ASCII (bytes are compared without case only for ASCII letters)."""
+    # A form with letters outside ASCII is searched by its longest plain-ASCII stretch ("Zákon č. 262/2006 Sb." by
+    # "262/2006 Sb."): every author that holds the form holds that stretch, and `check` still asks for the whole name.
+    # Czech names went to git, which read every commit: 5 calls passed the time limit (24 and 29 November 2026).
+    keys = []
+    for f in forms or ():
+        k = f if not f or f.isascii() else max(re.split(r'[^\x00-\x7f]+', f), key=len).strip(' .')
+        if f and not f.isascii() and len(k) < 6:
+            return None
+        keys.append(k)
+    forms = list(dict.fromkeys(keys))
     try:
         ix = law._index(corpus)
         rows = ix.get('rows')
@@ -12140,7 +12177,10 @@ def t_law_details(args: dict) -> tuple[str, dict]:
                 # The author named whole, not a part of a longer name ("1 Ala. 9" is not "1 Ala. 98"): git's --author
                 # matches any part, so the names it gives are checked again.
                 forms = law_name_forms(law_name.strip())
-                whole = re.compile('|'.join(rf'(?<![\w.]){re.escape(form)}(?![\w])' for form in forms), re.I)
+                # ("89/2012 Sb." is an act of the Czech Collection of Laws, not "Sdělení č. 89/2012 Sb. m. s.", a
+                # treaty of the Collection of International Treaties, numbered on its own)
+                whole = re.compile('|'.join(rf'(?<![\w.]){re.escape(form)}(?![\w])' + (r'(?!\s*m\.\s*s\.)' if form.endswith('Sb.') else '')
+                                            for form in forms), re.I)
                 # (every commit's author is read: 6 s for Romania's 631,000 commits in one process; the other ways
                 # the citation is written are looked for in the same reading, as one pattern)
                 how = ([f'--author={law_name}', '--fixed-strings'] if len(forms) == 1 else
