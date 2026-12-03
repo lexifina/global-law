@@ -10,23 +10,6 @@ lake build                  # checks every proof
 lake env lean Axioms.lean   # lists the axioms each headline theorem uses
 ```
 
-## Where the tax work lives
-
-The tax models and the checks of official outputs that began here now have their own repositories. Each folder that
-moved keeps a short README here with its new home and a permalink to its last version in this repository.
-
-| Was here | Now |
-|---|---|
-| `global-tax/`, `global-tax-full/`, `five-tax-systems/`, `FrTax/` (tax year 2025 models) | [lexifina/lean-tax-models](https://github.com/lexifina/lean-tax-models): one kernel and 202 tax systems, tax years 2026 onwards, every change in its history |
-| `irs-audit/` (IRS guidance and the withholding estimator against the Code) | [lexifina/tax-calculator-search](https://github.com/lexifina/tax-calculator-search), `audits/irs/` |
-| `official-checks/` (government tax code against the statute) | [lexifina/tax-calculator-search](https://github.com/lexifina/tax-calculator-search), `audits/open-source/` |
-| drafting faults in tax law, all countries | [lexifina/tax-code-search](https://github.com/lexifina/tax-code-search); the US Code model and its certificates stay here in `TaxCode/` |
-| `video/`, the spine pictures, `us-tax-cliffs.html`, `trusts-wash-sales.html` | [global-law@fd254993](https://github.com/lexifina/global-law/tree/fd254993f7e8980a4c0c5eee860b123d239aef0f/lean-proofs) |
-
-What stays here: the proofs about law in general (`LegalProofs/`, `Axioms.lean`), the US Code model (`TaxCode/`) and the
-US tax and case-law proofs built on it (`LegalProofs/USTax/`, `LegalProofs/USCaseLaw/`, `caselaw2/`), their data and
-their tools.
-
 ## What is modelled
 
 [LegalProofs/Basic.lean](LegalProofs/Basic.lean) has the whole model:
@@ -304,12 +287,12 @@ Three models check what the IRS prints against the Code:
 lake build TaxCode.Forms.All TaxCode.Indexing.All TaxCode.Big.All
 ```
 
-[irs-audit/](https://github.com/lexifina/global-law/tree/fd254993f7e8980a4c0c5eee860b123d239aef0f/lean-proofs/irs-audit) (now in [tax-calculator-search](https://github.com/lexifina/tax-calculator-search/tree/main/audits/irs)) widens this to everything the IRS publishes that can be checked: about 906,000
+[irs-audit/](irs-audit/README.md) widens this to everything the IRS publishes that can be checked: about 906,000
 figures in revenue rulings, revenue procedures, notices, Bulletins back to 1986, regulations, the Internal Revenue
-Manual, letter rulings, tables and the IRS's own tax software, recomputed in Lean or exact
+Manual, letter rulings, tables and the IRS's own tax software, recomputed in Lean (`lake build IrsAudit`) or exact
 Python, with 14 verified departures, one of them material, and the 29 candidates rejected.
-[irs-audit/penalties/](https://github.com/lexifina/global-law/tree/fd254993f7e8980a4c0c5eee860b123d239aef0f/lean-proofs/irs-audit/penalties) checks the penalties and additions to tax in 8,605 Tax Court
-opinions and their entered decisions against a model of §§6651, 6662, 6663 and 6665.
+[irs-audit/penalties/](irs-audit/penalties/README.md) checks the penalties and additions to tax in 8,605 Tax Court
+opinions and their entered decisions against a model of §§6651, 6662, 6663 and 6665 (`lake build TaxCourtPenalties`).
 
 ## US case law: the doctrine of precedent
 
@@ -328,18 +311,67 @@ independent reference and scored on twelve blind answer keys. Results, how to bu
 
 ## French income tax: a model checked against the DGFiP
 
-The French income tax for income 2020 to 2025, checked against the DGFiP's own program and simulator, is kept at
-[global-law@fd254993](https://github.com/lexifina/global-law/tree/fd254993f7e8980a4c0c5eee860b123d239aef0f/lean-proofs/FrTax); it is superseded by the French model in [lean-tax-models](https://github.com/lexifina/lean-tax-models).
+[FrTax/](FrTax) writes the French income tax for income 2020 to 2025 from the Code général des impôts, with the
+withholding rates, penalties and interest, and tests it against the DGFiP's own program (the M code, run with Mlang),
+its online simulator, OpenFisca-France, the DGFiP and Inria's Catala model, Publicodes, INES, EUROMOD, court decisions
+and the national statistics. Every disagreement is settled by the simulator and checked against the BOFiP, case law and
+ministers' answers. Results: [FrTax/reports/RESULTS.md](FrTax/reports/RESULTS.md); findings:
+[FrTax/reports/FINDINGS.md](FrTax/reports/FINDINGS.md); how to build and run it: [FrTax/README.md](FrTax/README.md).
+
+    lake build FrTax frtax
 
 ## Five tax systems compared
 
-The 2025 models of the US, French, UK, German and Japanese income taxes, compared on the same households, are kept at
-[global-law@fd254993](https://github.com/lexifina/global-law/tree/fd254993f7e8980a4c0c5eee860b123d239aef0f/lean-proofs/five-tax-systems); they are superseded by [lean-tax-models](https://github.com/lexifina/lean-tax-models).
+[five-tax-systems/](five-tax-systems/README.md) adds Lean models of the German and Japanese income taxes for 2025 and
+runs them with the US, French and UK models on the same households: checked against OECD Taxing Wages 2026, compared,
+and searched for loopholes in each country.
 
 ## Tracing the spine of global tax legislation
 
-The interactive pictures of how the 2025 models were built from shared parts are kept at
-[global-law@fd254993](https://github.com/lexifina/global-law/tree/fd254993f7e8980a4c0c5eee860b123d239aef0f/lean-proofs).
+[![The spine of global tax legislation](global-tax-spine.png)](global-tax-spine.html)
+
+An interactive picture of how the machine-checked tax models in [`global-tax-full/`](global-tax-full/) are built from shared parts: 199 jurisdictions, 4,215 Lean files, 266,701 lines.
+
+- **Trunk:** the deepest chain of building blocks. It runs 35 import steps from the top (all jurisdictions), through Australia's model and the shared engine, down to `TaxKernel.Basic` (money and rates).
+- **Branches:** country tax models and the shared rules they use. 766 parts are drawn, a sample.
+- **Dust:** 762 Lean files (21,782 lines) that compile but that no country's `Main` reaches. Most are library root files and proof, check or test files.
+
+### Three versions
+
+| File | What it adds |
+|---|---|
+| [`global-tax-spine-v1.html`](global-tax-spine-v1.html) ([preview](global-tax-spine-v1.png)) | The first picture: Lean module names, dust, thin cross-threads between imports, a legend. |
+| [`global-tax-spine-v2.html`](global-tax-spine-v2.html) | Plain-English names for every file and statute citation (Lean names behind a toggle), plain tooltips and a "What am I looking at?" panel. |
+| [`global-tax-spine.html`](global-tax-spine.html) ([preview](global-tax-spine.png)) | The current version. A calmer picture (dust hidden, no cross-threads) and a card for every file, with links to what it is built on, what uses it, the rest of its country and its path to the top. Back and forward retrace the clicks. |
+
+GitHub shows HTML as source. Download a file and open it in a browser, or use a raw-HTML preview. Each file is self-contained and needs no network.
+
+### How to read it
+
+- Height is the number of import steps down to the foundations. Each part sits one step above the deepest part it imports.
+- From the bottom, the layers are: foundations, proofs, the income-tax toolkit, world-expansion parts, the shared engine, country models, then the top.
+- Hover over a part to see its country, taxes, size and the laws it cites. In the current version, click it to open its card and follow the links. Search by country, tax, law or module name.
+
+### Stats
+
+| | |
+|---|---|
+| Jurisdictions | 199 |
+| Lean files | 4,215 |
+| Lean lines | 266,701 |
+| Definitions / references between them | 32,598 / 85,676 |
+| Import edges | 7,989 |
+| Trunk | 35 steps |
+| Longest chain of definitions | 30 steps (Slovenia's `main` to `TaxKernel.Band`) |
+| Dust | 762 files, 21,782 lines |
+
+### Caveats
+
+- The graph is read from the source text, without a Lean build. Module links are `import` lines and are exact. Links between definitions come from a text scan: a name in a definition's body that resolves to a visible definition. The scan misses field and dot-notation uses, and a local name can match a definition by accident.
+- Dust means "not reached from any country's `Main` through imports". It is not always dead code: `lake build` still compiles library root files and proof files.
+- Branches are a fixed sample: two importers per jurisdiction and ten names per trunk part. The trunk and the dust are complete.
+- Plain names come from file names, OECD codes in docstrings and each country's `results/summary.json`. Statute names come from a table of common abbreviations; any other citation is shown as written, with "act not named" where the comment names no act. Card texts quote the docstrings, `kernel/API.md`, the summary grades and the 2026 research as recorded.
+- File paths in the pages follow the `global-tax-full/` layout. 3,170 of the 4,215 files are in the published tree so far.
 
 ## What a proof here does and does not show
 
@@ -358,8 +390,16 @@ than its model.
 
 ## Video
 
-The film of these proofs and its earlier explainer, with the scripts that render them, are kept at
-[global-law@fd254993](https://github.com/lexifina/global-law/tree/fd254993f7e8980a4c0c5eee860b123d239aef0f/lean-proofs/video).
+[video/film.html](video/film.html) is the film: a 72-second, GPU-rendered three.js piece (bloom, real data) in which
+every one of the 14,900 flags is a star in a galaxy of jurisdictions, the shooting-range reference beam dies as § 12 is
+deleted, the real dependency graph of `fine_dead` (exported from Lean by [tools/DepTree.lean](tools/DepTree.lean):
+50 constants, 116 edges) assembles and is checked, amendments hit statutes in both orders, and a verification wave sweeps
+the galaxy. `python tools/video_data.py` packages the data; `python video/render_film.py` writes
+`video/out/lean-proofs-film.mp4`.
+
+[video/anim.html](video/anim.html) is the earlier, simpler explainer (git history → facts → rule → theorem → objections → every
+flag), drawn on a canvas and rendered frame by frame: `python video/render.py` writes `video/out/lean-proofs.mp4`
+(needs `pip install playwright imageio-ffmpeg`; encodes on an NVIDIA GPU when one is present).
 
 ## Next steps
 
