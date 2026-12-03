@@ -1,3 +1,0 @@
-# TR kernel 2.0: PROGRESS
-
-Created by new_country.py from cmp20/world/B01-oecd5/tr/lean. Families: none yet.

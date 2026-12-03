@@ -1,4 +1,0 @@
-import StGlobal.Model
-
-def main (args : List String) : IO UInt32 :=
-  TaxKernel.Global.globalMain legacyMain StGlobal.model args
