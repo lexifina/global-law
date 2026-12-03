@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T06:33:19Z",
+ "generated": "2026-12-03T06:36:16Z",
  "updates": "running",
- "last_pass": "2026-12-03T06:33:19Z",
+ "last_pass": "2026-12-03T06:36:16Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T06:33:19Z",
- "last_published": "2026-12-03T06:33:19Z",
+ "last_successful_pass": "2026-12-03T06:36:16Z",
+ "last_published": "2026-12-03T06:36:16Z",
  "published_last_24h": {
-  "commits": 905,
-  "corpora_moved": 120,
+  "commits": 963,
+  "corpora_moved": 75,
   "corpora_added": 86
  },
  "held_back": [
@@ -18,22 +18,7 @@
   "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
-  "poland-law",
   "poland-sady-administracyjne-caselaw",
-  "russia-kaluga-law",
-  "russia-karachay-cherkessia-law",
-  "russia-krasnoyarsk-law",
-  "russia-kurgan-law",
-  "russia-novgorod-law",
-  "russia-penza-law",
-  "russia-ryazan-law",
-  "russia-saratov-law",
-  "russia-tula-law",
-  "russia-udmurtia-law",
-  "switzerland-graubunden-law",
-  "switzerland-kloten-city-law",
-  "switzerland-muttenz-city-law",
-  "switzerland-solothurn-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -95,84 +80,9 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "poland-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
-  },
-  {
-   "corpus": "russia-kaluga-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-karachay-cherkessia-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-krasnoyarsk-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-kurgan-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-novgorod-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-penza-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-ryazan-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-saratov-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-tula-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "russia-udmurtia-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "switzerland-graubunden-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "switzerland-kloten-city-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "switzerland-muttenz-city-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "switzerland-solothurn-law",
-   "reason": "check-running",
-   "since": "2026-12-03"
   },
   {
    "corpus": "united-states-california-constitution-law",
@@ -316,8 +226,8 @@
   }
  ],
  "freshness": {
-  "current": 504,
-  "pending-change": 56,
+  "current": 518,
+  "pending-change": 42,
   "stale": 436,
   "unverified": 94,
   "source-unavailable": 1
