@@ -9,13 +9,13 @@ change as a commit dated the day it takes effect. Then, every 15 minutes, a pass
 and publishes the result below.
 
 <!-- status-summary -->
-**Updates: running**: last published 2026-12-03 20:50 UTC; status refreshed 2026-12-03 20:50 UTC.
+**Updates: running**: last published 2026-12-03 21:41 UTC; status refreshed 2026-12-03 21:41 UTC.
 
 | | |
 | --- | --- |
-| Last 24 hours | 249 commits: 1 corpus updates, 0 corpora added |
-| Last successful pass | 2026-12-03 20:50 UTC |
-| Not pinned yet | `united-states-california-constitution-law` (held by the maintainers, since 2026-12-01), `united-states-california-regulations-law` (held by the maintainers, since 2026-12-01), `united-states-california-session-laws-law` (held by the maintainers, since 2026-12-01), `united-states-delaware-regulations-law` (held by the maintainers, since 2026-12-01), `united-states-delaware-session-laws-law` (held by the maintainers, since 2026-12-01), `united-states-district-of-columbia-regulations-law` (held by the maintainers, since 2026-12-01), `united-states-district-of-columbia-session-laws-law` (held by the maintainers, since 2026-12-01), `united-states-florida-regulations-law` (held by the maintainers, since 2026-12-01) and 32 more |
+| Last 24 hours | 246 commits: 0 corpus updates, 0 corpora added |
+| Last successful pass | 2026-12-03 21:41 UTC |
+| Not pinned yet | `united-states-california-constitution-law` (held by the maintainers, since 2026-12-01), `united-states-california-regulations-law` (held by the maintainers, since 2026-12-01), `united-states-california-session-laws-law` (held by the maintainers, since 2026-12-01), `united-states-delaware-regulations-law` (held by the maintainers, since 2026-12-01), `united-states-delaware-session-laws-law` (held by the maintainers, since 2026-12-01), `united-states-district-of-columbia-regulations-law` (held by the maintainers, since 2026-12-01), `united-states-district-of-columbia-session-laws-law` (held by the maintainers, since 2026-12-01), `united-states-florida-regulations-law` (held by the maintainers, since 2026-12-01) and 34 more |
 | Official sources not answering | Portalul legislativ (legislatie.just.ro), Ministerul Justiției (`romania/national/acts`, since 2026-11-08) |
 | Freshness | 517 of 1091 corpora current, 436 stale, 94 unverified ([FRESHNESS.md](../FRESHNESS.md)) |
 <!-- /status-summary -->
