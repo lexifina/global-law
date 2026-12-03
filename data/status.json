@@ -1,21 +1,30 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T00:46:56Z",
+ "generated": "2026-12-03T01:07:27Z",
  "updates": "running",
- "last_pass": "2026-12-03T00:46:56Z",
+ "last_pass": "2026-12-03T01:07:27Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T00:46:56Z",
- "last_published": "2026-12-03T00:46:56Z",
+ "last_successful_pass": "2026-12-03T01:07:27Z",
+ "last_published": "2026-12-03T01:07:27Z",
  "published_last_24h": {
-  "commits": 1108,
+  "commits": 1107,
   "corpora_moved": 161,
   "corpora_added": 86
  },
  "held_back": [
+  "afghanistan-law",
+  "comoros-law",
   "comoros-ndzuwani-law",
+  "egypt-law",
+  "equatorial-guinea-law",
   "guernsey-law",
+  "guernsey-law-caselaw",
+  "isle-of-man-law",
   "israel-law",
   "italy-lombardy-law",
+  "kiribati-law",
+  "kuwait-law",
+  "palestine-law",
   "poland-sady-administracyjne-caselaw",
   "sao-tome-and-principe-law",
   "united-states-california-constitution-law",
@@ -49,12 +58,42 @@
  ],
  "holds": [
   {
+   "corpus": "afghanistan-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "comoros-law",
+   "reason": "check-failed",
+   "since": "2026-12-03"
+  },
+  {
    "corpus": "comoros-ndzuwani-law",
    "reason": "check-failed",
-   "since": "2026-12-02"
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "egypt-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "equatorial-guinea-law",
+   "reason": "ancestry-unknown",
+   "since": "2026-12-03"
   },
   {
    "corpus": "guernsey-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "guernsey-law-caselaw",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "isle-of-man-law",
    "reason": "not-fast-forward",
    "since": "2026-12-03"
   },
@@ -67,6 +106,21 @@
    "corpus": "italy-lombardy-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
+  },
+  {
+   "corpus": "kiribati-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "kuwait-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "palestine-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
   },
   {
    "corpus": "poland-sady-administracyjne-caselaw",
@@ -221,9 +275,9 @@
  ],
  "freshness": {
   "current": 518,
-  "pending-change": 41,
-  "stale": 437,
-  "unverified": 94,
+  "pending-change": 43,
+  "stale": 436,
+  "unverified": 93,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
