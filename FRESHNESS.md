@@ -8,8 +8,8 @@ so an answer about today's law can say how current it is.
 
 | | Corpora | Current | Pending a change | Stale | Unverified | Checked in 7 days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 1091 | 518 | 44 | 435 | 93 | 20.3% |
-| National | 405 | 23 | 44 | 246 | 91 | 5.9% |
+| All | 1091 | 518 | 43 | 436 | 93 | 20.3% |
+| National | 405 | 23 | 43 | 247 | 91 | 5.9% |
 | Subnational | 686 | 495 | 0 | 189 | 2 | 28.9% |
 
 National law longest since a check: `angola/national/acts` (2026-10-28), `armenia/national/acts` (2026-10-28), `azerbaijan/national/acts` (2026-10-28), `bermuda/national/acts` (2026-10-28), `china/national/acts` (2026-10-28), `fiji/national/acts` (2026-10-28).
