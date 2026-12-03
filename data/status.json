@@ -1,20 +1,19 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T00:07:11Z",
+ "generated": "2026-12-03T00:09:49Z",
  "updates": "running",
- "last_pass": "2026-12-03T00:07:11Z",
+ "last_pass": "2026-12-03T00:09:49Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T00:07:11Z",
- "last_published": "2026-12-03T00:07:11Z",
+ "last_successful_pass": "2026-12-03T00:09:49Z",
+ "last_published": "2026-12-03T00:09:49Z",
  "published_last_24h": {
-  "commits": 1121,
+  "commits": 1120,
   "corpora_moved": 161,
   "corpora_added": 86
  },
  "held_back": [
   "comoros-law",
   "comoros-ndzuwani-law",
-  "guernsey-law",
   "israel-law",
   "italy-lombardy-law",
   "poland-sady-administracyjne-caselaw",
@@ -57,11 +56,6 @@
    "corpus": "comoros-ndzuwani-law",
    "reason": "check-failed",
    "since": "2026-12-02"
-  },
-  {
-   "corpus": "guernsey-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
   },
   {
    "corpus": "israel-law",
@@ -221,9 +215,9 @@
  ],
  "freshness": {
   "current": 518,
-  "pending-change": 42,
+  "pending-change": 41,
   "stale": 437,
-  "unverified": 93,
+  "unverified": 94,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
