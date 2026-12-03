@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T08:09:53Z",
+ "generated": "2026-12-03T08:24:00Z",
  "updates": "running",
- "last_pass": "2026-12-03T08:09:53Z",
+ "last_pass": "2026-12-03T08:24:00Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T08:09:53Z",
- "last_published": "2026-12-03T08:09:53Z",
+ "last_successful_pass": "2026-12-03T08:24:00Z",
+ "last_published": "2026-12-03T08:24:00Z",
  "published_last_24h": {
-  "commits": 933,
+  "commits": 932,
   "corpora_moved": 62,
   "corpora_added": 86
  },
@@ -21,7 +21,6 @@
   "israel-law",
   "italy-lombardy-law",
   "kiribati-law-caselaw",
-  "kuwait-law-caselaw",
   "poland-sady-administracyjne-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -96,11 +95,6 @@
   {
    "corpus": "kiribati-law-caselaw",
    "reason": "check-failed",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "kuwait-law-caselaw",
-   "reason": "not-fast-forward",
    "since": "2026-12-03"
   },
   {
@@ -251,9 +245,9 @@
  ],
  "freshness": {
   "current": 517,
-  "pending-change": 43,
+  "pending-change": 42,
   "stale": 437,
-  "unverified": 93,
+  "unverified": 94,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
