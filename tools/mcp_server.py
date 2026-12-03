@@ -3870,6 +3870,44 @@ def acts_by_name(name: list[str], corpus: str, sha: str) -> list[tuple[float, st
     return sorted(((score, folder, label) for folder, (score, label) in found.items()), key=lambda r: (-r[0], r[1]))
 
 
+# unit_files over a whole body of law tests only the names that hold the number: found in names_index's folded text (a
+# name a line) by the number's longest run, then by a pattern of all its runs in order, each a whole run. Every name was
+# split into its runs before ("C. trav. art. L. 1232-1": France's millions of names, nearly all holding a "1", 27 s of a
+# 20 s call), in a loop that never looked at the clock, so such a call ran on to the watchdog (Germany's federal acts,
+# 22-42 s, 1-2 Dec 2026). Bodies of law of fewer names are tested name by name, as before.
+UNIT_SCAN_DIRECT = 100_000
+UNIT_LINES_FEW = 200_000
+
+
+@lru_cache(maxsize=256)
+def _unit_pattern(want: tuple[str, ...]) -> re.Pattern:
+    """Every run of `want` in order, each a whole run: a run of digits with any leading zeros (unit_groups drops
+    them), a run of letters not inside a longer one."""
+    parts = [rf'(?<!\d)0*{re.escape(g)}(?!\d)' if re.fullmatch(r'\d+', g) else rf'(?<![^\W\d_]){re.escape(g)}(?![^\W\d_])'
+             for g in want]
+    return re.compile('.*?'.join(parts))
+
+
+def unit_name_lines(corpus: str, sha: str, want: list[str]) -> list[int] | None:
+    """The places in names_of(corpus, sha), in order, of the names whose folded path holds every run of `want` in order,
+    each a whole run: every file unit_files can take is among them (the runs it compares are those of the path, or of
+    its last part). None when names_index's lines are not names_of's names one for one (a name with a line break)."""
+    text, starts = names_index(corpus, sha)
+    if not want or len(starts) != len(names_of(corpus, sha)):
+        return None
+    anchor = max(want, key=len)
+    lines = _lines_if_few(text, starts, anchor, UNIT_LINES_FEW)
+    if lines is None:
+        lines = (lines_holding_each(text, starts, [anchor]) or [[]])[0]
+    pattern, out, end = _unit_pattern(tuple(want)), [], len(text)
+    for k, i in enumerate(lines):
+        if not k & 0xfff:
+            checkpoint()
+        if pattern.search(text, starts[i], starts[i + 1] - 1 if i + 1 < len(starts) else end):
+            out.append(i)
+    return out
+
+
 def unit_files(corpus: str, sha: str, folder: str, groups: list[str], lead: list[str], mark: str = '', above: bool = False) -> tuple[int, list[str]]:
     """(how, files): the files of an act's folder (or, '' the whole corpus) that a provision's number names, best
     first. how: 0 the path within the act is the number; 1 the file's own name is; 2 the number is a unit of the kind
@@ -3885,7 +3923,10 @@ def unit_files(corpus: str, sha: str, folder: str, groups: list[str], lead: list
         tiers: list[list[str]] = [[], [], [], []]
         n = len(want)
         kinds = set(next((k for k in UNIT_KINDS if mark in k), ()))
-        for full in names:
+        places = unit_name_lines(corpus, sha, want) if not folder and len(names) > UNIT_SCAN_DIRECT else None
+        for k, full in enumerate(names if places is None else (names[i] for i in places)):
+            if not k & 0xfff:
+                checkpoint()
             rel = full[skip:]
             if last not in fold(rel):  # (cheap: most files of a corpus do not hold the last run at all)
                 continue
@@ -12247,6 +12288,8 @@ def t_law_details(args: dict) -> tuple[str, dict]:
 
 
 DIFF_PROVISIONS, DIFF_CHARS = 60, 700  # provisions law_details diffs per law, and characters of diff per provision
+DIFF_WORK = 4_000_000  # words of one version times words of the other past which change_diffs does not align them all
+DIFF_WINDOW = 6000  # characters of each of two long versions that _change_diff compares
 
 
 def texts_of(cwd: Path, names: list[str]) -> list[str]:
@@ -12292,10 +12335,23 @@ def change_diffs(corpus: str, sha: str, paths: list[str]) -> list[dict]:
         new = law_words(texts[2 * n + 1]) or ''
         a, b = law_tokens(old), law_tokens(new)
         removed, added = Counter(), Counter()
-        for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
-            if op != 'equal':
-                removed.update(a[i1:i2])
-                added.update(b[j1:j2])
+        if len(a) * len(b) > DIFF_WORK:
+            # (a long provision: the words both versions begin and end with are set aside, and where the rest is still
+            # long its words are counted, not aligned: SequenceMatcher took over 30 s on one Czech code, 2 Dec 2026)
+            lo = 0
+            while lo < len(a) and lo < len(b) and a[lo] == b[lo]:
+                lo += 1
+            ea, eb = len(a), len(b)
+            while ea > lo and eb > lo and a[ea - 1] == b[eb - 1]:
+                ea, eb = ea - 1, eb - 1
+            a, b = a[lo:ea], b[lo:eb]
+        if len(a) * len(b) > DIFF_WORK:
+            removed, added = Counter(a) - Counter(b), Counter(b) - Counter(a)
+        else:
+            for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+                if op != 'equal':
+                    removed.update(a[i1:i2])
+                    added.update(b[j1:j2])
         per.append((p, old, new, removed, added))
     gone, came = Counter(), Counter()
     for *_, removed, added in per:
@@ -12317,8 +12373,19 @@ def change_diffs(corpus: str, sha: str, paths: list[str]) -> list[dict]:
             kind = 'text moved between provisions'
         else:
             kind = 'words changed'
-        rows.append({'path': p, 'effect': kind, 'diff': word_diff(law_text_clean(old), law_text_clean(new))[:DIFF_CHARS] if kind == 'words changed' else ''})
+        rows.append({'path': p, 'effect': kind, 'diff': _change_diff(law_text_clean(old), law_text_clean(new)) if kind == 'words changed' else ''})
     return rows
+
+
+def _change_diff(old: str, new: str) -> str:
+    """word_diff of two versions, the first DIFF_CHARS of it. Two long versions are compared from a little before
+    their first difference, a few thousand characters of each: only the start of the diff is shown, and aligning
+    whole long texts word by word took longer than a call has."""
+    if len(old) * len(new) > DIFF_WORK * 36:
+        at = len(os.path.commonprefix([old, new]))
+        at = max(old.rfind('\n', 0, at) + 1, at - 400)
+        old, new = old[at:at + DIFF_WINDOW], new[at:at + DIFF_WINDOW]
+    return word_diff(old, new)[:DIFF_CHARS]
 
 
 # Page furniture in consolidations made from print (Malta's legislation.mt): running heads such as "[S.L.586.08" or
