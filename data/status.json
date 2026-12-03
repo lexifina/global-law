@@ -1,13 +1,13 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T03:03:15Z",
+ "generated": "2026-12-03T03:07:46Z",
  "updates": "running",
- "last_pass": "2026-12-03T03:03:15Z",
+ "last_pass": "2026-12-03T03:07:46Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T03:03:15Z",
- "last_published": "2026-12-03T03:03:15Z",
+ "last_successful_pass": "2026-12-03T03:07:46Z",
+ "last_published": "2026-12-03T03:07:46Z",
  "published_last_24h": {
-  "commits": 1022,
+  "commits": 1023,
   "corpora_moved": 62,
   "corpora_added": 86
  },
@@ -15,14 +15,9 @@
   "comoros-mwali-law",
   "comoros-ndzuwani-law",
   "comoros-ngazidja-law",
-  "equatorial-guinea-law",
-  "guernsey-law",
-  "isle-of-man-law",
   "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
-  "kuwait-law",
-  "palestine-law",
   "poland-sady-administracyjne-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -70,21 +65,6 @@
    "since": "2026-12-03"
   },
   {
-   "corpus": "equatorial-guinea-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "guernsey-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "isle-of-man-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
-  },
-  {
    "corpus": "isle-of-man-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-03"
@@ -98,16 +78,6 @@
    "corpus": "italy-lombardy-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
-  },
-  {
-   "corpus": "kuwait-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "palestine-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
   },
   {
    "corpus": "poland-sady-administracyjne-caselaw",
@@ -257,8 +227,8 @@
  ],
  "freshness": {
   "current": 518,
-  "pending-change": 42,
-  "stale": 436,
+  "pending-change": 41,
+  "stale": 437,
   "unverified": 94,
   "source-unavailable": 1
  },
