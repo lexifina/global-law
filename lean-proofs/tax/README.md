@@ -1,8 +1,8 @@
 # Tax
 
-**The current tax models are [lexifina/lean-tax-models](https://github.com/lexifina/lean-tax-models): one kernel and 202
-tax systems, every kind of tax, tax years 2026 onwards, with every change in its history.** Use that repository for any
-current work.
+**The current tax models are [lexifina/lean-tax-models](https://github.com/lexifina/lean-tax-models), pinned here as
+[lean-tax-models/](lean-tax-models): one kernel and 202 tax systems, every kind of tax, tax years 2026 onwards, with every
+change in its history.** Use it for any current work.
 
 ## Archive
 
