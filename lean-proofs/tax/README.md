@@ -1,6 +1,7 @@
 # Tax work in Lean
 
-The tax models and audits that began in this folder. The current models live in their own repositories, linked below.
+**The current tax models are in [lexifina/lean-tax-models](https://github.com/lexifina/lean-tax-models)** (202 tax systems, every kind of tax, 2026 onwards).
+This folder holds the earlier and the US and French work.
 
 | Folder | What it holds |
 |---|---|
