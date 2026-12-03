@@ -192,7 +192,7 @@ rules were checked by hand against the sources below. This is research, not tax 
 
 <h2>Reproduce</h2>
 <pre>cd lean-proofs
-lake env lean LegalProofs/USTax/Search.lean   # search: writes tools/out/tax_*.json
+lake env lean law/LegalProofs/USTax/Search.lean   # search: writes tools/out/tax_*.json
 python tools/gen_tax_certs.py                 # one Lean theorem per cliff
 lake build                                    # Lean checks every proof and every cliff
 python tools/tax_writeup.py                   # this page</pre>

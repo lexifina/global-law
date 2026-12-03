@@ -7,7 +7,7 @@ import LegalProofs.USTax.TaxCourt.Params
 * `tableTax p f ti` — the Tax Table (2012–2024 Form 1040 instructions): lines "at least X but less than Y" of $5/$10/
   $10 up to $25, $25 up to $3,000 and $50 up to $100,000; the entry is the schedule tax on the line's midpoint, rounded
   half up. The same construction as the 2025 model (`TaxCode.Individual.C.Table`); checked against every printed row
-  of the nine years' tables by `tools/taxcourt/check_tables.lean` (see the findings in `LegalProofs/USTax/TaxCourt.lean`).
+  of the nine years' tables by `tools/taxcourt/check_tables.lean` (see the findings in `law/LegalProofs/USTax/TaxCourt.lean`).
 * `taxOn p f ti` — Form 1040 line 16, ordinary case: the Table below $100,000, the schedule from $100,000.
 * `regularTax p f ti pref` — the Qualified Dividends and Capital Gain Tax Worksheet (2012–2024 editions; same line
   structure each year), `pref` being qualified dividends plus net capital gain (§1(h)(11), §1(h)(3)). Before 2018 the

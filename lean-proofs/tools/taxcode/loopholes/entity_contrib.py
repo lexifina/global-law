@@ -37,7 +37,7 @@ def main():
     for i, ch in enumerate(chunks):
         jin, jout = work / f"contrib_{i}_in.json", work / f"contrib_{i}_out.json"
         json.dump({"games": ch, "moves": M}, open(jin, "w"))
-        ps.append((subprocess.Popen([LAKE, "env", "lean", "--run", "LegalProofs/USTax/Entity/ContribRun.lean", str(jin), str(jout)],
+        ps.append((subprocess.Popen([LAKE, "env", "lean", "--run", "law/LegalProofs/USTax/Entity/ContribRun.lean", str(jin), str(jout)],
                                     cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                                     creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)), jin, jout, ch))
     rows = []

@@ -1,7 +1,7 @@
 """Compare PolicyEngine-US and Tax-Calculator with the Lean model and the court, per encoded Tax Court case.
 
     python oracle_select.py            # oracle_work/{lean_in,returns,selection}.json
-    lake env lean --run LegalProofs/USTax/TaxCourt/Run.lean oracle_work/lean_in.json oracle_work/lean_out.json
+    lake env lean --run law/LegalProofs/USTax/TaxCourt/Run.lean oracle_work/lean_in.json oracle_work/lean_out.json
     <pev python> oracle_pe.py; <refs-venv python> oracle_tc.py
     python oracle_compare.py           # validation/oracle_results.json
 

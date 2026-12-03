@@ -1,4 +1,4 @@
-"""Generate LegalProofs/USTax/TaxCourt/Rulings.lean: every encoded Tax Court case as a Lean value, with one `#guard`
+"""Generate law/LegalProofs/USTax/TaxCourt/Rulings.lean: every encoded Tax Court case as a Lean value, with one `#guard`
 per holding that Lean reproduces.
 
     python tools/taxcourt/rulings_lean.py <taxcourt dir>
@@ -8,7 +8,7 @@ file in which each such check is re-evaluated by Lean when the file is elaborate
 
     #guard holds tcsumm_2024_10 "earlyDistributionTax"
 
-so `lake env lean LegalProofs/USTax/TaxCourt/Rulings.lean` succeeding means every listed holding is recomputed from the
+so `lake env lean law/LegalProofs/USTax/TaxCourt/Rulings.lean` succeeding means every listed holding is recomputed from the
 court's findings. Holdings that differ, depend on judgment, or are outside the model are listed in comments.
 """
 import glob, json, subprocess, sys, tempfile, os
@@ -40,7 +40,7 @@ tmp = Path(tempfile.mkdtemp())
 outs = []
 for name, c in entries:
     (tmp / "in.json").write_text(json.dumps(c), encoding="utf-8")
-    r = subprocess.run(["lake", "env", "lean", "--run", "LegalProofs/USTax/TaxCourt/Run.lean", str(tmp / "in.json"),
+    r = subprocess.run(["lake", "env", "lean", "--run", "law/LegalProofs/USTax/TaxCourt/Run.lean", str(tmp / "in.json"),
                         str(tmp / "out.json")], cwd=ROOT, capture_output=True, text=True)
     if r.returncode == 2 or not (tmp / "out.json").exists():
         outs.append({"citation": name, "error": (r.stderr or r.stdout).strip()[:200]})

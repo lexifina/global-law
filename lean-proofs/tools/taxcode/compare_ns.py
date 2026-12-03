@@ -4,7 +4,7 @@
 
 One dot per Lean module, placed by import depth (0 = imports no local module), as in the "Anatomy of a proof" chart of
 that repository. Local imports only (Mathlib and Lean core excluded). Source lines include comments and blank lines.
-For our side: the modules under TaxCode/ and LegalProofs/USTax/ tracked by git, other than another project's Hunt/.
+For our side: the modules under tax/us-code/TaxCode/ and law/LegalProofs/USTax/ tracked by git, other than another project's Hunt/.
 """
 import collections, math, re, subprocess, sys
 from pathlib import Path
@@ -42,7 +42,7 @@ def main(ns_dir, ours_dir, out):
     ours_root = Path(ours_dir)
     tracked = subprocess.run(["git", "-C", str(ours_root), "ls-files", "*.lean"], capture_output=True, text=True).stdout.split()
     our_files = [ours_root / t for t in tracked
-                 if (t.startswith("TaxCode/") or t.startswith("LegalProofs/USTax")) and "/Hunt" not in t]
+                 if (t.startswith("tax/us-code/TaxCode/") or t.startswith("law/LegalProofs/USTax")) and "/Hunt" not in t]
     G = [("NAVIER–STOKES + EULER", "#e8a85a", graph(ns_root, ns_files)), ("US TAX CODE (OURS)", "#5fd3b4", graph(ours_root, our_files))]
     maxd = max(max(g["depth"].values()) for _, _, g in G)
     W = 1000; X0 = 92; Y0 = 284; ROW = 13.5; step = 8.4

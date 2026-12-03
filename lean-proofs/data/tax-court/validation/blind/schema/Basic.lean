@@ -7,7 +7,7 @@ The rules in this folder are the individual-income-tax rules that U.S. Tax Court
 from the statute **as it stood for each tax year 2012–2024**, so that a court's findings of fact can be encoded and its
 holdings recomputed.
 
-Conventions (as in `TaxCode/Individual`):
+Conventions (as in `tax/us-code/TaxCode/Individual`):
 * amounts are whole dollars (`Int`); rates are basis points (1/10,000) unless a docstring says otherwise;
 * forms round each computed line to the nearest dollar, half up (`roundDollar`);
 * a "fact" is something a court finds; a rule is a function from facts to a legal consequence.

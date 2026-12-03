@@ -79,7 +79,7 @@ def childlessAgeOk (p : Params) (f : EicFacts) (age : Nat) : Bool :=
 phase-out; a $50 line with a kink strictly inside shows the (rounded) maximum; otherwise the credit at the line's
 midpoint, rounded to the dollar. `mx10k` is the maximum used in the phase-out, in 1/10,000 dollars: the 2016–2023
 tables use the unrounded credit percentage × earned income amount, the 2024 (and 2025) tables the rounded maximum
-(see the findings in `LegalProofs/USTax/TaxCourt.lean`; e.g. 2016, three children, $27,350–27,400: $4,334 printed, $4,335 with the rounded $6,269). -/
+(see the findings in `law/LegalProofs/USTax/TaxCourt.lean`; e.g. 2016, three children, $27,350–27,400: $4,334 printed, $4,335 with the rounded $6,269). -/
 def eicTabY (cp pp eia thr mx mx10k co : Int) (x : Int) : Int :=
   if x ≤ 0 ∨ co ≤ x then 0 else
   let a := x / 50 * 50

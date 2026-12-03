@@ -7,11 +7,11 @@ new subsection of the blog post (BLOG.md here).
 - `tools/caselaw/usc_watch.py` (lean-proofs): watch list or document in; terminal report, `--json`, `--html`,
   `--digest FROM TO`. Reads versions.tsv + usc-full.git (git cat-file --batch), the law's own per-section notes from
   the commit message, word diffs, repeal / removal / move detection.
-- `LegalProofs/USCaseLaw/Watch.lean`: `alerts`, `notices`, `alert`, theorems `alerts_mono`, `alert_mono`,
+- `law/LegalProofs/USCaseLaw/Watch.lean`: `alerts`, `notices`, `alert`, theorems `alerts_mono`, `alert_mono`,
   `alert_byLaw`, `alert_mem_lawChanges`, `no_law_no_alert`, `no_alert_same_words`, `no_alert_subDiffers`,
   `no_alert_wordsDiffer`; `#guard` examples. No sorry. Checked with `lake env lean`.
-- `LegalProofs/USCaseLaw/RunWatch.lean`: batch runner (`lake env lean --run`). Needs Watch.olean: built with
-  `lake env lean -o .lake/build/lib/lean/LegalProofs/USCaseLaw/Watch.olean -i ...Watch.ilean LegalProofs/USCaseLaw/Watch.lean`
+- `law/LegalProofs/USCaseLaw/RunWatch.lean`: batch runner (`lake env lean --run`). Needs Watch.olean: built with
+  `lake env lean -o .lake/build/lib/lean/LegalProofs/USCaseLaw/Watch.olean -i ...Watch.ilean law/LegalProofs/USCaseLaw/Watch.lean`
   (no `lake build`). Rebuild that olean after any change to Watch.lean.
 
 ## Status

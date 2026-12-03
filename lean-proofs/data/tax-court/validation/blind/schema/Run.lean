@@ -4,7 +4,7 @@ import LegalProofs.USTax.TaxCourt.Case
 # Batch runner for encoded Tax Court cases
 
     lake build LegalProofs.USTax.TaxCourt.Case
-    lake env lean --run LegalProofs/USTax/TaxCourt/Run.lean cases.json outcomes.json
+    lake env lean --run law/LegalProofs/USTax/TaxCourt/Run.lean cases.json outcomes.json
 
 `cases.json` is one `Case` object or an array of them; any field may be left out (defaults are filled in). Dates are
 "YYYY-MM-DD"; filing statuses "single" | "mfj" | "mfs" | "hoh" | "qss"; relationships as in `Relationship`.

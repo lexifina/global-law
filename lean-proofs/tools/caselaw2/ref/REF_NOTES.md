@@ -3,7 +3,7 @@
 `precedent_ref.py` is an independent Python reference for the rules of precedent in caselaw-lean-2. It exists
 for differential testing against the Lean model (DESIGN.md "REVISED DESIGN" D4). It was written from
 `research/doctrine.md`, `SCHEMA.md` and DESIGN.md's revised-design section only. The only part of LEAN.md
-read was its "Outputs" section. No Lean under `LegalProofs/CaseLaw2/` was read.
+read was its "Outputs" section. No Lean under `law/LegalProofs/CaseLaw2/` was read.
 
 Every place where the doctrine had to be read one way rather than another is listed below as R1, R2 and so
 on, with the doctrine section it rests on. The code cites the same R numbers. **[Ambiguous]** marks readings
@@ -708,7 +708,7 @@ The Lean's `conflict` rows in `splits.tsv` (court as `123` or `123/4`, unit 0 re
   - later negations of cited decisions by binding courts, and contrary later binding holdings;
   - `cite_index.tsv` (75%: 85% right, 5% wrong target, 10% missing, 5% compact-collision variants) and
     `window_sha.tsv` (67%: 90% right, 5% corrupted, 5% missing).
-- `gen.py --jobs` goes up to 16. `run_lean` falls back to `lake env lean --run LegalProofs/CaseLaw2/Run.lean` (cwd
+- `gen.py --jobs` goes up to 16. `run_lean` falls back to `lake env lean --run law/LegalProofs/CaseLaw2/Run.lean` (cwd
   lean-proofs) when the compiled runner cannot be launched (OSError, e.g. Application Control) or with
   `CASELAW2_INTERP=1`; `build_lean` warns instead of failing.
 - `regress.py --ref-only` runs the reference alone over the regression set; `regress.py --seeds ... --legacy` adds

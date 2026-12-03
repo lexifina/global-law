@@ -2,7 +2,7 @@
 
     python tools/taxcode/report.py <out dir>
 
-Reads t26.json and findings.json (written by `lake env lean --run TaxCode/Main.lean ...`), and writes:
+Reads t26.json and findings.json (written by `lake env lean --run tax/us-code/TaxCode/Main.lean ...`), and writes:
   findings.csv     one row per finding: class, citing provision, target, the words, context, whether the Law Revision
                    Counsel's own footnote marks the same spot ("So in original", "See References in Text")
   summary.json     counts by class, overlap with the official footnotes, recall against those footnotes

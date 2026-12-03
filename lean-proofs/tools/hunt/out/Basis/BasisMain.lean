@@ -22,7 +22,7 @@ Conventions (each stated once):
 * Not encoded (read, see FINDINGS): §1014(b)(6) community property, §453 installment sales, §1015(d) (no gift tax
   is ever paid here).
 
-Run: `lake env lean LegalProofs/USTax/Hunt/Basis.lean` runs `small` (about a minute). `wide` (up to 3.4 million
+Run: `lake env lean law/LegalProofs/USTax/Hunt/Basis.lean` runs `small` (about a minute). `wide` (up to 3.4 million
 positions) needs a compiled scratch copy; the commands are in `Basis.FINDINGS.md`.
 -/
 
@@ -559,7 +559,7 @@ def sc6 : St := mk [lot .stock .T 60000 10000 3, lot .stock .T 30000 10000 0, lo
 
 def all (_ : Move) : Bool := true
 
-/-- The interpreter-sized runs (`lake env lean LegalProofs/USTax/Hunt/Basis.lean`). -/
+/-- The interpreter-sized runs (`lake env lean law/LegalProofs/USTax/Hunt/Basis.lean`). -/
 def small : IO Unit := do
   search "1. no death, two years" cfg0 sc1 all
   search "2a. P dies in year 0 (inside a year of any gift)" { cfg0 with death := some 0 } sc2 all

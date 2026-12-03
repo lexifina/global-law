@@ -1,7 +1,7 @@
 """Generate Lean facts for every reference flag in ../vulnerabilities/data/flags.parquet.
 
 For each flag (references to repealed placeholders, references to deleted provisions, dead fines) it rebuilds the dated
-history of the citing and the target provision from the corpus record, and writes LegalProofs/Generated/*.lean:
+history of the citing and the target provision from the corpus record, and writes law/LegalProofs/Generated/*.lean:
 the histories as `RefFlag` values, plus one theorem per chunk stating which flags Lean certifies. The same verdicts go
 to tools/out/certificates.json, so the report is exactly what Lean checked.
 

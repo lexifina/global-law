@@ -10,7 +10,7 @@ reproduces it byte for byte). BLOG.md drafted; figure `xrefs.svg`.
 2. `usc_xrefs.py build`: one row per (referring section, target section, designation path) ever made (195,773), with
    the referring section's dated versions (makes it or not) and the target's (live; which of the named paths it has,
    by tree or by reading designations in order). `data/lean_in_{0..3}.tsv`, `data/rows.tsv`.
-3. `run_lean.sh`: compiles `LegalProofs/USCaseLaw/CrossRefs.lean` into `olean/` (no `lake build`), runs
+3. `run_lean.sh`: compiles `law/LegalProofs/USCaseLaw/CrossRefs.lean` into `olean/` (no `lake build`), runs
    `RunCrossRefs.lean` on 4 shards: status on the first day judged and every day the source or target has a
    version (the only days it can change, by `status_stable`), plus each year end.
 4. `tools/caselaw/usc_xrefs_report.py`: episodes, causes, tables. `tools/caselaw/usc_xrefs_figure.py`: the figure.

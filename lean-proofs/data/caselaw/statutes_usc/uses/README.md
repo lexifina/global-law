@@ -2,7 +2,7 @@
 
 Results behind section 8 of "Formalizing all US case law in Lean". Each folder has the BLOG.md draft, PROGRESS.md
 (how it was run) and the results; scripts are in `tools/caselaw/uses/<name>/` and `tools/caselaw/usc_watch.py`,
-`usc_xrefs*.py`; Lean models in `LegalProofs/USCaseLaw/{Overrides,AmendmentCheck,CrossRefs,Recodification,Watch}.lean`
+`usc_xrefs*.py`; Lean models in `law/LegalProofs/USCaseLaw/{Overrides,AmendmentCheck,CrossRefs,Recodification,Watch}.lean`
 with runners `Run*.lean`.
 
 - `overrides/`: decisions followed by the first law to rewrite the words they cited, with evidence (the law or a

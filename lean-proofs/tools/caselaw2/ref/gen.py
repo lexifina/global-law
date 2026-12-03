@@ -1589,7 +1589,7 @@ def fwd(p):
 
 
 LEAN_PROOFS = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
-RUN_LEAN_SRC = 'LegalProofs/CaseLaw2/Run.lean'
+RUN_LEAN_SRC = 'law/LegalProofs/CaseLaw2/Run.lean'
 
 
 def lean_env():

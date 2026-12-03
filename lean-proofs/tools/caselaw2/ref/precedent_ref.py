@@ -2,7 +2,7 @@
 """precedent_ref.py - independent Python reference implementation of the US rules of precedent
 for caselaw-lean-2 (DESIGN.md "REVISED DESIGN" D4: differential testing against the Lean model).
 
-Written from research/doctrine.md and SCHEMA.md only; no Lean under LegalProofs/CaseLaw2 was read.
+Written from research/doctrine.md and SCHEMA.md only; no Lean under law/LegalProofs/CaseLaw2 was read.
 Every rule carries the doctrine.md id it implements (F1..F14, E1..E3, H1..H4, S-xx, T1..T4, TM1..TM5,
 AB1, HD1..HD6, §8.2, §9.nn). Interpretive choices are listed in REF_NOTES.md (R-numbers below).
 

@@ -11,7 +11,7 @@ for f in files:
     cases=c if isinstance(c,list) else [c]
     inp=os.path.join(tmp,'in.json'); o=os.path.join(tmp,'out.json')
     json.dump(cases,open(inp,'w',encoding='utf-8'))
-    p=subprocess.run(['lake','env','lean','--run','LegalProofs/USTax/TaxCourt/Run.lean',inp,o],cwd=root,env=env,capture_output=True,text=True,encoding='utf-8',shell=False)
+    p=subprocess.run(['lake','env','lean','--run','law/LegalProofs/USTax/TaxCourt/Run.lean',inp,o],cwd=root,env=env,capture_output=True,text=True,encoding='utf-8',shell=False)
     if p.returncode==2 or not os.path.exists(o):
         res[cid]={'error':(p.stderr or p.stdout)[-400:]}; continue
     outs=json.load(open(o,encoding='utf-8')); os.remove(o)

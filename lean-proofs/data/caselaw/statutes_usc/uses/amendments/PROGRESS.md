@@ -14,8 +14,8 @@ Status (2026-11-12): done. Draft write-up in `BLOG.md`. No figure (the table car
 - `tools/record.py`: record markdown -> lines with designation paths (indent depth + list-continuity scoring).
 - `tools/build_input.py`: lowers ops, Act-cite prefixes ("Section 8(a) of the Act (22 U.S.C. 9307)"), heading /
   sentence scopes, "both places"; picks the record versions before/after each law; writes Lean input (4 shards).
-- Lean: `LegalProofs/USCaseLaw/AmendmentCheck.lean` (checks clean with `lake env lean`) and
-  `LegalProofs/USCaseLaw/RunAmendmentCheck.lean`. Run via `tools/run_lean.sh` with a private olean in `olean/`
+- Lean: `law/LegalProofs/USCaseLaw/AmendmentCheck.lean` (checks clean with `lake env lean`) and
+  `law/LegalProofs/USCaseLaw/RunAmendmentCheck.lean`. Run via `tools/run_lean.sh` with a private olean in `olean/`
   (no lake build; the runner needs AmendmentCheck's olean, which lives only in `olean/` until the import is wired).
 - `tools/pipeline.sh [skip-extract]` -> `data/results.tsv` (one row per operation, Lean's outcome).
 - `tools/tabulate.py [--samples]` -> `out/summary.json`, `out/sample_*.tsv`.

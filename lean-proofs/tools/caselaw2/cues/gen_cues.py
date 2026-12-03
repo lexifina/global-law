@@ -1,7 +1,7 @@
 """One cue table for every checker (round 4, item 2).
 
 Source of truth: cue_table.json (this folder). This script writes it into
-  - LegalProofs/CaseLaw2/CueTable.lean   (Lean: Cert.treatCues, Cert.histCues, Cert.treatDisqualifiers, Cert.histDisqualifiers)
+  - law/LegalProofs/CaseLaw2/CueTable.lean   (Lean: Cert.treatCues, Cert.histCues, Cert.treatDisqualifiers, Cert.histDisqualifiers)
   - tools/caselaw2/ref/cue_table.py      (reference engine: VERBS, DISQUALIFY_TREAT, DISQUALIFY_HIST)
   - tools/caselaw2/reader/cue_table.py   (reader / certifier: the same module)
 Usage: python gen_cues.py [--check] [--skip-ref]   (--check: exit 1 if a generated file differs from the table;

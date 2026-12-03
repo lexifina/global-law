@@ -2,7 +2,7 @@
 
 Goal: from the statute check (every US Code citation in decisions since 1995 against the Code's history), find the
 decisions Congress answered by rewriting exactly the words the court read; score evidence; validate against published
-override lists; Lean module `LegalProofs/USCaseLaw/Overrides.lean`. Status: DONE (2026-11-12). Draft text: BLOG.md.
+override lists; Lean module `law/LegalProofs/USCaseLaw/Overrides.lean`. Status: DONE (2026-11-12). Draft text: BLOG.md.
 
 ## Results (results.json, recall.json, per_congress.tsv, confirmed.tsv)
 - 1,931,153 citations; cited words rewritten since: 596,692; first rewrite by a law: 421,897 (edition: 174,795);
@@ -27,13 +27,13 @@ override lists; Lean module `LegalProofs/USCaseLaw/Overrides.lean`. Status: DONE
 - Figure: overrides.svg (arcs decision -> law for the 34 confirmed).
 
 ## Lean
-- `LegalProofs/USCaseLaw/Overrides.lean`: firstRewrite, firstRewritingLaw, overrideCandidate (window in years on
+- `law/LegalProofs/USCaseLaw/Overrides.lean`: firstRewrite, firstRewritingLaw, overrideCandidate (window in years on
   yyyymmdd days, evidence flag). Theorems: firstRewrite_spec, firstRewritingLaw_spec, candidate_law,
   candidate_amendedSince, candidate_rewrites, candidate_window_mono, candidate_evidence, firstRewritingLaw_unique,
   firstRewrite_first; #guard examples. No sorry.
-- `LegalProofs/USCaseLaw/RunOverrides.lean`: runner. Not in the project build: the Overrides olean is compiled into
+- `law/LegalProofs/USCaseLaw/RunOverrides.lean`: runner. Not in the project build: the Overrides olean is compiled into
   `lean/olean/` (with copies of the 4 USCaseLaw dependency oleans) and run with that dir first on LEAN_PATH:
-  `LEAN_PATH="<lean/olean>;$(lake env printenv LEAN_PATH)" lean --run LegalProofs/USCaseLaw/RunOverrides.lean lean/in.tsv 10 lean/out.tsv`
+  `LEAN_PATH="<lean/olean>;$(lake env printenv LEAN_PATH)" lean --run law/LegalProofs/USCaseLaw/RunOverrides.lean lean/in.tsv 10 lean/out.tsv`
 - Run: lean/run.log. Lean and candidates.py agree on the first rewriting law for all 421,897 citations.
 - Not committed (per brief).
 

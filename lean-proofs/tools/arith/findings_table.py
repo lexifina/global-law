@@ -1,4 +1,4 @@
-"""Write the item-by-item table TaxCode/Indexing/ITEMS.tsv from out/index.json (run after index.py)."""
+"""Write the item-by-item table tax/us-code/TaxCode/Indexing/ITEMS.tsv from out/index.json (run after index.py)."""
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..', '..'))

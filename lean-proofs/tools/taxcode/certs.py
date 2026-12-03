@@ -4,7 +4,7 @@
 
 Reads triage.csv (the hand-triaged findings, verdict "confirmed"), findings.json, t26.json and ids.tsv (all written
 from the OLRC USLM XML of the release point by parse_uslm.py and the Lean checker), and writes
-TaxCode/Certs/{References,Duplicates,Parens}.lean and TaxCode/Certs/All.lean. Each certificate carries its evidence as
+tax/us-code/TaxCode/Certs/{References,Duplicates,Parens}.lean and tax/us-code/TaxCode/Certs/All.lean. Each certificate carries its evidence as
 literal data copied from the XML and proves the fault with `decide +kernel` (the kernel evaluates it):
 
 * a reference to a subdivision that does not exist: the cited words occur in the citing provision's own words, and

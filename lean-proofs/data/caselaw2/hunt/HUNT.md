@@ -19,7 +19,7 @@ binds the Eleventh Circuit and one of 1 Oct 1981 does not, and it stays binding 
 overrules it (37 such overrulings, 63 later Eleventh Circuit citations, 10 of which our runner wrongly reports as
 citing overruled law).
 
-Numbers for the report generator: `hunt/summary.json`. Predicates: `LegalProofs/CaseLaw2/Hunt.lean` (compiled).
+Numbers for the report generator: `hunt/summary.json`. Predicates: `law/LegalProofs/CaseLaw2/Hunt.lean` (compiled).
 
 ## Method and readers
 
@@ -318,7 +318,7 @@ treated as the court's own.
 
 ## Lean
 
-`LegalProofs/CaseLaw2/Hunt.lean` (a module of its own): the predicates above, 14 theorems, 44 `#guard`s
+`law/LegalProofs/CaseLaw2/Hunt.lean` (a module of its own): the predicates above, 14 theorems, 44 `#guard`s
 on the cases named here and on the near misses. Compiled 2026-11-12 in WSL (Lean 4.35.0) against the built
 `LegalProofs.CaseLaw2` oleans: exit 0, no messages. A copy is in `~/caselaw2/lean-proofs/LegalProofs/CaseLaw2/`.
 

@@ -71,8 +71,8 @@ def main():
                        dual_high_court_cross_treatments=r["dual_high_courts"]["cross_treatments"],
                        unpublished_windows=r["unpublished_windows"]["rows"],
                        cross_system_departures=r["forum_choice"]["cross_system_departures"])
-    S["lean"] = dict(module="LegalProofs/CaseLaw2/Hunt.lean", guards=44, theorems=14,
-                     compiled="yes: WSL Ubuntu, Lean 4.35.0, lake env lean LegalProofs/CaseLaw2/Hunt.lean, exit 0, no messages (2026-11-12)",
+    S["lean"] = dict(module="law/LegalProofs/CaseLaw2/Hunt.lean", guards=44, theorems=14,
+                     compiled="yes: WSL Ubuntu, Lean 4.35.0, lake env lean law/LegalProofs/CaseLaw2/Hunt.lean, exit 0, no messages (2026-11-12)",
                      command="wsl.exe -d Ubuntu -- bash /mnt/c/Users/<you>/Documents/global-law-lean/lean-proofs/tools/caselaw2/hunt/hunt_lean.sh")
     S["strongest"] = [
         "In re Odyssey Healthcare, 310 S.W.3d 419 (Tex. 2010) applies National League of Cities v. Usery, overruled by Garcia in 1985",

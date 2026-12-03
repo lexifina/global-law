@@ -1,4 +1,4 @@
-p='LegalProofs/USTax/Hunt/Residence.lean'
+p='law/LegalProofs/USTax/Hunt/Residence.lean'
 s=open(p,encoding='utf-8',newline='').read()
 def rep(a,b):
     global s

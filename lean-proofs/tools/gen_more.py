@@ -1,7 +1,7 @@
 """Generate Lean certificates for empty periods, pre-publication dates and missing paragraphs.
 
 Reads only ../vulnerabilities/data/flags.parquet (the facts are in each flag's summary and reference) and writes
-LegalProofs/Generated/{Gap,Prepub,Para}NNN.lean plus tools/out/certificates_more.json.
+law/LegalProofs/Generated/{Gap,Prepub,Para}NNN.lean plus tools/out/certificates_more.json.
 
     python tools/gen_more.py
 """

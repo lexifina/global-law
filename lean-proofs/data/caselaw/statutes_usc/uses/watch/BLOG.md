@@ -57,7 +57,7 @@ that the change reaches the point a reader relies on.
 
 ## Checkable claims (paths under ~/Documents/us-caselaw-lean-work/uses/watch/ unless given)
 
-- Rule and proofs: lean-proofs `LegalProofs/USCaseLaw/Watch.lean` (`alerts`, `notices`; `no_alert_same_words`,
+- Rule and proofs: lean-proofs `law/LegalProofs/USCaseLaw/Watch.lean` (`alerts`, `notices`; `no_alert_same_words`,
   `no_alert_subDiffers`, `no_alert_wordsDiffer`, `alerts_mono`, `alert_mono`, `alert_byLaw`, `alert_mem_lawChanges`,
   `no_law_no_alert`); runner `RunWatch.lean`; tool `tools/caselaw/usc_watch.py`.
 - § 924(c)(1)(A) vs (c)(1)(C): demo_practice/firearms.txt, .json, .html.

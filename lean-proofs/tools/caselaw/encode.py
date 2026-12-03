@@ -1,4 +1,4 @@
-"""Write the Lean runner's inputs (LegalProofs/USCaseLaw/Run.lean) from the graph, court table and events.
+"""Write the Lean runner's inputs (law/LegalProofs/USCaseLaw/Run.lean) from the graph, court table and events.
 
     python tools/caselaw/encode.py <graph-dir> <events-dir> <lean-in-dir> [shards]
 

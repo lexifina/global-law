@@ -12,7 +12,7 @@ What is watched: the deepest designation the citation names that the record's te
 paragraph (c)(1)(A); a designation found in no version of the section falls back to its parent, and to the whole
 section). Words are compared after folding whitespace and typography (usc_encode.norm), so a reprint is not a change.
 
-The decision to alert is Lean's: LegalProofs/USCaseLaw/Watch.lean (`alerts`, `notices`), run in one batch by
+The decision to alert is Lean's: law/LegalProofs/USCaseLaw/Watch.lean (`alerts`, `notices`), run in one batch by
 RunWatch.lean. An alert is a law in force after the since-day and by the read-day that changed the words watched; an
 edition (reprint, editorial change) that changed them is a notice, reported apart, never an alert.
 """
@@ -41,7 +41,7 @@ WORK = os.path.join(HOME, "Documents", "us-caselaw-lean-work")
 GIT = os.path.join(WORK, "usc-full.git")
 VERSIONS = os.path.join(WORK, "usc", "versions.tsv")
 LEAN_DIR = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-RUNNER = "LegalProofs/USCaseLaw/RunWatch.lean"
+RUNNER = "law/LegalProofs/USCaseLaw/RunWatch.lean"
 REVIEW_WORDS = 20  # an edition notice that changes this many words is marked for review
 SUBX = re.compile(r"\s?\(([a-zA-Z]{1,6}|\d{1,3}[A-Z]{0,2})\)")
 LINE = re.compile(r"^ *-\s+\[?((?:\([A-Za-z0-9]+\))+)", re.M)

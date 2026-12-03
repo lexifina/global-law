@@ -8,7 +8,7 @@ NODES=$(wc -l < "$W/../graph/nodes.tsv")
 if [ "$(wc -l < "$DATA/decisions2.tsv")" -lt 100000 ]; then
   NODES=$(awk -F'\t' 'BEGIN{m=0} $1+1>m{m=$1+1} END{print m}' "$DATA/decisions2.tsv"); fi
 EXE="$W/runner/.lake/build/bin/caselaw2.exe"
-if [ -n "$INTERP" ]; then EXE="lake env lean --run LegalProofs/CaseLaw2/Run.lean"; export PATH="$HOME/.elan/bin:$PATH"; fi
+if [ -n "$INTERP" ]; then EXE="lake env lean --run law/LegalProofs/CaseLaw2/Run.lean"; export PATH="$HOME/.elan/bin:$PATH"; fi
 cd "$(dirname "$0")/../../.."
 rm -f "$OUT"/*.tsv
 seq 0 $((N-1)) | xargs -P 8 -I{} $EXE "$DATA" "$EDGES" {} "$N" "$OUT" "$NODES" "$ASOF"

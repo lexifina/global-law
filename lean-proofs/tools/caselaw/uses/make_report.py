@@ -128,7 +128,7 @@ def svg_uri(p):
 
 
 def theorems(mod):
-    f = LP / "LegalProofs/USCaseLaw" / f"{mod}.lean"
+    f = LP / "law/LegalProofs/USCaseLaw" / f"{mod}.lean"
     if not f.exists():
         return [], 0
     t = f.read_text(encoding="utf-8")
@@ -157,12 +157,12 @@ def main(out):
         lean = ""
         for m in w["lean"]:
             th, ln = theorems(m)
-            f = LP / "LegalProofs/USCaseLaw" / f"{m}.lean"
+            f = LP / "law/LegalProofs/USCaseLaw" / f"{m}.lean"
             if m.startswith("Run"):
-                lean += f'<p class=small>Runner: {link(f, f"LegalProofs/USCaseLaw/{m}.lean")} ({ln} lines)</p>'
+                lean += f'<p class=small>Runner: {link(f, f"law/LegalProofs/USCaseLaw/{m}.lean")} ({ln} lines)</p>'
             else:
                 chips = "".join(f"<code>{html.escape(t)}</code>" for t in th)
-                lean += (f'<p>{link(f, f"LegalProofs/USCaseLaw/{m}.lean")}: {ln} lines, {len(th)} theorems, no <code>sorry</code>.</p>'
+                lean += (f'<p>{link(f, f"law/LegalProofs/USCaseLaw/{m}.lean")}: {ln} lines, {len(th)} theorems, no <code>sorry</code>.</p>'
                          f'<div class=chips>{chips}</div>')
         files = " · ".join(link(d / f, f) for f in w["files"])
         tools = " · ".join(link(LP / t, t) for t in w["tools"])

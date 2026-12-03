@@ -1,5 +1,5 @@
 import io
-p='LegalProofs/USTax/Hunt/Charity.lean'
+p='law/LegalProofs/USTax/Hunt/Charity.lean'
 s=io.open(p,encoding='utf-8',newline='').read()
 def rep(a,b):
     global s

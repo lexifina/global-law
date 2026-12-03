@@ -1,7 +1,7 @@
 """Package the real data the film draws: flags per jurisdiction and kind, and the proof dependency graphs Lean exported.
 
     lake env lean tools/DepTree.lean > tools/out/deptree.jsonl
-    python tools/video_data.py      # -> video/data.json
+    python tools/video_data.py      # -> media/video/data.json
 """
 import collections, json
 from pathlib import Path

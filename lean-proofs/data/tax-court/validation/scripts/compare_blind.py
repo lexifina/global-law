@@ -16,7 +16,7 @@ env = dict(os.environ); env['PATH'] = os.path.expanduser('~/.elan/bin') + os.pat
 def run(cases):
     t = tempfile.mkdtemp(); i = os.path.join(t, 'in.json'); o = os.path.join(t, 'out.json')
     json.dump(cases, open(i, 'w', encoding='utf-8'))
-    p = subprocess.run(['lake', 'env', 'lean', '--run', 'LegalProofs/USTax/TaxCourt/Run.lean', i, o], cwd=ROOT, env=env,
+    p = subprocess.run(['lake', 'env', 'lean', '--run', 'law/LegalProofs/USTax/TaxCourt/Run.lean', i, o], cwd=ROOT, env=env,
                        capture_output=True, text=True, encoding='utf-8')
     if not os.path.exists(o): return None, p.stdout + p.stderr
     return json.load(open(o, encoding='utf-8')), p.stdout

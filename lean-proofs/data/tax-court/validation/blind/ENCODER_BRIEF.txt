@@ -36,7 +36,7 @@ What to encode
 
 Run (sanity check only — to make sure the JSON parses and computes):
   cd ~\Documents\global-law-lean\lean-proofs
-  PATH=$HOME/.elan/bin:$PATH lake env lean --run LegalProofs/USTax/TaxCourt/Run.lean <your case.json> <out.json>
+  PATH=$HOME/.elan/bin:$PATH lake env lean --run law/LegalProofs/USTax/TaxCourt/Run.lean <your case.json> <out.json>
   (Bash tool; exit 2 = bad JSON/schema -> fix. Never run `lake build`. At most 2 lean processes at a time.)
   Do not tune facts to change the computed output; only fix parse/schema errors or clear transcription errors.
 

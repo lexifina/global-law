@@ -1,5 +1,5 @@
 import sys
-p = 'LegalProofs/USTax/Hunt/Entity.lean'
+p = 'law/LegalProofs/USTax/Hunt/Entity.lean'
 t = open(p, encoding='utf-8').read()
 
 

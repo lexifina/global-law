@@ -12,7 +12,7 @@ row at its lower end. Text extraction from the multi-column PDF pages mis-assemb
 come from a neighbouring row or block, or the columns are rotated). A differing row whose printed numbers are the
 model's numbers for a nearby row, or the same row rotated, is counted as an extraction artefact; the other differing
 rows are listed for inspection (as of Nov 2026 every one of them is also a layout artefact: some cells taken from a
-neighbouring line or block, see the findings in `LegalProofs/USTax/TaxCourt.lean`).
+neighbouring line or block, see the findings in `law/LegalProofs/USTax/TaxCourt.lean`).
 -/
 
 open Lean Legal.USTax.TaxCourt TaxCode.Individual

@@ -10,11 +10,11 @@ Status 2026-11-12: done. Draft in BLOG.md, figure results/recodification.svg, ta
    `python tools/parse_transfers.py` -> data/transfers.tsv (28 49->51 renumberings from title 51 credits).
 3. `python tools/analyze.py` -> data/old_provisions.tsv, pairs.tsv, app_rows.tsv, vanished_unrelated.tsv,
    summary.json, data/lean/<T>.tsv (restatement day), <T>.ed.tsv (first edition after), 40A/46A.tsv.
-4. Lean: model `LegalProofs/USCaseLaw/Recodification.lean`, runner `RunRecodification.lean` (global-law-lean repo,
+4. Lean: model `law/LegalProofs/USCaseLaw/Recodification.lean`, runner `RunRecodification.lean` (global-law-lean repo,
    not committed). The model olean is compiled into `lean-build/` (no lake build):
-   `lake env lean LegalProofs/USCaseLaw/Recodification.lean -o <here>/lean-build/LegalProofs/USCaseLaw/Recodification.olean`
+   `lake env lean law/LegalProofs/USCaseLaw/Recodification.lean -o <here>/lean-build/LegalProofs/USCaseLaw/Recodification.olean`
    then run with LEAN_PATH=<here>/lean-build;<lake LEAN_PATH>:
-   `lean --run LegalProofs/USCaseLaw/RunRecodification.lean data/lean/36.tsv results/lean_36.tsv [explained]`.
+   `lean --run law/LegalProofs/USCaseLaw/RunRecodification.lean data/lean/36.tsv results/lean_36.tsv [explained]`.
    Output: results/lean_run.txt, results/lean_*.tsv (U = unaccounted, I = image not in force).
 5. `tools/crosscheck_notes.py` (title 54/51 repeal placeholders vs table), `tools/drift_notes.py` (2024 notes),
    `tools/drift.py` (record law commits on emptied paths: only number reuse, filter for collisions is rough),

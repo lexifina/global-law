@@ -1,4 +1,4 @@
-"""Write LegalProofs/USTax/Family/Found.lean: the search's results as kernel-checked statements.
+"""Write law/LegalProofs/USTax/Family/Found.lean: the search's results as kernel-checked statements.
 
     python tools/taxcode/loopholes/family_found.py [entries.json Module]
 

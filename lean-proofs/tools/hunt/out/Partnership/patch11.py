@@ -1,4 +1,4 @@
-p='LegalProofs/USTax/Hunt/Partnership.lean'
+p='law/LegalProofs/USTax/Hunt/Partnership.lean'
 s=open(p,encoding='utf-8',newline='').read()
 a=s.index("* §751(b) is applied by the")
 b=s.index("-/\n\nnamespace Legal.USTax.Hunt.Partnership")

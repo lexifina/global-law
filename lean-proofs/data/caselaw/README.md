@@ -1,6 +1,6 @@
 # Data behind "Formalizing all US case law in Lean"
 
-The rules of precedent in Lean (`../../LegalProofs/USCaseLaw/`) run over the US case law of global-law: 6,892,454
+The rules of precedent in Lean (`../../law/LegalProofs/USCaseLaw/`) run over the US case law of global-law: 6,892,454
 decisions and 48,318,876 citations between them. The scripts are in `../../tools/caselaw/`. The reader of the decisions
 was frozen before the held-out checks (v2, lean-proofs commit f9c37b4baa6); the published run is v3 (125708fb16c), v2 plus
 combined opinion texts and rehearing opinions.
@@ -14,9 +14,9 @@ combined opinion texts and rehearing opinions.
 3. `tools/caselaw/events.py` sorts the windows into **acts** (a decision overruling or disapproving an earlier one in its
    own majority opinion: the facts given to Lean) and **reports** (later courts' notes that a decision was overruled:
    held back, to test against).
-4. `tools/caselaw/encode.py` writes the Lean inputs; `lake env lean --run LegalProofs/USCaseLaw/Run.lean` decides which
+4. `tools/caselaw/encode.py` writes the Lean inputs; `lake env lean --run law/LegalProofs/USCaseLaw/Run.lean` decides which
    acts are valid, checks every citation, and answers every report.
-5. `tools/caselaw/results.py` and `figure.py` aggregate; `LegalProofs/USCaseLaw/RunStatutes.lean` runs the statute check.
+5. `tools/caselaw/results.py` and `figure.py` aggregate; `law/LegalProofs/USCaseLaw/RunStatutes.lean` runs the statute check.
 
 ## Files
 

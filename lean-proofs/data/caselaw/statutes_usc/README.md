@@ -4,7 +4,7 @@ Every decision in the US case law of global-law decided since 1995-01-04 (2,264,
 cites (`tools/caselaw/usc_extract.py`, the citation reader `usc_cite.py` of global-law's judgment overlays), against
 every version of every section in lexifina/united-states-law (main a4c5f91, all 53 titles from the 1994 edition;
 `usc_versions.py`). `usc_encode.py` gives Lean each section's versions (day, made by a law or an edition, ids of the
-words of the section and of the cited subsection); `LegalProofs/USCaseLaw/RunStatuteText.lean` answers, for each
+words of the section and of the cited subsection); `law/LegalProofs/USCaseLaw/RunStatuteText.lean` answers, for each
 citation on 2026-11-12: amended since by a law, the section's words differ, the cited subsection's words differ.
 `usc_results.py` and `usc_figure.py` aggregate.
 

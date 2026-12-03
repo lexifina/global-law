@@ -1,7 +1,7 @@
 """Turn every cliff the Lean search found into a Lean theorem the kernel re-checks.
 
-    lake env lean LegalProofs/USTax/Search.lean   # writes tools/out/tax_*.json
-    python tools/gen_tax_certs.py                 # -> LegalProofs/USTax/Generated/*.lean
+    lake env lean law/LegalProofs/USTax/Search.lean   # writes tools/out/tax_*.json
+    python tools/gen_tax_certs.py                 # -> law/LegalProofs/USTax/Generated/*.lean
 """
 import json
 from pathlib import Path

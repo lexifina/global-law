@@ -7,12 +7,26 @@ Lean's core library (no Mathlib), and nothing else in the repository depends on 
 ```sh
 cd lean-proofs
 lake build                  # checks every proof
-lake env lean Axioms.lean   # lists the axioms each headline theorem uses
+lake env lean law/Axioms.lean   # lists the axioms each headline theorem uses
 ```
+
+## Layout
+
+| Folder | What it holds |
+|---|---|
+| [law/](law/) | the proofs about law in general (`LegalProofs`, `Axioms.lean`), and the US tax and case-law proofs built on them |
+| [caselaw/](caselaw/) | US case law, version 2 (`caselaw2`) |
+| [tax/](tax/README.md) | the tax work: the US Code and French models, the 2025 global models, the IRS audit and the checks of official tax code |
+| [data/](data/) | the inputs and outputs behind every figure |
+| [tools/](tools/) | the scripts that generate, run and report |
+| [media/](media/) | the films and interactive pictures |
+
+The current tax models are in [lexifina/lean-tax-models](https://github.com/lexifina/lean-tax-models), and drafting faults in tax law across countries are in
+[lexifina/tax-code-search](https://github.com/lexifina/tax-code-search).
 
 ## What is modelled
 
-[LegalProofs/Basic.lean](LegalProofs/Basic.lean) has the whole model:
+[law/LegalProofs/Basic.lean](law/LegalProofs/Basic.lean) has the whole model:
 
 - A **date** is a number written `YYYYMMDD`; numeric order is calendar order for real dates.
 - A **provision** is its text as a function of the date, with `none` when it does not exist: not yet enacted, repealed
@@ -38,12 +52,12 @@ Each rule comes with a general theorem, proved once for every case:
 
 | File | Headline theorem | In words |
 |---|---|---|
-| [AWaffV.lean](LegalProofs/Cases/AWaffV.lean) | `banned_but_unfineable` | From 1 Sep 2020, using a shut-down shooting range is banned (WaffG § 27a) and the only fine for it cannot apply. |
-| [GwG50c.lean](LegalProofs/Cases/GwG50c.lean) | `transfer_never_valid` | On no date can a tax-data transfer under AO § 31b(3a) rest on a defined recipient. |
-| [CLT413.lean](LegalProofs/Cases/CLT413.lean) | `no_notice_fine` | From 11 Nov 2017, no legal route is left to fine a failure to report minors' overtime. |
-| [LwG154.lean](LegalProofs/Cases/LwG154.lean) | `charge_dead` | From 1 Jan 2025, the pest-control cost charge has no duty to attach to. |
-| [NLFines.lean](LegalProofs/Cases/NLFines.lean) | `first_four_days` | On 1–4 Jan 2022, the decree claims a €900,000 maximum but €870,000 binds. |
-| [GMOGap.lean](LegalProofs/Cases/GMOGap.lean) | `gap` | From 1 Jan to 31 Jul 2026, the GMO moratorium did not bind (an empty period, not a drafting mistake). |
+| [AWaffV.lean](law/LegalProofs/Cases/AWaffV.lean) | `banned_but_unfineable` | From 1 Sep 2020, using a shut-down shooting range is banned (WaffG § 27a) and the only fine for it cannot apply. |
+| [GwG50c.lean](law/LegalProofs/Cases/GwG50c.lean) | `transfer_never_valid` | On no date can a tax-data transfer under AO § 31b(3a) rest on a defined recipient. |
+| [CLT413.lean](law/LegalProofs/Cases/CLT413.lean) | `no_notice_fine` | From 11 Nov 2017, no legal route is left to fine a failure to report minors' overtime. |
+| [LwG154.lean](law/LegalProofs/Cases/LwG154.lean) | `charge_dead` | From 1 Jan 2025, the pest-control cost charge has no duty to attach to. |
+| [NLFines.lean](law/LegalProofs/Cases/NLFines.lean) | `first_four_days` | On 1–4 Jan 2022, the decree claims a €900,000 maximum but €870,000 binds. |
+| [GMOGap.lean](law/LegalProofs/Cases/GMOGap.lean) | `gap` | From 1 Jan to 31 Jul 2026, the GMO moratorium did not bind (an empty period, not a drafting mistake). |
 
 Each case also proves sanity checks: the rule worked before the change, and the law and the claim agree again
 afterwards. Where the vulnerability depends on a contested premise, the counterargument is proved too:
@@ -54,14 +68,14 @@ afterwards. Where the vulnerability depends on a contested premise, the countera
 
 ## Checking every flag, not just five
 
-[LegalProofs/History.lean](LegalProofs/History.lean) builds provisions from their corpus record (each dated change,
+[law/LegalProofs/History.lean](law/LegalProofs/History.lean) builds provisions from their corpus record (each dated change,
 newest first) and defines a **certificate** for a reference flag: the target's record ends with it gone, and the citing
 provision is still in force today. `RefFlag.certified_sound` proves, once for all flags, that a certified reference
 cannot apply on any date from the target's removal.
 
 [tools/gen_facts.py](tools/gen_facts.py) writes those records straight from the corpora for every reference flag in
 [../vulnerabilities/data/](../vulnerabilities/data/) (references to repealed placeholders, references to deleted
-provisions, dead fines) into [LegalProofs/Generated/](LegalProofs/Generated/). Each generated file ends with a theorem
+provisions, dead fines) into [law/LegalProofs/Generated/](law/LegalProofs/Generated/). Each generated file ends with a theorem
 saying which of its flags are certified, and Lean evaluates every certificate itself when it builds.
 
 | | Flags |
@@ -77,7 +91,7 @@ after its target had gone and kept the reference.
 
 ### The other flag kinds
 
-[LegalProofs/Certificates.lean](LegalProofs/Certificates.lean) gives three more kinds of flag a certificate and a
+[law/LegalProofs/Certificates.lean](law/LegalProofs/Certificates.lean) gives three more kinds of flag a certificate and a
 soundness theorem, and [tools/gen_more.py](tools/gen_more.py) generates them from the facts in each flag:
 
 | Kind | Certificate | Soundness theorem | Flags | Certified |
@@ -94,7 +108,7 @@ name paragraphs such as "1a" and are not modelled yet.
 
 ## A semantics of amending acts
 
-[LegalProofs/Amendments.lean](LegalProofs/Amendments.lean) formalises how the corpora are built: a statute maps
+[law/LegalProofs/Amendments.lean](law/LegalProofs/Amendments.lean) formalises how the corpora are built: a statute maps
 provision keys to texts, an amendment is an instruction (insert, replace, repeal), and a day's consolidation applies the
 day's instructions in order. Two vulnerability kinds then become theorems about that process rather than definitions:
 
@@ -120,7 +134,7 @@ python tools/diff.py OLD.json NEW.json      # after the corpora move: new dead r
 ```
 
 `gen_facts.py` reads the corpus index and read-only mirrors built by [../vulnerabilities/scripts/](../vulnerabilities/scripts/)
-(`ingest/sync.py`, `ingest/extract.py`); set `LE_HOME` to that workspace. Output goes only to `LegalProofs/Generated/`
+(`ingest/sync.py`, `ingest/extract.py`); set `LE_HOME` to that workspace. Output goes only to `law/LegalProofs/Generated/`
 and `tools/out/` (git-ignored).
 
 Example:
@@ -133,51 +147,51 @@ germany/bund/acts awaffv/0034.md: 1 flagged reference(s), all theorems checked b
 
 ## More of the model
 
-- [LegalProofs/Calendar.lean](LegalProofs/Calendar.lean): real calendar dates. `no_date_between_years` shows that no
+- [law/LegalProofs/Calendar.lean](law/LegalProofs/Calendar.lean): real calendar dates. `no_date_between_years` shows that no
   real date falls between 31 December and the next 1 January, and `retroactive_jan1_closes_gap` proves the gap closure
   that fails for raw `YYYYMMDD` numbers.
-- [LegalProofs/Structure.lean](LegalProofs/Structure.lean): sections with numbered paragraphs (`missing_paragraph`) and
+- [law/LegalProofs/Structure.lean](law/LegalProofs/Structure.lean): sections with numbered paragraphs (`missing_paragraph`) and
   regulations that must rest on a power in force on the day they are made (`void_without_power`).
 
 ## US federal income tax: cliffs and penalties
 
-[LegalProofs/USTax/](LegalProofs/USTax) is an executable model of 2025 federal income tax for one household (FICA,
+[law/LegalProofs/USTax/](law/LegalProofs/USTax) is an executable model of 2025 federal income tax for one household (FICA,
 AGI, standard deduction, the §1 rate schedule, the EITC with the §32(i) investment-income limit, the Child Tax Credit,
 and the Saver's Credit tiers of §25B), with figures from Rev. Proc. 2024-40 as amended by Pub. L. 119-21. The same
 definitions are both proved about and run.
 
-- [Schedule.lean](LegalProofs/USTax/Schedule.lean) proves `scheduleTax_step`: for every filing status and every income,
+- [Schedule.lean](law/LegalProofs/USTax/Schedule.lean) proves `scheduleTax_step`: for every filing status and every income,
   one more dollar of taxable income never adds more than one dollar of tax. The rate schedule on its own has no cliffs.
-- [Cliffs.lean](LegalProofs/USTax/Cliffs.lean) proves where the rest of the code does have them: $1 of interest costs a
+- [Cliffs.lean](law/LegalProofs/USTax/Cliffs.lean) proves where the rest of the code does have them: $1 of interest costs a
   married family of five $8,045 (`investment_cliff_8045`); $1 of wages costs a saving couple $799
   (`savers_cliff_799`), and $1 more into an IRA wins back $800 (`ira_dollar_value`); marrying costs two single parents
   $3,511 a year (`marriage_penalty_3511`).
-- [Search.lean](LegalProofs/USTax/Search.lean) runs the model over about 2 million households, one dollar at a time
-  (`lake env lean LegalProofs/USTax/Search.lean`), and writes every point where earning more leaves a household with
+- [Search.lean](law/LegalProofs/USTax/Search.lean) runs the model over about 2 million households, one dollar at a time
+  (`lake env lean law/LegalProofs/USTax/Search.lean`), and writes every point where earning more leaves a household with
   less to `tools/out/`. `python tools/gen_tax_certs.py` turns the 889 cliffs found into
-  [Generated/](LegalProofs/USTax/Generated) files that Lean re-checks with `decide` on every build.
-- `python tools/tax_writeup.py` writes the full write-up, [us-tax-cliffs.html](us-tax-cliffs.html), with charts and
+  [Generated/](law/LegalProofs/USTax/Generated) files that Lean re-checks with `decide` on every build.
+- `python tools/tax_writeup.py` writes the full write-up, [us-tax-cliffs.html](media/us-tax-cliffs.html), with charts and
   the limits of the model (no state tax, no benefits outside the tax code, statutory EITC formula rather than tables).
 
-[video/tax_film.html](video/tax_film.html) is an 80-second film of this work: the bracket staircase under a 100%
+[media/video/tax_film.html](media/video/tax_film.html) is an 80-second film of this work: the bracket staircase under a 100%
 ceiling it never reaches, the net-income landscape with the §32(i) cliff (a family's marble rolls off it at $11,951), the
-search sweeping it, the Saver's Credit terraces and the marriage merge. `python video/render_tax.py` writes
-`video/out/us-tax-film.mp4`.
+search sweeping it, the Saver's Credit terraces and the marriage merge. `python media/video/render_tax.py` writes
+`media/video/out/us-tax-film.mp4`.
 
 ## US retirement accounts: the Roth income limit, and the routes round it
 
-[LegalProofs/USTax/Retirement/](LegalProofs/USTax/Retirement) writes the 2025 retirement-account rules as moves between
+[law/LegalProofs/USTax/Retirement/](law/LegalProofs/USTax/Retirement) writes the 2025 retirement-account rules as moves between
 accounts, each from the provision that governs it: Roth contributions and their income limit (§408A(c)(2)–(3)),
 traditional contributions and the deduction phase-out (§219, §408(o)), conversions taxed pro rata across all IRAs as one
 contract (§408(d)(1)–(2), §72), rolling IRA money into a 401(k) (§408(d)(3)(A)(ii) and (H)), elective deferrals and
 annual additions (§§402(g), 415(c)), and in-plan Roth rollovers (§402A(c)(4)). No planning technique is written in.
 
-[Search.lean](LegalProofs/USTax/Retirement/Search.lean) explores every allowed sequence of moves (345,000 positions at
+[Search.lean](law/LegalProofs/USTax/Retirement/Search.lean) explores every allowed sequence of moves (345,000 positions at
 depth 6) for a single filer earning $250,000, whose Roth limit is $0, with $100,000 of pre-tax money in an old IRA. It
 finds, unprompted, the routes practitioners call the backdoor Roth and the mega backdoor Roth, and that the backdoor only
 works tax-free after the pre-tax IRA money has been moved into the 401(k).
 
-[Theorems.lean](LegalProofs/USTax/Retirement/Theorems.lean) proves, for every sequence of moves of any length:
+[Theorems.lean](law/LegalProofs/USTax/Retirement/Theorems.lean) proves, for every sequence of moves of any length:
 
 - `pretax_conservation`: pre-tax IRA money leaves the IRAs only by being taxed or by being rolled into the 401(k);
 - `no_escape`: without that roll-in, every pre-tax dollar is taxed on its way out, whatever the order, size or number
@@ -186,21 +200,21 @@ works tax-free after the pre-tax IRA money has been moved into the 401(k).
   into the Roth with no tax;
 - `roth_ceiling`: Roth gain less tax never exceeds $77,000 plus the after-tax money already held.
 
-[Found.lean](LegalProofs/USTax/Retirement/Found.lean) re-checks the search's plan ($77,000 into Roth accounts, no tax)
-and proves it optimal from `roth_ceiling`. [video/retire_film.html](video/retire_film.html) is a 72-second film of it, drawn from the real search tree
-(`lake env lean LegalProofs/USTax/Retirement/Search.lean` writes it; `python video/render_retire.py` renders
-`video/out/backdoor-roth-search.mp4`). The model's limits are listed at the top of
-[Rules.lean](LegalProofs/USTax/Retirement/Rules.lean); the main one is that the pro-rata rule is applied at the time of
+[Found.lean](law/LegalProofs/USTax/Retirement/Found.lean) re-checks the search's plan ($77,000 into Roth accounts, no tax)
+and proves it optimal from `roth_ceiling`. [media/video/retire_film.html](media/video/retire_film.html) is a 72-second film of it, drawn from the real search tree
+(`lake env lean law/LegalProofs/USTax/Retirement/Search.lean` writes it; `python media/video/render_retire.py` renders
+`media/video/out/backdoor-roth-search.mp4`). The model's limits are listed at the top of
+[Rules.lean](law/LegalProofs/USTax/Retirement/Rules.lean); the main one is that the pro-rata rule is applied at the time of
 each conversion, where the Code uses the year-end value of all IRAs.
 
 ## Grantor trusts: two tests of who owns a trust
 
-[LegalProofs/USTax/Trusts/](LegalProofs/USTax/Trusts) writes two tests separately, over a single trust power
+[law/LegalProofs/USTax/Trusts/](law/LegalProofs/USTax/Trusts) writes two tests separately, over a single trust power
 described by what it does, who holds it, in what capacity and under what standard:
 - the income-tax test of whether the grantor owns a trust (§§672–677);
 - the estate-tax test of whether it is in the grantor's estate (§§2036–2038, 2042).
 
-Neither test refers to the other. [Search.lean](LegalProofs/USTax/Trusts/Search.lean) classifies all 20,100 instruments
+Neither test refers to the other. [Search.lean](law/LegalProofs/USTax/Trusts/Search.lean) classifies all 20,100 instruments
 of one or two powers. Most fall where both tests agree, but 9,648 are "defective" (the grantor pays the income tax,
 the property is out of the estate) and 333 are traps (in the estate, but not the grantor's for income tax). The search
 then scores every plan on every instrument for a founder's $50 million stake over 20 years. The best it finds is the
@@ -208,7 +222,7 @@ technique practitioners use: sell the asset to a trust containing a nonfiduciary
 swap it back for cash just before death so that it takes a stepped-up basis. On those assumptions the heirs receive
 $259.5 million against $177.2 million for keeping the asset.
 
-[Sale.lean](LegalProofs/USTax/Trusts/Sale.lean) proves, for every path of growth and yield:
+[Sale.lean](law/LegalProofs/USTax/Trusts/Sale.lean) proves, for every path of growth and yield:
 - `defective_neutral`: the defective trust is income-tax neutral. The family is exactly as rich, after exactly the same
   income tax, as if the grantor had kept the asset.
 - `estate_shrinks`: the estate is smaller by exactly what the trust holds net of the note.
@@ -216,24 +230,24 @@ $259.5 million against $177.2 million for keeping the asset.
 - `no_swap_cost`: without the swap, the gap is precisely the capital-gains tax on the carried-over basis.
 - `trap_never_better`: selling to a trap trust is never better than keeping the asset.
 
-[Found.lean](LegalProofs/USTax/Trusts/Found.lean) re-checks the search's results. The model's simplifications are at
-the top of [Rules.lean](LegalProofs/USTax/Trusts/Rules.lean). In practice the swap power alone is not relied on, because
+[Found.lean](law/LegalProofs/USTax/Trusts/Found.lean) re-checks the search's results. The model's simplifications are at
+the top of [Rules.lean](law/LegalProofs/USTax/Trusts/Rules.lean). In practice the swap power alone is not relied on, because
 whether a power is held "in a nonfiduciary capacity" is a question of fact, and Rev. Rul. 2008-22 protects it only if
 the trustee must confirm that the values are equal.
 
 ## The wash-sale rule's reach
 
-[LegalProofs/USTax/WashSale/](LegalProofs/USTax/WashSale) executes trade sequences under §1091: a loss on stock or
+[law/LegalProofs/USTax/WashSale/](law/LegalProofs/USTax/WashSale) executes trade sequences under §1091: a loss on stock or
 securities is disallowed if a substantially identical acquisition falls within 30 days either side, and the loss is
-added to the replacement's basis. [Theorems.lean](LegalProofs/USTax/WashSale/Theorems.lean) proves, for every sequence
+added to the replacement's basis. [Theorems.lean](law/LegalProofs/USTax/WashSale/Theorems.lean) proves, for every sequence
 of trades:
 - `deferral_not_forgiveness`: once every position is closed, the gain recognised equals cash in minus cash out, so every
   disallowed loss has come back.
 - `outside_scope`: assets that are not stock or securities never have a loss disallowed.
 - `outside_window`: an acquisition 31 or more days from the sale never counts as a replacement.
 
-[Search.lean](LegalProofs/USTax/WashSale/Search.lean) asks which trades recognise a loss without leaving the market,
-and finds three answers ([Found.lean](LegalProofs/USTax/WashSale/Found.lean)):
+[Search.lean](law/LegalProofs/USTax/WashSale/Search.lean) asks which trades recognise a loss without leaving the market,
+and finds three answers ([Found.lean](law/LegalProofs/USTax/WashSale/Found.lean)):
 - switch to a fund that tracks a different index of the same market;
 - for a single stock, which has no substitute, double up 31 days before selling;
 - for bitcoin, which is property and not a security (Notice 2014-21), sell and buy back the same day.
@@ -243,7 +257,7 @@ Bills to extend §1091 to digital assets have been introduced since 2021; none i
 
 ## Businesses, and a loophole hunt by domain
 
-[LegalProofs/USTax/Entity/](LegalProofs/USTax/Entity) writes the rules that move basis, gain and character between
+[law/LegalProofs/USTax/Entity/](law/LegalProofs/USTax/Entity) writes the rules that move basis, gain and character between
 owners, from the Code's text (OLRC release point 119-138) and, where the Code delegates, the regulations:
 - partnerships under subchapter K (`Partnership.lean`);
 - corporations under subchapters C and S, and the corporate stock rules at the owner boundary (`Corp.lean`).
@@ -255,16 +269,16 @@ searches use the model:
 
 The scripts are `tools/taxcode/loopholes/entity_*.py`.
 
-[LegalProofs/USTax/Hunt/](LegalProofs/USTax/Hunt) repeats the retirement-account method on twelve other domains:
+[law/LegalProofs/USTax/Hunt/](law/LegalProofs/USTax/Hunt) repeats the retirement-account method on twelve other domains:
 accounts, basis, charity, corporate, entity, household, instruments, new deductions, partnership, real estate,
 residence and transfers. For each domain it writes down what the provisions permit and tax, with no planning idea in
 mind, and lets a blind search find the plans that beat the obvious one. Each domain has its file, a
 `<Name>.FINDINGS.md` with how to run it and what it found, and the search output under `tools/hunt/out/<Name>/`.
 `Audit/` holds the briefs for the blind and red-team reviews of the findings. Run a domain with
-`lake env lean LegalProofs/USTax/Hunt/<Name>.lean`. Some figures are marked in their findings as not re-checked
+`lake env lean law/LegalProofs/USTax/Hunt/<Name>.lean`. Some figures are marked in their findings as not re-checked
 against the source document.
 
-[LegalProofs/USTax/Hunt/Hunt2/](LegalProofs/USTax/Hunt/Hunt2/FINDINGS.md) looks for circular rules and state
+[law/LegalProofs/USTax/Hunt/Hunt2/](law/LegalProofs/USTax/Hunt/Hunt2/FINDINGS.md) looks for circular rules and state
 interactions: the premium tax credit and the self-employed health insurance deduction, which each depend on the other
 (`Circular.lean`), state conformity loops (`StateLoop.lean`) and community property (`Community.lean`); search output in
 `tools/hunt/out/Hunt2/`.
@@ -273,64 +287,64 @@ interactions: the premium tax credit and the self-employed health insurance dedu
 
 Three models check what the IRS prints against the Code:
 
-- [TaxCode/Forms/](TaxCode/Forms/FINDINGS.md): the 2025 form lines and worksheets (Schedule 8812, Schedule D, Schedule SE,
+- [tax/us-code/TaxCode/Forms/](tax/us-code/TaxCode/Forms/FINDINGS.md): the 2025 form lines and worksheets (Schedule 8812, Schedule D, Schedule SE,
   Forms 6251, 8960 and 8995, the Social Security benefits worksheet, the Tax Table and the EIC Table), proved equal to
   the statute for all inputs or shown to differ, with the bound; `Reported/` checks two worksheet errors reported in
   public (Pub. 525 for 2020-2023, the 2018 Schedule D Tax Worksheet).
-- [TaxCode/Indexing/](TaxCode/Indexing/FINDINGS.md): the inflation adjustments of Rev. Procs. 2022-38 to 2025-32, the
+- [tax/us-code/TaxCode/Indexing/](tax/us-code/TaxCode/Indexing/FINDINGS.md): the inflation adjustments of Rev. Procs. 2022-38 to 2025-32, the
   retirement and HSA limits, the Social Security figures, the premium tax credit table and the 2026 withholding tables,
   recomputed from the CPI series and each provision's rounding rule (`ITEMS.tsv` lists every item).
-- [TaxCode/Big/](TaxCode/Big): six form lines where the IRS's instructions depart from the statute (Form 6251 and §68,
+- [tax/us-code/TaxCode/Big/](tax/us-code/TaxCode/Big): six form lines where the IRS's instructions depart from the statute (Form 6251 and §68,
   Schedule 1-A tips, Form 8839, Form 8889, Pubs. 523 and 936), each with the amount at stake.
 
 ```sh
 lake build TaxCode.Forms.All TaxCode.Indexing.All TaxCode.Big.All
 ```
 
-[irs-audit/](irs-audit/README.md) widens this to everything the IRS publishes that can be checked: about 906,000
+[tax/irs-audit/](tax/irs-audit/README.md) widens this to everything the IRS publishes that can be checked: about 906,000
 figures in revenue rulings, revenue procedures, notices, Bulletins back to 1986, regulations, the Internal Revenue
 Manual, letter rulings, tables and the IRS's own tax software, recomputed in Lean (`lake build IrsAudit`) or exact
 Python, with 14 verified departures, one of them material, and the 29 candidates rejected.
-[irs-audit/penalties/](irs-audit/penalties/README.md) checks the penalties and additions to tax in 8,605 Tax Court
+[tax/irs-audit/penalties/](tax/irs-audit/penalties/README.md) checks the penalties and additions to tax in 8,605 Tax Court
 opinions and their entered decisions against a model of §§6651, 6662, 6663 and 6665 (`lake build TaxCourtPenalties`).
 
 ## US case law: the doctrine of precedent
 
-[LegalProofs/USCaseLaw/](LegalProofs/USCaseLaw) states the rules of precedent (which court binds which, who may
+[law/LegalProofs/USCaseLaw/](law/LegalProofs/USCaseLaw) states the rules of precedent (which court binds which, who may
 overrule whom, good law on a day) and runs them over every decision in the US case law of global-law (6,892,454
 decisions); it also checks, over the whole US Code, whether the words a decision applied have changed since. Data and
 pipeline: [data/caselaw/README.md](data/caselaw/README.md); tools: [tools/caselaw/](tools/caselaw).
 
-[LegalProofs/CaseLaw2/](LegalProofs/CaseLaw2) is the second version, at the level of holdings: dated authority between
+[law/LegalProofs/CaseLaw2/](law/LegalProofs/CaseLaw2) is the second version, at the level of holdings: dated authority between
 courts, treatments admitted only with a certificate that Lean checks against the decision's text, status per holding
 and per line of courts, circuit splits, and 305 theorems with locked statements (round 13), tested against an
 independent reference and scored on twelve blind answer keys. Results, how to build and run it, the trust inventory and where everything lives:
-[caselaw2/README.md](caselaw2/README.md).
+[caselaw/caselaw2/README.md](caselaw/caselaw2/README.md).
 
     lake build LegalProofs.USCaseLaw LegalProofs.CaseLaw2
 
 ## French income tax: a model checked against the DGFiP
 
-[FrTax/](FrTax) writes the French income tax for income 2020 to 2025 from the Code général des impôts, with the
+[tax/france/FrTax/](tax/france/FrTax) writes the French income tax for income 2020 to 2025 from the Code général des impôts, with the
 withholding rates, penalties and interest, and tests it against the DGFiP's own program (the M code, run with Mlang),
 its online simulator, OpenFisca-France, the DGFiP and Inria's Catala model, Publicodes, INES, EUROMOD, court decisions
 and the national statistics. Every disagreement is settled by the simulator and checked against the BOFiP, case law and
-ministers' answers. Results: [FrTax/reports/RESULTS.md](FrTax/reports/RESULTS.md); findings:
-[FrTax/reports/FINDINGS.md](FrTax/reports/FINDINGS.md); how to build and run it: [FrTax/README.md](FrTax/README.md).
+ministers' answers. Results: [tax/france/FrTax/reports/RESULTS.md](tax/france/FrTax/reports/RESULTS.md); findings:
+[tax/france/FrTax/reports/FINDINGS.md](tax/france/FrTax/reports/FINDINGS.md); how to build and run it: [tax/france/FrTax/README.md](tax/france/FrTax/README.md).
 
     lake build FrTax frtax
 
 ## Five tax systems compared
 
-[five-tax-systems/](five-tax-systems/README.md) adds Lean models of the German and Japanese income taxes for 2025 and
+[tax/five-tax-systems/](tax/five-tax-systems/README.md) adds Lean models of the German and Japanese income taxes for 2025 and
 runs them with the US, French and UK models on the same households: checked against OECD Taxing Wages 2026, compared,
 and searched for loopholes in each country.
 
 ## Tracing the spine of global tax legislation
 
-[![The spine of global tax legislation](global-tax-spine.png)](global-tax-spine.html)
+[![The spine of global tax legislation](media/global-tax-spine.png)](media/global-tax-spine.html)
 
-An interactive picture of how the machine-checked tax models in [`global-tax-full/`](global-tax-full/) are built from shared parts: 199 jurisdictions, 4,215 Lean files, 266,701 lines.
+An interactive picture of how the machine-checked tax models in [`tax/global-tax-full/`](tax/global-tax-full/) are built from shared parts: 199 jurisdictions, 4,215 Lean files, 266,701 lines.
 
 - **Trunk:** the deepest chain of building blocks. It runs 35 import steps from the top (all jurisdictions), through Australia's model and the shared engine, down to `TaxKernel.Basic` (money and rates).
 - **Branches:** country tax models and the shared rules they use. 766 parts are drawn, a sample.
@@ -340,9 +354,9 @@ An interactive picture of how the machine-checked tax models in [`global-tax-ful
 
 | File | What it adds |
 |---|---|
-| [`global-tax-spine-v1.html`](global-tax-spine-v1.html) ([preview](global-tax-spine-v1.png)) | The first picture: Lean module names, dust, thin cross-threads between imports, a legend. |
-| [`global-tax-spine-v2.html`](global-tax-spine-v2.html) | Plain-English names for every file and statute citation (Lean names behind a toggle), plain tooltips and a "What am I looking at?" panel. |
-| [`global-tax-spine.html`](global-tax-spine.html) ([preview](global-tax-spine.png)) | The current version. A calmer picture (dust hidden, no cross-threads) and a card for every file, with links to what it is built on, what uses it, the rest of its country and its path to the top. Back and forward retrace the clicks. |
+| [`global-tax-spine-v1.html`](media/global-tax-spine-v1.html) ([preview](media/global-tax-spine-v1.png)) | The first picture: Lean module names, dust, thin cross-threads between imports, a legend. |
+| [`global-tax-spine-v2.html`](media/global-tax-spine-v2.html) | Plain-English names for every file and statute citation (Lean names behind a toggle), plain tooltips and a "What am I looking at?" panel. |
+| [`global-tax-spine.html`](media/global-tax-spine.html) ([preview](media/global-tax-spine.png)) | The current version. A calmer picture (dust hidden, no cross-threads) and a card for every file, with links to what it is built on, what uses it, the rest of its country and its path to the top. Back and forward retrace the clicks. |
 
 GitHub shows HTML as source. Download a file and open it in a browser, or use a raw-HTML preview. Each file is self-contained and needs no network.
 
@@ -371,7 +385,7 @@ GitHub shows HTML as source. Download a file and open it in a browser, or use a 
 - Dust means "not reached from any country's `Main` through imports". It is not always dead code: `lake build` still compiles library root files and proof files.
 - Branches are a fixed sample: two importers per jurisdiction and ten names per trunk part. The trunk and the dust are complete.
 - Plain names come from file names, OECD codes in docstrings and each country's `results/summary.json`. Statute names come from a table of common abbreviations; any other citation is shown as written, with "act not named" where the comment names no act. Card texts quote the docstrings, `kernel/API.md`, the summary grades and the 2026 research as recorded.
-- File paths in the pages follow the `global-tax-full/` layout. 3,170 of the 4,215 files are in the published tree so far.
+- File paths in the pages follow the `tax/global-tax-full/` layout. 3,170 of the 4,215 files are in the published tree so far.
 
 ## What a proof here does and does not show
 
@@ -390,15 +404,15 @@ than its model.
 
 ## Video
 
-[video/film.html](video/film.html) is the film: a 72-second, GPU-rendered three.js piece (bloom, real data) in which
+[media/video/film.html](media/video/film.html) is the film: a 72-second, GPU-rendered three.js piece (bloom, real data) in which
 every one of the 14,900 flags is a star in a galaxy of jurisdictions, the shooting-range reference beam dies as § 12 is
 deleted, the real dependency graph of `fine_dead` (exported from Lean by [tools/DepTree.lean](tools/DepTree.lean):
 50 constants, 116 edges) assembles and is checked, amendments hit statutes in both orders, and a verification wave sweeps
-the galaxy. `python tools/video_data.py` packages the data; `python video/render_film.py` writes
-`video/out/lean-proofs-film.mp4`.
+the galaxy. `python tools/video_data.py` packages the data; `python media/video/render_film.py` writes
+`media/video/out/lean-proofs-film.mp4`.
 
-[video/anim.html](video/anim.html) is the earlier, simpler explainer (git history → facts → rule → theorem → objections → every
-flag), drawn on a canvas and rendered frame by frame: `python video/render.py` writes `video/out/lean-proofs.mp4`
+[media/video/anim.html](media/video/anim.html) is the earlier, simpler explainer (git history → facts → rule → theorem → objections → every
+flag), drawn on a canvas and rendered frame by frame: `python media/video/render.py` writes `media/video/out/lean-proofs.mp4`
 (needs `pip install playwright imageio-ffmpeg`; encodes on an NVIDIA GPU when one is present).
 
 ## Next steps

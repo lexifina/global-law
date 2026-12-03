@@ -1,4 +1,4 @@
-p='LegalProofs/USTax/Hunt/Residence.lean'
+p='law/LegalProofs/USTax/Hunt/Residence.lean'
 s=open(p,encoding='utf-8',newline='').read()
 a="""    (fun (o : Option St) m => o.bind fun s => step p s m) (step p (initSt p b) .sell)"""
 b="""    (fun (o : Option St) m => o.bind fun s => step p s m)

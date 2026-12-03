@@ -1,4 +1,4 @@
-"""Write LegalProofs/USTax/Entity/Found.lean: the search's chosen plans as kernel-checked theorems.
+"""Write law/LegalProofs/USTax/Entity/Found.lean: the search's chosen plans as kernel-checked theorems.
 
     python tools/taxcode/loopholes/entity_found.py
 
@@ -49,7 +49,7 @@ def main():
         out.append(f"theorem {f['label']} : (simulate {f['scenario']} plan_{f['label']}).wealth = {f['wealth']} := by decide")
         out.append("")
     out.append("end Legal.USTax.Entity.Found")
-    (ROOT / "LegalProofs/USTax/Entity/Found.lean").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
+    (ROOT / "law/LegalProofs/USTax/Entity/Found.lean").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
     print(len(found), "theorems")
 
 if __name__ == "__main__":
