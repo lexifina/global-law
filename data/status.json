@@ -1,26 +1,28 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T11:25:23Z",
+ "generated": "2026-12-03T11:58:25Z",
  "updates": "running",
- "last_pass": "2026-12-03T11:25:23Z",
+ "last_pass": "2026-12-03T11:58:25Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T11:25:23Z",
- "last_published": "2026-12-03T11:25:23Z",
+ "last_successful_pass": "2026-12-03T11:58:25Z",
+ "last_published": "2026-12-03T11:58:25Z",
  "published_last_24h": {
-  "commits": 886,
+  "commits": 879,
   "corpora_moved": 62,
-  "corpora_added": 82
+  "corpora_added": 80
  },
  "held_back": [
   "comoros-law",
   "comoros-mwali-law",
   "comoros-ndzuwani-law",
   "comoros-ngazidja-law",
+  "egypt-law",
   "germany-law",
   "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
   "kiribati-law-caselaw",
+  "palestine-law",
   "poland-sady-administracyjne-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -54,7 +56,7 @@
  "holds": [
   {
    "corpus": "comoros-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-12-03"
   },
   {
@@ -70,6 +72,11 @@
   {
    "corpus": "comoros-ngazidja-law",
    "reason": "check-failed",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "egypt-law",
+   "reason": "check-running",
    "since": "2026-12-03"
   },
   {
@@ -94,6 +101,11 @@
   },
   {
    "corpus": "kiribati-law-caselaw",
+   "reason": "check-failed",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "palestine-law",
    "reason": "check-failed",
    "since": "2026-12-03"
   },
