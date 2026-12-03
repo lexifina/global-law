@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T19:20:27Z",
+ "generated": "2026-12-03T20:09:37Z",
  "updates": "running",
- "last_pass": "2026-12-03T19:20:27Z",
+ "last_pass": "2026-12-03T20:09:37Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T19:20:27Z",
- "last_published": "2026-12-03T19:20:27Z",
+ "last_successful_pass": "2026-12-03T20:09:37Z",
+ "last_published": "2026-12-03T20:09:37Z",
  "published_last_24h": {
-  "commits": 292,
-  "corpora_moved": 0,
+  "commits": 253,
+  "corpora_moved": 1,
   "corpora_added": 0
  },
  "held_back": [
@@ -16,16 +16,16 @@
   "comoros-mwali-law",
   "comoros-ndzuwani-law",
   "comoros-ngazidja-law",
+  "egypt-law",
   "france-law",
   "germany-law",
-  "guernsey-law",
+  "isle-of-man-law",
   "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
   "kiribati-law",
   "kiribati-law-caselaw",
   "poland-sady-administracyjne-caselaw",
-  "sao-tome-and-principe-law",
   "sao-tome-and-principe-law-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -78,6 +78,11 @@
    "since": "2026-12-03"
   },
   {
+   "corpus": "egypt-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
    "corpus": "france-law",
    "reason": "check-running",
    "since": "2026-12-03"
@@ -88,7 +93,7 @@
    "since": "2026-12-03"
   },
   {
-   "corpus": "guernsey-law",
+   "corpus": "isle-of-man-law",
    "reason": "not-fast-forward",
    "since": "2026-12-03"
   },
@@ -121,11 +126,6 @@
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
-  },
-  {
-   "corpus": "sao-tome-and-principe-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
   },
   {
    "corpus": "sao-tome-and-principe-law-caselaw",
@@ -275,8 +275,8 @@
  ],
  "freshness": {
   "current": 517,
-  "pending-change": 43,
-  "stale": 436,
+  "pending-change": 44,
+  "stale": 435,
   "unverified": 94,
   "source-unavailable": 1
  },
