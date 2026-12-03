@@ -1,7 +1,7 @@
 {
  "note": "Freshness of every corpus here: when it was last checked against its official source, how, and whether global-law holds its newest commit. One row per corpus in data/freshness.tsv; `python tools/freshness.py <corpus or provision path>` reads them. A status is as of `as_of`; a corpus checked longer ago than its threshold has since become stale.",
  "schema": "global-law-freshness/1",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "statuses": {
   "current": "checked against the official source within its threshold, and global-law holds the newest commit",
   "pending-change": "the corpus has a newer commit than the one pinned here: a check held it, or the next pass will pin it",
@@ -42,45 +42,45 @@
  "totals": {
   "corpora": 1091,
   "by_status": {
-   "current": 551,
-   "pending-change": 40,
-   "stale": 405,
-   "unverified": 94,
+   "current": 518,
+   "pending-change": 42,
+   "stale": 437,
+   "unverified": 93,
    "source-unavailable": 1
   },
-  "verified_7d": 223,
-  "verified_30d": 721,
-  "pct_verified_7d": 20.4,
-  "pct_verified_30d": 66.1
+  "verified_7d": 222,
+  "verified_30d": 678,
+  "pct_verified_7d": 20.3,
+  "pct_verified_30d": 62.1
  },
  "by_level": {
   "national": {
    "corpora": 405,
    "by_status": {
-    "current": 24,
-    "pending-change": 40,
+    "current": 23,
+    "pending-change": 42,
     "stale": 248,
-    "unverified": 92,
+    "unverified": 91,
     "source-unavailable": 1
    },
-   "verified_7d": 25,
-   "verified_30d": 194,
-   "pct_verified_7d": 6.2,
-   "pct_verified_30d": 47.9
+   "verified_7d": 24,
+   "verified_30d": 183,
+   "pct_verified_7d": 5.9,
+   "pct_verified_30d": 45.2
   },
   "subnational": {
    "corpora": 686,
    "by_status": {
-    "current": 527,
+    "current": 495,
     "pending-change": 0,
-    "stale": 157,
+    "stale": 189,
     "unverified": 2,
     "source-unavailable": 0
    },
-   "verified_30d": 527,
+   "verified_30d": 495,
    "verified_7d": 198,
    "pct_verified_7d": 28.9,
-   "pct_verified_30d": 76.8
+   "pct_verified_30d": 72.2
   }
  },
  "per_act": {
