@@ -1,18 +1,17 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T18:27:54Z",
+ "generated": "2026-12-03T19:20:27Z",
  "updates": "running",
- "last_pass": "2026-12-03T18:27:54Z",
+ "last_pass": "2026-12-03T19:20:27Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T18:27:54Z",
- "last_published": "2026-12-03T18:27:54Z",
+ "last_successful_pass": "2026-12-03T19:20:27Z",
+ "last_published": "2026-12-03T19:20:27Z",
  "published_last_24h": {
-  "commits": 430,
-  "corpora_moved": 1,
+  "commits": 292,
+  "corpora_moved": 0,
   "corpora_added": 0
  },
  "held_back": [
-  "afghanistan-law",
   "comoros-law",
   "comoros-mwali-law",
   "comoros-ndzuwani-law",
@@ -23,10 +22,11 @@
   "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
+  "kiribati-law",
   "kiribati-law-caselaw",
-  "kuwait-law",
   "poland-sady-administracyjne-caselaw",
   "sao-tome-and-principe-law",
+  "sao-tome-and-principe-law-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -58,13 +58,8 @@
  ],
  "holds": [
   {
-   "corpus": "afghanistan-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-03"
-  },
-  {
    "corpus": "comoros-law",
-   "reason": "not-fast-forward",
+   "reason": "check-failed",
    "since": "2026-12-03"
   },
   {
@@ -113,13 +108,13 @@
    "since": "2026-12-02"
   },
   {
-   "corpus": "kiribati-law-caselaw",
-   "reason": "check-failed",
+   "corpus": "kiribati-law",
+   "reason": "not-fast-forward",
    "since": "2026-12-03"
   },
   {
-   "corpus": "kuwait-law",
-   "reason": "not-fast-forward",
+   "corpus": "kiribati-law-caselaw",
+   "reason": "check-failed",
    "since": "2026-12-03"
   },
   {
@@ -130,6 +125,11 @@
   {
    "corpus": "sao-tome-and-principe-law",
    "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "sao-tome-and-principe-law-caselaw",
+   "reason": "check-failed",
    "since": "2026-12-03"
   },
   {
