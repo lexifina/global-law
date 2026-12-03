@@ -181,7 +181,7 @@ def main(out):
       <p>Work: {link(d, str(d))}</p>
       <p>Files: {files}</p>
       <p>Scripts (repo): {tools}</p>
-      <p>Repo copy of results: {link(LP / "data/caselaw/statutes_usc/uses" / w["key"], "data/caselaw/statutes_usc/uses/" + w["key"])}</p>
+      <p>Repo copy of results: {link(LP / "caselaw/v1/statutes_usc/uses" / w["key"], "caselaw/v1/statutes_usc/uses/" + w["key"])}</p>
       <p>In the post: <a href="{BLOG}#{w["slide"]}">section 7 slide</a></p>
     </div>
   </div>

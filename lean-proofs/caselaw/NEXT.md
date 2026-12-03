@@ -10,7 +10,7 @@ scores honest.
   - 305 theorems with locked statements (`audit/statements.lock`);
   - 89 mutants, each caught by the properties;
   - 0 disagreements with the Python reference.
-- Its outputs are in `../data/caselaw2/out_v13a/`, and the scores on the twelve blind answer keys are in
+- Its outputs are in `data/out_v13a/`, and the scores on the twelve blind answer keys are in
   `README.md` ("Rounds 5 to 13"). The scores of every build are in `benchmarks/graph/rows.tsv`.
 - Precision is high on every key: 89–97% on the database keys, 75% on the unopened overruling lists. Recall is the
   weak side. A decision is marked bad only with a certificate: the quoted words of a court with power, tied to that

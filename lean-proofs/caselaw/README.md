@@ -2,7 +2,7 @@
 
 The second formalisation of the doctrine of precedent over the US case law of global-law (6,892,454 decisions in 152
 case-law repositories). Version 1 ([../law/LegalProofs/USCaseLaw/](../law/LegalProofs/USCaseLaw), data in
-[../data/caselaw/](../data/caselaw)) modelled the court hierarchy and whole-decision overruling. Version 2
+[v1/](v1)) modelled the court hierarchy and whole-decision overruling. Version 2
 ([../law/LegalProofs/CaseLaw2/](../law/LegalProofs/CaseLaw2), Lean namespace `CaseLaw2`) works on holdings:
 
 - **authority**: which decision binds which court on which day, from dated court epochs, successions, adoptions and
@@ -21,7 +21,7 @@ table and figure is [report/caselaw-lean-2.html](report/caselaw-lean-2.html).
 ## Results
 
 After four rounds (12 November 2026; [ROUND2.md](ROUND2.md), [ROUND3.md](ROUND3.md), [ROUND4.md](ROUND4.md)); the
-scores are in [../data/caselaw2/eval/score_final.txt](../data/caselaw2/eval/score_final.txt).
+scores are in [data/eval/score_final.txt](data/eval/score_final.txt).
 
 | Measure | Result |
 |---|---|
@@ -76,7 +76,7 @@ Every round's notes, scripts, audits, agent briefs and scores are in `round5/` t
 The frozen round-13 build is `v13a`. It has 305 theorems with locked statements (`audit/statements.lock`) and 89
 deliberately broken versions, each caught by the properties. It shows 0 disagreements with the Python reference in
 every table (status 532,639 rows, findings 329,990, certificates 498,507). Its outputs are in
-[../data/caselaw2/out_v13a/](../data/caselaw2/out_v13a/).
+[data/out_v13a/](data/out_v13a/).
 
 **Recall and precision on the sealed half of each blind answer key, v13a:**
 
@@ -149,7 +149,7 @@ layout of the time (a `us-caselaw-lean-work/caselaw-lean-2` folder beside the cl
 | `caselaw/report/` | `make_report.py`, the heatmaps (PNG and SVG) with their series, the v1/v2 declaration map, and the built report |
 | `tools/caselaw2/` | `scan.py`, `reader/` (treatments and history), `holdings/` (holdings, issues, splits), `factors/`, `statutes/` (law changes and supersessions), courts and decisions builders, `ref/` (the Python reference, generator and differ), `fuzz/`, `eval/` (gold and scoring), `hunt/` |
 | `tools/CaseLawAnatomy.lean`, `tools/LawAnatomy.lean`, `tools/caselaw/` | declaration maps; the version 1 tools |
-| `data/caselaw2/` | the tables, Lean outputs, scores, gold, hunt results and audits: see its [README](../data/caselaw2/README.md) |
+| `caselaw/data/` | the tables, Lean outputs, scores, gold, hunt results and audits: see its [README](data/README.md) |
 | `media/video/caselaw2_film*.html`, `media/video/render_caselaw2.py`, `media/video/caselaw2_data.json` | the film sources (no rendered video) |
 
 ## What is not in the repository
@@ -165,11 +165,11 @@ The bulk inputs are too large for git and are rebuilt from the per-court case-la
 | candidate scans, model inputs and outputs, caches, snapshots | several GB | `tools/caselaw2/scan.py`, `reader/`, `holdings/`, `hunt/` |
 | rendered films | | `python media/video/render_caselaw2.py` |
 
-The first 200 rows of the three large tables and their row counts are in `data/caselaw2/tables/`. The model-reading
+The first 200 rows of the three large tables and their row counts are in `caselaw/data/tables/`. The model-reading
 steps call an Azure OpenAI deployment; the endpoint and key are read from the environment only
 (`AGENTIC_AZURE_OPENAI_ENDPOINT`, `AGENTIC_AZURE_OPENAI_API_KEY`). Many scripts address the working folder as
 `~/Documents/us-caselaw-lean-work/`; set that up, or change the constant at the top of the script.
 
 Third-party material is not copied where its licence does not allow it: see
-[../data/caselaw2/gold/README.md](../data/caselaw2/gold/README.md) (Supreme Court Database, CC BY-NC; law-review
+[data/gold/README.md](data/gold/README.md) (Supreme Court Database, CC BY-NC; law-review
 appendices).

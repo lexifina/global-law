@@ -4,8 +4,8 @@ The tax models and audits that began in this folder. The current models live in 
 
 | Folder | What it holds |
 |---|---|
-| [us-code/](us-code/) | the US Internal Revenue Code in Lean (`TaxCode`), with kernel-checked certificates for its confirmed drafting faults; the US tax and Tax Court proofs in [../law/LegalProofs/USTax/](../law/LegalProofs/USTax/) build on it |
-| [france/](france/) | the French income tax for income 2020 to 2025 (`FrTax`), checked against the DGFiP's own program |
+| [us-code/](us-code/) | the US Internal Revenue Code in Lean (`TaxCode`), with kernel-checked certificates for its confirmed drafting faults, its data (`data/`) and the Tax Court rulings recreated with it (`tax-court/`); the US tax and Tax Court proofs in [../law/LegalProofs/USTax/](../law/LegalProofs/USTax/) build on it |
+| [france/](france/) | the French income tax for income 2020 to 2025 (`FrTax`), checked against the DGFiP's own program, with its data (`data/`) |
 | [global-tax/](global-tax/) | personal income tax on wages, 197 jurisdictions, tax year 2025 |
 | [global-tax-full/](global-tax-full/) | every OECD tax heading, 199 jurisdictions, tax year 2025 |
 | [five-tax-systems/](five-tax-systems/) | the US, French, UK, German and Japanese income taxes compared, 2025 |

@@ -56,7 +56,7 @@ Start with [reports/RESULTS.md](reports/RESULTS.md) (every benchmark) and [repor
 
 ## Data and tools
 
-- [../data/fr-tax/](../../../data/fr-tax): the DGFiP brochure's scale tables (gzipped), the official worked examples, the
+- [../data/fr-tax/](../data): the DGFiP brochure's scale tables (gzipped), the official worked examples, the
   withholding grids, the court cases extracted from decisions, the penalty cases, the population targets, every
   answer received from the DGFiP's simulator (`simulator/`) and the score tables (`results/`).
 - [../tools/frtax/](../../../tools/frtax): the test harness. The scripts expect a working folder `~/fr` with this model
