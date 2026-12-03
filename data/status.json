@@ -1,25 +1,32 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-03T01:44:08Z",
+ "generated": "2026-12-03T01:50:23Z",
  "updates": "running",
- "last_pass": "2026-12-03T01:44:08Z",
+ "last_pass": "2026-12-03T01:50:23Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-03T01:44:08Z",
- "last_published": "2026-12-03T01:44:08Z",
+ "last_successful_pass": "2026-12-03T01:50:23Z",
+ "last_published": "2026-12-03T01:50:23Z",
  "published_last_24h": {
-  "commits": 1095,
-  "corpora_moved": 62,
+  "commits": 1092,
+  "corpora_moved": 63,
   "corpora_added": 86
  },
  "held_back": [
+  "afghanistan-law",
   "comoros-law",
   "comoros-ndzuwani-law",
+  "egypt-law",
+  "equatorial-guinea-law",
+  "guernsey-law",
+  "guernsey-law-caselaw",
   "isle-of-man-law",
+  "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
   "kuwait-law",
   "palestine-law",
   "poland-sady-administracyjne-caselaw",
+  "sao-tome-and-principe-law",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
   "united-states-california-session-laws-law",
@@ -51,6 +58,11 @@
  ],
  "holds": [
   {
+   "corpus": "afghanistan-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
    "corpus": "comoros-law",
    "reason": "check-failed",
    "since": "2026-12-03"
@@ -61,8 +73,33 @@
    "since": "2026-12-03"
   },
   {
+   "corpus": "egypt-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "equatorial-guinea-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "guernsey-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "guernsey-law-caselaw",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
    "corpus": "isle-of-man-law",
    "reason": "not-fast-forward",
+   "since": "2026-12-03"
+  },
+  {
+   "corpus": "isle-of-man-law-caselaw",
+   "reason": "check-failed",
    "since": "2026-12-03"
   },
   {
@@ -89,6 +126,11 @@
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
+  },
+  {
+   "corpus": "sao-tome-and-principe-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-03"
   },
   {
    "corpus": "united-states-california-constitution-law",
@@ -233,9 +275,9 @@
  ],
  "freshness": {
   "current": 518,
-  "pending-change": 41,
-  "stale": 437,
-  "unverified": 94,
+  "pending-change": 43,
+  "stale": 436,
+  "unverified": 93,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
