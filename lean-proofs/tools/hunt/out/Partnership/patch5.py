@@ -1,4 +1,4 @@
-p='law/LegalProofs/USTax/Hunt/Partnership.lean'
+p='tax/archive/us-tax/USTax/Hunt/Partnership.lean'
 s=open(p,encoding='utf-8',newline='').read()
 a="  s.assets.any (fun a => a.id == 0 ∧ (a.holder == .sold ∨ match a.holder with | .person p => !cfg.fam p | _ => false)) ∧"
 assert a in s

@@ -1,21 +1,23 @@
-# Tax work in Lean
+# Tax
 
-**The current tax models are in [lexifina/lean-tax-models](https://github.com/lexifina/lean-tax-models)** (202 tax systems, every kind of tax, 2026 onwards).
-This folder holds the earlier and the US and French work.
+**The current tax models are [lexifina/lean-tax-models](https://github.com/lexifina/lean-tax-models): one kernel and 202
+tax systems, every kind of tax, tax years 2026 onwards, with every change in its history.** Use that repository for any
+current work.
 
-| Folder | What it holds |
-|---|---|
-| [us-code/](us-code/) | the US Internal Revenue Code in Lean (`TaxCode`), with kernel-checked certificates for its confirmed drafting faults, its data (`data/`) and the Tax Court rulings recreated with it (`tax-court/`); the US tax and Tax Court proofs in [../law/LegalProofs/USTax/](../law/LegalProofs/USTax/) build on it |
-| [france/](france/) | the French income tax for income 2020 to 2025 (`FrTax`), checked against the DGFiP's own program, with its data (`data/`) |
-| [global-tax/](global-tax/) | personal income tax on wages, 197 jurisdictions, tax year 2025 |
-| [global-tax-full/](global-tax-full/) | every OECD tax heading, 199 jurisdictions, tax year 2025 |
-| [five-tax-systems/](five-tax-systems/) | the US, French, UK, German and Japanese income taxes compared, 2025 |
-| [irs-audit/](irs-audit/) | IRS guidance and the Tax Withholding Estimator checked against the Code |
-| [official-checks/](official-checks/) | open-source government tax code checked against the statute |
+## Archive
 
-## Related repositories
+[archive/](archive/) keeps the earlier tax work in Lean, as a record. It is superseded by lean-tax-models and is not
+maintained.
 
-| Repository | What it holds |
-|---|---|
-| [lexifina/lean-tax-models](https://github.com/lexifina/lean-tax-models) | the current Lean 4 models: one kernel and 202 tax systems, every kind of tax, tax years 2026 onwards, with every change in its history. It supersedes `global-tax/`, `global-tax-full/`, `five-tax-systems/` and `france/` here, which stay as the 2025 record |
-| [lexifina/tax-code-search](https://github.com/lexifina/tax-code-search) | drafting faults in tax law across countries: the laws searched and every finding |
+| Folder | What it was | Superseded by |
+|---|---|---|
+| [global-tax-full/](archive/global-tax-full/) | every OECD tax heading, 199 jurisdictions, tax year 2025 | lean-tax-models |
+| [global-tax/](archive/global-tax/) | personal income tax on wages, 197 jurisdictions, tax year 2025 | lean-tax-models |
+| [five-tax-systems/](archive/five-tax-systems/) | the US, French, UK, German and Japanese income taxes compared, 2025 | lean-tax-models |
+| [france/](archive/france/) | the French income tax for income 2020 to 2025 (`FrTax`) | lean-tax-models (France) |
+| [us-tax/](archive/us-tax/) | the 2025 US federal income tax for one household (`LegalProofs.USTax`), with the loophole searches and Tax Court proofs built on it | lean-tax-models (United States) |
+| [us-code/](archive/us-code/) | the US Internal Revenue Code (`TaxCode`), 2025, with certificates for its drafting faults and the Tax Court rulings | lean-tax-models (United States) |
+| [irs-audit/](archive/irs-audit/) | IRS guidance and the Tax Withholding Estimator checked against the Code, November 2026 | |
+| [official-checks/](archive/official-checks/) | open-source government tax code checked against the statute, November 2026 | |
+
+Drafting faults in tax law across countries: [lexifina/tax-code-search](https://github.com/lexifina/tax-code-search).

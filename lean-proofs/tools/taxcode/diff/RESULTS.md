@@ -1,6 +1,6 @@
 # Differential test results (tax year 2025)
 
-The Lean model (`tax/us-code/TaxCode/Individual/Form1040.lean`) compared, household by household, with PolicyEngine-US 2.116.9,
+The Lean model (`tax/archive/us-code/TaxCode/Individual/Form1040.lean`) compared, household by household, with PolicyEngine-US 2.116.9,
 Tax-Calculator 6.8.5 and UsTaxes (commit 49cd0f2, 7 Nov 2026). Tolerance $10. Data, outputs and reports live outside
 git, in `tax-formalization-data/diff/`.
 
@@ -75,6 +75,6 @@ the formula. The gap is up to $11 per household.
 
 - The premium tax credit, because PolicyEngine derives benchmark premiums from location.
 - The surviving-spouse status on Tax-Calculator.
-- Everything outside the household fields (see `tax/us-code/TaxCode/Individual/*/FINDINGS.md`, "Not modelled").
+- Everything outside the household fields (see `tax/archive/us-code/TaxCode/Individual/*/FINDINGS.md`, "Not modelled").
 - TAXSIM-35 stops at tax year 2023.
 - OpenTaxSolver 2025 is only distributed through a SourceForge page that refuses automated downloads.

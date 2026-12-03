@@ -1,5 +1,5 @@
 import io
-p='law/LegalProofs/USTax/Hunt/Charity.lean'
+p='tax/archive/us-tax/USTax/Hunt/Charity.lean'
 s=io.open(p,encoding='utf-8',newline='').read()
 i=s.index("def giftsOnly"); j=s.index("end Legal.USTax.Hunt.Charity")
 s=s[:i]+'''/-- D: as A but under 70 1/2: no IRA distributions, no QCD. -/

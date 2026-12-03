@@ -178,8 +178,8 @@ against the Code and the rulings cited; that check is the part to question. This
 <h2>Reproduce</h2>
 <pre>cd lean-proofs
 lake build                                         # every proof and every re-checked figure
-lake env lean law/LegalProofs/USTax/Trusts/Search.lean   # the trust search
-lake env lean law/LegalProofs/USTax/WashSale/Search.lean # the wash-sale search
+lake env lean tax/archive/us-tax/USTax/Trusts/Search.lean   # the trust search
+lake env lean tax/archive/us-tax/USTax/WashSale/Search.lean # the wash-sale search
 python tools/followup_writeup.py                   # this page</pre>
 <p class=m>Code: <a href="{REPO}/Trusts">Trusts</a> · <a href="{REPO}/WashSale">WashSale</a> (in lexifina/global-law, once pushed).</p>
 

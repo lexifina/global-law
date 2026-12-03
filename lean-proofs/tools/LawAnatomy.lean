@@ -2,12 +2,12 @@ import Lean
 import TaxCode.Checks
 import TaxCode.Individual.Form1040
 import TaxCode.Certs.All
-import LegalProofs.USTax
-import LegalProofs.USTax.Family
-import LegalProofs.USTax.TaxCourt
-import LegalProofs.USTax.TaxCourt.Extra
-import LegalProofs.USTax.TaxCourt.Rulings
-import LegalProofs.USTax.Estate
+import USTax
+import USTax.Family
+import USTax.TaxCourt
+import USTax.TaxCourt.Extra
+import USTax.TaxCourt.Rulings
+import USTax.Estate
 import LegalProofs.USCaseLaw
 import LegalProofs.Amendments
 open Lean Elab Command

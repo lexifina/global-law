@@ -1,4 +1,4 @@
-p='law/LegalProofs/USTax/Hunt/Residence.lean'
+p='tax/archive/us-tax/USTax/Hunt/Residence.lean'
 s=open(p,encoding='utf-8',newline='').read()
 a="""  if days ≥ 183 && !((List.range n).all fun i => !bit s.mask i || bit s.homeMask i) then none else"""
 b="""  let fp := firstSegBelow n s.mask n

@@ -3,14 +3,14 @@
     python -I tools/hunt/audit_writeup.py
 -> tools/hunt/out/audit/audit.json, media/video/audit_data.json, ~/Documents/html-reports/tax-loophole-audit.html
 
-Test results come from law/LegalProofs/USTax/Hunt/Audit/<Name>/red.json and blind.json and from
+Test results come from tax/archive/us-tax/USTax/Hunt/Audit/<Name>/red.json and blind.json and from
 tools/hunt/out/audit/mechanical.json. The per-claim notes below restate what RED.md and BLIND.md report.
 """
 import html, json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-AUD = ROOT / "law/LegalProofs/USTax/Hunt/Audit"
+AUD = ROOT / "tax/archive/us-tax/USTax/Hunt/Audit"
 OUTF = Path.home() / "Documents" / "html-reports" / "tax-loophole-audit.html"
 E = html.escape
 SRC = (ROOT / "tools/tax_writeup.py").read_text(encoding="utf-8")
@@ -352,7 +352,7 @@ errors.</li>
 </ul>
 
 <h2>Files</h2>
-<p><code>law/LegalProofs/USTax/Hunt/Audit/&lt;Name&gt;/</code> holds, for each claim, <code>BLIND.md</code> and
+<p><code>tax/archive/us-tax/USTax/Hunt/Audit/&lt;Name&gt;/</code> holds, for each claim, <code>BLIND.md</code> and
 <code>Blind.lean</code> (the second encoding), <code>RED.md</code> and <code>red.json</code> (the nine tests) and the
 Lean and Python files behind them. <code>tools/hunt/audit.py</code> is the mechanical scan and
 <code>tools/hunt/audit_writeup.py</code> builds this page from those results.</p>

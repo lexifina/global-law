@@ -2,7 +2,7 @@ import Lean
 import TaxCode.Checks
 import TaxCode.Individual.Form1040
 import TaxCode.Certs.All
-import LegalProofs.USTax
+import USTax
 open Lean Elab Command
 
 /-! Prints the declaration graph of the tax work as JSON lines, for the "anatomy of a proof" figure.

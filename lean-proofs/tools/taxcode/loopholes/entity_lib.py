@@ -1,6 +1,6 @@
 """Shared pieces of the owner-family entity search: the scenarios, the plan encoding, and the parallel Lean runner.
 
-Every tax figure comes from `law/LegalProofs/USTax/Entity/Run.lean` (2025 law held fixed in real terms; see
+Every tax figure comes from `tax/archive/us-tax/USTax/Entity/Run.lean` (2025 law held fixed in real terms; see
 Entity/Driver.lean for the assumptions). This file only builds plans and reads outcomes.
 """
 import json, subprocess
@@ -73,7 +73,7 @@ def run(specs, jobs, procs=10, tag="run"):
     for i, ch in enumerate(chunks):
         jin = work / f"{tag}_{i}_in.json"; jout = work / f"{tag}_{i}_out.json"
         json.dump({"specs": specs, "jobs": [{"spec": s, "plan": p, "log": lg} for s, p, lg in ch]}, open(jin, "w"))
-        ps.append((subprocess.Popen([LAKE, "env", "lean", "--run", "law/LegalProofs/USTax/Entity/Run.lean", str(jin), str(jout)],
+        ps.append((subprocess.Popen([LAKE, "env", "lean", "--run", "tax/archive/us-tax/USTax/Entity/Run.lean", str(jin), str(jout)],
                                     cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                                     creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)), jin, jout))
     outs = []

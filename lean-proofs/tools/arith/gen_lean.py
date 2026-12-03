@@ -1,4 +1,4 @@
-"""Generate tax/us-code/TaxCode/Indexing/CPI.lean (index data) and one Lean file per Rev. Proc. from spec.ITEMS / derived.DERIVED.
+"""Generate tax/archive/us-code/TaxCode/Indexing/CPI.lean (index data) and one Lean file per Rev. Proc. from spec.ITEMS / derived.DERIVED.
 
     python3 -I tools/arith/gen_lean.py
 """

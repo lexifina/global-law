@@ -1,7 +1,7 @@
 """Blind search for loopholes in the 2025 individual income tax, using the Lean model as the oracle.
 
     python search.py build households.json work/       # writes work/variants.json, work/elections.json, work/meta.json
-    lake env lean --run tax/us-code/TaxCode/Individual/Run.lean work/variants.json work/results.json work/elections.json
+    lake env lean --run tax/archive/us-code/TaxCode/Individual/Run.lean work/variants.json work/results.json work/elections.json
     python search.py score households.json work/        # writes work/moves.json and prints the leaderboard
 
 Nothing here knows any tax planning. For each household the search tries ordinary choices a family controls and asks

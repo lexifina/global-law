@@ -66,7 +66,7 @@ def main(inp, out):
             if f.exists():
                 tot += len(f.read_text(encoding="utf-8").splitlines())
         return tot, len(mods)
-    guards = sum(1 for l in (ROOT / "law/LegalProofs/USTax/TaxCourt/Rulings.lean").read_text(encoding="utf-8").splitlines() if l.startswith("#guard"))
+    guards = sum(1 for l in (ROOT / "tax/archive/us-tax/USTax/TaxCourt/Rulings.lean").read_text(encoding="utf-8").splitlines() if l.startswith("#guard"))
     stats = []
     for panel in (0, 1):
         ns = [n for n in names if COLS[col[n]][4] == panel]

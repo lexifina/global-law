@@ -1,5 +1,5 @@
 import sys
-src=open('law/LegalProofs/USTax/Hunt/Residence.lean',encoding='utf-8',newline='').read()
+src=open('tax/archive/us-tax/USTax/Hunt/Residence.lean',encoding='utf-8',newline='').read()
 i=src.index("/-! Recorded runs")
 head=src[:i]; tail="\nend Legal.USTax.Hunt.Residence\n"
 sc={

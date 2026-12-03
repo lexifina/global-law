@@ -1,4 +1,4 @@
-"""Write law/LegalProofs/USTax/Family/Found.lean: the search's results as kernel-checked statements.
+"""Write tax/archive/us-tax/USTax/Family/Found.lean: the search's results as kernel-checked statements.
 
     python tools/taxcode/loopholes/family_found.py [entries.json Module]
 
@@ -64,7 +64,7 @@ def main():
         name, plan = build(e["family"], [tuple(m) for m in e["moves"]])
         jobs.append((name, plan, False)); used[name] = sp[name]
     outs = run(sp, jobs, procs=8, tag=MOD.lower())
-    L = ["import LegalProofs.USTax.Family.Driver", "",
+    L = ["import USTax.Family.Driver", "",
          "/-!", "# What the family search found, re-checked by the kernel", "",
          "Each figure is the after-tax family wealth at the parents' death (real 2025 dollars, 2025 law in every year;",
          "see `Driver.lean`) for one family and one plan. The search (`tools/taxcode/loopholes/family_search.py`) ran the",

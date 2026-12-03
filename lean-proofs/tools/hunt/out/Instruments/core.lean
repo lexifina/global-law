@@ -10,7 +10,7 @@ result of every plan is the same and only the tax differs. Part C holds the worl
 
 Nothing in Part A names a technique. Each rule cites its provision. Findings: `Instruments.FINDINGS.md`.
 
-    lake env lean law/LegalProofs/USTax/Hunt/Instruments.lean
+    lake env lean tax/archive/us-tax/USTax/Hunt/Instruments.lean
 
 Simplifications, each stated once:
 * positions are single units of one exposure; every instrument in a world has the same total-return path (a switch
