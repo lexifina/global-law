@@ -1,14 +1,14 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-04T00:02:07Z",
+ "generated": "2026-12-04T00:06:21Z",
  "updates": "running",
- "last_pass": "2026-12-04T00:02:07Z",
+ "last_pass": "2026-12-04T00:06:21Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-04T00:02:07Z",
- "last_published": "2026-12-04T00:02:07Z",
+ "last_successful_pass": "2026-12-04T00:06:21Z",
+ "last_published": "2026-12-04T00:06:21Z",
  "published_last_24h": {
-  "commits": 250,
-  "corpora_moved": 2,
+  "commits": 252,
+  "corpora_moved": 1,
   "corpora_added": 0
  },
  "held_back": [
@@ -23,7 +23,6 @@
   "italy-lombardy-law",
   "kiribati-law-caselaw",
   "poland-sady-administracyjne-caselaw",
-  "puerto-rico-law-caselaw",
   "sao-tome-and-principe-law-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -109,11 +108,6 @@
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
-  },
-  {
-   "corpus": "puerto-rico-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-04"
   },
   {
    "corpus": "sao-tome-and-principe-law-caselaw",
@@ -263,9 +257,9 @@
  ],
  "freshness": {
   "current": 503,
-  "pending-change": 45,
+  "pending-change": 44,
   "stale": 449,
-  "unverified": 93,
+  "unverified": 94,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
