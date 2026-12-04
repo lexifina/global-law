@@ -1851,6 +1851,181 @@ class UnreadableCheckouts(unittest.TestCase):
         self.assertIn('aa/national/acts/act/s1.md', answers[0]['text'])
 
 
+class LargeCorpusOnAClone(unittest.TestCase):
+    """Issue #37: Germany's 6.1 million files on a clone's own server. A folder as the scope reads that folder, not
+    its siblings that share the prefix; a cache build a call starts goes on after the call's limit and is kept."""
+
+    CALL = UnreadableCheckouts.CALL
+
+    @classmethod
+    def setUpClass(cls):
+        import shutil
+        sys.path.insert(0, str(ROOT))
+        from tests.test_law_fixtures import Tree
+        t = cls.t = Tree()
+        shutil.copy(ROOT / 'tools' / 'mcp_server.py', t.root / 'tools' / 'mcp_server.py')
+        c = t.corpus('xx/national/acts')
+        c.commit('Act 1 of 2010', {'bund/gesetze/a.md': 'Die Steuer gilt.\n', 'bundestag/reden/b.md': 'Die Steuer, sagt er.\n',
+                                   'bund.md': 'Die Steuer im Bund.\n', 'alt/x1.md': 'Steuer 1\n', 'alt/x2.md': 'Steuer 2\n',
+                                   'alt/x3.md': 'Steuer 3\n', 'neu/y.md': 'Steuer neu\n'}, In_force='2010-01-01', Kind='law')
+        t.pin()
+        cwd = t.root / 'xx' / 'national' / 'acts'
+        cls.pinned = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=cwd, capture_output=True, encoding='utf-8').stdout.strip()
+        c.commit('Act 2 of 2011', {'neu/y.md': 'Steuer neuer\n'}, In_force='2011-01-01', Kind='law')  # after the pin
+        cls.draft = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=cwd, capture_output=True, encoding='utf-8').stdout.strip()
+        sys.path.insert(0, str(ROOT / 'tools'))
+        sys.dont_write_bytecode = True
+        import mcp_server
+        cls.m = mcp_server
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.t.close()
+
+    def calls(self, *calls) -> list[dict]:
+        done = subprocess.run([sys.executable, '-X', 'utf8', '-c', self.CALL], cwd=self.t.root, input=json.dumps(calls),
+                              capture_output=True, encoding='utf-8', timeout=300)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        return json.loads(done.stdout)
+
+    def test_a_folder_scope_leaves_out_its_prefix_siblings(self):
+        got = self.calls(['search_law', {'query': 'Steuer', 'jurisdiction': 'xx/national/acts/bund'}],
+                         ['search_law', {'query': 'Steuer', 'jurisdiction': 'xx/national/acts/bund/gesetze'}])
+        for answer in got:
+            self.assertFalse(answer['error'], answer['text'])
+        paths = sorted(r['path'] for r in got[0]['data']['results'])
+        # the folder, and the file the scope names without .md; never bundestag/
+        self.assertEqual(paths, ['xx/national/acts/bund.md', 'xx/national/acts/bund/gesetze/a.md'])
+        self.assertEqual([r['path'] for r in got[1]['data']['results']], ['xx/national/acts/bund/gesetze/a.md'])
+
+    def test_a_large_body_of_law_is_read_fewest_files_first(self):
+        os.environ['GLOBAL_LAW_GREP_SPLIT_FILES'] = '2'  # (Germany's: a million)
+        try:
+            got = self.calls(['search_law', {'query': 'Steuer', 'jurisdiction': 'xx/national/acts'}])
+        finally:
+            del os.environ['GLOBAL_LAW_GREP_SPLIT_FILES']
+        self.assertFalse(got[0]['error'], got[0]['text'])
+        paths = [r['path'].removeprefix('xx/national/acts/') for r in got[0]['data']['results']]
+        # the files at the top, then the folders by their number of files (alt/, with three, last), not by name
+        self.assertEqual(paths, ['bund.md', 'bund/gesetze/a.md', 'bundestag/reden/b.md', 'neu/y.md',
+                                 'alt/x1.md', 'alt/x2.md', 'alt/x3.md'])
+        self.assertNotIn('law_read_in_part', got[0]['data'])
+
+    def test_a_body_of_law_cut_at_its_time_gives_what_was_read(self):
+        c = str(self.t.root / 'xx' / 'national' / 'acts')  # (absolute: ROOT / c is the fixture's corpus)
+
+        import types
+        from unittest import mock
+        ahead = [0.0]  # a clock that runs past the time between the first part and the second, however busy the machine
+        clock = types.SimpleNamespace(monotonic=lambda: time.monotonic() + ahead[0], sleep=time.sleep)
+
+        class Slow(list):
+            def __iter__(self):
+                for i, x in enumerate(list.__iter__(self)):
+                    if i:
+                        ahead[0] += 1000.0
+                    yield x
+        parts = Slow([(None, [':(glob)*.md']), ('neu', ['neu/*.md']), ('alt', ['alt/*.md'])])
+        partly = {}
+        with mock.patch.object(self.m, 'time', clock):
+            done = self.m.grep_law(c, 'HEAD', ['-E', '-i', '-e', 'Steuer'], parts, 30, 1, partly)
+        self.assertEqual([line.split(':')[1] for line in done.stdout.splitlines()], ['bund.md'])
+        self.assertEqual(done.returncode, 0)
+        self.assertEqual(partly, {c: {'read': [], 'stopped_in': None, 'stopped_at': None, 'unread': ['neu', 'alt'],
+                                      'why': 'time'}})
+        partly = {}
+        done = self.m.grep_law(c, 'HEAD', ['-E', '-i', '-e', 'Steuer'], parts, 30, 1, partly)
+        self.assertEqual(len(done.stdout.splitlines()), 5)
+        self.assertEqual(partly, {})
+        with self.assertRaises(subprocess.TimeoutExpired):  # nothing begun: named as not read, as before
+            self.m.grep_law(c, 'HEAD', ['-e', 'Steuer'], parts, 0.0, 1, {})
+        # Searched alone: once the page has its lines (and PAGE_FULL_SECONDS have passed), the rest is not read.
+        saved, self.m.PAGE_FULL_SECONDS = self.m.PAGE_FULL_SECONDS, 0.0
+        try:
+            partly = {}
+            done = self.m.grep_law(c, 'HEAD', ['-E', '-i', '-e', 'Steuer'], parts, 30, 1, partly, enough=1)
+        finally:
+            self.m.PAGE_FULL_SECONDS = saved
+        self.assertEqual([line.split(':')[1] for line in done.stdout.splitlines()], ['bund.md'])
+        self.assertEqual(partly[c]['why'], 'page')
+        self.assertEqual(partly[c]['unread'], ['neu', 'alt'])
+        # ...but only within or before a huge folder (grep_parts): one of fewer files is read whole.
+        parts = Slow([(None, [':(glob)*.md'], False), ('neu', ['neu/*.md'], False), ('alt', ['alt/*.md'], True)])
+        self.m.PAGE_FULL_SECONDS = 0.0
+        try:
+            partly = {}
+            done = self.m.grep_law(c, 'HEAD', ['-E', '-i', '-e', 'Steuer'], parts, 30, 1, partly, enough=1)
+        finally:
+            self.m.PAGE_FULL_SECONDS = saved
+        self.assertEqual([line.split(':')[1] for line in done.stdout.splitlines()], ['bund.md', 'neu/y.md'])
+        self.assertEqual(partly[c], {'read': ['neu'], 'stopped_in': None, 'stopped_at': None, 'unread': ['alt'], 'why': 'page'})
+
+    def test_law_details_by_commit_reads_only_the_pinned_history(self):  # (asked of the index, not of git)
+        got = self.calls(['law_details', {'commit': self.pinned}], ['law_details', {'commit': self.draft}])
+        self.assertFalse(got[0]['error'], got[0]['text'])
+        self.assertIn('Act 1 of 2010', got[0]['text'])
+        self.assertTrue(got[1]['error'], got[1]['text'])
+        self.assertIn('No change in the record', got[1]['text'])
+
+    def test_in_scope(self):
+        self.assertTrue(self.m.in_scope('de/acts/bund/a.md', 'de/acts/bund'))
+        self.assertTrue(self.m.in_scope('de/acts/bund/a.md', 'de/acts/bund/'))
+        self.assertTrue(self.m.in_scope('de/acts/bund.md', 'de/acts/bund'))
+        self.assertTrue(self.m.in_scope('de/acts/bund/a.md', 'de/acts/bund/a.md'))
+        self.assertFalse(self.m.in_scope('de/acts/bundestag/a.md', 'de/acts/bund'))
+        self.assertFalse(self.m.in_scope('de/acts/bundesrat.md', 'de/acts/bund'))
+
+    def test_a_build_outlives_its_call_and_is_kept(self):
+        law, call = self.m.law, self.m._call
+        runs = []
+
+        def slow(corpus):
+            runs.append(corpus)
+            if len(runs) == 1:
+                time.sleep(1.5)
+            return f'built {corpus}'
+        law.slow_cache_for_test = slow
+        self.m.kept_build('slow_cache_for_test')
+        try:
+            for _ in range(2):  # the second call waits for the same build, and starts none
+                call.deadline, call.waits = time.monotonic() + 0.3, []
+                # waited for in a pool worker of the call, as law_details does: the answer still names the build
+                with self.assertRaises(subprocess.TimeoutExpired):
+                    list(self.m.pool_map(self.m.ThreadPoolExecutor(1), law.slow_cache_for_test, ['xx/national/acts']))
+                self.assertEqual(call.waits, ['xx/national/acts'])
+                self.assertIn('index of xx/national/acts was being built', self.m.too_long())
+            call.waits = []
+            call.deadline = time.monotonic() + 10
+            self.assertEqual(law.slow_cache_for_test('xx/national/acts'), 'built xx/national/acts')
+            self.assertEqual(runs, ['xx/national/acts'])
+            self.assertEqual(law.slow_cache_for_test('xx/national/acts'), 'built xx/national/acts')  # made: in place
+            self.assertEqual(self.m._BUILDS, {})
+            self.assertIn('narrow it', self.m.too_long())
+        finally:
+            call.deadline, call.waits = 0.0, None
+            del law.slow_cache_for_test
+
+    def test_a_builds_git_has_no_limit_of_its_own(self):
+        from unittest import mock
+        call = self.m._call
+        call.building = True
+        try:
+            with mock.patch.object(self.m.subprocess, 'Popen') as popen:
+                popen.return_value.__enter__.return_value.communicate.return_value = (b'', b'')
+                self.m.git_run(['git', 'rev-parse', 'HEAD'], capture_output=True)
+            timeout = popen.return_value.__enter__.return_value.communicate.call_args.kwargs['timeout']
+            self.assertGreater(timeout, 0)
+            carried = self.m._carried_call(lambda: getattr(call, 'building', False))
+        finally:
+            call.building = False
+        import threading
+        seen = []
+        th = threading.Thread(target=lambda: seen.append(carried()))
+        th.start()
+        th.join()
+        self.assertEqual(seen, [True])  # a pool worker of the build builds too
+
+
 class EndsAndPartialRepeals(unittest.TestCase):
     """Audit rows 53 and 57 in the server: provision_history marks the version that removes a provision as ended,
     laws_between leaves out ends of validity no law is named for (France's "Fin de vigueur"), and read_law notes an

@@ -311,7 +311,17 @@ def index_paths(query: str, corpus: str, after: str | None, size: int) -> list |
 
 RANKED_LINES = 3  # lines of one provision search_law shows in the order of relevance
 CANDIDATES_SECONDS = 5.0  # a corpus an index narrowed is read past what the page needs for this long: then the counts are floors
-SCAN_SECONDS = 30.0  # a body of law that no index narrows is read for this long; then it is named as not read
+# A body of law that no index narrows is read for this long; then it is named as not read. A clone's own server can
+# give it more (issue #37: Germany's 6.1 million files are never read whole in 30 s).
+SCAN_SECONDS = float(os.environ.get('GLOBAL_LAW_SCAN_SECONDS', '30'))
+# A body of law searched by itself is read for this long (within the call's time less LAW_SEARCH_MARGIN): what was
+# read by then is the answer, and it says where the reading stopped (grep_law).
+SCAN_ALONE_SECONDS = float(os.environ.get('GLOBAL_LAW_SCAN_ALONE_SECONDS', '60'))
+# A body of law of more files than this is read folder by folder, those with the fewest files first (grep_parts).
+GREP_SPLIT_FILES = int(os.environ.get('GLOBAL_LAW_GREP_SPLIT_FILES', '1000000'))
+# A body of law searched by itself stops being read once it has given the lines the page shows and has been read for
+# this long: the counts are then floors (a common word over Germany's 6.1 million files read for the whole minute).
+PAGE_FULL_SECONDS = float(os.environ.get('GLOBAL_LAW_PAGE_FULL_SECONDS', '15'))  # (in a folder of over GREP_SPLIT_FILES)
 CANDIDATES_PAGE = 5000  # candidate files asked of a host's index at a time
 CANDIDATES_GAP = 500  # commits a host's index of changes may be behind the commit served, for a search of a past date
 CANDIDATES_MOST = 100_000  #candidate files of one corpus read for an exact count; past that, until the page is full
@@ -743,16 +753,19 @@ def _carried_call(fn):
     """fn run in a worker thread with this call's deadline, cancel event and left-out count."""
     deadline, cancel, box = getattr(_call, 'deadline', 0.0), getattr(_call, 'cancel', None), getattr(_call, 'skipped', None)
     index_date = getattr(_call, 'index_date', None)  # (a search of a past date: _index_hook)
+    building = getattr(_call, 'building', False)  # (a cache build that outlives its call: kept_build)
+    waits = getattr(_call, 'waits', None)  # (the builds this call waited for: kept_build, too_long)
 
     def run(*a, **k):
         old = getattr(_call, 'deadline', 0.0), getattr(_call, 'cancel', None), getattr(_call, 'skipped', None)
-        old_date = getattr(_call, 'index_date', None)
+        old_more = getattr(_call, 'index_date', None), getattr(_call, 'building', False), getattr(_call, 'waits', None)
         _call.deadline, _call.cancel, _call.skipped, _call.index_date = deadline, cancel, box, index_date
+        _call.building, _call.waits = building, waits
         try:
             return fn(*a, **k)
         finally:
             _call.deadline, _call.cancel, _call.skipped = old
-            _call.index_date = old_date
+            _call.index_date, _call.building, _call.waits = old_more
     return run
 
 
@@ -788,14 +801,15 @@ def grep_threads(cmd: list, n: int | None = None) -> list:
 
 
 def git_run(cmd: list, **kw):
-    """subprocess.run for git, stopped (and the process killed) when the call is cancelled or its time is up."""
-    timeout = kw.pop('timeout', None) or GIT_TIMEOUT
+    """subprocess.run for git, stopped (and the process killed) when the call is cancelled or its time is up. A cache
+    build that outlives its call (kept_build) gives its git commands no limit of their own."""
+    timeout = kw.pop('timeout', None) or (None if getattr(_call, 'building', False) else GIT_TIMEOUT)
     if cmd and cmd[0] == 'git' and len(cmd) > 1:
         cmd = ['git', '-c', 'core.quotepath=off', cmd[1], *NO_DRIVERS.get(cmd[1], ()), *cmd[2:]]
         cmd = grep_threads(cmd)
     checkpoint()
     deadline = getattr(_call, 'deadline', 0.0)
-    stop = time.monotonic() + (min(timeout, deadline - time.monotonic()) if deadline else timeout)
+    stop = time.monotonic() + (min(timeout or float('inf'), deadline - time.monotonic()) if deadline else timeout or float('inf'))
     data = kw.pop('input', None)
     if kw.pop('capture_output', False):
         kw['stdout'] = kw['stderr'] = subprocess.PIPE
@@ -844,6 +858,108 @@ def git_run(cmd: list, **kw):
 law.subprocess = types.SimpleNamespace(run=git_run)  # law.py's own git calls get the same limits
 law.carry_more = _carried_call  # and law.py's own pools run their work under the call's deadline (law.carry)
 law.waiting = checkpoint  # and its wait for git's diff of long files (law._GitDiffs) stops with the call
+
+
+# Issue #37: a corpus's index (_main_index), its file index (file_index, notice_blobs) and its tree for a day
+# (corpus_tree) were built inside the call that first needed them, so at the call's limit the build was killed and
+# nothing was kept; on Germany's 6.1 million files (12 and 9 minutes to build) no call ever answered. A call now hands
+# such a build to a thread of its own, without the call's deadline, and waits for it; when the call's time is up the
+# build goes on and keeps its result, and the next call waits for the same build instead of starting another.
+_BUILDS: dict = {}  # (name, *args) -> the Future of the build under way
+_BUILT: dict = {}  # (name, *args) -> (the tree's HEAD it was made at in this process, law._head's pair last seen)
+_HEAD_AT = ('head-at', '')  # law._head's own cache key
+_builds_lock = threading.Lock()
+# A tree for a day is built apart only for a corpus of this many commits: a small one's is built in a moment, and a
+# search asks for the tree of every corpus.
+BUILD_APART_ROWS = 100_000
+
+
+def _build(key: tuple, fn, head: str, job) -> None:
+    _call.deadline, _call.cancel, _call.skipped, _call.building = 0.0, None, None, True
+    try:
+        got = fn(*key[1:])
+    except BaseException as e:  # noqa: BLE001 (SystemExit included: the waiting call reports it)
+        job.set_exception(e)
+    else:
+        _BUILT[key] = (head, None)
+        job.set_result(got)
+    finally:
+        with _builds_lock:
+            _BUILDS.pop(key, None)
+
+
+def start_build(name: str, *args):
+    """The Future of law.<name>(*args) built apart (see above): the build under way, or one started now."""
+    from concurrent.futures import Future
+    key, head = (name, *args), law._head()
+    with _builds_lock:
+        job = _BUILDS.get(key)
+        if job is None:
+            job = _BUILDS[key] = Future()
+            threading.Thread(target=_build, args=(key, getattr(law, name).__wrapped__, head, job),
+                             name=f"build {' '.join(map(str, key))}", daemon=True).start()
+    return job
+
+
+def kept_build(name: str, nargs: int = 1, apart=None) -> None:
+    """law.<name>(..., corpus), a cache a call may have to build, run as described above. Called with other
+    arguments, from a thread with no deadline (warming, or the build itself), for a focused read (law.focus), where
+    `apart(*args)` says it is quick, or once it has been made at this HEAD, it runs in place as before."""
+    fn = getattr(law, name)
+
+    def run(*args, **k):
+        # Made at this HEAD: in place. A tree's build asks for the index millions of times, so this comes first and
+        # costs two dict lookups: law._head() keeps (when looked, HEAD) under _HEAD_AT and makes a new pair when it
+        # looks again (once a second), so while the pair seen at the last check is still there, HEAD is the same.
+        key = (name, *args)
+        seen = _BUILT.get(key) if not k else None
+        if seen is not None:
+            if law._CACHE.get(_HEAD_AT) is seen[1]:
+                return fn(*args)
+            if law._head() == seen[0]:
+                _BUILT[key] = (seen[0], law._CACHE.get(_HEAD_AT))
+                return fn(*args)
+        if (k or len(args) != nargs or not getattr(_call, 'deadline', 0.0) or getattr(_call, 'building', False)
+                or law._FOCUS.get(args[-1]) or (apart is not None and not apart(*args))):
+            return fn(*args, **k)
+        job = start_build(name, *args)
+        while True:
+            try:
+                return job.result(timeout=0.5)
+            except FutureTimeout:
+                try:
+                    checkpoint()
+                except subprocess.TimeoutExpired:
+                    waits = getattr(_call, 'waits', None)  # the answer says the build goes on (shared by the
+                    if waits is not None:  # call's pool workers, where most waits happen)
+                        waits.append(args[-1])
+                    raise
+    run.__wrapped__ = fn  # type: ignore[attr-defined]
+    setattr(law, name, run)  # law.py's own callers look the name up in the module, so they take this too
+
+
+def _large(date: str, corpus: str) -> bool:
+    """Whether a corpus's tree for a day is built apart: a corpus of BUILD_APART_ROWS commits or more, whose tree for
+    the day is not at hand."""
+    ix = law._index(corpus)
+    return len(ix['rows']) >= BUILD_APART_ROWS and not law.in_order(corpus)
+
+
+for _name in ('_main_index', 'file_index', 'notice_blobs'):
+    kept_build(_name)
+kept_build('corpus_tree', 2, _large)
+
+
+def too_long() -> str:
+    """The answer to a call stopped at its limit."""
+    waits = getattr(_call, 'waits', None)
+    if waits:
+        corpus = ', '.join(sorted(set(waits)))
+        return (f'That took longer than {GIT_TIMEOUT} seconds and was stopped while the index of {corpus} was being '
+                'built. The build goes on and is kept: ask again in a few minutes.')
+    return f'That took longer than {GIT_TIMEOUT} seconds and was stopped; narrow it with a jurisdiction, a path or a shorter window.'
+
+
 COUNTRIES = law.countries_cmd()  # the command a user runs to add or choose countries, as this machine names Python
 # A hosted server (GLOBAL_LAW_HOSTED=1): its users cannot add a corpus to it, so no answer names the command that does;
 # a corpus it does not hold is "not available on this server".
@@ -858,6 +974,14 @@ def scoped(corpus: str, scope: str) -> str | None:
     if scope.startswith(corpus + '/'):
         return scope[len(corpus) + 1:]
     return None
+
+
+def in_scope(path: str, scope: str) -> bool:
+    """Whether a file is within a jurisdiction scope: under the scope's folder, or the file it names (with or without
+    .md); not a sibling that shares its first letters (germany/bund/acts/bund is not germany/bund/acts/bundestag)."""
+    if not scope or path == scope or path == scope + '.md':
+        return True
+    return path.startswith(scope if scope.endswith('/') else scope + '/')
 
 
 def touching(cwd: Path, sub: str, *revs: str) -> set[str]:
@@ -3082,10 +3206,21 @@ def _corpus_pins(_head: str) -> dict[str, str]:
 _warming: list[threading.Thread] = []
 
 
+# A corpus's file list (names_of) larger than this on disk is read after warming, by warm_trees, not during it: every
+# call waits for warming, and Germany's 6.1 million names (411 MB) were 4.5 s of it (issue #37).
+NAMES_LATER_BYTES = 64 * 1024 * 1024
+_names_later: list[str] = []
+
+
 def warm() -> None:
     def names(corpus: str) -> None:
         try:
-            names_of(corpus, corpus_head(corpus))
+            head = corpus_head(corpus)
+            kept = _names_file(corpus, head) if head else None
+            if kept is not None and kept.is_file() and kept.stat().st_size > NAMES_LATER_BYTES:
+                _names_later.append(corpus)
+                return
+            names_of(corpus, head)
         except (SystemExit, OSError, subprocess.SubprocessError):  # not checked out: its tool call says so
             pass
     try:
@@ -3109,11 +3244,59 @@ def start_warming() -> None:
     # The heading index takes longer (half a minute on Romania) and only find_provision needs it, which waits for it
     # there; no other call waits.
     threading.Thread(target=lambda: (thread.join(), warm_index()), name='warm-index', daemon=True).start()
+    threading.Thread(target=lambda: (thread.join(), warm_trees()), name='warm-trees', daemon=True).start()
     # The case-law index of the corpora served at their pins (law.caselaw_index): read once per pin, so after an update
     # only the new decisions are read; calls read each corpus as before until it is built.
     global _warming_caselaw
     _warming_caselaw = True
     threading.Thread(target=warm_caselaw, name='warm-caselaw', daemon=True).start()
+
+
+def warm_trees() -> None:
+    """For each large body of law (BUILD_APART_ROWS commits or more), once warming has read it, what its first calls
+    would otherwise wait for, in turn (issue #37):
+    - today's tree, where it is not in in-force order, built apart (start_build): a call that comes meanwhile waits
+      for the same build, and a tree kept by a process before (law._kept_trees) is only looked up;
+    - whether its history has merges (_no_merges), kept by its pin;
+    - the tables its index is read in place from (law.files_table_make, law.rows_table_make), made once per pin by
+      a process of its own: the next process then reads none of the commits to load the index. A clone's server never
+      made them (a hosted one's prewarm does): Germany's index took 12 s to load and its history 11 s to read in every
+      new process, 4.8 GB of it, and the first read_law 12 s."""
+    for corpus in list(_names_later):
+        try:
+            names_of(corpus, corpus_head(corpus))
+        except (SystemExit, OSError, subprocess.SubprocessError):
+            pass
+    try:
+        today = law.day('today')
+        for c in law.manifest()['corpora']:
+            if law.is_caselaw(c):
+                continue
+            path = c['path']
+            try:
+                ix = law._index(path)
+                if len(ix['rows']) < BUILD_APART_ROWS or ix.get('focused'):
+                    continue
+                if not law.in_order(path):
+                    start_build('corpus_tree', today, path).result()
+                _no_merges(path, ix['pin'])
+                if type(ix['rows']) is list and not ix.get('future'):
+                    make_index_tables(path)
+            except Exception:  # noqa: BLE001 (a call that needs any of it works it out, and reports what fails)
+                pass
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def make_index_tables(corpus: str) -> None:
+    """law.files_table_make and law.rows_table_make for a corpus, in a process of their own (they read the whole index
+    on one thread, and this one goes on serving with the index it has): low priority, no window."""
+    code = ('import sys; sys.path.insert(0, sys.argv[1]); sys.dont_write_bytecode = True; import law; '
+            'law.files_table_make(sys.argv[2]) in ("there", "made") and law.rows_table_make(sys.argv[2])')
+    flags = (0x08000000 | 0x00004000) if os.name == 'nt' else 0  # CREATE_NO_WINDOW, BELOW_NORMAL_PRIORITY_CLASS
+    subprocess.run([sys.executable, '-X', 'utf8', '-c', code, str(ROOT / 'tools'), corpus], cwd=ROOT,
+                   stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=flags,
+                   **({} if os.name == 'nt' else {'preexec_fn': lambda: os.nice(10)}))
 
 
 def warm_caselaw() -> None:
@@ -6523,6 +6706,116 @@ def every_corpus_first(paths, limit: int) -> list[str]:
 CASELAW_LINES = 2000  # matching lines search_law reads from case law before it stops and gives a floor
 
 
+_PARTS: dict = {}  # (corpus, its commit, the folder in it) -> its folders, fewest files first; None: read at once
+
+
+def grep_parts(corpus: str, inner: str, specs: list) -> list[tuple[str | None, list, bool]]:
+    """[(folder, pathspecs, huge)] of a body of law for git grep to read, in that order: `specs` at once (folder None);
+    or, where the files under `inner` (the whole corpus when '') are more than GREP_SPLIT_FILES, the files directly
+    in it and then each folder in it, those with the fewest files first. git reads a tree in the order of its paths,
+    so a search of Germany's federal acts read the Bundestag's 2.8 million papers before the Grundgesetz, the
+    Länder and the municipalities (issue #37); read smallest first, the law is read before the papers. `huge`: the
+    part holds more than GREP_SPLIT_FILES files, the only parts a full page stops (grep_law): a folder of fewer is
+    read whole, so the page is never filled from the Bundesrat's papers before the federal acts are read."""
+    if inner.endswith('.md'):
+        return [(None, specs, False)]
+    head = corpus_head(corpus)
+    key = (corpus, head, inner)
+    if key not in _PARTS:
+        folders, counts, total = None, {}, 0
+        try:
+            if head and law_files(corpus, head)[0] > GREP_SPLIT_FILES:
+                base = inner.rstrip('/') + '/' if inner else ''
+                for name in names_of(corpus, head):
+                    if name.startswith(base):
+                        i = name.find('/', len(base))
+                        if i > 0:
+                            counts[name[len(base):i]] = counts.get(name[len(base):i], 0) + 1
+                total = sum(counts.values())
+                if len(counts) > 1 and total > GREP_SPLIT_FILES:
+                    folders = sorted(counts, key=lambda f: (counts[f], f))
+        except (SystemExit, OSError, subprocess.SubprocessError):
+            folders = None
+        _PARTS[key] = (folders, counts, total)
+    folders, counts, total = _PARTS[key]
+    if not folders:
+        return [(None, specs, total > GREP_SPLIT_FILES)]
+    base = inner.rstrip('/') + '/' if inner else ''
+    esc = lambda p: re.sub(r'([*?\[\]\\])', r'\\\1', p)  # noqa: E731
+    top = [f':(glob){esc(base)}*.md'] + ([f':(literal){inner.rstrip("/")}.md'] if inner else [])
+    return [(None, top, False)] + [(base + f, [esc(base + f) + '/*.md'], counts[f] > GREP_SPLIT_FILES) for f in folders]
+
+
+def grep_law(corpus: str, sha: str, grep_args: list, parts: list, seconds: float, threads: int,
+             partly: dict, enough: int | None = None) -> subprocess.CompletedProcess:
+    """git grep of a body of law, part by part (grep_parts), for `seconds` at most and never into the call's last
+    LAW_SEARCH_MARGIN. What git printed by then is kept: a body of law cut at its time gave nothing at all, and
+    Germany's federal acts (6.1 million files) were never searched whole (issue #37). Where not all was read,
+    partly[corpus] says how far it got: {'read': folders read whole, 'stopped_in': the folder being read (None: the
+    body of law, read at once), 'stopped_at': the last file printed (git reads in the order of the paths),
+    'unread': folders not begun, 'why': 'time' or 'page'}. With `enough`, reading also stops once that many lines
+    are in and PAGE_FULL_SECONDS have passed ('page'), within or before a huge part only (a part given as a pair is
+    taken for one). TimeoutExpired when the time was up before anything was read."""
+    began = time.monotonic()
+    full_at = began + PAGE_FULL_SECONDS
+    deadline, cancel = getattr(_call, 'deadline', 0.0), getattr(_call, 'cancel', None)
+    stop = began + seconds
+    if deadline:
+        stop = min(stop, deadline - LAW_SEARCH_MARGIN)
+    out: list[str] = []
+    err, code = '', 1
+
+    def full() -> bool:
+        return enough is not None and len(out) >= enough and time.monotonic() >= full_at
+    names = [parts[i][0] for i in range(len(parts))]  # (by index: a list may pace its iteration, as a test does)
+    for n, (folder, specs, *huge) in enumerate(parts):
+        huge = huge[0] if huge else True
+        if time.monotonic() >= stop or (n and huge and full()):
+            if not n:
+                raise subprocess.TimeoutExpired(['git', 'grep'], seconds)
+            partly[corpus] = {'read': [f for f in names[:n] if f], 'stopped_in': None, 'stopped_at': None,
+                              'unread': [f for f in names[n:] if f], 'why': 'page' if huge and full() else 'time'}
+            break
+        cmd = ['git', '-c', 'core.quotepath=off', 'grep', f'--threads={threads}', '-n', '-I', *grep_args, sha, '--', *specs]
+        while not _GREP_SEM.acquire(timeout=0.5):  # one of GREP_SLOTS, as git_run takes for a grep
+            checkpoint()
+        try:
+            checkpoint()
+            with subprocess.Popen(cmd, cwd=ROOT / corpus, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                                  stderr=subprocess.PIPE, encoding='utf-8', errors='replace') as proc:
+                ended = []
+
+                def watch():  # git may print nothing for a long while: it is stopped by the clock, not by a line
+                    while proc.poll() is None:
+                        page = huge and full()
+                        if time.monotonic() >= stop or page or (cancel is not None and cancel.is_set()):
+                            ended.append('page' if page else 'time')
+                            proc.kill()
+                            return
+                        time.sleep(0.1)
+                watcher = threading.Thread(target=watch, name='grep-clock', daemon=True)
+                watcher.start()
+                at = len(out)
+                out.extend(line.rstrip('\n') for line in proc.stdout)
+                part_err = proc.stderr.read()
+                part_code = proc.wait()
+                watcher.join()
+        finally:
+            _GREP_SEM.release()
+        if ended:
+            checkpoint()  # cancelled, or the call's own time is up: as for any git command
+            last = out[-1].removeprefix(sha + ':').partition(':')[0] if len(out) > at else None
+            partly[corpus] = {'read': [f for f in names[:n] if f], 'stopped_in': folder, 'stopped_at': last,
+                              'unread': [f for f in names[n + 1:] if f], 'why': ended[0]}
+            code = 0 if out else 1
+            break
+        if part_code not in (0, 1):
+            return subprocess.CompletedProcess(cmd, part_code, '\n'.join(out), part_err)
+        err += part_err
+        code = 0 if out else 1
+    return subprocess.CompletedProcess(['git', 'grep'], code, '\n'.join(out), err)
+
+
 def t_search_law(args: dict) -> tuple[str, dict]:
     query = text_arg(args, 'query')
     if not query:
@@ -6599,7 +6892,9 @@ def t_search_law(args: dict) -> tuple[str, dict]:
     matched = [0]
     lock = threading.Lock()
     cut, unread = set(), set()
+    partly: dict[str, dict] = {}  # bodies of law read in part for the time (grep_law): how far each got
     deadline = getattr(_call, 'deadline', 0.0)
+    alone = sum(1 for c, _ in pins if c not in judged) == 1
 
     def within(corpus):
         # The files git is to read of a corpus: all of them, or those under the folder (or the file) the scope names
@@ -6610,7 +6905,10 @@ def t_search_law(args: dict) -> tuple[str, dict]:
             return ['*.md']
         if inner.endswith('.md'):
             return [f':(literal){inner}']
-        return [re.sub(r'([*?\[\]\\])', r'\\\1', inner) + '*.md']  # (as the lines are kept: paths that begin with the scope)
+        # The folder itself, or a file the scope names without .md: never its siblings that share the prefix
+        # ("bund" read bundestag/'s 2.6 million files, issue #37).
+        inner = inner.rstrip('/')
+        return [re.sub(r'([*?\[\]\\])', r'\\\1', inner) + '/*.md', f':(literal){inner}.md']
 
     def grep(pin):
         corpus, sha = pin
@@ -6620,9 +6918,13 @@ def t_search_law(args: dict) -> tuple[str, dict]:
         if corpus not in judged:
             # (for SCAN_SECONDS at most: a body of law that nothing narrowed is named as not read, where a search of
             # Romania by a regular expression held the whole call past its time)
-            return corpus, sha, git_run(['git', 'grep', '--threads=1', '-n', '-I', *flags, '-e', pattern, sha, '--', *within(corpus)],
-                                        cwd=ROOT / corpus, capture_output=True, encoding='utf-8', errors='replace',
-                                        timeout=min(GIT_TIMEOUT, SCAN_SECONDS))
+            # One thread each when several are read side by side; a body of law searched alone has GREP_THREADS
+            # (Germany's 6.1 million files, issue #37).
+            # Read part by part, the largest folders last, and what was read by the time is the answer (grep_law).
+            inner = (scoped(corpus, scope) or '') if scope else ''
+            return corpus, sha, grep_law(corpus, sha, [*flags, '-e', pattern], grep_parts(corpus, inner, within(corpus)),
+                                         min(GIT_TIMEOUT, SCAN_ALONE_SECONDS if alone else SCAN_SECONDS),
+                                         GREP_THREADS if alone else 1, partly, offset + limit + 1 if alone else None)
         _call.deadline = deadline
         checkpoint()
         lines = []
@@ -6701,7 +7003,8 @@ def t_search_law(args: dict) -> tuple[str, dict]:
         try:
             corpus, sha, done = grep(pin)
         except subprocess.TimeoutExpired:
-            if pin[0] in judged:
+            # (stopped waiting for its index or its tree, being built: the call says so, and to ask again)
+            if pin[0] in judged or pin[0] in (getattr(_call, 'waits', None) or ()):
                 raise
             return pin[0], None, [], [], 0, None  # not read in SCAN_SECONDS: named, and the counts are floors
         if corpus not in judged:
@@ -6714,7 +7017,7 @@ def t_search_law(args: dict) -> tuple[str, dict]:
             rel, _, rest = line.removeprefix(sha + ':').partition(':')
             if rel != last:  # git prints a file's lines together: each file is judged once
                 last, path = rel, f'{corpus}/{rel}'
-                keep = not (NOT_LAW.search(path) or (scope and not path.startswith(scope)) or not path.endswith('.md')
+                keep = not (NOT_LAW.search(path) or (scope and not in_scope(path, scope)) or not path.endswith('.md')
                             or path.count('/') < 3)  # files at the top of a corpus or of the tree are documentation
                 if keep and ask:
                     try:
@@ -7083,6 +7386,8 @@ def t_search_law(args: dict) -> tuple[str, dict]:
                 results.append(row)
                 owners[owner] = None
     checkpoint()
+    in_part = [{'corpus': c, **partly[c]} for c, _ in pins if c in partly]  # (read, but not to the end)
+    short = late or in_part
     # Lines not all read: a corpus the index answered for gave what the page needs and has more files, or comes after
     # the page and was not read.
     more_lines = any(not ix['whole'] or ix.get('capped') for ix in by_index.values())
@@ -7095,7 +7400,7 @@ def t_search_law(args: dict) -> tuple[str, dict]:
     # of several words was an exact phrase or nothing: "punishment for theft" found nothing in India's law, whose
     # section 303 is "Theft" and says "shall be punished".
     fallback = None
-    if not n_files and not offset and not late and acts_found and acts_found['acts']:
+    if not n_files and not offset and not short and acts_found and acts_found['acts']:
         fallback = acts_found['match']
         words = [w for w in re.findall(r'\w+', query) if len(w) >= 3] or re.findall(r'\w+', query)
         shas, wanted = dict(pins), {}
@@ -7149,12 +7454,12 @@ def t_search_law(args: dict) -> tuple[str, dict]:
             after = ix['after'].encode('utf-8', 'surrogateescape') if ix['after'] is not None else None
             names = [n for n in first.get(corpus, []) if after is None or n.encode('utf-8', 'surrogateescape') > after][:room]
         listed.update(f'{corpus}/{n}' for n in names if indexed_file(corpus, n))
-    if not late:  # with bodies of law not read, an offset past the lines read is not past the end
+    if not short:  # with bodies of law not read, an offset past the lines read is not past the end
         past_end(offset, n_lines)
     # The matching lines in parts: they come in one order (corpus by corpus, file by file), so offset goes on from
     # where the answer before stopped. Case law read only in part, or law not all read, gives a floor, not a total;
     # so do lines an index spared the reading of (the provisions are still counted, by the index).
-    place = page_of(None if cut or unread or late or more_lines else n_lines, len(results), offset, at_least=n_lines)
+    place = page_of(None if cut or unread or short or more_lines else n_lines, len(results), offset, at_least=n_lines)
     notes = short_caveats(sorted({n for corpus in owners for n in law.caveats(date, corpus)}))  # once a corpus, not once a line
     summary = (f'{n_files} provision(s) in force on {date} contain {query!r}' + (f' in {scope}' if scope else '')
                + (f'; showing {len(results)} line(s).' if results else '.'))
@@ -7175,7 +7480,7 @@ def t_search_law(args: dict) -> tuple[str, dict]:
     floor = any(ix.get('floor') for ix in by_index.values())  # a narrowed corpus with more candidates than were read
     if floor:
         summary = f'At least {summary[0].lower()}{summary[1:]}'
-    headline = (f"{'At least ' if cut or unread or late or floor else ''}{n_files} provision(s) in force on {date} contain {query!r}"
+    headline = (f"{'At least ' if cut or unread or short or floor else ''}{n_files} provision(s) in force on {date} contain {query!r}"
                 + (f' in {scope}' if scope else '') + f", on {'at least ' if more_lines else ''}{n_lines} line(s).")
     if fallback:
         headline = summary
@@ -7199,6 +7504,20 @@ def t_search_law(args: dict) -> tuple[str, dict]:
                         f'({", ".join(late[:5])}{" ..." if len(late) > 5 else ""}); give a jurisdiction to read them.')
         stopped.append(not_read[0])
         if not cut and not floor:
+            summary = f'At least {summary[0].lower()}{summary[1:]}'
+    for p in in_part:  # read, but not to the end: what was, where it stopped, what was not, and how to read on
+        rest = p['unread'] or ([p['stopped_in']] if p['stopped_in'] else [])
+        line = (f"Partial: {p['corpus']} was read in part, "
+                + ('as the page was full (pass offset for more lines)' if p['why'] == 'page' else 'within the time this answer may take')
+                + (f"; read whole: {', '.join(p['read'])}" if p['read'] else '')
+                + (f"; stopped in {p['stopped_in']}" if p['stopped_in'] else '; stopped')
+                + (f" after {p['stopped_at']}" if p['stopped_at'] else '')
+                + (f"; not read: {', '.join(p['unread'])}" if p['unread'] else '')
+                + '. The counts are floors; give a jurisdiction inside it'
+                + (f" (for example {p['corpus']}/{rest[0]})" if rest else '') + ' to read the rest.')
+        not_read.append(line)
+        stopped.append(line)
+        if not cut and not floor and not late and p is in_part[0]:
             summary = f'At least {summary[0].lower()}{summary[1:]}'
     more = more_note(place, 'lines')
     act_lines = []
@@ -7225,7 +7544,7 @@ def t_search_law(args: dict) -> tuple[str, dict]:
                      'part of a word, pass regex true.')
     lines += hints
     held = []
-    if not results and not offset and not late:
+    if not results and not offset and not short:
         # Nothing found is nothing in the record, and the record of a country may be six acts: the answer says what
         # the bodies of law it searched hold, so that "no such law" is not read into it.
         described = {c['path']: c.get('coverage') or '' for c in law.manifest()['corpora']}
@@ -7239,7 +7558,7 @@ def t_search_law(args: dict) -> tuple[str, dict]:
     related = []
     # (not with the call's time nearly up; nor over every jurisdiction when an index answered in no time: the change
     # notes of every corpus took 30 s to read)
-    if not results and not offset and not args.get('regex') and not late and not (by_index and not scope):
+    if not results and not offset and not args.get('regex') and not short and not (by_index and not scope):
         # The words may name a reform rather than appear in its text ("Schuldenbremse"); try the change notes.
         ask = {'query': query, 'jurisdiction': scope, 'end': date, 'max_results': 10}
         if by_index:  # an answer that took no time does not wait long for this
@@ -7285,6 +7604,7 @@ def t_search_law(args: dict) -> tuple[str, dict]:
                               **caselaw_fields(caselaw), 'case_law_read_in_part': sorted(cut),
                               'case_law_unread_for_time': sorted(unread),
                               **({'law_unread_for_time': late[:20], 'law_unread_count': len(late)} if late else {}),
+                              **({'law_read_in_part': in_part} if in_part else {}),
                               **({'hints': hints} if hints else {}),
                               **({'matched_by': 'index'} if by_index else {}),
                               **({'acts': acts_rows} if acts_rows else {}),
@@ -7566,8 +7886,27 @@ def _folder_files(corpus: str, ix: dict) -> list[str]:
 @lru_cache(maxsize=1024)
 def _no_merges(corpus: str, pin: str) -> bool:
     """Whether a corpus's history up to its pin has no merge commit: then the commits that touch a path are exactly
-    those the index lists for it (git log -- <path> simplifies a history with merges, and --raw shows a merge no files)."""
-    return not law.git('rev-list', '--merges', '-n', '1', pin, cwd=law.corpus_dir(corpus)).strip()
+    those the index lists for it (git log -- <path> simplifies a history with merges, and --raw shows a merge no files).
+    A history with none is walked to its root to say so (48 s for Germany's 6.5 million commits, in every new process:
+    issue #37), so an answer that took a while is kept in the tree's cache by the pin, which it never changes for."""
+    kept = None
+    try:
+        kept = law._store() / f"no-merges-v1-{corpus.replace('/', '~')}-{pin}.txt"
+        said = kept.read_text(encoding='utf-8').strip()
+        if said in ('yes', 'no'):
+            return said == 'yes'
+    except (OSError, SystemExit):
+        pass
+    began = time.monotonic()
+    got = not law.git('rev-list', '--merges', '-n', '1', pin, cwd=law.corpus_dir(corpus)).strip()
+    if kept is not None and time.monotonic() - began >= 1.0:
+        try:
+            tmp = kept.with_name(f'{kept.name}.{os.getpid()}.tmp')
+            tmp.write_text('yes' if got else 'no', encoding='utf-8')
+            os.replace(tmp, kept)
+        except OSError:
+            pass
+    return got
 
 
 def _folder_commits(corpus: str, inner: str) -> list[str]:
@@ -12045,6 +12384,28 @@ def authors_in_rows(corpus: str, pin: str, forms: list[str], check, most: int) -
     gazette, BGBl.), so the index gave up and git read all 6.7 million commits (20 s, the call's limit, 23 November
     2026). None ("ask git"): the commits are not read in place, the index is not of this pin or has merges, or a
     form is not plain ASCII (bytes are compared without case only for ASCII letters)."""
+    # An index whose commits are a list of rows (a corpus not read in place: Germany's federal acts) has each one's
+    # author too, the commits git log reads, in its order reversed: they are looked through from the newest. git read
+    # 6.5 million commits for "54. Änderung (2009)", twice (a check for merges, then the log): 125 s (issue #37).
+    try:
+        ix = law._index(corpus)
+    except SystemExit:
+        return None
+    rows = ix.get('rows')
+    if type(rows) is list and any(forms) and not ix.get('focused') and ix.get('pin') == pin and law._at(ix) == pin:
+        find = re.compile('|'.join(re.escape(f) for f in forms if f), re.I)
+        out = []
+        for i in range(len(rows) - 1, -1, -1):
+            if not i & 0xffff:
+                checkpoint()
+                if find_time_up():  # (the caller names the corpus as not read: law_details)
+                    raise LookupError(corpus)
+            name = rows[i][1]
+            if name and find.search(name) and check(name):
+                out.append(rows[i][0])
+                if len(out) >= most:
+                    break
+        return out
     # A form with letters outside ASCII is searched by its longest plain-ASCII stretch ("Zákon č. 262/2006 Sb." by
     # "262/2006 Sb."): every author that holds the form holds that stretch, and `check` still asks for the whole name.
     # Czech names went to git, which read every commit: 5 calls passed the time limit (24 and 29 November 2026).
@@ -12089,6 +12450,23 @@ def authors_in_rows(corpus: str, pin: str, forms: list[str], check, most: int) -
         raise
     except (SystemExit, Exception):  # noqa: BLE001  (git is asked, as ever)
         return None
+
+
+def in_history(corpus: str, pin: str, sha: str) -> bool | None:
+    """Whether a commit is in the history a corpus is pinned at, from the corpus index, which has a row for every
+    commit of it: git merge-base walked Germany's 6.5 million commits for each law_details by commit (55 s, issue
+    #37). None where the index does not say: read at another pin, with a future branch, or for a focused read."""
+    try:
+        ix = law._index(corpus)
+    except SystemExit:
+        return None
+    if ix.get('focused') or law._at(ix) != pin or not re.fullmatch(r'[0-9a-f]{40}', sha or ''):
+        return None
+    rows = ix['rows']
+    prefix = getattr(rows, 'prefix', None)
+    if prefix is not None:
+        return prefix(sha) is not None
+    return any(r[0] == sha for r in rows)
 
 
 def t_law_details(args: dict) -> tuple[str, dict]:
@@ -12156,7 +12534,9 @@ def t_law_details(args: dict) -> tuple[str, dict]:
         if commit:
             ok = git_run(['git', 'cat-file', '-e', f'{commit}^{{commit}}'], cwd=cwd, capture_output=True).returncode == 0
             full = law.git('rev-parse', f'{commit}^{{commit}}', cwd=cwd).strip() if ok else ''
-            ok = ok and git_run(['git', 'merge-base', '--is-ancestor', full, pin], cwd=cwd, capture_output=True).returncode == 0
+            known = in_history(c, pin, full) if ok else None
+            ok = ok and (known if known is not None else
+                         git_run(['git', 'merge-base', '--is-ancestor', full, pin], cwd=cwd, capture_output=True).returncode == 0)
             shas = [full] if ok else []
         else:
             mine = [p[len(c) + 1:] for p in decided if p.startswith(c + '/')]
@@ -13325,7 +13705,7 @@ def _handle(method, mid, params: dict) -> dict:
                         f"{', '.join(map(str, broken))[:200]}: not valid text (it holds a lone surrogate, U+D800 to U+DFFF)."}],
                         'isError': True}}
             started = time.monotonic()
-            _call.deadline = started + GIT_TIMEOUT
+            _call.deadline, _call.waits = started + GIT_TIMEOUT, []
             try:
                 # A read of one file: a case-law decision is answered from its own commits, not its corpus's whole
                 # index (law.focus; a cold Cour de cassation index took ~100 s of the 120 s limit, 2026-11-06).
@@ -13380,16 +13760,16 @@ def _handle(method, mid, params: dict) -> dict:
             except SystemExit as e:  # law.py's way of saying a path, date or checkout is wrong
                 result = {'content': [{'type': 'text', 'text': str(e.code if e.code is not None else e)[:500]}], 'isError': True}
             except subprocess.TimeoutExpired:
-                result = {'content': [{'type': 'text', 'text': f'That took longer than {GIT_TIMEOUT} seconds and was stopped; narrow it with a jurisdiction, a path or a shorter window.'}], 'isError': True}
+                result = {'content': [{'type': 'text', 'text': too_long()}], 'isError': True}
             except RuntimeError:
                 # A git command stopped at the call's deadline (killed, or cut short) fails as law.git's RuntimeError:
                 # past the deadline that is the time limit, not an internal error (hosted fuzz: changes_between over
                 # every jurisdiction, 80.7 s, 2026-11-10).
                 if not _call.deadline or time.monotonic() < _call.deadline:
                     raise
-                result = {'content': [{'type': 'text', 'text': f'That took longer than {GIT_TIMEOUT} seconds and was stopped; narrow it with a jurisdiction, a path or a shorter window.'}], 'isError': True}
+                result = {'content': [{'type': 'text', 'text': too_long()}], 'isError': True}
             finally:
-                _call.deadline = 0.0
+                _call.deadline, _call.waits = 0.0, None
             audit(name, args, started, 'error' if result.get('isError') else 'ok')
         else:
             return error(mid, -32601, f'Method not found: {method}')

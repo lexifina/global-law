@@ -214,7 +214,7 @@ Eighteen read-only tools an assistant such as Claude, Codex, Cursor or VS Code c
 
 - **Does:** Searches the text of all law in force on a date, across every jurisdiction or one. Plain text matches typographic dashes and quotes; a regex is optional. A miss falls back to the change notes.
 - **Arguments:** `query`, `date`, `jurisdiction`, `kind`, `regex`, `case_sensitive`, `max_results`, `offset`
-- **Limits:** Exact words or a regex, not meaning. 200 provisions, shared round-robin across corpora.
+- **Limits:** Exact words or a regex, not meaning. 200 provisions, shared round-robin across corpora. On a clone, `git grep` reads a folder of up to about a million files within a call; a larger corpus (Germany's federal acts, 6.1 million files) is read smallest folders first and answers with what it read in time (`law_read_in_part`). A search index built locally (`search_index`) is the effective way to search such a corpus whole.
 
 ### changes_between (`mcp.changes_between`)
 

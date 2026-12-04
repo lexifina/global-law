@@ -2364,7 +2364,32 @@ def _make_tree_store(d: Path) -> None:
     import os
     (d / 'objects').mkdir(parents=True, exist_ok=True)
     (d / 'owner').write_text(f'{os.getpid()}\n', encoding='utf-8')
-    os.environ['GIT_ALTERNATE_OBJECT_DIRECTORIES'] = str(d / 'objects')
+    os.environ['GIT_ALTERNATE_OBJECT_DIRECTORIES'] = _alternates(d)
+
+
+def _kept_trees() -> Path | None:
+    """The object directory a corpus's trees for its days are written to (corpus_tree), in the tree's cache: kept
+    after the process, so the next one reads the tree whose id it kept (_tree_facts) and builds nothing. A new
+    process built Germany's tree for today again from its file index: 62 s to read that index and 58 s to write the
+    tree, past a call's limit (issue #37). Objects are named by their content, so two processes writing one tree
+    write the same files; trees of other days and pins share every folder that did not change. None where the tree
+    has no cache folder: the trees then go to the process's own store, as before."""
+    if 'kept' not in _TREES:
+        try:
+            d = _store() / 'trees' / 'objects'
+            d.mkdir(parents=True, exist_ok=True)
+            _TREES['kept'] = d
+        except (OSError, SystemExit):
+            _TREES['kept'] = None
+    return _TREES['kept']
+
+
+def _alternates(d: Path | None = None) -> str | None:
+    """The object directories git reads besides a corpus's own: this process's store and the kept trees."""
+    import os
+    d = d if d is not None else _TREES['dir']
+    dirs = ([str(d / 'objects')] if d is not None else []) + ([str(_kept_trees())] if _kept_trees() is not None else [])
+    return os.pathsep.join(dirs) or None
 
 
 def _tree_store() -> Path:
@@ -2383,7 +2408,13 @@ def _tree_store() -> Path:
         _TREES['dir'], _TREES['beat'] = d, time.time()
         return d
     d = _TREES['dir']
-    if not (d / 'objects').is_dir() or not (d / 'owner').is_file():
+    kept = _TREES.get('kept')
+    if not (d / 'objects').is_dir() or not (d / 'owner').is_file() or (kept is not None and not kept.is_dir()):
+        if kept is not None:  # the tree's cache removed (by hand): git refuses an alternate that is not there
+            try:
+                kept.mkdir(parents=True, exist_ok=True)
+            except OSError:
+                _TREES['kept'] = None
         _make_tree_store(d)  # swept by another process: the same place, so git's alternate path holds again
         for k in [k for k in list(_CACHE) if k[0] == 'tree']:  # its trees went with it; built again when next asked
             _CACHE.pop(k, None)
@@ -2448,31 +2479,95 @@ def corpus_tree(date: str, corpus: str) -> str | None:
     # One build of a tree at a time: its git index file is named after the key, and two dates asked at once may now
     # be the same day's tree.
     with _TREE_LOCKS[hash(key) % len(_TREE_LOCKS)]:
-        return _built_tree(date, corpus, key)
+        got = _CACHE.get(key, _MISSING)
+        if got is not _MISSING:
+            return got  # type: ignore[return-value]
+        # Built by this process or one before it into the kept store: its id was kept, and the tree is there.
+        ids, _ = _tree_ids(corpus, ix)
+        kept = _kept_trees()
+        if date in ids and (ids[date] is None or (kept is not None and (kept / ids[date][:2] / ids[date][2:]).is_file())):
+            _tree_store()  # (git reads the kept store as an alternate from here on)
+            _CACHE[key] = ids[date]
+            return ids[date]
+        got = _built_tree(date, corpus, key)
+        _keep_tree_id(corpus, ix, date, got)
+        return got
 
 
 _TREE_LOCKS = tuple(threading.Lock() for _ in range(64))
 _TREE_IDS_LOCK = threading.Lock()
 
 
-def _tree_ids(corpus: str, ix: dict) -> tuple[dict, Path | None]:
-    """({day: the id of the corpus's tree for that day, or None}, the file they are kept in) for one reading of the
-    index: the ids corpus_tree_id has worked out, in this process or one before it."""
-    key = ('tree-ids', f'{corpus}@{_at(ix)}')
+def _tree_facts(corpus: str, ix: dict) -> tuple[dict, Path | None]:
+    """({'ids': {day: the id of the corpus's tree for that day, or None}, 'days': _tree_days's days, or False, or
+    absent}, the file they are kept in) for one reading of the index, in this process or one before it. Named by
+    what a tree is made from: the index's reading, this file, and the moves and act ends the tree reads (a repeal
+    notice is a blob of the corpus at its pin, so the reading names it already)."""
+    key = ('tree-facts', f'{corpus}@{_at(ix)}')
     got = _CACHE.get(key)
     if got is None:
-        kept = _file_index_kept(corpus, ix)
-        path = kept.with_name(kept.name.replace('file-index-v2-', 'tree-ids-v1-', 1)).with_suffix('.json') if kept is not None else None
-        ids: dict = {}
+        path = None
+        if not ix.get('focused'):
+            import hashlib
+            try:
+                if not _SOURCE_ID:
+                    _SOURCE_ID.append(hashlib.sha1(Path(__file__).read_bytes()).hexdigest()[:10])
+                made_from = hashlib.sha1(repr((sorted(moves(corpus).items()), bool(act_ends(corpus)))).encode('utf-8', 'replace')).hexdigest()[:10]
+                path = _store() / f"tree-facts-v1-{corpus.replace('/', '~')}-{_at(ix)[:12]}-{_SOURCE_ID[0]}-{made_from}.json"
+            except (OSError, ValueError, SystemExit):
+                path = None
+        facts: dict = {'ids': {}}
         if path is not None:
             try:
                 read = json.loads(path.read_text(encoding='utf-8'))
-                if isinstance(read, dict):
-                    ids = {str(k): (v if isinstance(v, str) else None) for k, v in read.items()}
+                if isinstance(read, dict) and isinstance(read.get('ids'), dict):
+                    facts['ids'] = {str(k): (v if isinstance(v, str) else None) for k, v in read['ids'].items()}
+                    if read.get('days') is False or (isinstance(read.get('days'), list) and all(isinstance(d, str) for d in read['days'])):
+                        facts['days'] = read['days']
             except (OSError, ValueError):
-                ids = {}
-        got = _CACHE[key] = (ids, path)
+                pass
+        got = _CACHE[key] = (facts, path)
     return got  # type: ignore[return-value]
+
+
+def _tree_ids(corpus: str, ix: dict) -> tuple[dict, Path | None]:
+    """({day: the id of the corpus's tree for that day, or None}, the file they are kept in): see _tree_facts."""
+    facts, path = _tree_facts(corpus, ix)
+    return facts['ids'], path
+
+
+def _keep_tree_facts(corpus: str, ix: dict, **change) -> None:
+    """Keep what is worked out of the corpus's trees (an id: `ids`, merged; or `days`) in its _tree_facts file, with
+    what another process has kept there since this one read it."""
+    import os
+    facts, path = _tree_facts(corpus, ix)
+    with _TREE_IDS_LOCK:
+        if 'ids' in change:
+            facts['ids'].update(change.pop('ids'))
+        facts.update(change)
+        if path is None:
+            return
+        try:
+            read = json.loads(path.read_text(encoding='utf-8'))
+            if isinstance(read, dict) and isinstance(read.get('ids'), dict):
+                for k, v in read['ids'].items():
+                    facts['ids'].setdefault(str(k), v if isinstance(v, str) else None)
+        except (OSError, ValueError):
+            pass
+        try:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = path.with_name(f'{path.name}.{os.getpid()}.{threading.get_ident()}.tmp')
+            tmp.write_text(json.dumps(facts), encoding='utf-8')
+            os.replace(tmp, path)
+        except OSError:
+            pass
+
+
+def _keep_tree_id(corpus: str, ix: dict, date: str, sha: str | None) -> None:
+    """Keep the id of the tree just built for a day: the tree is in the kept store (_kept_trees) only when that
+    store was there to write it to."""
+    if not ix.get('focused') and _kept_trees() is not None:
+        _keep_tree_facts(corpus, ix, ids={date: sha})
 
 
 def corpus_tree_id(date: str, corpus: str, build: bool = True) -> str | None:
@@ -2501,18 +2596,9 @@ def corpus_tree_id(date: str, corpus: str, build: bool = True) -> str | None:
         return ids[date]
     if not build:
         raise LookupError(corpus)
-    sha = corpus_tree(date, corpus)
-    if path is not None and not ix.get('focused'):
-        import os
-        with _TREE_IDS_LOCK:
-            ids[date] = sha
-            try:
-                path.parent.mkdir(parents=True, exist_ok=True)
-                tmp = path.with_name(f'{path.name}.{os.getpid()}.{threading.get_ident()}.tmp')
-                tmp.write_text(json.dumps(ids), encoding='utf-8')
-                os.replace(tmp, path)
-            except OSError:
-                pass
+    sha = corpus_tree(date, corpus)  # (which keeps its id)
+    if not ix.get('focused') and date not in ids:  # (a tree in this process's store alone: named all the same)
+        _keep_tree_facts(corpus, ix, ids={date: sha})
     return sha
 
 
@@ -2525,6 +2611,10 @@ def _tree_days(corpus: str, ix: dict) -> tuple | None:
     key = ('tree-days', f'{corpus}@{_at(ix)}')
     got = _CACHE.get(key)
     if got is None:
+        kept = _tree_facts(corpus, ix)[0].get('days')  # worked out by a process before this one: no file index read
+        if kept is not None:
+            got = _CACHE[key] = tuple(kept) if kept else False
+            return got or None  # type: ignore[return-value]
         import datetime as dt
         index, overlays = file_index(corpus)
         days = index.days() if isinstance(index, _FileIndex) else {v[0] for versions in index.values() for v in versions}
@@ -2542,6 +2632,8 @@ def _tree_days(corpus: str, ix: dict) -> tuple | None:
         except (ValueError, OverflowError):
             got = False
         _CACHE[key] = got
+        if not ix.get('focused'):
+            _keep_tree_facts(corpus, ix, days=list(got) if got else False)
     return None if got is False else got  # type: ignore[return-value]
 
 
@@ -2581,8 +2673,10 @@ def _built_tree(date: str, corpus: str, key: tuple) -> str | None:
     cwd = corpus_dir(corpus)
     objects = git('rev-parse', '--path-format=absolute', '--git-path', 'objects', cwd=cwd).strip()
     import os
-    env = {**os.environ, 'GIT_INDEX_FILE': str(store / f'index-{abs(hash(key))}'), 'GIT_OBJECT_DIRECTORY': str(store / 'objects'),
-           'GIT_ALTERNATE_OBJECT_DIRECTORIES': objects}
+    # The index file in this process's store (its name is the key's, which another process may build at once); the
+    # tree into the kept store, where the next process finds it (_kept_trees).
+    env = {**os.environ, 'GIT_INDEX_FILE': str(store / f'index-{abs(hash(key))}'),
+           'GIT_OBJECT_DIRECTORY': str(_kept_trees() or store / 'objects'), 'GIT_ALTERNATE_OBJECT_DIRECTORIES': objects}
     # A build that was stopped while git wrote this index (a caller's time limit ends the git process) leaves the
     # index's lock behind, and every later build of the same day then failed ("Unable to create ... index-N.lock:
     # File exists", seen on 21 November 2026) for as long as the process ran. The store is this process's own and one
@@ -6747,7 +6841,7 @@ def _batch_read(corpus: str, cwd: Path, spec: str) -> tuple[bytes | None, bytes 
     import os
     # The reader sees built trees only if it was started with the tree store as an alternate: one started before the
     # store existed (or under another store) is restarted with it.
-    alt = str(_TREES['dir'] / 'objects') if _TREES['dir'] is not None else None
+    alt = _alternates() if _TREES['dir'] is not None else None
     p, started = _BATCH.get(corpus, (None, None))
     if p is not None and (p.poll() is not None or started != alt):
         _stop_reader(p)

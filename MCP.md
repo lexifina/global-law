@@ -286,8 +286,19 @@ canton's, or `caselaw` for all).
   (a, b, c ...); give a jurisdiction to read them."; `page.total` is `null` with `page.total_at_least`;
   `law_unread_for_time` names the first 20 corpora not read, in the order they would have been read, and
   `law_unread_count` says how many there are (both fields are present only in such an answer). The corpora are read in
-  one order, so the ones read are the first of them and `offset` goes on through their lines. A search of one corpus
-  is always made in full.
+  one order, so the ones read are the first of them and `offset` goes on through their lines.
+- A body of law is read with `git grep` for at most 30 s when several are searched (`GLOBAL_LAW_SCAN_SECONDS`), 60 s
+  when it is searched alone (`GLOBAL_LAW_SCAN_ALONE_SECONDS`, with all of git's threads). One of more than a million
+  files (`GLOBAL_LAW_GREP_SPLIT_FILES`) is read folder by folder, those with the fewest files first, so its law is read
+  before the papers beside it. These native commands read a folder of up to about a million files within a call; past
+  that, what was read in time is the answer: the text says "At least N provision(s) ..." and has a line "Partial: <corpus>
+  was read in part ...; read whole: ...; stopped in ... after ...; not read: ...", and `law_read_in_part` gives, for
+  each such corpus, `read`, `stopped_in`, `stopped_at`, `unread` and `why` (`time`, or `page`: a corpus searched alone
+  stops once the page has its lines and it has been read for 15 s, `GLOBAL_LAW_PAGE_FULL_SECONDS`, but only within a
+  folder of more than a million files). Name a folder inside it as the jurisdiction to read the rest. For a corpus
+  that large (Germany's federal acts: 6.1 million files, 6.5 million commits), a search index built locally is by far
+  the most effective: give one as `search_index`, below, or wait for the improved self-hosting rollout, which will
+  support one.
 - A host that keeps a full-text index of today's text may give it to `search_law` (`mcp_server.search_index`, an
   object with `counts(query, corpora, case_law)` and `paths(query, corpus, after, size)`; the comment above it in
   `tools/mcp_server.py` is the contract). The index says how many files of each corpus hold the words and names them

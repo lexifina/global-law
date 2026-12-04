@@ -113,6 +113,9 @@ class Tree:
             os.chmod(path, 0o700)
             func(path)
         shutil.rmtree(self.root, onerror=writable)
+        # A law module's kept trees are in the tree's git folder (law._kept_trees): git reads them no more.
+        if str(self.root) in os.environ.get('GIT_ALTERNATE_OBJECT_DIRECTORIES', ''):
+            os.environ.pop('GIT_ALTERNATE_OBJECT_DIRECTORIES')
 
 
 class Fixtures(unittest.TestCase):
@@ -1917,6 +1920,26 @@ class BuiltTreeStore(unittest.TestCase):
         self.assertFalse(d.exists())
         self.assertEqual(law.corpus_tree('2015-07-01', self.C), tree)
         self.assertEqual(law.read_object(self.C, f'{tree}:act/s2.md'), 'two b\n')
+        grep = subprocess.run(['git', 'grep', '-c', 'two', tree, '--', '*.md'], cwd=self.t.root / self.C,
+                              capture_output=True, encoding='utf-8')
+        self.assertEqual((grep.returncode, grep.stderr), (0, ''))
+
+    def test_a_tree_built_by_one_process_is_read_by_the_next(self):  # issue #37
+        first = self.law()
+        tree = first.corpus_tree('2015-07-01', self.C)
+        self.assertTrue((first._kept_trees() / tree[:2] / tree[2:]).is_file())
+        first.close_readers()
+        first._rmtree(first._TREES['dir'])  # the process ends: its own store goes with it
+        first._TREES['dir'] = None
+        os.environ.pop('GIT_ALTERNATE_OBJECT_DIRECTORIES', None)
+        after = self.law()
+
+        def again(*a, **k):
+            raise AssertionError('read or built again')
+        after.file_index = after._built_tree = again  # neither the file index nor a build: the kept tree and its days
+        self.assertEqual(after.corpus_tree('2015-07-01', self.C), tree)
+        self.assertEqual(after.corpus_tree('2015-08-01', self.C), tree)  # the same day's tree
+        self.assertEqual(after.read_object(self.C, f'{tree}:act/s2.md'), 'two b\n')
         grep = subprocess.run(['git', 'grep', '-c', 'two', tree, '--', '*.md'], cwd=self.t.root / self.C,
                               capture_output=True, encoding='utf-8')
         self.assertEqual((grep.returncode, grep.stderr), (0, ''))

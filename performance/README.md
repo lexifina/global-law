@@ -23,9 +23,21 @@ Code among them):
 | The law behind each word (`words`) | under 1 s; 2 to 3 s on long Czech acts |
 | The first read of a corpus (its index is built once) | under 1 s for small corpora; 3 to 9 s for the largest |
 | `world` and `laws` over every corpus checked out | about 1 s for 3 corpora, 4 s for 16 |
+| Germany's federal acts (6.1 million files, 6.5 million commits), 4 December 2026: `read_law`, `provision_history`, `law_details` | under 5 s once the server has made the corpus's tables (in the background, once per pin) |
+| A text search of a folder in it (`germany/bund/acts/bund`, 209,000 files) | about 20 s |
+| A text search of all of it | 60 s, read in part (see below) |
 
-Times include starting Python and git. A text search across a large corpus is the slow path on a clone (it can take
-minutes on Romania) and is where the hosted service helps most.
+Times include starting Python and git. The tools search with a deliberately lightweight set of native `git` commands
+(`git grep` over the pinned commit, no index of their own). That reads a folder of up to about a million files within
+a call. Past that, a search stops in time and answers with what it read: it reads the folders of fewer files first, so
+the law is read before the papers beside it, and the answer names where it stopped and what it did not read
+(`law_read_in_part`). Germany's federal acts hold 2.8 million Bundestag papers and 2.4 million municipal ones, which a
+search of the whole corpus never reaches in a call.
+
+For a corpus that large (5 million commits or more), a search index built locally is by far the most effective way to
+search it: the server takes one as `search_index` ([MCP.md](../MCP.md) gives the contract), and with it a search reads
+only the files a page needs. Build one yourself, or wait for the improved self-hosting rollout, which will support
+one. The hosted service keeps such an index, which is why it answers text searches fastest.
 
 ## Files
 

@@ -2,7 +2,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="chart-dark.svg">
-<img alt="621 tests in 20 files: 240 for the MCP server, 177 for reading the law with law.py, 152 for case law and 52 for checks on the record" src="chart-light.svg" width="880">
+<img alt="651 tests in 21 files: 253 for the MCP server, 179 for reading the law with law.py, 154 for case law, 56 for checks on the record and 9 others" src="chart-light.svg" width="880">
 </picture>
 
 ```sh

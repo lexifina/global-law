@@ -84,7 +84,7 @@ whether the text a decision applied is still in force, and
 - [FAQ.md](FAQ.md): questions and answers · [CONTRIBUTING.md](CONTRIBUTING.md): proposing changes · [MCP.md](MCP.md): the MCP server · [REPRODUCE.md](REPRODUCE.md): how it was built · [CHANGELOG.md](CHANGELOG.md)
 - [OCR-BACKLOG.md](OCR-BACKLOG.md): official law published only as scans, waiting for OCR: open to contributors
 - [FRESHNESS.md](FRESHNESS.md): how current each corpus is · [Monitoring](monitoring/): whether updates are running · [WATCHING.md](WATCHING.md): how each official source is watched for changes
-- [Performance](performance/): how fast the tools answer on your own clone, a one-time indicator · [Tests](tests/): what is checked, run with `python -m unittest discover -s tests`
+- [Performance](performance/): how fast the tools answer on your own clone, a one-time indicator. The tools search with a deliberately lightweight set of native `git` commands, which read a folder of up to about a million files within a call; past that (Germany's 6.1 million files, other repos of 5 million commits or more) a search answers with what it read in time and names the rest. For those, a search index built locally is by far the most effective: build one yourself (`search_index` in [MCP.md](MCP.md)), or wait for the improved self-hosting rollout, which will support one · [Tests](tests/): what is checked, run with `python -m unittest discover -s tests`
 - [Visualisations](visualisations/): charts and bridges across the world's law
 - [World courts](https://github.com/lexifina/world-courts#coverage): the world's courts, each at its seat, and how complete the list is
 - [Vulnerabilities](vulnerabilities/): mistakes in legislation as published
