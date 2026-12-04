@@ -8,6 +8,10 @@ Status words:
 - **Open:** found and reported, not yet fixed.
 - **Checked:** a test that passed.
 
+## 4 December 2026
+- **Fixed (the Philippines, `philippines/national/acts`), four Republic Acts missing (issue #36, reported by FDC-gabriel).** RA 7277 (Magna Carta for Disabled Persons), RA 8293 (Intellectual Property Code), RA 10963 (TRAIN Act) and RA 11765 (Financial Products and Services Consumer Protection Act) had no row in `data/laws.csv`, though acts amending two of them were in the record. Each is now in philippines-law from its Supreme Court E-Library page, with its in-force date in the `In-force:` trailer (philippines-law 666bdfa7f, pinned in 3782bde97). `find_provision` "Intellectual Property Code" (philippines) returns `ra/1998/8293/sec-001.md` first.
+- **Open (the Philippines).** 1,691 other Republic Act numbers up to 12322 are not in the record; each is being checked against the E-Library.
+
 ## 26 November 2026
 - **Fixed (Brazil, `brazil/national/acts`), the layout of 24 November.** brazil-law moved its federal acts from the root to `federal/<kind>/[<year>/]` (`codigo-civil/` is `federal/codigos-e-estatutos/codigo-civil/`) and added `tribunais/`, `estados/`, `reguladores/` and `federal/textos-originais/`. Brazilian citations ("art. 186 do CC", "art. 33 da Lei 11.343/2006") named the old folders and found nothing; they are now read through the corpus's `data/paths.json`. The STJ case-law overlays were built for the old paths, and `check_precedent` found no judgment for a moved article: an overlay is now read under every path a layout move gave the file (in any corpus with a layout move).
 - **Fixed (Brazil), its own court decisions.** The 4.8 million decisions under `tribunais/` (Kind: acordao, decisao) are court rulings, not acts: left out of lists and searches of law, credited as court rulings, and left out of `search_changes` unless kind "all" is asked.
