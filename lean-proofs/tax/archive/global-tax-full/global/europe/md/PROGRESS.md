@@ -19,3 +19,11 @@ The seven family files were rewritten by hand from the official texts, read on l
 * each family file ends its header with what changes on 1 January 2027 and by how much (not modelled: the model is 2025)
 * not regenerated: `../tools/specs/MD_*.py` still describe the earlier pass, and `results/check.json` is the harness
   output of 2026-11-21. `MdTax/` (the income-tax model) is untouched, so `VENDORED.sha256` holds.
+
+## 2026-12-04: known error in the income tax (global-law#27, demithras)
+
+demithras showed that this model's income tax (`MdTax/`) does not deduct the employee's 9 % health premium
+(Codul fiscal art. 35² (1)) before the art. 33 (1) test. With the premium deducted, the 360 000 lei test is met on
+wages up to 395 604 lei: 39 635 lei of tax at 395 604 lei and 43 200 lei at 395 605 lei, where this model puts the step
+at 360 000 lei of wages. `MdTax/` stays as vendored and the results here are left as they were. The current model,
+lexifina/lean-tax-models, deducts the premium and pins the step with two tests (22822559).
