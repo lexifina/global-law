@@ -1,35 +1,32 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-04T00:11:17Z",
+ "generated": "2026-12-04T00:18:42Z",
  "updates": "running",
- "last_pass": "2026-12-04T00:11:17Z",
+ "last_pass": "2026-12-04T00:18:42Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-04T00:11:17Z",
- "last_published": "2026-12-04T00:11:17Z",
+ "last_successful_pass": "2026-12-04T00:18:42Z",
+ "last_published": "2026-12-04T00:18:42Z",
  "published_last_24h": {
-  "commits": 251,
-  "corpora_moved": 1,
+  "commits": 252,
+  "corpora_moved": 2,
   "corpora_added": 0
  },
  "held_back": [
-  "belgium-law",
-  "central-african-republic-law",
-  "central-african-republic-law-caselaw",
   "chile-law-caselaw",
   "comoros-law",
   "comoros-mwali-law",
   "comoros-ndzuwani-law",
   "comoros-ngazidja-law",
-  "cote-divoire-law",
+  "cote-divoire-law-caselaw",
   "france-law",
   "germany-law",
-  "iran-law",
+  "iceland-law",
   "isle-of-man-law-caselaw",
   "israel-law",
   "italy-lombardy-law",
   "kiribati-law-caselaw",
+  "peru-law",
   "poland-sady-administracyjne-caselaw",
-  "puerto-rico-law-caselaw",
   "sao-tome-and-principe-law-caselaw",
   "united-states-california-constitution-law",
   "united-states-california-regulations-law",
@@ -62,21 +59,6 @@
  ],
  "holds": [
   {
-   "corpus": "belgium-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-04"
-  },
-  {
-   "corpus": "central-african-republic-law",
-   "reason": "not-fast-forward",
-   "since": "2026-12-04"
-  },
-  {
-   "corpus": "central-african-republic-law-caselaw",
-   "reason": "not-fast-forward",
-   "since": "2026-12-04"
-  },
-  {
    "corpus": "chile-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-04"
@@ -102,8 +84,8 @@
    "since": "2026-12-03"
   },
   {
-   "corpus": "cote-divoire-law",
-   "reason": "not-fast-forward",
+   "corpus": "cote-divoire-law-caselaw",
+   "reason": "check-running",
    "since": "2026-12-04"
   },
   {
@@ -117,7 +99,7 @@
    "since": "2026-12-03"
   },
   {
-   "corpus": "iran-law",
+   "corpus": "iceland-law",
    "reason": "not-fast-forward",
    "since": "2026-12-04"
   },
@@ -142,14 +124,14 @@
    "since": "2026-12-03"
   },
   {
+   "corpus": "peru-law",
+   "reason": "not-fast-forward",
+   "since": "2026-12-04"
+  },
+  {
    "corpus": "poland-sady-administracyjne-caselaw",
    "reason": "held-by-maintainers",
    "since": "2026-12-02"
-  },
-  {
-   "corpus": "puerto-rico-law-caselaw",
-   "reason": "not-fast-forward",
-   "since": "2026-12-04"
   },
   {
    "corpus": "sao-tome-and-principe-law-caselaw",
@@ -299,9 +281,9 @@
  ],
  "freshness": {
   "current": 503,
-  "pending-change": 49,
-  "stale": 446,
-  "unverified": 92,
+  "pending-change": 51,
+  "stale": 445,
+  "unverified": 91,
   "source-unavailable": 1
  },
  "official_sources_unavailable": [
