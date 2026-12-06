@@ -2865,10 +2865,10 @@ class TestCrossCountryCitations(unittest.TestCase):
         def paths(text):
             with mock.patch.object(self.m, 'citation_served', lambda c: False):
                 return [(h['country'], h['path']) for h in self.m.citations_in(text)]
-        self.assertEqual(paths('§§ 1293, 1295 ABGB'), [('at', 'austria/bund/acts/abgb/par-1293.md'),
-                                                         ('at', 'austria/bund/acts/abgb/par-1295.md')])
-        self.assertEqual(paths('§ 16 Abs 1 Z 3 MRG'), [('at', 'austria/bund/acts/mrg/par-0016.md')])
-        self.assertEqual(paths('§ 2 EStG 1988')[0], ('at', 'austria/bund/acts/estg-1988/par-0002.md'))
+        self.assertEqual(paths('§§ 1293, 1295 ABGB'), [('at', 'austria/bund/acts/bundesgesetze/1811/abgb/par-1293.md'),
+                                                         ('at', 'austria/bund/acts/bundesgesetze/1811/abgb/par-1295.md')])
+        self.assertEqual(paths('§ 16 Abs 1 Z 3 MRG'), [('at', 'austria/bund/acts/bundesgesetze/1981/mrg/par-0016.md')])
+        self.assertEqual(paths('§ 2 EStG 1988')[0], ('at', 'austria/bund/acts/bundesgesetze/1988/estg-1988/par-0002.md'))
         self.assertEqual(paths('§ 5 Bgld BauG'), [('at', 'austria/burgenland/acts/baug/par-0005.md')])
         self.assertNotIn('at', {c for c, _ in paths('§ 242 StPO')})
         self.assertNotIn('at', {c for c, _ in paths('Art. 106 Abs. 1 StGB')})

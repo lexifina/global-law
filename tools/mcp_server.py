@@ -11174,20 +11174,37 @@ def at_corpus() -> tuple[str, str | None]:
     return path, (corpus_head(path) or None) if served else None
 
 
+# austria-law sorted its acts into <kind>/<year>/<short name>/ on 2026-12-06 (its data/ordner.json and STRUCTURE.md);
+# a pin from before has each act at the top level under its short name. at_folder reads whichever the pin holds.
+AT_BVG_FOLDER, AT_DSG_FOLDER = 'bundesverfassungsgesetze/1930/b-vg', 'bundesgesetze/1999/dsg'
+
+
+@lru_cache(maxsize=4096)
+def at_folder(corpus: str, sha: str | None, folder: str) -> str:
+    """An act's folder as the pin read has it: the folder given, or its short name at the top level (the layout
+    before 2026-12-06) when only that is there; the folder given when nothing is read."""
+    names = _at_names(corpus, sha) if sha else frozenset()
+    old = folder.rsplit('/', 1)[-1]
+    if old == folder or not names or any(p.startswith(folder + '/') for p in names):
+        return folder
+    return old if any(p.startswith(old + '/') for p in names) else folder
+
+
 def at_bvg_paths(m) -> list[str]:
     n = re.match(r'(\d+)([a-z]?)', m.group('num'))
-    corpus, _ = at_corpus()
-    return [f'{corpus}/b-vg/art-{int(n.group(1)):03d}{n.group(2)}.md']
+    corpus, sha = at_corpus()
+    return [f'{corpus}/{at_folder(corpus, sha, AT_BVG_FOLDER)}/art-{int(n.group(1)):03d}{n.group(2)}.md']
 
 
 def at_dsg_paths(m) -> list[str]:
     corpus, sha = at_corpus()
+    folder = at_folder(corpus, sha, AT_DSG_FOLDER)
     n = re.match(r'(\d+)([a-z]?)', m.group('num'))
     want = f'par-{int(n.group(1)):04d}{n.group(2)}.md'
     for p in (names_of(corpus, sha) if sha else ()):
-        if p.startswith('dsg/') and p.endswith('/' + want):
+        if p.startswith(folder + '/') and p.endswith('/' + want):
             return [f'{corpus}/{p}']
-    return [f'{corpus}/dsg/{want}']
+    return [f'{corpus}/{folder}/{want}']
 
 
 @lru_cache(maxsize=1)
@@ -11255,6 +11272,7 @@ def at_para_paths(m) -> list[str]:
     served = any(c['path'] == corpus for c in law.manifest()['corpora']) and (ROOT / corpus / '.git').exists()
     sha = (corpus_head(corpus) or None) if served else None
     names = _at_names(corpus, sha) if sha else frozenset()
+    folder = at_folder(corpus, sha, folder)
     out = []
     for q, n, suf in re.findall(r'(' + _AT_QUAL + r')?\s*(\d+)\s?([a-z]?)\b', m.group('nums')):
         if q:
