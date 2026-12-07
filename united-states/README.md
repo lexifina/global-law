@@ -5,6 +5,19 @@
 
 216 repositories under this folder (1 legislation, whole country, 57 legislation, subdivisions, 2 regulations and guidance, 153 case law, 3 other records): see [REPOSITORIES.md](REPOSITORIES.md).
 
+## See also
+
+- [lean-us-law](https://github.com/lexifina/lean-us-law): US federal and state law in force, in Lean 4: every cross-reference proved against the official structure, the rules of each section, and the faults found in five families (reference, structure, text, logic, currency)
+- [lean-us-law: federal results](https://github.com/lexifina/lean-us-law/tree/main/results): every federal fault (US Code, CFR, Constitution and the statutes and instruments outside the Code), as CSV, JSON, Parquet, SQLite and Excel
+- [lean-us-law: state results](https://github.com/lexifina/lean-us-law/tree/main/results/states): the same, state by state, with one summary row per state
+- [lean-us-law: visualisations](https://github.com/lexifina/lean-us-law/tree/main/visualisations): charts of the corpus, the faults and where they came from
+- [lean-tax-models: United States](https://github.com/lexifina/lean-tax-models/tree/main/global/americas/us): US federal tax in Lean 4, one of 202 tax systems
+- [Formally detecting logical errors in US law](https://lexifina.com/blog/logical-errors-in-us-law)
+- [Git for the US Code](https://lexifina.com/blog/git-for-the-us-code)
+- [Formalizing the US tax code](https://lexifina.com/blog/formalizing-the-us-tax-code)
+- [Formalizing all US case law in Lean](https://lexifina.com/blog/formalizing-all-us-case-law-in-lean)
+- [Search US law](https://lexifina.com/law?country=united-states)
+
 ## Completeness of the whole country, checked 2026-11-13
 
 <picture>

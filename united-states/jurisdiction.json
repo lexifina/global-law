@@ -1155,5 +1155,52 @@
       "kind": "case law",
       "repo": "https://github.com/lexifina/united-states-wyoming-caselaw"
     }
+  ],
+  "see_also": [
+    {
+      "title": "lean-us-law",
+      "url": "https://github.com/lexifina/lean-us-law",
+      "note": "US federal and state law in force, in Lean 4: every cross-reference proved against the official structure, the rules of each section, and the faults found in five families (reference, structure, text, logic, currency)"
+    },
+    {
+      "title": "lean-us-law: federal results",
+      "url": "https://github.com/lexifina/lean-us-law/tree/main/results",
+      "note": "every federal fault (US Code, CFR, Constitution and the statutes and instruments outside the Code), as CSV, JSON, Parquet, SQLite and Excel"
+    },
+    {
+      "title": "lean-us-law: state results",
+      "url": "https://github.com/lexifina/lean-us-law/tree/main/results/states",
+      "note": "the same, state by state, with one summary row per state"
+    },
+    {
+      "title": "lean-us-law: visualisations",
+      "url": "https://github.com/lexifina/lean-us-law/tree/main/visualisations",
+      "note": "charts of the corpus, the faults and where they came from"
+    },
+    {
+      "title": "lean-tax-models: United States",
+      "url": "https://github.com/lexifina/lean-tax-models/tree/main/global/americas/us",
+      "note": "US federal tax in Lean 4, one of 202 tax systems"
+    },
+    {
+      "title": "Formally detecting logical errors in US law",
+      "url": "https://lexifina.com/blog/logical-errors-in-us-law"
+    },
+    {
+      "title": "Git for the US Code",
+      "url": "https://lexifina.com/blog/git-for-the-us-code"
+    },
+    {
+      "title": "Formalizing the US tax code",
+      "url": "https://lexifina.com/blog/formalizing-the-us-tax-code"
+    },
+    {
+      "title": "Formalizing all US case law in Lean",
+      "url": "https://lexifina.com/blog/formalizing-all-us-case-law-in-lean"
+    },
+    {
+      "title": "Search US law",
+      "url": "https://lexifina.com/law?country=united-states"
+    }
   ]
 }

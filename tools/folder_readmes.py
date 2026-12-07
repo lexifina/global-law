@@ -5,7 +5,8 @@
 
 Each page names every repository under its folder, grouped by kind (legislation of the whole country, of each
 subdivision, regulations and guidance, case law by court), with what the corpus says it covers, the kind of history it
-holds, how far its record runs, the freshness monitor's status and a link to the repository's current main. Where
+holds, how far its record runs, the freshness monitor's status and a link to the repository's current main. A folder's
+jurisdiction.json may list "see_also" links (title, url, note), shown under the opening line. Where
 data/completeness.json has an independent check of the country, the page opens with it. Standard library only; reads
 manifest.json, data/freshness.tsv, data/completeness.json and each folder's jurisdiction.json. tools/describe.py
 runs it after rewriting those files, so the pages follow every move of the pins.
@@ -217,6 +218,9 @@ def page(folder: str, body: dict, corpora: dict[str, dict], fresh: dict, complet
         out += [f'{len(mine)} repositories under this folder ({counts}): see [REPOSITORIES.md](REPOSITORIES.md).', '']
     else:
         out += ['No repository under this folder yet: see SOURCES.md for the official sources and why nothing is built.', '']
+    if body.get('see_also'):
+        out += ['## See also', ''] + [f"- [{x['title']}]({x['url']})" + (f": {x['note']}" if x.get('note') else '')
+                                      for x in body['see_also']] + ['']
     if depth == 0 and folder in complete:
         out += completeness_block(folder, complete[folder])
     if not repos_out:
