@@ -6,8 +6,11 @@
 Each page names every repository under its folder, grouped by kind (legislation of the whole country, of each
 subdivision, regulations and guidance, case law by court), with what the corpus says it covers, the kind of history it
 holds, how far its record runs, the freshness monitor's status and a link to the repository's current main. A folder's
-jurisdiction.json may list "see_also" links (title, url, note), shown under the opening line. Where
-data/completeness.json has an independent check of the country, the page opens with it. Standard library only; reads
+jurisdiction.json may list "see_also" links (title, url, note), shown under the opening line, and "planned"
+repositories (heading, intro, rows of path, repo, holds, now, source, and notes), shown after the repositories it
+holds. Where data/completeness.json has an independent check of the country, the page opens with it; its
+"case_law_detail" (cell, checked, rows of measure, held, total, share, and a note) replaces the case-law cell and adds
+a table of what the case law is measured against. Standard library only; reads
 manifest.json, data/freshness.tsv, data/completeness.json and each folder's jurisdiction.json. tools/describe.py
 runs it after rewriting those files, so the pages follow every move of the pins.
 """
@@ -152,13 +155,15 @@ def completeness_block(name: str, c: dict) -> list[str]:
             return f'{pct(value)} (estimate, {e.get("confidence", "")} confidence{rng})'
         return pct(value)
     regions = 'not applicable' if c.get('regions_not_applicable') else shown('subnational_pct', s.get('subnational_pct'))
-    return [
+    detail = c.get('case_law_detail') or {}
+    case_law = cell(detail['cell']) if detail.get('cell') else shown('case_law_pct', s.get('case_law_pct'))
+    out = [
         f'## Completeness, checked against the official sources ({c.get("verified_on", "")})',
         '',
         '| Constitution | Main codes | National law | Law-making regions | Case law |',
         '| --- | --- | --- | --- | --- |',
         f'| {"held" if s.get("constitution") else "not held"} | {shown("codes_pct", s.get("codes_pct"))} | '
-        f'{shown("national_primary_pct", s.get("national_primary_pct"))} | {regions} | {shown("case_law_pct", s.get("case_law_pct"))} |',
+        f'{shown("national_primary_pct", s.get("national_primary_pct"))} | {regions} | {case_law} |',
         '',
         f'{cell(c.get("verdict", ""))}',
         '',
@@ -166,6 +171,26 @@ def completeness_block(name: str, c: dict) -> list[str]:
         '[data/completeness.json](' + '../' * name.count('/') + '../data/completeness.json).',
         '',
     ]
+    if detail.get('rows'):
+        out += [f'### Case law, by what it is measured against (checked {detail.get("checked", "")})', '',
+                '| Measured against | Held, full text | Total | Share |', '| --- | ---: | ---: | ---: |']
+        out += [f'| {cell(r["measure"])} | {cell(r["held"])} | {cell(r["total"])} | {cell(r["share"])} |' for r in detail['rows']]
+        out += [''] + ([cell(detail['note']), ''] if detail.get('note') else [])
+    return out
+
+
+def planned_block(planned: dict) -> list[str]:
+    """Repositories a folder will hold, from its jurisdiction.json "planned": none of them exists yet."""
+    out = [f'## {planned.get("heading") or "Planned repositories"}', '']
+    if planned.get('intro'):
+        out += [cell(planned['intro']), '']
+    out += ['| Corpus (planned) | Repository (planned) | Will hold | Now | Source |', '| --- | --- | --- | --- | --- |']
+    out += [f'| `{cell(r["path"])}` | `{cell(r["repo"])}` | {cell(r.get("holds"))} | {cell(r.get("now"))} | {cell(r.get("source"))} |'
+            for r in planned.get('rows', [])]
+    out.append('')
+    for n in planned.get('notes', []):
+        out += [f'- {cell(n)}']
+    return out + ([''] if planned.get('notes') else [])
 
 
 LINK_OUT = 12  # more repositories (or jurisdictions) than this: the list is its own linked page
@@ -225,6 +250,8 @@ def page(folder: str, body: dict, corpora: dict[str, dict], fresh: dict, complet
         out += completeness_block(folder, complete[folder])
     if not repos_out:
         out += repo_tables(folder, groups, corpora, fresh)
+    if body.get('planned'):
+        out += planned_block(body['planned'])
     jl = []
     for j in subs:
         n = sum(1 for p in corpora if p.startswith(j + '/'))

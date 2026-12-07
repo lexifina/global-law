@@ -20,5 +20,58 @@
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/romania-law"
     }
-  ]
+  ],
+  "planned": {
+    "heading": "Case law: planned repositories",
+    "intro": "Romania's case law is held inside romania-law for now (`jurisprudenta/`, `instante/`, `cnsc/`). The plan is to give it repositories of its own, laid out like global-law's other case law: one per top court, and one per court-of-appeal district for the courts below them, as for Poland's and the Netherlands' lower courts. None of these exists yet.",
+    "rows": [
+      {
+        "path": "romania/national/ccr/caselaw",
+        "repo": "lexifina/romania-ccr-caselaw",
+        "holds": "Curtea Constituțională: every decision, full text",
+        "now": "23,509 of about 25,400 in romania-law; 2025 and 2026 incomplete",
+        "source": "Monitorul Oficial, via legislatie.just.ro"
+      },
+      {
+        "path": "romania/national/iccj/caselaw",
+        "repo": "lexifina/romania-iccj-caselaw",
+        "holds": "Înalta Curte de Casație și Justiție: rulings on points of law (RIL, HP), then its other judgments",
+        "now": "2,019 RIL and HP rulings in romania-law; none of its other judgments",
+        "source": "Monitorul Oficial, via legislatie.just.ro; for other judgments, a source still to be confirmed"
+      },
+      {
+        "path": "romania/national/instante-<district>/caselaw",
+        "repo": "lexifina/romania-instante-<district>-caselaw",
+        "holds": "One repository for each of the 15 courts of appeal, with the tribunals and judecătorii of its district: Alba Iulia, Bacău, Brașov, București, Cluj, Constanța, Craiova, Galați, Iași, Oradea, Pitești, Ploiești, Suceava, Târgu Mureș, Timișoara",
+        "now": "530 decisions in romania-law, 163 with full text, of 26 to 35 million",
+        "source": "ReJust (CSM), anonymised; its terms are checked before any fetch"
+      },
+      {
+        "path": "romania/national/cnsc/caselaw",
+        "repo": "lexifina/romania-cnsc-caselaw",
+        "holds": "Consiliul Național de Soluționare a Contestațiilor: public procurement decisions (as Poland's KIO is held)",
+        "now": "9,230 in romania-law",
+        "source": "CNSC's own site"
+      },
+      {
+        "path": "european-union/union/cjeu/caselaw",
+        "repo": "lexifina/european-union-cjeu-caselaw",
+        "holds": "Court of Justice of the EU: its decisions, one repository for every member state",
+        "now": "568 concerning Romania in romania-law: the operative part, or metadata only",
+        "source": "EU Publications Office (CELLAR)"
+      },
+      {
+        "path": "council-of-europe/echr/caselaw",
+        "repo": "lexifina/echr-caselaw",
+        "holds": "European Court of Human Rights: its judgments, one repository for every member state of the Council of Europe",
+        "now": "1,605 against Romania in romania-law, 320 with full text",
+        "source": "HUDOC; Romanian translations in the Monitorul Oficial"
+      }
+    ],
+    "notes": [
+      "One repository per court-of-appeal district, not per court level: first instance, apel and most recurs stay within one district, so each case's history sits in one repository; and the first-instance courts alone would hold most of the 26 to 35 million judgments, far past the million files the tools read in one call.",
+      "Inside each: one file and one commit per decision, dated the day it was decided, in `<court>/<year>/<month>/` folders of at most 500 entries.",
+      "romania-law keeps what ties rulings to the law: the Constitutional Court's findings applied to the text, `data/decisions.csv`, `data/rulings-by-provision.json` and `data/court-notes.csv`."
+    ]
+  }
 }

@@ -768,12 +768,50 @@
       "scores": {
         "national_primary_pct": 100,
         "subnational_pct": null,
-        "case_law_pct": 75,
+        "case_law_pct": 0.1,
         "constitution": true,
         "codes_pct": 100
       },
       "regions_not_applicable": true,
-      "estimates": {}
+      "estimates": {
+        "case_law_pct": {
+          "confidence": "medium",
+          "range": [
+            0.07,
+            0.1
+          ],
+          "method": "26,011 decisions with full text in romania-law (checked 2026-12-07) against 26 to 35 million judgments: over 26 million decisions in the national jurisprudence database (CSM, 2021) and about 2.5 million cases resolved a year since (CSM, 2024)."
+        }
+      },
+      "case_law_detail": {
+        "cell": "under 0.1% of all judgments; about 93% of binding decisions",
+        "checked": "2026-12-07",
+        "rows": [
+          {
+            "measure": "Binding decisions: the Constitutional Court's, and the High Court's rulings on points of law (RIL, HP)",
+            "held": "25,528",
+            "total": "about 27,500",
+            "share": "about 93%"
+          },
+          {
+            "measure": "The same, with ECHR judgments against Romania and CJEU decisions concerning it",
+            "held": "25,848",
+            "total": "about 30,000",
+            "share": "about 86%"
+          },
+          {
+            "measure": "Every judgment of a Romanian court",
+            "held": "26,011",
+            "total": "26 to 35 million",
+            "share": "under 0.1%"
+          }
+        ],
+        "note": "romania-law lists 28,231 court decisions; 2,220 of them have no full text (1,285 ECHR and 367 lower-court entries are metadata only, and its 568 CJEU entries hold at most the operative part). It holds none of the High Court's other judgments. Totals: the Constitutional Court's highest decision number in each year, 1992 to 2026 (2025 and 2026 are the largest gaps); the official counts in romania-law's PLAN.md for RIL and HP (2,119), ECHR (1,942) and CJEU (574); and, for all judgments, the over 26 million decisions in the national jurisprudence database (CSM, 2021) plus about 2.5 million cases resolved each year since.",
+        "sources": [
+          "https://agerpres.ro/justitie/2021/11/26/csm-aplicatie-gratuita-pentru-acces-mai-facil-la-hotararile-instantelor-de-judecata--822408",
+          "https://informat.ro/en/current-affairs/scm-over-24-million-cases-resolved-in-2024-70778"
+        ]
+      }
     },
     "russia": {
       "verified_on": "2026-11-12",
