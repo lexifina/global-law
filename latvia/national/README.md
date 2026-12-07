@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Latvia](../) / Latvia: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [latvia-law](https://github.com/lexifina/latvia-law/tree/main) | 4 acts, 152 dated versions from 1922-11-07 to 2026-10-15 | in-force | 2026-10-29 | current |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [latvia-law-caselaw](https://github.com/lexifina/latvia-law-caselaw/tree/main) | 5,185 decisions of the Satversmes tiesa, the Augstākā tiesa and the appellate courts, one file and one commit each, dated the day given | in-force | – | – |

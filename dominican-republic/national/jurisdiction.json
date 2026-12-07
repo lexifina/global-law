@@ -5,7 +5,8 @@
   "path": "dominican-republic/national",
   "jurisdictions": [],
   "corpora": [
-    "dominican-republic/national/acts"
+    "dominican-republic/national/acts",
+    "dominican-republic/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "dominican-republic/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/dominican-republic-law"
+    },
+    {
+      "path": "dominican-republic/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/dominican-republic-law-caselaw"
     }
   ]
 }

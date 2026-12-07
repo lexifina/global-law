@@ -11,6 +11,7 @@
   ],
   "corpora": [],
   "histories": [
+    "in-force",
     "replayed"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/denmark",
@@ -19,6 +20,11 @@
       "path": "denmark/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/denmark-law"
+    },
+    {
+      "path": "denmark/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/denmark-law-caselaw"
     }
   ]
 }

@@ -5,7 +5,8 @@
   "path": "peru/national",
   "jurisdictions": [],
   "corpora": [
-    "peru/national/acts"
+    "peru/national/acts",
+    "peru/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "peru/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/peru-law"
+    },
+    {
+      "path": "peru/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/peru-law-caselaw"
     }
   ]
 }

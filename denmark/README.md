@@ -3,7 +3,7 @@
 
 [global-law](../) / Denmark
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,6 +21,12 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [denmark-law](https://github.com/lexifina/denmark-law/tree/main) | from 1953-06-05 | replayed | 2026-05-20 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [denmark-law-caselaw](https://github.com/lexifina/denmark-law-caselaw/tree/main) | 2,443 cases of the Danish courts from Domsdatabasen, one file and one commit each, dated the day decided | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Denmark: national law](national/) (1 repository)
+- [Denmark: national law](national/) (2 repositories)

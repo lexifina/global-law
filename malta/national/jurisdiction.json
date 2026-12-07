@@ -5,7 +5,8 @@
   "path": "malta/national",
   "jurisdictions": [],
   "corpora": [
-    "malta/national/acts"
+    "malta/national/acts",
+    "malta/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "malta/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/malta-law"
+    },
+    {
+      "path": "malta/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/malta-law-caselaw"
     }
   ]
 }

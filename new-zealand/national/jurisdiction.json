@@ -5,7 +5,8 @@
   "path": "new-zealand/national",
   "jurisdictions": [],
   "corpora": [
-    "new-zealand/national/acts"
+    "new-zealand/national/acts",
+    "new-zealand/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "new-zealand/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/new-zealand-law"
+    },
+    {
+      "path": "new-zealand/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/new-zealand-law-caselaw"
     }
   ]
 }

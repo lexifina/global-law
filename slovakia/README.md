@@ -3,7 +3,7 @@
 
 [global-law](../) / Slovakia
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,6 +21,12 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [slovakia-law](https://github.com/lexifina/slovakia-law/tree/main) | from 1992-10-01 | in-force | 2026-11-02 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [slovakia-law-caselaw](https://github.com/lexifina/slovakia-law-caselaw/tree/main) | 1,949 decisions of the Slovak courts from the Ministry of Justice portal, one file and one commit each, dated the day issued | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Slovakia: national law](national/) (1 repository)
+- [Slovakia: national law](national/) (2 repositories)

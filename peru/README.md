@@ -3,9 +3,9 @@
 
 [global-law](../) / Peru
 
-27 repositories under this folder (1 legislation, whole country, 26 legislation, subdivisions): see [REPOSITORIES.md](REPOSITORIES.md).
+28 repositories under this folder (1 legislation, whole country, 26 legislation, subdivisions, 1 case law): see [REPOSITORIES.md](REPOSITORIES.md).
 
 ## More
 
-- [REPOSITORIES.md](REPOSITORIES.md): all 27 repositories by kind (1 legislation, whole country, 26 legislation, subdivisions), with coverage, history, how far each record runs, freshness and a link to its `main`
+- [REPOSITORIES.md](REPOSITORIES.md): all 28 repositories by kind (1 legislation, whole country, 26 legislation, subdivisions, 1 case law), with coverage, history, how far each record runs, freshness and a link to its `main`
 - [JURISDICTIONS.md](JURISDICTIONS.md): the 27 jurisdictions in this folder, each with its own page

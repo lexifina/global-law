@@ -6,7 +6,8 @@
   "path": "bhutan/national",
   "jurisdictions": [],
   "corpora": [
-    "bhutan/national/acts"
+    "bhutan/national/acts",
+    "bhutan/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "bhutan/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/bhutan-law"
+    },
+    {
+      "path": "bhutan/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/bhutan-law-caselaw"
     }
   ]
 }

@@ -3,7 +3,7 @@
 
 [global-law](../) / Chile
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [chile-law](https://github.com/lexifina/chile-law/tree/main) | 382 acts, 3388 dated versions from 1875-03-01 to 2026-11-01 | in-force | 2026-11-02 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [chile-law-caselaw](https://github.com/lexifina/chile-law-caselaw/tree/main) | 14,883 decisions of Chilean courts (Tribunal Constitucional, TDLC, Tribunales Ambientales, Corte Suprema rulings they publish), one file and one commit each, dated the day decided | – | – | – |
+
 ## Jurisdictions in this folder
 
-- [Chile: national law](national/) (1 repository)
+- [Chile: national law](national/) (2 repositories)

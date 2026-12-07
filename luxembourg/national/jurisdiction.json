@@ -5,7 +5,8 @@
   "path": "luxembourg/national",
   "jurisdictions": [],
   "corpora": [
-    "luxembourg/national/acts"
+    "luxembourg/national/acts",
+    "luxembourg/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "luxembourg/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/luxembourg-law"
+    },
+    {
+      "path": "luxembourg/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/luxembourg-law-caselaw"
     }
   ]
 }

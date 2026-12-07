@@ -24,7 +24,7 @@ The 27 jurisdictions in this folder. Back to [Peru](README.md).
 - [Loreto](loreto/) (1 repository)
 - [Madre de Dios](madre-de-dios/) (1 repository)
 - [Moquegua](moquegua/) (1 repository)
-- [Peru: national law](national/) (1 repository)
+- [Peru: national law](national/) (2 repositories)
 - [Pasco](pasco/) (1 repository)
 - [Piura](piura/) (1 repository)
 - [Puno](puno/) (1 repository)

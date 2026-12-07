@@ -5,7 +5,8 @@
   "path": "kyrgyzstan/national",
   "jurisdictions": [],
   "corpora": [
-    "kyrgyzstan/national/acts"
+    "kyrgyzstan/national/acts",
+    "kyrgyzstan/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "kyrgyzstan/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/kyrgyzstan-law"
+    },
+    {
+      "path": "kyrgyzstan/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/kyrgyzstan-law-caselaw"
     }
   ]
 }

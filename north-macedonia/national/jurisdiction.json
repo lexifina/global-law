@@ -5,7 +5,8 @@
   "path": "north-macedonia/national",
   "jurisdictions": [],
   "corpora": [
-    "north-macedonia/national/acts"
+    "north-macedonia/national/acts",
+    "north-macedonia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "north-macedonia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/north-macedonia-law"
+    },
+    {
+      "path": "north-macedonia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/north-macedonia-law-caselaw"
     }
   ]
 }

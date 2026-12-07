@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Rwanda](../) / Rwanda: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [rwanda-law](https://github.com/lexifina/rwanda-law/tree/main) | from 2015-12-24 | replayed | 2026-11-13 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [rwanda-law-caselaw](https://github.com/lexifina/rwanda-law-caselaw/tree/main) | 32 decisions of the Supreme Court, Court of Appeal, High Court, Commercial High Court and other courts of Rwanda and of the ICTR, as published on amategeko.gov.rw, one file and one commit each, dated the day of the decision | in-force | – | – |

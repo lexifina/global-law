@@ -3,7 +3,7 @@
 
 [global-law](../) / Ecuador
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [ecuador-law](https://github.com/lexifina/ecuador-law/tree/main) | 8 acts, 85 dated versions from 2005-06-24 to 2026-08-07 | in-force | 2026-11-01 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [ecuador-law-caselaw](https://github.com/lexifina/ecuador-law-caselaw/tree/main) | – | – | – | – |
+
 ## Jurisdictions in this folder
 
-- [Ecuador: national law](national/) (1 repository)
+- [Ecuador: national law](national/) (2 repositories)

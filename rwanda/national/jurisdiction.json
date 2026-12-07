@@ -5,9 +5,11 @@
   "path": "rwanda/national",
   "jurisdictions": [],
   "corpora": [
-    "rwanda/national/acts"
+    "rwanda/national/acts",
+    "rwanda/national/caselaw"
   ],
   "histories": [
+    "in-force",
     "replayed"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/rwanda/national",
@@ -16,6 +18,11 @@
       "path": "rwanda/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/rwanda-law"
+    },
+    {
+      "path": "rwanda/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/rwanda-law-caselaw"
     }
   ]
 }

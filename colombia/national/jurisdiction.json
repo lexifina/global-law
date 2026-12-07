@@ -5,7 +5,8 @@
   "path": "colombia/national",
   "jurisdictions": [],
   "corpora": [
-    "colombia/national/acts"
+    "colombia/national/acts",
+    "colombia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "colombia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/colombia-law"
+    },
+    {
+      "path": "colombia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/colombia-law-caselaw"
     }
   ]
 }

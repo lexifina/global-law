@@ -3,7 +3,7 @@
 
 [global-law](../) / Malta
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,6 +21,12 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [malta-law](https://github.com/lexifina/malta-law/tree/main) | from 1834-06-28 | in-force | 2026-10-06 | pending-change |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [malta-law-caselaw](https://github.com/lexifina/malta-law-caselaw/tree/main) | 877 judgments of the Courts of Malta, one file and one commit each, dated the decision day | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Malta: national law](national/) (1 repository)
+- [Malta: national law](national/) (2 repositories)

@@ -3,7 +3,7 @@
 
 [global-law](../) / Kazakhstan
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [kazakhstan-law](https://github.com/lexifina/kazakhstan-law/tree/main) | 7 acts, 7 dated versions from 2026-07-01 to 2026-09-09; current text only, as the publisher gave it | current-only | 2026-10-21 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [kazakhstan-law-caselaw](https://github.com/lexifina/kazakhstan-law-caselaw/tree/main) | 663 resolutions of the Constitutional Court (formerly Constitutional Council) and normative resolutions of the Supreme Court, one file each, one commit per edition, dated the day adopted or the day an amendment took effect | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [Kazakhstan](national/) (1 repository)
+- [Kazakhstan](national/) (2 repositories)

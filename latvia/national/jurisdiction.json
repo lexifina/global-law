@@ -5,7 +5,8 @@
   "path": "latvia/national",
   "jurisdictions": [],
   "corpora": [
-    "latvia/national/acts"
+    "latvia/national/acts",
+    "latvia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "latvia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/latvia-law"
+    },
+    {
+      "path": "latvia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/latvia-law-caselaw"
     }
   ]
 }

@@ -5,7 +5,8 @@
   "path": "armenia/national",
   "jurisdictions": [],
   "corpora": [
-    "armenia/national/acts"
+    "armenia/national/acts",
+    "armenia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "armenia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/armenia-law"
+    },
+    {
+      "path": "armenia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/armenia-law-caselaw"
     }
   ]
 }

@@ -3,10 +3,16 @@
 
 [global-law](../../) / [New Zealand](../) / New Zealand: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [new-zealand-law](https://github.com/lexifina/new-zealand-law/tree/main) | 14478 acts, 27538 dated versions from 1841-06-23 to 2026-10-01 | in-force | 2026-10-29 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [new-zealand-law-caselaw](https://github.com/lexifina/new-zealand-law-caselaw/tree/main) | 2,423 judgments of the Supreme Court, Court of Appeal and High Court of New Zealand, one file and one commit each, dated the day of judgment | in-force | – | – |

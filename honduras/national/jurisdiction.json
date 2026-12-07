@@ -6,7 +6,8 @@
   "path": "honduras/national",
   "jurisdictions": [],
   "corpora": [
-    "honduras/national/acts"
+    "honduras/national/acts",
+    "honduras/national/caselaw"
   ],
   "histories": [
     "current-only"
@@ -17,6 +18,11 @@
       "path": "honduras/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/honduras-law"
+    },
+    {
+      "path": "honduras/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/honduras-law-caselaw"
     }
   ]
 }

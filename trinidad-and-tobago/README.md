@@ -3,7 +3,7 @@
 
 [global-law](../) / Trinidad and Tobago
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [trinidad-and-tobago-law](https://github.com/lexifina/trinidad-and-tobago-law/tree/main) | Laws of Trinidad and Tobago (Chapters, their subsidiary legislation, and Acts not yet given a Chapter) | in-force | 2026-04-23 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [trinidad-and-tobago-law-caselaw](https://github.com/lexifina/trinidad-and-tobago-law-caselaw/tree/main) | 3,164 judgments of the Court of Appeal, the High Court and the Privy Council (appeals from Trinidad and Tobago), one file and one commit each, dated the day delivered | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [National](national/) (1 repository)
+- [National](national/) (2 repositories)

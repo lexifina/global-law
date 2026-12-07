@@ -5,7 +5,8 @@
   "path": "bolivia/national",
   "jurisdictions": [],
   "corpora": [
-    "bolivia/national/acts"
+    "bolivia/national/acts",
+    "bolivia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "bolivia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/bolivia-law"
+    },
+    {
+      "path": "bolivia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/bolivia-law-caselaw"
     }
   ]
 }

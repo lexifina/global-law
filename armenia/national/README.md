@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Armenia](../) / Armenia: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [armenia-law](https://github.com/lexifina/armenia-law/tree/main) | from 1961-03-07 | in-force | 2026-10-24 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [armenia-law-caselaw](https://github.com/lexifina/armenia-law-caselaw/tree/main) | 7,242 decisions of the Court of Cassation and the Constitutional Court of Armenia, one file and one commit each, dated the day adopted | in-force | – | – |

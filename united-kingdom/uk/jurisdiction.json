@@ -6,6 +6,7 @@
   "path": "united-kingdom/uk",
   "jurisdictions": [],
   "corpora": [
+    "united-kingdom/uk/caselaw",
     "united-kingdom/uk/legislation"
   ],
   "histories": [
@@ -13,6 +14,11 @@
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/united-kingdom/uk",
   "repos": [
+    {
+      "path": "united-kingdom/uk/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/united-kingdom-law-caselaw"
+    },
     {
       "path": "united-kingdom/uk/legislation",
       "kind": "legislation, whole country",

@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Colombia](../) / Colombia: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [colombia-law](https://github.com/lexifina/colombia-law/tree/main) | 2392 acts, 4936 dated versions from 1873-05-26 to 2026-10-01 | in-force | 2026-11-02 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [colombia-law-caselaw](https://github.com/lexifina/colombia-law-caselaw/tree/main) | 15,613 sentencias of the Corte Constitucional and 2,940 Consejo de Estado providencias, one file and one commit each, dated the day decided | in-force | – | – |

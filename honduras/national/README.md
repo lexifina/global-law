@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Honduras](../) / Honduras
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [honduras-law](https://github.com/lexifina/honduras-law/tree/main) | 20 acts, 20 dated versions from 2015-03-02 to 2026-09-29; current text only, as the publisher gave it | current-only | 2026-11-06 | pending-change |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [honduras-law-caselaw](https://github.com/lexifina/honduras-law-caselaw/tree/main) | – | – | – | – |

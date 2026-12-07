@@ -4,7 +4,8 @@
   "path": "trinidad-and-tobago/national",
   "jurisdictions": [],
   "corpora": [
-    "trinidad-and-tobago/national/acts"
+    "trinidad-and-tobago/national/acts",
+    "trinidad-and-tobago/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -15,6 +16,11 @@
       "path": "trinidad-and-tobago/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/trinidad-and-tobago-law"
+    },
+    {
+      "path": "trinidad-and-tobago/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/trinidad-and-tobago-law-caselaw"
     }
   ]
 }

@@ -5,7 +5,8 @@
   "path": "slovakia/national",
   "jurisdictions": [],
   "corpora": [
-    "slovakia/national/acts"
+    "slovakia/national/acts",
+    "slovakia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "slovakia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/slovakia-law"
+    },
+    {
+      "path": "slovakia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/slovakia-law-caselaw"
     }
   ]
 }

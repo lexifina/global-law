@@ -5,7 +5,8 @@
   "path": "liechtenstein/national",
   "jurisdictions": [],
   "corpora": [
-    "liechtenstein/national/acts"
+    "liechtenstein/national/acts",
+    "liechtenstein/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "liechtenstein/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/liechtenstein-law"
+    },
+    {
+      "path": "liechtenstein/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/liechtenstein-law-caselaw"
     }
   ]
 }

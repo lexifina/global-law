@@ -5,7 +5,8 @@
   "path": "slovenia/national",
   "jurisdictions": [],
   "corpora": [
-    "slovenia/national/acts"
+    "slovenia/national/acts",
+    "slovenia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "slovenia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/slovenia-law"
+    },
+    {
+      "path": "slovenia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/slovenia-law-caselaw"
     }
   ]
 }

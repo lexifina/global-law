@@ -3,7 +3,7 @@
 
 [global-law](../) / United Kingdom
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,6 +21,12 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `uk/legislation` | [united-kingdom-law](https://github.com/lexifina/united-kingdom-law/tree/main) | from 2014-03-13 | in-force | 2026-11-03 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `uk/caselaw` | [united-kingdom-law-caselaw](https://github.com/lexifina/united-kingdom-law-caselaw/tree/main) | 3,649 judgments of UK courts published under the Open Government Licence (UK Supreme Court, Privy Council, judiciary.uk), one file and one commit each, dated the judgment day | in-force | – | – |
+
 ## Jurisdictions in this folder
 
-- [UK Parliament and UK ministers](uk/) (1 repository)
+- [UK Parliament and UK ministers](uk/) (2 repositories)
