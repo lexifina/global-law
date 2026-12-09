@@ -1,5 +1,3 @@
-https://github.com/user-attachments/assets/6f43621b-a186-4e16-9144-6946de279a03
-
 <p>Mistakes in the law itself, from a reference to a section that no longer exists to a loophole nobody intended. This page is a directory: the explorers, the data and the proofs are linked below.</p>
 
 <h2>Explore the errors</h2>
