@@ -5,7 +5,9 @@ from __future__ import annotations
 import json, re, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ingest"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import FINDINGS, CORPUS, FLAGS, pins, lower_priority
+from de_refs import names_other_act, section_above, sentence_start
 
 C = [c for c in pins()["corpora"] if c["repo"] == "germany-law"][0]
 GIT = CORPUS / "germany-law.git"
@@ -32,7 +34,7 @@ def main() -> None:
         if not x:
             continue
         sha, path = x.split(" ", 1)
-        m = re.match(r"([^/]+)/(\d{4}[a-z]*)\.md$", path)
+        m = re.match(r"(?:bund/gesetze/)?[^/]+/\d{4}[a-z]*\.md$", path)
         if m:
             files[path] = sha
     shas = list(files.values())
@@ -43,29 +45,35 @@ def main() -> None:
     paras = {path: {a or b for a, b in PARA.findall(t)} for path, t in text.items()}
     out = []
     for path, t in text.items():
-        law = path.split("/")[0]
+        law = path.rsplit("/", 1)[0]
         own = paras[path]
-        for line in t.splitlines():
+        lines = t.splitlines()
+        for n, line in enumerate(lines):
             if NOTE.search(line) or line.startswith("#") or "|" in line:
                 continue
             for m in REF_SEC.finditer(line):
                 tail = line[m.end(): m.end() + 80]
                 clause = re.split(r"[;.]|§", line[m.end():] + ";", 1)[0]
-                if EXT.match(tail) or LAWNAME.search(clause):
+                if EXT.match(tail) or LAWNAME.search(clause) or names_other_act(line, m.end()):
                     continue
                 tp = f"{law}/{key(m.group(1))}.md"
                 if tp in paras and paras[tp] and m.group(2) not in paras[tp]:
                     out.append({"path": path, "ref": m.group(0), "target": tp, "target_paras": sorted(paras[tp]), "line": line.strip()[:600]})
             for m in REF_OWN.finditer(line):
+                if sec := section_above(lines, n, m.start()):   # "e) Absatz 3" under "3. entgegen § 17"
+                    tp = f"{law}/{key(sec)}.md"
+                    if tp in paras and paras[tp] and m.group(1) not in paras[tp] and not names_other_act(line, m.end()):
+                        out.append({"path": path, "ref": f"§ {sec} {m.group(0)}", "target": tp, "target_paras": sorted(paras[tp]), "line": line.strip()[:600]})
+                    continue
                 pre = line[max(0, m.start() - 14): m.start()]
-                sent_start = max(line.rfind(". ", 0, m.start()), line.rfind("; ", 0, m.start()))
+                sent_start = sentence_start(line, m.start())   # "Abs. 4" does not end a sentence
                 clause = re.split(r"[;]|\.\s", line[m.end():] + ";", 1)[0]
                 if "§" in line[sent_start + 1: m.start()] or LAWNAME.search(clause) or LAWNAME.search(line[sent_start + 1: m.start()]):
                     continue
                 if "§" in pre or re.search(r"(Artikel|Art\.)\s*\d+\s*$", pre):
                     continue
                 tail = line[m.end(): m.end() + 80]
-                if EXT.match(tail) or re.match(r"\s*(?:Satz\s+\d+\s*)?(?:des|der)\s", tail):
+                if EXT.match(tail) or re.match(r"\s*(?:Satz\s+\d+\s*)?(?:des|der)\s", tail) or names_other_act(line, m.end()):
                     continue
                 if own and len(own) >= 2 and m.group(1) not in own:
                     out.append({"path": path, "ref": m.group(0), "target": path, "target_paras": sorted(own), "line": line.strip()[:600]})
