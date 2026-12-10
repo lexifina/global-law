@@ -399,9 +399,9 @@ history queries about threefold (`git submodule foreach --quiet 'git commit-grap
 
 ### Does opening the clone start a program?
 
-It can, by design. The clone carries project settings for Claude Code (`.mcp.json`, approved by
+It can, by design. The clone carries project settings for an AI model (`.mcp.json`, approved by
 `.claude/settings.json`), Cursor (`.cursor/mcp.json`), VS Code (`.vscode/mcp.json`) and Codex (`.codex/config.toml`)
-that start this repository's MCP server, `tools/mcp.sh`, which runs `tools/mcp_server.py` with Python. Claude Code and
+that start this repository's MCP server, `tools/mcp.sh`, which runs `tools/mcp_server.py` with Python. An AI model and
 Codex read these settings only once you trust the folder; VS Code waits for you to start the server; Cursor may list
 it as off until you turn it on.
 
@@ -417,7 +417,7 @@ four settings files from your clone.
 
 ### Was this built with AI?
 
-Yes. Most of the code was written by Claude Code, one session per country or group of countries. Each session read
+Yes. Most of the code was written by an AI model, one session per country or group of countries. Each session read
 the publisher's site or API, its robots.txt and terms of use, and wrote the scripts that download each version and
 write the history. Lexifina set the goals, chose the sources and made the design decisions. That is why the checks
 above exist, and why every answer the tools give is traced to a commit you can inspect.

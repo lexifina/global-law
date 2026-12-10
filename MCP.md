@@ -8,7 +8,7 @@ and git, reads the repository and changes nothing.
 
 - [Hosted: nothing to download](#hosted-nothing-to-download)
   - [Install on each client](#install-on-each-client)
-    - [Claude Code](#claude-code)
+    - [an AI model](#claude-code)
     - [Codex](#codex)
     - [Cursor](#cursor)
     - [VS Code](#vs-code)
@@ -46,7 +46,7 @@ changes, check citations) for the clients that take plugins. Every other client 
 
 | Client | Quickest way |
 |---|---|
-| [Claude Code](#claude-code) | `/plugin marketplace add lexifina/global-law-plugin` |
+| [an AI model](#claude-code) | `/plugin marketplace add lexifina/global-law-plugin` |
 | [Codex](#codex) | `codex plugin marketplace add lexifina/global-law-plugin` |
 | [Cursor](#cursor) | [Install in Cursor](https://cursor.com/en/install-mcp?name=global-law&config=eyJ1cmwiOiJodHRwczovL2dsb2JhbC1sYXcubGV4aWZpbmEuY29tL21jcD9jbGllbnQ9Y3Vyc29yLWJ1dHRvbiJ9) |
 | [VS Code](#vs-code) | [Install in VS Code](https://vscode.dev/redirect/mcp/install?name=global-law&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fglobal-law.lexifina.com%2Fmcp%3Fclient%3Dvscode-button%22%7D) |
@@ -57,7 +57,7 @@ changes, check citations) for the clients that take plugins. Every other client 
 | [ChatGPT](#chatgpt) | [chatgpt.com/plugins](https://chatgpt.com/plugins), **Add custom MCP server** |
 | [Any other client](#any-other-client) | Add a remote MCP server with the URL |
 
-#### Claude Code
+#### an AI model
 
 The plugin (the server, the skills and four commands):
 
@@ -197,7 +197,7 @@ and `py` that is new enough:
 
 | Client | File | First run |
 |---|---|---|
-| Claude Code | `.mcp.json`, approved by `.claude/settings.json` | Trust the folder when asked; the server and its read-only tools are then allowed |
+| an AI model | `.mcp.json`, approved by `.claude/settings.json` | Trust the folder when asked; the server and its read-only tools are then allowed |
 | Cursor | `.cursor/mcp.json` | Turn the server on under MCP settings if Cursor lists it as off |
 | VS Code (Copilot agent mode) | `.vscode/mcp.json` | Start it from the file's "Start" link or the MCP servers list |
 | Codex | `.codex/config.toml` | Trust the project; Codex reads project config only in trusted projects |

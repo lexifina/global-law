@@ -260,8 +260,7 @@ Everything below was done by the build script, deterministically. The same corpu
 
 ### What an AI model did
 
-This repository was built on 28 October 2026 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus
-5.5** (model id `claude-opus-5-5`). The model was working from a goal set by the user at Lexifina: to design a git
+This repository was built on 28 October 2026 by an AI model. The model was working from a goal set by the user at Lexifina: to design a git
 repository of "global law", with jurisdictions inside it and the law of each inside those, built from Lexifina's
 existing corpus repositories, then to test it and publish a page about it.
 

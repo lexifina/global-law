@@ -698,8 +698,8 @@ The MCP server, tested and fixed from 29 October to 2 November.
   - A client that stopped reading kept the server alive for ever. It now ends.
 - **Checked:**
   - All 89 server tests passed on a 54-corpus tree on 29 October, and the new ones on Python 3.9 under Linux. After the change to how dates are read (2 November), the tests for choosing countries, starting the server, dating and comparing versions were run again and pass, and a clone of Romania alone was checked by hand: Article 1 of the Constitution in force today, as it stood in 2000, its history and who wrote each word.
-  - Claude Code, in a clone of three countries, was asked about 11 U.S.C. § 362. It said the US Code is not in the clone and gave the command that adds it, rather than answering from memory.
-  - Asked for the last paragraph of a 2.5 MB Czech decree, Claude Code took the length with one cheap call and went straight to the last part.
+  - An AI model, in a clone of three countries, was asked about 11 U.S.C. § 362. It said the US Code is not in the clone and gave the command that adds it, rather than answering from memory.
+  - Asked for the last paragraph of a 2.5 MB Czech decree, an AI model took the length with one cheap call and went straight to the last part.
 
 ## 28 October 2026
 
@@ -940,7 +940,7 @@ A fresh clone was used the way a reader would, with plain git and with `tools/la
 - **Adopted (here).** `read_law` says when the words in force are not the whole answer:
   - when a later change reaches back over the date. In the 2022 gap, Pub. L. 117-151 reaches cases commenced on or after 2020-03-27.
   - when a `Modifies:` effect (gitlaw-contracts' proposed trailer) covers the date. It takes the latest open effect per provision and kind, honours `ended`, and says when an effect was entered by hand (`Curated: yes`).
-- **Adopted (here).** A project `.mcp.json` in the tree, so Claude Code offers the server in any clone.
+- **Adopted (here).** A project `.mcp.json` in the tree, so an AI model offers the server in any clone.
 - **Adopted (here), 2026-10-28.** Several additions to the MCP server:
   - It serves both MCP eras: the stateless revision 2026-07-28 (`server/discover`, `_meta` versions, error -32022, `resultType`, cache hints) and the legacy `initialize` versions.
   - New tools:
@@ -974,7 +974,7 @@ A fresh clone was used the way a reader would, with plain git and with `tools/la
   - 16 provisions rely on "debtor in possession"
   - a decision of 2023-03-15 on §1182(1) applied text changed since by Pub. L. 117-151 on 2024-06-21
   - a 1995 decision on Art. 16a applied words still in force
-- **Fixed (here), found by tracing a blind run.** Claude Code gives the model a tool's `structuredContent`, not its text, when both are present. Explanations that existed only in the text, such as the period-by-period reading and the "not the whole answer" notes, never reached the model. It then compared a case's text with today's and wrongly concluded that a reach-back changed nothing. Every structured answer now leads with `summary`, the full explanation.
+- **Fixed (here), found by tracing a blind run.** An AI model gives the model a tool's `structuredContent`, not its text, when both are present. Explanations that existed only in the text, such as the period-by-period reading and the "not the whole answer" notes, never reached the model. It then compared a case's text with today's and wrongly concluded that a reach-back changed nothing. Every structured answer now leads with `summary`, the full explanation.
 - **Adopted (here).** `applies_to_case` gives a case its own timeline: a bottom line, then each period with its text and the changes from the period before. It also looks ahead to later laws that reach back to the case, showing what they change. For a §1182 case commenced on 2022-05-01 there are three periods:
   - the gap text
   - the $7.5 million text from 2022-06-21, by Pub. L. 117-151's reach-back
@@ -997,7 +997,7 @@ A fresh clone was used the way a reader would, with plain git and with `tools/la
     - the audit log's hash is keyed (HMAC), so short arguments cannot be recovered;
     - the instructions say that law text and notes are data.
 - **Adopted (here).** Readable country folders. The server reads old ISO paths and scopes (`us/federal/usc/...`, `"de"`, `gb/uk/send/...`) through each corpus's `iso_path` and `code` in the manifest, and answers in the tree's current naming. Links, aliases.json and models that learned the old paths keep working.
-- **Adopted (here).** Fixes from recorded Claude Code sessions using the server (real terminal captures, read against each session's transcript):
+- **Adopted (here).** Fixes from recorded an AI model sessions using the server (real terminal captures, read against each session's transcript):
   - `who_wrote` credited the 2019 words of 11 U.S.C. §1182(1) to the CARES Act, because they came back when its temporary change ended. Words that already stood in an earlier version now go to the law that first wrote them, with `restored_by` and `restored_on`.
   - A model reading §1182 on 1 May 2022 guessed from the later laws that today's text differs; it does not. `read_law` now says whether the words are the same at the end of the record (`latest`: same, different or gone). It compares words, not layout, because the restored item is re-indented.
   - `applies_to_case` says when a later law's scope covers the case from the day it was commenced (Pub. L. 117-151 for a case filed in May 2022), and leaves to the amending law whether its text governs matters decided as of that day (`reaches_back_to_commencement`).
@@ -1007,13 +1007,13 @@ A fresh clone was used the way a reader would, with plain git and with `tools/la
   - The three Swiss acts move to the full SR under SR numbers (`ch/bund/swiss-law/bv` to `ch/bund/acts/101`, DSG to `235.1`, SchKG to `281.1`). Old paths, citations ("Art. 8 BV") and aliases resolve to the new folders once the old corpus is gone.
   - Second recording: the model asked `who_wrote` for lines, which still credited the CARES Act; restored lines now keep their first author too. The model also said a period that a reach-back law covers was shown as settled; such periods now carry `reached_back_over_by` and say they are not settled. Asked what relies on §1182's definitions, it ran text searches instead of `what_else_changes`; the tool's description now names that question.
   - Third and fourth recordings, the second against a fresh clone of lexifina/global-law main (12 corpora):
-    - The model still did not pick `what_else_changes`: Claude Code shows a model only the names of MCP tools until it searches for them. The server's instructions now map questions to tools, and `search_law` for a section number points to `what_else_changes`.
+    - The model still did not pick `what_else_changes`: An AI model shows a model only the names of MCP tools until it searches for them. The server's instructions now map questions to tools, and `search_law` for a section number points to `what_else_changes`.
     - `who_wrote` now gives the record's limits and whether the words still stand (`latest`); without them, the model filled the gap from memory.
     - Asked for Art. 8 BV on 1 January 2000, `read_law` said "not yet in force", and the citation check said Fedlex "last changed" it. The record's first version is the consolidated text of 2021, not an enactment. Before a baseline, the answer now says that is where the record starts, not the day the provision came into force. A baseline reads "First version in the record", and `resolve_citations` says "before the record starts for it". law.py's history now keeps the US baseline row as well; §101 had started at 2019.
   - Fifth recording, on Malta's whole statute book:
     - `changes_between` with a scope inside a corpus (`mt/national/malta-law/cap/586`) said nothing had changed. Scopes inside a corpus (a Chapter, a US title) now work in `changes_between`, `laws_between`, `search_changes` and `phrase_history`.
     - `phrase_history` read file names only, so L.N. 259 of 2025 renaming Annex II to the Third Schedule looked like an addition, and the annex never lost the words. Renames are now followed: lines that came along are `moved`, and the rest are added or removed.
-    - Fourteen queued `read_law` calls on Malta passed Claude Code's 120-second tool limit, at 12 to 17 s a read. Each provision's history is now read once per HEAD, not two or three times a call. MCP.md suggests changed-path commit graphs, about three times faster for path-limited logs. Reads now take 1 to 3 s.
+    - Fourteen queued `read_law` calls on Malta passed an AI model's 120-second tool limit, at 12 to 17 s a read. Each provision's history is now read once per HEAD, not two or three times a call. MCP.md suggests changed-path commit graphs, about three times faster for path-limited logs. Reads now take 1 to 3 s.
   - Sixth recording: asked to list the instruments made under Cap. 586 and when each changed, the model had no tool for it, and fell back to file globbing and shell git. `list_provisions` now takes the start of a folder name (`mt/national/malta-law/sl/586.`) or `by_folder`, and gives one row per act or instrument: its title (read from title.md where that has no heading), its number of files, and its last change or "first version in the record". It reads headings only for the folders that match.
   - Seventh recording: to see what L.N. 235 of 2026 did, the model made about 20 `compare_dates` calls, one provision at a time. It then judged the rest "likely a reprint" and missed real changes, such as the new extension of reg. 15's 40-day period. `law_details` now gives each changed provision's effect on its words: `words changed` (with a word diff), `layout only`, `text moved between provisions` (a consolidation re-split at new boundaries), `added` or `removed`. That covers up to 60 provisions in one call. The eighth recording showed that page furniture from print still read as changed words, and the model went back to comparing provisions one by one. Words are now compared without it: running heads ("[S.L.586.08", "CAP. 586]"), page numbers, a symbol font's private-use spaces (U+F020), hyphens inside words, and the same words in another order. For L.N. 235 that gives 3 changed (reg. 15, a footnote and the title), 13 moved and 23 layout only, where it had been 33 changed.
   - Ninth recording: L.N. 235 took one `law_details` call and 4 checks, where it had taken about 20 calls. Act XII of 2021 took one call. The model could not name Cap. 387: `find_provision "Cap. 387"` found s. 387 of Cap. 12. Malta's citation forms now resolve. "Cap. 387" and "S.L. 586.08" give the Act's title page and title ("Arbitration Act"). "Article 11 of Cap. 586" and "reg. 15 of S.L. 586.08" resolve in `find_provision` and `resolve_citations`. "Chapter 11" is left alone, because in a US question it is a chapter of title 11. `list_provisions` on one Act's folder now opens with the Act as a whole: its first version in the record and its last change.
@@ -1027,7 +1027,7 @@ A fresh clone was used the way a reader would, with plain git and with `tools/la
   - Retest and tenth recording:
     - `who_wrote` sent §362 three times over (80 KB). The runs list now comes only with `include_runs`, because the marked text carries the same attribution.
     - A file's heading score is its best heading line, not the sum of all of them, so §922 "Automatic stay of enforcement" now ranks second for "automatic stay".
-    - A broad regex `search_law` across all 12 corpora was 70 KB, past Claude Code's limit for a tool result. It now lists at most 200 matching paths, with `provision_count`. Every structured answer is kept under 60,000 characters by halving its longest list and saying what was cut.
+    - A broad regex `search_law` across all 12 corpora was 70 KB, past an AI model's limit for a tool result. It now lists at most 200 matching paths, with `provision_count`. Every structured answer is kept under 60,000 characters by halving its longest list and saying what was cut.
   - **Security (reported by git-smol-countries-3):** `safe_regex` accepted bounded repetitions. POSIX ERE compiles `{m,n}` into n copies of the automaton, and git grep builds one per thread, so `.{1,32000}x` took git past 8 GB of memory in 15 seconds. A model can be steered into such a pattern by text in a document, and a hostile corpus.json could supply one too. Now refused:
     - counts over 20, or more than 40 in all;
     - more than 4 repetition operators;
@@ -1120,7 +1120,7 @@ A fresh clone was used the way a reader would, with plain git and with `tools/la
 
 ### Reading tools (MCP)
 
-- **Adopted (all MCP servers, from global-MCP).** Claude Code shows the model an MCP tool's `structuredContent`, not its text content (proved with stream-json traces). Put the explanation inside the structured data; global-law's server leads every answer with `summary`.
+- **Adopted (all MCP servers, from global-MCP).** An AI model shows the model an MCP tool's `structuredContent`, not its text content (proved with stream-json traces). Put the explanation inside the structured data; global-law's server leads every answer with `summary`.
 - **Fixed (here).** `read_law` reports `beyond_the_words`: the latest open `Modifies:` effect per provision and kind, with `ended` closing an effect and `Curated: yes` noted. Scope taken from the law's words rather than data is labelled as such.
 - **Fixed (here).** `applies_to_case` splits a case into periods. A §1182 case filed 2022-05-01 gets the gap text, then $7.5M from 2022-06-21 by Pub. L. 117-151's reach-back.
 - **Adopted (all, settled by gitlaw-global).** `corpus.json` at each corpus root, in the US shape, is the per-corpus standard for the date convention, `Applies:` grouping, `Modifies:` kinds and `scope.when_absent` / `scope.default_reach` (with `decided_here`). This tree reads it.

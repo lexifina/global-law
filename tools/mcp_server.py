@@ -5866,7 +5866,7 @@ def t_applies_to_case(args: dict) -> tuple[str, dict]:
                and not p.get('ends')]
     text_date = settled[-1]['text_as_of'] if settled else text_date
     text = run_law(law.text_on, text_date, path) or ''
-    # Each period's full text is long (a §362 runs to 20 KB, and Claude Code gives the model the structured answer
+    # Each period's full text is long (a §362 runs to 20 KB, and an AI model gives the model the structured answer
     # whole): the changes between periods stay, and the texts come only when asked for.
     if not args.get('include_period_texts'):
         for p in periods:
@@ -13566,7 +13566,7 @@ INSTRUCTIONS = (
 )
 
 
-MAX_RESULT = 60_000  # characters of structured answer; Claude Code refuses a tool result much past this
+MAX_RESULT = 60_000  # characters of structured answer; an AI model refuses a tool result much past this
 MAX_ANSWER = 60_000  # characters of text answer, unless it comes in parts (page), which set their own length
 
 
