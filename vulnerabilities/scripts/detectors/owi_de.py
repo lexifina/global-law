@@ -6,7 +6,9 @@ from __future__ import annotations
 import json, re, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "ingest"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import FINDINGS, CORPUS, FLAGS, pins, lower_priority
+from de_refs import names_other_act
 
 C = [c for c in pins()["corpora"] if c["repo"] == "germany-law"][0]
 GIT = CORPUS / "germany-law.git"
@@ -31,7 +33,7 @@ def main() -> None:
     for x in ls:
         if x:
             sha, path = x.split(" ", 1)
-            if re.match(r"[^/]+/\d{4}[a-z]*\.md$", path):
+            if re.match(r"(?:bund/gesetze/)?[^/]+/\d{4}[a-z]*\.md$", path):
                 files[path] = sha
     p = subprocess.run(["git", "-C", str(GIT), "cat-file", "--batch"], input=("\n".join(files.values()) + "\n").encode(),
                        capture_output=True, creationflags=FLAGS).stdout
@@ -44,7 +46,7 @@ def main() -> None:
     for path, t in text.items():
         if not re.search(r"ordnungswidrig handelt|Ordnungswidrig im Sinne|wird bestraft, wer", t):
             continue
-        law = path.split("/")[0]
+        law = path.rsplit("/", 1)[0]
         last_sec = None
         for line in t.splitlines():
             if line.startswith("#") or "|" in line:
@@ -54,7 +56,7 @@ def main() -> None:
             if ms:
                 for m in ms:
                     clause = re.split(r"[;,]\s|§", line[m.end():] + ";", 1)[0]
-                    if LAWNAME.search(clause) or "entgegen" not in line[max(0, m.start() - 60): m.start()] and "nach" not in line[max(0, m.start() - 12): m.start()]:
+                    if LAWNAME.search(clause) or names_other_act(line, m.end()) or "entgegen" not in line[max(0, m.start() - 60): m.start()] and "nach" not in line[max(0, m.start() - 12): m.start()]:
                         continue
                     tp = f"{law}/{key(m.group(1))}.md"
                     if tp == path:
