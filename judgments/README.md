@@ -27,5 +27,11 @@ updates, and each decision's court, date and citation were checked against the o
 `url` is left out where no stable link to the opinion was found. US court opinions are public records, but only the
 same citation details are kept here.
 
-This is a first, small sample, not a complete list: Children and Families Act 2014 s. 42, and 11 U.S.C. §1182(1)
-(subchapter V eligibility).
+Mexican judgments (`judgments/mexico/...`) are cited through the thesis (*tesis*) that the Semanario Judicial de la
+Federación published from each decision: `name`, `decided` and `court` are the decision's (a *contradicción de tesis*
+or *de criterios*, or an *amparo directo*), and `citation` gives the thesis's key, where it was published and its
+digital registry number (*registro digital*), with a link to the record on the Semanario (https://sjf2.scjn.gob.mx).
+Each record was read there; only those details are kept, and `how` is a summary, not the thesis's text.
+
+This is a first, small sample, not a complete list: Children and Families Act 2014 s. 42, 11 U.S.C. §1182(1)
+(subchapter V eligibility), and Mexico's Ley Federal del Trabajo art. 48 (back pay after a dismissal).
