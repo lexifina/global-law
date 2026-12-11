@@ -3,3 +3,7 @@
 [mcp_servers.global-law]
 command = "git"
 args = ["-c", "alias.global-law-mcp=!f() { if [ -f tools/mcp.sh ]; then exec sh tools/mcp.sh; fi; echo 'global-law: start the MCP server inside a clone of lexifina/global-law' >&2; exit 1; }; f", "global-law-mcp"]
+# The server compiles itself before it answers (about 3 s, longer with a slow disk or Python), and a search across many
+# corpora or a blame of a long act can take over a minute: Codex's defaults (10 s, 60 s) would cut those off.
+startup_timeout_sec = 30
+tool_timeout_sec = 180
