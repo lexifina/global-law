@@ -3732,9 +3732,17 @@ def file_groups(rel: str) -> list[str]:
     return [g for g in unit_groups(rel.removesuffix('.md')) if g not in UNIT_WORDS]
 
 
+# A number with its subdivisions in brackets ("410.79(a)(1)", "1395y(a)", "5(1)"): the number alone.
+SUBDIVISION = re.compile(r'(?<![^\s§])([^\s()]*\d[^\s()]*?)(?:\((?:\d{1,3}[A-Za-z]{0,2}|[A-Za-z]{1,4})\))+(?=$|[\s,;:])')
+
+
 def named_unit_parts(query: str) -> tuple[list[str], str, str] | None:
     """(the words that name the act, the provision's number, the word that says what kind of unit it is or '') of a
-    query that is an act's name and a number; None when it is not of that shape (no number, or no word beside it)."""
+    query that is an act's name and a number; None when it is not of that shape (no number, or no word beside it).
+    A subdivision in brackets after the number is part of that provision, not a number of its own: "42 CFR 410.79(a)"
+    and "10 CFR 50.46(a)(1)" are sections 410.79 and 50.46 (global-law#39: the (a) left no number at the end and the
+    (1) was read as section 1, and both answered with another act's provision)."""
+    query = SUBDIVISION.sub(lambda m: m.group(1), query)
     tokens = re.findall(r'§+|[^\s,;()\[\]"„“”«»]+', query)
     bare = [t.rstrip('.:') if not re.search(r'\d', t) else t for t in tokens]
     numbered = lambda t: bool(re.search(r'\d', t))  # noqa: E731

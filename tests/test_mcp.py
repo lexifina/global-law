@@ -5101,6 +5101,24 @@ class ProvisionByActAndNumber(unittest.TestCase):
                             ('İş Kanunu madde 53', (['İş', 'Kanunu'], '53', 'madde'))):
             self.assertEqual(m.named_unit_parts(query), want, query)
         self.assertEqual(m.named_unit_parts('Equality Act 2010 section 4'), (['Equality', 'Act', '2010'], '4', 'section'))  # (2010 is no "2010 section")
+        # a subdivision in brackets is part of the provision (global-law#39: "(a)" left no number, "(a)(1)" was section 1)
+        for query, want in (('42 CFR 410.79(a)', (['42', 'CFR'], '410.79', '')),
+                            ('40 CFR 202.10(g)', (['40', 'CFR'], '202.10', '')),
+                            ('1 CFR 304.31(b)(5)', (['1', 'CFR'], '304.31', '')),
+                            ('10 CFR 50.46(a)(1)', (['10', 'CFR'], '50.46', '')),
+                            ('29 CFR 1910.132(a)(1)', (['29', 'CFR'], '1910.132', '')),
+                            ('Equality Act 2010 section 4(1)', (['Equality', 'Act', '2010'], '4', 'section')),
+                            ('Regulation (EU) 2016/679 art. 5', (['Regulation', 'EU', '2016/679'], '5', 'art'))):
+            self.assertEqual(m.named_unit_parts(query), want, query)
+            self.assertEqual(m.named_unit_parts(query), m.named_unit_parts(re.sub(r'(?<=\d)(\(\w+\))+', '', query)), query)
+
+    @needs('united-states/federal/cfr')
+    def test_a_cfr_citation_with_a_subsection_is_its_section(self):
+        # (global-law#39: California's Code of Civil Procedure § 42 and 17 CFR 210.10-01 were given)
+        for query, want in (('42 CFR 410.79(a)', 'title-42-part-0410/sec-0079.md'),
+                            ('40 CFR 202.10(g)', 'title-40-part-0202/sec-0010.md'),
+                            ('10 CFR 50.46(a)(1)', 'title-10-part-0050/sec-0046.md')):
+            self.assertEqual(f'united-states/federal/cfr/{want}', self.find(query, 'united-states')['results'][0]['path'], query)
         self.assertEqual([m.file_groups(f) for f in ('neni-092.md', 'clanak-077.md', 'clen-159.md')], [['92'], ['77'], ['159']])
         self.assertEqual(m.unit_groups('L221-18'), ['l', '221', '18'])
         self.assertEqual(m.unit_groups('35-9A-421'), ['35', '9', 'a', '421'])
