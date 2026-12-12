@@ -14880,32 +14880,25 @@
       "url": "https://github.com/lexifina/mexico-law.git",
       "name": "Mexico",
       "label": "Mexico",
-      "language": "",
-      "coverage": "364 acts, 2483 dated versions from 1917-04-15 to 2026-10-08",
+      "language": "es",
+      "coverage": "366 acts, 2489 dated versions from 1917-04-15 to 2026-11-20",
       "in_force_trailer": "In-force",
-      "record_to": "2026-11-02",
+      "record_to": "2026-11-20",
       "record_note": "Publisher: Cámara de Diputados (LeyesBiblio).",
       "contract": "gitlaw_common",
-      "warnings": [
-        "corpus.json has no citation rule, so citations of this law are not recognised"
-      ],
       "code": "MX",
-      "iso_path": "mx/acts",
+      "iso_path": "mx/national/acts",
       "publisher": "Cámara de Diputados (LeyesBiblio)",
-      "described_by": "data/repo.json",
-      "acts": 364,
+      "described_by": "corpus.json",
+      "acts": 366,
       "history_from": "1917-04-15",
       "history": "in-force",
       "checked_on": "2026-11-02",
-      "derived": [
-        "acts",
-        "checked_on",
-        "coverage",
-        "history",
-        "history_from",
-        "record_to"
-      ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "citation": {
+        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "mexico/nayarit/acts",
