@@ -43,6 +43,7 @@ SEND = P('gb/uk/send/uksi/2014/1530/regulation/13.md')
 # Corpora the tests read. A clone holds only the countries added to it (tools/countries.py), so a test that reads one
 # is skipped when it is not checked out, and says which command adds it.
 US_C, DE_C, UK_C = CORPUS(USC), CORPUS(GG_FOLDER), CORPUS(SEND)
+CFR_C = 'united-states/federal/cfr'
 CH_C, MT_C, RO_C = 'switzerland/bund/acts', 'malta/national/acts', 'romania/national/acts'
 
 
@@ -661,6 +662,27 @@ class McpServer(unittest.TestCase):
         self.assertEqual(first('Art. 16a GG'), [GG.format('016a')])  # "GG" is a scoped name in aliases.json
         self.assertEqual(first('s. 42 CFA'), [P('gb/uk/send/ukpga/2014/6/section/42.md')])
         self.assertEqual(first('reg 13 SEND Regulations'), [SEND])
+
+    @needs(CFR_C)
+    def test_find_provision_cfr_citation_with_subsection(self):
+        # #39: the subsection pinpoint of a CFR citation ("42 CFR 410.79(a)", "1 CFR 304.31(b)(5)") is not part of
+        # the section number: with it, these resolved to a California statute of the title's number or to another
+        # part's section 5, each looking certain. Without the pinpoint they take the act-and-number path to the section.
+        def first(q):
+            r = self.s.call('find_provision', query=q, jurisdiction='united-states')['structuredContent']
+            return r['results'][0]['path'], r.get('read_as')
+
+        cases = [
+            ('42 CFR 410.79', '42 CFR 410.79(a)', 'united-states/federal/cfr/title-42-part-0410/sec-0079.md'),
+            ('42 CFR § 410.79', '42 CFR § 410.79(a)(1)', 'united-states/federal/cfr/title-42-part-0410/sec-0079.md'),
+            ('42 C.F.R. 410.79', '42 C.F.R. § 410.79(a)', 'united-states/federal/cfr/title-42-part-0410/sec-0079.md'),
+            ('40 CFR 202.10', '40 CFR 202.10(g)', 'united-states/federal/cfr/title-40-part-0202/sec-0010.md'),
+            ('1 CFR 304.31', '1 CFR 304.31(b)(5)', 'united-states/federal/cfr/title-01-part-0304/sec-0031.md'),
+            ('10 CFR 50.46', '10 CFR 50.46(a)(1)', 'united-states/federal/cfr/title-10-part-0050/sec-0046.md'),
+        ]
+        for bare, pinpointed, path in cases:
+            self.assertEqual(first(bare), (path, 'act and number'), bare)
+            self.assertEqual(first(pinpointed), (path, 'act and number'), pinpointed)
 
     @needs(DE_C, UK_C, US_C)
     def test_popular_names(self):

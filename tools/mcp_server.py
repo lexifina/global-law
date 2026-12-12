@@ -3735,6 +3735,17 @@ def file_groups(rel: str) -> list[str]:
 def named_unit_parts(query: str) -> tuple[list[str], str, str] | None:
     """(the words that name the act, the provision's number, the word that says what kind of unit it is or '') of a
     query that is an act's name and a number; None when it is not of that shape (no number, or no word beside it)."""
+    # A trailing "(a)", "(1)", "(b)(5)" after a number is the pinpoint within the provision, not part of its number:
+    # the file is the section's, as resolve_citations reads subsections. Left in, the tokeniser drops the parentheses,
+    # so "410.79(a)" ends in a stray letter (no parse, and the heading search then answers with another corpus's
+    # provision of that number) and "304.31(b)(5)" makes 5 the number asked for, in the wrong part (#39). A
+    # parenthetical after words ("Criminal Code (C-46)") is the act's own code, not a pinpoint, and stays.
+    tail = re.search(r'(?:\s*\([^()]*\))+\s*$', query)
+    if tail:
+        before = query[:tail.start()].rstrip()
+        last = before.split()[-1] if before.split() else ''
+        if re.search(r'\d', last) and '(' not in last:
+            query = before
     tokens = re.findall(r'§+|[^\s,;()\[\]"„“”«»]+', query)
     bare = [t.rstrip('.:') if not re.search(r'\d', t) else t for t in tokens]
     numbered = lambda t: bool(re.search(r'\d', t))  # noqa: E731
@@ -4037,7 +4048,8 @@ def acts_by_name(name: list[str], corpus: str, sha: str) -> list[tuple[float, st
             if alpha[0] != code and alpha[0].startswith(code):
                 offer(folder, 0.7, folder.rsplit('/', 1)[-1])
     parts = corpus.split('/')
-    if any(w == parts[-1] or w == parts[-2] + parts[-1] for w in alpha):
+    # ("C.F.R." is the corpus CFR written as an initialism: its letters as separate words join to the corpus's name)
+    if any(w == parts[-1] or w == parts[-2] + parts[-1] for w in alpha) or ''.join(alpha) == parts[-1]:
         offer('', 0.8, corpus)
     if not mine and not any(score >= 0.9 for score, _ in found.values()):
         for score, folder, label in acts_by_inflected_name(words, corpus, sha):
