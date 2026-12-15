@@ -8,6 +8,10 @@ Status words:
 - **Open:** found and reported, not yet fixed.
 - **Checked:** a test that passed.
 
+## 15 December 2026
+- **Fixed (the US, `united-states/federal/sentencing-guidelines`), the U.S. Sentencing Guidelines Manual added (issue #46, contributed by catduckgnaf).** The 2026 Guidelines Manual, in force 1 November 2026: 381 guideline sections, 31 part introductions and the Appendix A statutory index, one file per section with its guideline text, commentary, background and the Commission's amendment history by provision. Current text only. Cite it as `USSG §2D1.1`; `resolve_citations` reads that form and `what_else_changes` finds the sections citing a guideline. Checked against the Commission's own PDFs (99.7% of its words, in order) and rebuilt from www.ussc.gov with the contributed builder; the copy global-law pins keeps table cells apart, carries the Sentencing Table of §5A1.1(c), reads Appendix A whole and credits each version to the Commission.
+- **Adopted (all), `check_corpus.py` on citation rules.** A cites pattern with a quantifier straight after a non-ASCII character ("§?") is reported: git grep reads bytes, so the quantifier applies to the character's last byte only and the rule finds nothing.
+
 ## 12 December 2026
 - **Fixed (the tools, `united-states/federal/cfr`), a CFR citation with a subsection (issue #39).** `find_provision` "42 CFR 410.79(a)" gave California's Code of Civil Procedure § 42, and "10 CFR 50.46(a)(1)" gave 17 CFR 210.10-01 with score 100, as if certain: the "(a)" left the query with no number at its end, and the "(1)" was read as the section's number. A subdivision in brackets after a provision's number is now part of that provision, so both are read as "42 CFR 410.79" and "10 CFR 50.46" are. The same holds for any act and number ("Equality Act 2010 section 4(1)" is section 4).
 
