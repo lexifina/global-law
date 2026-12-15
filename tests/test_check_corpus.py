@@ -301,3 +301,15 @@ class SpainHistory(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class CitationRule(unittest.TestCase):
+    """A declared citation rule that git grep reads differently from how it looks is reported (global-law #46)."""
+
+    def test_quantifier_after_a_multibyte_character(self):
+        bad = check_corpus.citation_problems({'file': '(chapter-[0-9]/part-[a-z])/([0-9][A-Z][0-9]+\\.[0-9]+)\\.md',
+                                              'cites': '(USSG|§§?|section) ?§? ?{n}([^0-9]|$)'})
+        self.assertTrue(any('non-ASCII' in p for p in bad), bad)
+        good = check_corpus.citation_problems({'file': '()chapter-[0-9]/part-[a-z]/(?P<n>[0-9][A-Z][0-9]+\\.[0-9]+)\\.md',
+                                               'cites': '(USSG|§|section) ?(§ ?)?{n}([^0-9]|$)'})
+        self.assertEqual(good, [])

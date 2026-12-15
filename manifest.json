@@ -32172,6 +32172,29 @@
       "code": "US"
     },
     {
+      "path": "united-states/federal/sentencing-guidelines",
+      "url": "https://github.com/lexifina/united-states-sentencing-guidelines-law.git",
+      "name": "The U.S. Sentencing Guidelines Manual",
+      "label": "U.S. Sentencing Guidelines Manual",
+      "language": "en",
+      "coverage": "413 files dated 2026-11-01: 381 guideline sections (Chapters One to Eight), 31 part introductions, Appendix A statutory index (1236 rows)",
+      "history": "current-only",
+      "history_from": "2026-11-01",
+      "record_to": "2026-11-01",
+      "checked_on": "2026-12-15",
+      "in_force_trailer": "In-force",
+      "record_note": "The 2026 edition of the Guidelines Manual (amendments effective 2026-11-01), taken from the Commission's annotated HTML chapters and Appendix A PDF at www.ussc.gov. Current text only: older editions are not included. Each file is one guideline section with its guideline text, commentary, application notes and background, and the Commission's amendment history by provision. Appendix B, Appendix C and the Appendix C amendments, Appendix D to G are not in this record; the Sentencing Table of §5A1.1(c) is read from the Chapter Five PDF. Sections 7A1.1 to 7A1.4 are deleted. The Commission publishes a new manual each 1 November, so check the manual on www.ussc.gov before relying on a citation. Tables keep one row per line with \" | \" between cells; Chapter Two, Part D keeps the contributed text, where a table row's number runs into its first line.",
+      "citation": {
+        "file": "()chapter-[0-9]/part-[a-z]/(?P<n>[0-9][A-Z][0-9]+\\.[0-9]+)\\.md",
+        "cites": "(USSG|U\\.S\\.S\\.G\\.|§|section|Guidelines?) ?(§ ?)?{n}([^0-9]|$)",
+        "note": "A guideline is cited USSG §2D1.1, a policy statement USSG §5K2.0, p.s., commentary USSG §2D1.1, comment. (n.1), an amendment USSG App. C, amend. 123."
+      },
+      "iso_path": "us/federal/sentencing-guidelines",
+      "described_by": "corpus.json",
+      "kind": "legislation",
+      "code": "US"
+    },
+    {
       "path": "united-states/federal/statutes-at-large",
       "url": "https://github.com/lexifina/united-states-congress-law.git",
       "name": "Acts of Congress: the Statutes at Large, public and private laws",

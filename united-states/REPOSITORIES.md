@@ -3,7 +3,7 @@
 
 [global-law](../) / [United States](README.md) / Repositories
 
-216 repositories under this folder (1 legislation, whole country, 57 legislation, subdivisions, 2 regulations and guidance, 153 case law, 3 other records). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor. Back to [United States](README.md).
+217 repositories under this folder (1 legislation, whole country, 57 legislation, subdivisions, 2 regulations and guidance, 153 case law, 4 other records). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor. Back to [United States](README.md).
 
 ## Legislation, whole country (1)
 
@@ -238,10 +238,11 @@
 | `wisconsin/caselaw` | [united-states-wisconsin-caselaw](https://github.com/lexifina/united-states-wisconsin-caselaw/tree/main) | 39849 published decisions, one file each, dated the day decided: 38965 with their opinion text and 884 with CAP head matter only (CAP holds no opinion text for them); 147 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 | `wyoming/caselaw` | [united-states-wyoming-caselaw](https://github.com/lexifina/united-states-wyoming-caselaw/tree/main) | 10897 published decisions, one file each, dated the day decided: 10895 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 140 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
 
-## Other records (3)
+## Other records (4)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `federal/court-rules` | [united-states-federal-rules-law](https://github.com/lexifina/united-states-federal-rules-law/tree/main) | 491 dated versions of 491 files dated 2025-12-01: court rules 491 files | current-only | 2025-12-01 | current |
 | `federal/federal-register` | [united-states-federal-register-law](https://github.com/lexifina/united-states-federal-register-law/tree/main) | 128,452 dated versions of 128,422 files from 1955-03-13 to 2026-12-01: register 119,255 files, 1955-2026; executive orders 9,167 files | in-force | 2026-12-01 | current |
+| `federal/sentencing-guidelines` | [united-states-sentencing-guidelines-law](https://github.com/lexifina/united-states-sentencing-guidelines-law/tree/main) | 413 files dated 2026-11-01: 381 guideline sections (Chapters One to Eight), 31 part introductions, Appendix A statutory index (1236 rows) | current-only | 2026-11-01 | – |
 | `federal/statutes-at-large` | [united-states-congress-law](https://github.com/lexifina/united-states-congress-law/tree/main) | 102,767 dated versions of 86,884 files from 1789-06-01 to 2026-11-10: session laws 86,884 files, 1789-2026 | in-force | 2026-11-10 | current |

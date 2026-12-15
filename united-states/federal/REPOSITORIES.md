@@ -3,7 +3,7 @@
 
 [global-law](../../) / [United States](../) / [Federal law](README.md) / Repositories
 
-35 repositories under this folder (1 legislation, whole country, 2 regulations and guidance, 29 case law, 3 other records). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor. Back to [Federal law](README.md).
+36 repositories under this folder (1 legislation, whole country, 2 regulations and guidance, 29 case law, 4 other records). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor. Back to [Federal law](README.md).
 
 ## Legislation, whole country (1)
 
@@ -52,10 +52,11 @@
 | `supreme-court/caselaw` | [united-states-supreme-court-caselaw](https://github.com/lexifina/united-states-supreme-court-caselaw/tree/main) | 386132 files, one per entry, dated the day decided: the Supreme Court's opinions, per curiam decisions and orders as the United States Reports print them, every order its own entry (the first build's 328,247 were 30,240 opinions, 29,213 short per curiam decisions and orders, and 268,794 one-line memorandum orders such as certiorari denied); 337770 with their opinion text and 48362 with CAP head matter only (CAP holds no opinion text for them); 2799 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-06 | stale |
 | `tax-court/caselaw` | [united-states-tax-court-caselaw](https://github.com/lexifina/united-states-tax-court-caselaw/tree/main) | 13888 decisions, one file and one commit each, dated the day filed: 340 T.C. opinions, 8,899 memorandum opinions (T.C. Memo.), 2,788 summary opinions, 1,861 bench opinions; 43456 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-09 | stale |
 
-## Other records (3)
+## Other records (4)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `court-rules` | [united-states-federal-rules-law](https://github.com/lexifina/united-states-federal-rules-law/tree/main) | 491 dated versions of 491 files dated 2025-12-01: court rules 491 files | current-only | 2025-12-01 | current |
 | `federal-register` | [united-states-federal-register-law](https://github.com/lexifina/united-states-federal-register-law/tree/main) | 128,452 dated versions of 128,422 files from 1955-03-13 to 2026-12-01: register 119,255 files, 1955-2026; executive orders 9,167 files | in-force | 2026-12-01 | current |
+| `sentencing-guidelines` | [united-states-sentencing-guidelines-law](https://github.com/lexifina/united-states-sentencing-guidelines-law/tree/main) | 413 files dated 2026-11-01: 381 guideline sections (Chapters One to Eight), 31 part introductions, Appendix A statutory index (1236 rows) | current-only | 2026-11-01 | – |
 | `statutes-at-large` | [united-states-congress-law](https://github.com/lexifina/united-states-congress-law/tree/main) | 102,767 dated versions of 86,884 files from 1789-06-01 to 2026-11-10: session laws 86,884 files, 1789-2026 | in-force | 2026-11-10 | current |

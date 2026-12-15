@@ -781,6 +781,12 @@ def citation_problems(rule: object) -> list[str]:
     except re.error as e:
         out.append(f'citation.file is not a valid regex: {e}')
     pattern = rule['cites'].replace('{n}', '1')
+    # git grep reads bytes: a quantifier after a character of two or more bytes in UTF-8 ("§?", "ß*") applies to its
+    # last byte only, so "§?" still needs the first byte and "§3E1.1" never matches (global-law #46). Group it: "(§)?".
+    multi = sorted({m.group(0) for m in re.finditer(r'[^\x00-\x7f][?*+{]', rule['cites'])})
+    if multi:
+        out.append('citation.cites puts a quantifier straight after a non-ASCII character (' + ', '.join(multi) + '): git grep '
+                   'reads bytes, so it applies to that character\'s last byte only; put the character in a group, as (§)?')
     with tempfile.TemporaryDirectory() as tmp:
         sample = Path(tmp) / 'sample.txt'
         sample.write_text('Article 1\n', encoding='utf-8')

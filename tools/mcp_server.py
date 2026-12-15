@@ -10925,6 +10925,8 @@ def cited_as(paths: list[str], cite: str) -> list[str]:
 
 
 US_REPORTER = _LazyRegex(_us_reporter_rx)
+USSG_CORPUS = 'united-states/federal/sentencing-guidelines'
+USSG = re.compile(r'\b(?:USSG|U\.\s?S\.\s?S\.\s?G\.|(?:U\.S\.\s+)?Sentencing\s+Guidelines(?:\s+Manual)?)\s*§\s*(?P<n>[1-8][A-Z][1-9]\d*\.\d+)\b')
 US_DOCKET = re.compile(r'\b(?<!Dkt\. )Nos?\.\s+(?:\d{1,2}-\d{1,5}(?:-[A-Z]{1,3})?|\d{1,4},\s?(?:19|20)\d{2}|(?:19|20)\d{2}-\d{1,5}|(?:[A-Z]{1,3})?\d{3,7})\b')  # "No. 70-18"; a state court's "No. 61308", "No. S219881", Delaware's "No. 389, 2008", New York's "No. 2019-775"
 
 
@@ -12026,6 +12028,10 @@ CITATION_REGISTRY = [
     CitationForm('us', US_REPORTER, lambda m: decision_paths(m.group(0), 'united-states/'),
                  ('410 U.S. 113', '93 S. Ct. 705', '35 L. Ed. 2d 147', '550 F.3d 1', '123 F. Supp. 2d 45', "200 F. App'x 3",
                   '8 Bush 587', '2004-NMCA-020', '22 Wn.2d 1', '100 F. (2d) 5'), find=us_reporter_hits),
+    # The U.S. Sentencing Guidelines (united-states/federal/sentencing-guidelines): "USSG §2D1.1", "U.S.S.G. § 3E1.1(b)",
+    # "USSG §5K2.0, p.s."; one file per guideline section, chapter-<n>/part-<letter>/<section>.md (global-law #46).
+    CitationForm('us', USSG, lambda m: f"{USSG_CORPUS}/chapter-{m.group('n')[0]}/part-{m.group('n')[1].lower()}/{m.group('n')}.md",
+                 ('USSG §2D1.1', 'U.S.S.G. § 3E1.1(b)', 'USSG §5K2.0, p.s.', 'U.S. Sentencing Guidelines Manual § 4B1.1')),
     CitationForm('us', US_DOCKET, lambda m: decision_paths(re.sub(r'^Nos?\.\s+', '', m.group(0)), 'united-states/'),
                  ('No. 70-18', 'Nos. 19-1392'), find=us_docket_hits),
     # Polish judgments by case number (sygnatura), to the judgment's file in the case law served (decision-index.tsv).
