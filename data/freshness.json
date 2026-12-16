@@ -1,7 +1,7 @@
 {
  "note": "Freshness of every corpus here: when it was last checked against its official source, how, and whether global-law holds its newest commit. One row per corpus in data/freshness.tsv; `python tools/freshness.py <corpus or provision path>` reads them. A status is as of `as_of`; a corpus checked longer ago than its threshold has since become stale.",
  "schema": "global-law-freshness/1",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "statuses": {
   "current": "checked against the official source within its threshold, and global-law holds the newest commit",
   "pending-change": "the corpus has a newer commit than the one pinned here: a check held it, or the next pass will pin it",
@@ -43,9 +43,9 @@
   "corpora": 1118,
   "by_status": {
    "current": 6,
-   "pending-change": 708,
-   "stale": 368,
-   "unverified": 36,
+   "pending-change": 701,
+   "stale": 372,
+   "unverified": 39,
    "source-unavailable": 0
   },
   "verified_30d": 241,
@@ -58,9 +58,9 @@
    "corpora": 432,
    "by_status": {
     "current": 1,
-    "pending-change": 272,
-    "stale": 123,
-    "unverified": 36,
+    "pending-change": 267,
+    "stale": 125,
+    "unverified": 39,
     "source-unavailable": 0
    },
    "verified_30d": 29,
@@ -72,8 +72,8 @@
    "corpora": 686,
    "by_status": {
     "current": 5,
-    "pending-change": 436,
-    "stale": 245,
+    "pending-change": 434,
+    "stale": 247,
     "unverified": 0,
     "source-unavailable": 0
    },
