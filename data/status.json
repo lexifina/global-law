@@ -1,21 +1,20 @@
 {
  "schema": "global-law-status/1",
- "generated": "2026-12-16T00:18:06Z",
+ "generated": "2026-12-16T00:25:36Z",
  "updates": "running",
- "last_pass": "2026-12-16T00:18:06Z",
+ "last_pass": "2026-12-16T00:25:36Z",
  "last_pass_ok": true,
- "last_successful_pass": "2026-12-16T00:18:06Z",
- "last_published": "2026-12-16T00:18:06Z",
+ "last_successful_pass": "2026-12-16T00:25:36Z",
+ "last_published": "2026-12-16T00:25:36Z",
  "published_last_24h": {
-  "commits": 149,
-  "corpora_moved": 50,
-  "corpora_added": 35
+  "commits": 192,
+  "corpora_moved": 66,
+  "corpora_added": 39
  },
  "held_back": [
   "albania-law",
   "algeria-law",
   "andorra-law",
-  "argentina-alberti-city-law",
   "argentina-arrecifes-city-law",
   "argentina-balcarce-city-law",
   "argentina-berazategui-city-law",
@@ -28,17 +27,14 @@
   "argentina-coronel-rosales-city-law",
   "argentina-coronel-suarez-city-law",
   "argentina-dolores-city-law",
-  "argentina-florentino-ameghino-city-law",
   "argentina-general-alvear-city-law",
   "argentina-general-paz-city-law",
   "argentina-general-viamonte-city-law",
   "argentina-general-villegas-city-law",
   "argentina-hipolito-yrigoyen-city-law",
-  "argentina-la-plata-city-law",
   "argentina-law-caselaw",
   "argentina-lobos-city-law",
   "argentina-rauch-city-law",
-  "argentina-rivadavia-city-law",
   "argentina-salto-city-law",
   "argentina-tornquist-city-law",
   "argentina-veinticinco-de-mayo-city-law",
@@ -56,13 +52,10 @@
   "brazil-amazonas-municipal-law",
   "brazil-bahia-law",
   "brazil-caceres-city-law",
-  "brazil-cachoeiro-de-itapemirim-city-law",
   "brazil-campinas-city-law",
   "brazil-federal-district-law",
-  "brazil-formosa-city-law",
   "brazil-foz-do-iguacu-city-law",
   "brazil-goias-law",
-  "brazil-itabuna-city-law",
   "brazil-jequie-city-law",
   "brazil-law",
   "brazil-mato-grosso-do-sul-law",
@@ -78,7 +71,6 @@
   "brazil-santa-catarina-law",
   "brazil-santa-cruz-do-capibaribe-city-law",
   "brazil-santarem-city-law",
-  "brazil-sao-paulo-city-law",
   "brazil-sao-paulo-law",
   "brazil-sao-vicente-city-law",
   "brazil-sergipe-law",
@@ -99,14 +91,12 @@
   "canada-new-brunswick-law",
   "canada-newfoundland-and-labrador-law",
   "canada-ontario-law",
-  "chad-law",
   "chile-law",
   "china-law",
   "colombia-law",
   "comoros-mwali-law",
   "comoros-ndzuwani-law",
   "comoros-ngazidja-law",
-  "cook-islands-law",
   "croatia-law",
   "cuba-law",
   "cyprus-law",
@@ -135,7 +125,6 @@
   "germany-law",
   "germany-north-rhine-westphalia-law",
   "germany-saxony-law",
-  "ghana-law-caselaw",
   "gibraltar-law",
   "greece-law",
   "greenland-law",
@@ -533,8 +522,6 @@
   "united-states-missouri-law",
   "united-states-montana-law",
   "united-states-nebraska-law",
-  "united-states-nevada-law",
-  "united-states-new-hampshire-law",
   "united-states-new-jersey-constitution-law",
   "united-states-new-jersey-law",
   "united-states-new-jersey-regulations-law",
@@ -552,7 +539,6 @@
   "united-states-oklahoma-law",
   "united-states-oregon-law",
   "united-states-pennsylvania-law",
-  "united-states-rhode-island-law",
   "united-states-south-carolina-law",
   "united-states-south-dakota-law",
   "united-states-tennessee-law",
@@ -560,7 +546,6 @@
   "united-states-texas-regulations-law",
   "united-states-texas-session-laws-law",
   "united-states-utah-constitution-law",
-  "united-states-utah-law",
   "united-states-utah-regulations-law",
   "united-states-utah-session-laws-law",
   "united-states-vermont-law",
@@ -570,7 +555,6 @@
   "united-states-wisconsin-law",
   "united-states-wyoming-law",
   "uzbekistan-law",
-  "vanuatu-law",
   "vatican-city-law",
   "vietnam-law",
   "yemen-law",
@@ -589,11 +573,6 @@
   },
   {
    "corpus": "andorra-law",
-   "reason": "check-running",
-   "since": "2026-12-16"
-  },
-  {
-   "corpus": "argentina-alberti-city-law",
    "reason": "check-running",
    "since": "2026-12-16"
   },
@@ -658,11 +637,6 @@
    "since": "2026-12-16"
   },
   {
-   "corpus": "argentina-florentino-ameghino-city-law",
-   "reason": "check-running",
-   "since": "2026-12-16"
-  },
-  {
    "corpus": "argentina-general-alvear-city-law",
    "reason": "check-running",
    "since": "2026-12-16"
@@ -688,11 +662,6 @@
    "since": "2026-12-16"
   },
   {
-   "corpus": "argentina-la-plata-city-law",
-   "reason": "check-running",
-   "since": "2026-12-16"
-  },
-  {
    "corpus": "argentina-law-caselaw",
    "reason": "check-failed",
    "since": "2026-12-15"
@@ -704,11 +673,6 @@
   },
   {
    "corpus": "argentina-rauch-city-law",
-   "reason": "check-running",
-   "since": "2026-12-16"
-  },
-  {
-   "corpus": "argentina-rivadavia-city-law",
    "reason": "check-running",
    "since": "2026-12-16"
   },
@@ -798,11 +762,6 @@
    "since": "2026-12-16"
   },
   {
-   "corpus": "brazil-cachoeiro-de-itapemirim-city-law",
-   "reason": "check-running",
-   "since": "2026-12-16"
-  },
-  {
    "corpus": "brazil-campinas-city-law",
    "reason": "check-running",
    "since": "2026-12-16"
@@ -813,22 +772,12 @@
    "since": "2026-12-16"
   },
   {
-   "corpus": "brazil-formosa-city-law",
-   "reason": "check-running",
-   "since": "2026-12-16"
-  },
-  {
    "corpus": "brazil-foz-do-iguacu-city-law",
    "reason": "check-running",
    "since": "2026-12-16"
   },
   {
    "corpus": "brazil-goias-law",
-   "reason": "check-running",
-   "since": "2026-12-16"
-  },
-  {
-   "corpus": "brazil-itabuna-city-law",
    "reason": "check-running",
    "since": "2026-12-16"
   },
@@ -908,11 +857,6 @@
    "since": "2026-12-16"
   },
   {
-   "corpus": "brazil-sao-paulo-city-law",
-   "reason": "check-running",
-   "since": "2026-12-16"
-  },
-  {
    "corpus": "brazil-sao-paulo-law",
    "reason": "check-running",
    "since": "2026-12-16"
@@ -944,7 +888,7 @@
   },
   {
    "corpus": "british-virgin-islands-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
@@ -959,7 +903,7 @@
   },
   {
    "corpus": "burkina-faso-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
@@ -969,37 +913,37 @@
   },
   {
    "corpus": "cabo-verde-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
    "corpus": "cambodia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
    "corpus": "cambodia-law-caselaw",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
    "corpus": "canada-british-columbia-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
    "corpus": "canada-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
    "corpus": "canada-manitoba-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
    "corpus": "canada-new-brunswick-law",
-   "reason": "check-running",
+   "reason": "check-failed",
    "since": "2026-12-16"
   },
   {
@@ -1009,11 +953,6 @@
   },
   {
    "corpus": "canada-ontario-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
-  },
-  {
-   "corpus": "chad-law",
    "reason": "check-failed",
    "since": "2026-12-15"
   },
@@ -1044,13 +983,8 @@
   },
   {
    "corpus": "comoros-ngazidja-law",
-   "reason": "check-failed",
-   "since": "2026-12-03"
-  },
-  {
-   "corpus": "cook-islands-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "croatia-law",
@@ -1099,8 +1033,8 @@
   },
   {
    "corpus": "el-salvador-law-caselaw",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "eritrea-law",
@@ -1191,11 +1125,6 @@
    "corpus": "germany-saxony-law",
    "reason": "check-failed",
    "since": "2026-12-15"
-  },
-  {
-   "corpus": "ghana-law-caselaw",
-   "reason": "check-running",
-   "since": "2026-12-16"
   },
   {
    "corpus": "gibraltar-law",
@@ -1379,8 +1308,8 @@
   },
   {
    "corpus": "isle-of-man-law-caselaw",
-   "reason": "check-failed",
-   "since": "2026-12-03"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "israel-law",
@@ -1519,13 +1448,13 @@
   },
   {
    "corpus": "lean-brazil-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "lean-romania-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "lean-us-law",
@@ -1564,7 +1493,7 @@
   },
   {
    "corpus": "macau-law-caselaw",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-16"
   },
   {
@@ -1944,7 +1873,7 @@
   },
   {
    "corpus": "paraguay-law-caselaw",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-16"
   },
   {
@@ -2109,8 +2038,8 @@
   },
   {
    "corpus": "puerto-rico-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "romania-law",
@@ -2554,8 +2483,8 @@
   },
   {
    "corpus": "sao-tome-and-principe-law-caselaw",
-   "reason": "check-failed",
-   "since": "2026-12-03"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "serbia-law",
@@ -2989,7 +2918,7 @@
   },
   {
    "corpus": "taiwan-law-caselaw",
-   "reason": "check-failed",
+   "reason": "check-running",
    "since": "2026-12-16"
   },
   {
@@ -3169,28 +3098,18 @@
   },
   {
    "corpus": "united-states-missouri-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-montana-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-nebraska-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
-  },
-  {
-   "corpus": "united-states-nevada-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
-  },
-  {
-   "corpus": "united-states-new-hampshire-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-new-jersey-constitution-law",
@@ -3199,8 +3118,8 @@
   },
   {
    "corpus": "united-states-new-jersey-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-new-jersey-regulations-law",
@@ -3219,13 +3138,13 @@
   },
   {
    "corpus": "united-states-new-york-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-north-carolina-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-north-carolina-regulations-law",
@@ -3239,8 +3158,8 @@
   },
   {
    "corpus": "united-states-north-dakota-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-northern-mariana-islands-constitution-law",
@@ -3259,48 +3178,43 @@
   },
   {
    "corpus": "united-states-ohio-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-oklahoma-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-oregon-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-pennsylvania-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
-  },
-  {
-   "corpus": "united-states-rhode-island-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-south-carolina-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-south-dakota-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-tennessee-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-texas-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-texas-regulations-law",
@@ -3318,11 +3232,6 @@
    "since": "2026-12-01"
   },
   {
-   "corpus": "united-states-utah-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
-  },
-  {
    "corpus": "united-states-utah-regulations-law",
    "reason": "held-by-maintainers",
    "since": "2026-12-01"
@@ -3334,70 +3243,65 @@
   },
   {
    "corpus": "united-states-vermont-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-virginia-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-washington-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-west-virginia-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-wisconsin-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "united-states-wyoming-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "uzbekistan-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
-  },
-  {
-   "corpus": "vanuatu-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "vatican-city-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "vietnam-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "yemen-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   },
   {
    "corpus": "zambia-law",
-   "reason": "check-failed",
-   "since": "2026-12-15"
+   "reason": "check-running",
+   "since": "2026-12-16"
   }
  ],
  "freshness": {
-  "current": 21,
-  "pending-change": 631,
-  "stale": 425,
-  "unverified": 41,
+  "current": 26,
+  "pending-change": 615,
+  "stale": 434,
+  "unverified": 43,
   "source-unavailable": 0
  },
  "official_sources_unavailable": [
