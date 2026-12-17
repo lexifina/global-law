@@ -11,3 +11,4 @@ People whose reports fixed this repository or the law it holds, with the issues 
 - **muuvmuuv**: the local server timed out on Germany's 6.1 million files ([#37](https://github.com/lexifina/global-law/issues/37))
 - **nickmimic**: find_provision resolved a CFR citation with a subsection to an unrelated provision ([#39](https://github.com/lexifina/global-law/issues/39))
 - **DUCKJAIII**: Hong Kong: only superseded versions were read, leaving out 2,911 current consolidations ([#44](https://github.com/lexifina/global-law/issues/44))
+- **YinkaiYu** ([Lean CN Law](https://github.com/lean-cn-law)): China: two 2026-08-15 repeals unmarked and five effective dates wrong, found against the NPC catalogue ([china-law#1](https://github.com/lexifina/china-law/issues/1))
