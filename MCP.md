@@ -341,7 +341,7 @@ canton's, or `caselaw` for all).
   state statute is named as not held; the same decision filed twice (`decision-relations.tsv`) resolves once; a
   decision cited on a date before it was decided says so, and a date CAP gives by month or year only is shown as such.
 - `case_check` reads every served case-law corpus's overlay, `judgments/<law corpus>/<provision>.jsonl` (for
-  example `judgments/switzerland/bund/acts/101/art-029.jsonl`), as well as the corpus's and the tree's own. With many
+  example `judgments/switzerland/bund/acts/landesrecht/1/101/art-029.jsonl`), as well as the corpus's and the tree's own. With many
   decisions it checks the latest (`max_results`), comparing the words once per version of the text. Each row names the
   decision's file (`decision`) and the law's commit in force on the decision day (`law_commit`).
 - `what_else_changes` adds the decisions that cite a provision (a count and the latest ten).

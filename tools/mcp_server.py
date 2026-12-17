@@ -1772,9 +1772,11 @@ def iso_code(corpus: dict) -> str:
 
 # Corpus paths that changed before the folders did: the UK corpus held only SEND law, then all UK legislation.
 LEGACY_CORPORA = {'gb/uk/send': 'gb/uk/legislation', 'mt/national/malta-law': 'mt/national/acts'}  # Malta: the build of 2026-10-28
-# Folders inside a corpus that moved to another corpus: three Swiss acts, then the whole SR by SR number.
-LEGACY_FOLDERS = {'ch/bund/swiss-law/bv': ('ch/bund/acts', '101'), 'ch/bund/swiss-law/dsg': ('ch/bund/acts', '235.1'),
-                  'ch/bund/swiss-law/schkg': ('ch/bund/acts', '281.1'),
+# Folders inside a corpus that moved to another corpus: three Swiss acts, then the whole SR by SR number (filed since
+# 2026-12-17 under landesrecht/<first digit>/, as ch_sr_folder names them).
+LEGACY_FOLDERS = {'ch/bund/swiss-law/bv': ('ch/bund/acts', 'landesrecht/1/101'),
+                  'ch/bund/swiss-law/dsg': ('ch/bund/acts', 'landesrecht/2/235.1'),
+                  'ch/bund/swiss-law/schkg': ('ch/bund/acts', 'landesrecht/2/281.1'),
                   # The Grundgesetz corpus became one folder of all federal law (germany-law 6f3913a).
                   'de/bund/grundgesetz': ('de/bund/acts', 'grundgesetz')}
 
@@ -3789,12 +3791,20 @@ ACT_NAMES_HEADED = 300  # folders with no title whose first file's heading is re
 @lru_cache(maxsize=512)
 def act_dirs(corpus: str, sha: str) -> tuple[str, ...]:
     """The folders of a corpus down to three levels (an act's folder is one of them: property-code,
-    codes/code-du-travail, ley/1970/ley-federal-del-trabajo). One pass over the corpus's names, kept per commit."""
-    out = set()
+    codes/code-du-travail, ley/1970/ley-federal-del-trabajo), and a fourth level under a third-level folder that
+    holds no law file of its own, so is no act (new-zealand-law's acts/public/2020/<act>, iceland-law's
+    stjornartidindi/<kind>/<year>/<act>); a folder inside an act (landesrecht/1/101/fr) is not one. One pass over
+    the corpus's names, kept per commit."""
+    out, fourth, holding = set(), set(), set()
     for name in names_of(corpus, sha):
         parts = name.split('/')[:-1]
         for k in range(1, min(3, len(parts)) + 1):
             out.add('/'.join(parts[:k]))
+        if len(parts) >= 4:
+            fourth.add('/'.join(parts[:4]))
+        if len(parts) == 3 and name.endswith('.md') and not name.endswith('/README.md'):
+            holding.add('/'.join(parts))
+    out.update(f for f in fourth if f.rsplit('/', 1)[0] not in holding)
     return tuple(sorted(out))
 
 
@@ -9190,10 +9200,11 @@ def citation_pattern(rel: str, corpus: str | None = None) -> tuple[str, str] | N
     if m:
         n = re.escape(m.group(1))
         return 'artikel', rf'(Artikel|Art\.) ?{n}([^0-9a-z]|$)'
-    m = re.fullmatch(r'([a-z]+|[0-9]+(?:\.[0-9]+)*)/art-0*([0-9]+[a-z]*)\.md', rel)  # Swiss acts: "Art. 10a" within the act ("Art. 10a BV" outside it)
+    # Swiss acts: "Art. 10a" within the act ("Art. 10a BV" outside it); by SR group since 2026-12-17 (landesrecht/2/235.1)
+    m = re.fullmatch(r'(?:(?:landesrecht|internationales-recht)/[0-9.]+/)?([a-z]+|[0-9]+(?:\.[0-9]+)*)/art-0*([0-9]+[a-z]*)\.md', rel)
     if m:
         n = re.escape(m.group(2))
-        return m.group(1), rf'(Art\.|Artikel) ?{n}([^0-9a-z]|$)'
+        return rel[:m.end(1)], rf'(Art\.|Artikel) ?{n}([^0-9a-z]|$)'
     # An act per folder by kind, year and number (romania-law: lege/1990/31/art-010.md, art-006-1.md is art. 6^1):
     # "art. 10", "articolul 10" within the act; past 999 written with a thousands dot ("art. 1.103").
     m = re.fullmatch(r'([a-z][a-z-]*/\d{4}/\d+)/art-0*([0-9]+)(?:-([0-9]+))?\.md', rel)
@@ -9850,7 +9861,7 @@ INDEX_YEARS = range(1950, 2051)
 def judgments_for(corpus: str, sha: str, rel: str) -> list[dict]:
     """Judgments recorded for a provision: judgments/<provision path>.jsonl in the corpus at its pinned commit, in the
     tree, and in every case-law corpus served (each overlay is filed under the law's corpus path:
-    judgments/switzerland/bund/acts/101/art-029.jsonl). One JSON object per line with at least "decided" (YYYY-MM-DD)
+    judgments/switzerland/bund/acts/landesrecht/1/101/art-029.jsonl). One JSON object per line with at least "decided" (YYYY-MM-DD)
     and "name"; also "court", "citation", "url", "how", "law_commit", and "decision" (the decision's file, given here
     as its path in the tree). The case-law overlays are read in parallel, one git process per corpus."""
     return judgment_rows(judgment_texts(corpus, sha, rel))
@@ -10311,7 +10322,10 @@ def mexico_paths(act: str, articles: str) -> list[str]:
     folder = next(f for f, names in MEXICAN_ACTS.items() if any(re.fullmatch(_mx_name(n), act.strip(), re.I) for n in names))
     corpus = mexico_corpus() or 'mexico/national/acts'
     try:
-        stems = _mx_stems(corpus, corpus_head(corpus)).get(folder, frozenset())
+        held = _mx_stems(corpus, corpus_head(corpus))
+        if folder not in held:  # filed by kind and year since 2026-12-17: ley/1970/ley-federal-del-trabajo
+            folder = min((f for f in held if f.endswith('/' + folder)), key=len, default=folder)
+        stems = held.get(folder, frozenset())
     except Exception:  # the corpus is not checked out: the usual three digits
         stems = frozenset()
     paths = []
@@ -10433,9 +10447,18 @@ def swiss_sr(abbr: str) -> str | None:
     return None if sr.startswith('131.') else sr  # 131.*: the cantons' constitutions, filed in the SR
 
 
+def ch_sr_folder(sr: str) -> str:
+    """A federal act's folder in switzerland-law by its SR number, as Fedlex groups the SR (since 2026-12-17): domestic
+    law under landesrecht/<first digit>/ (822.11 -> landesrecht/8/822.11), international law under
+    internationales-recht/0.<first digit>/ (0.101 -> internationales-recht/0.1/0.101)."""
+    if sr.startswith('0.'):
+        return f'internationales-recht/{sr[:3]}/{sr}'
+    return f'landesrecht/{sr[0]}/{sr}'
+
+
 def ch_article_paths(m) -> list[str]:
     sr = swiss_sr(m.group('abbr'))
-    return [f'{CH_ACTS}/{sr}/art-{int(m.group(1)):03d}{(m.group(2) or "").lower()}.md'] if sr else []
+    return [f'{CH_ACTS}/{ch_sr_folder(sr)}/art-{int(m.group(1)):03d}{(m.group(2) or "").lower()}.md'] if sr else []
 
 
 _decision_key = law.decision_key  # a docket or BGE reference as a key (law.py, which builds the case-law index)

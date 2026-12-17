@@ -44,10 +44,15 @@ def resolve_act(repo: str, act_id: str, act_name: str, dirs: set[str], es_titles
                 return s
         return None
     if repo == "switzerland-law":
-        if a in dirs:
-            return a
+        # An act's folder is its SR number at the top (to 2026-12-17), then landesrecht/<first digit>/<SR> or
+        # internationales-recht/0.<first digit>/<SR>: the history holds both, so either is found.
+        def held(sr: str) -> str | None:
+            group = f"internationales-recht/{sr[:3]}" if sr.startswith("0.") else f"landesrecht/{sr[:1]}"
+            return next((d for d in (sr, f"{group}/{sr}") if d in dirs), None)
+        if a and held(a):
+            return held(a)
         m = re.search(r"(?<![0-9.])([0-9]{1,3}(?:[.][0-9]+)+)(?![0-9.])", a + " " + (act_name or ""))
-        return m.group(1) if m and m.group(1) in dirs else None
+        return held(m.group(1)) if m else None
     if repo == "sweden-law":
         m = re.search(r"(\d{4}):(\d+)", a + " " + (act_name or ""))
         return f"{m.group(1)}/{m.group(2)}" if m and f"{m.group(1)}/{m.group(2)}" in dirs else None

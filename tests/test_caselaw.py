@@ -23,7 +23,7 @@ sys.dont_write_bytecode = True
 
 LAW = 'switzerland/bund/acts'
 CASES = 'switzerland/bund/caselaw'
-ART = f'{LAW}/101/art-029.md'
+ART = f'{LAW}/landesrecht/1/101/art-029.md'  # the act's folder under its SR group, as switzerland-law files it
 D1 = 'decisions/bger/2010/1C_100-2010.md'
 D2 = 'decisions/bge/2016/BGE-142-II-307.md'
 D3 = 'decisions/bger/2022/4A_123-2022.md'
@@ -58,10 +58,10 @@ class CaseLaw(unittest.TestCase):
         (t.root / 'manifest.json').write_text(json.dumps(manifest), encoding='utf-8')
         run('add', 'jurisdiction.json', 'data', cwd=t.root)
         law = t.corpus(LAW)
-        law.commit('AS 2000 1', {'101/art-029.md': '1 Jede Person hat Anspruch auf gleiche Behandlung.\n'
+        law.commit('AS 2000 1', {'landesrecht/1/101/art-029.md': '1 Jede Person hat Anspruch auf gleiche Behandlung.\n'
                                                    '2 Die Parteien haben Anspruch auf rechtliches Gehör.\n'},
                    In_force='2000-01-01', Kind='law')
-        cls.v2020 = law.commit('AS 2020 5', {'101/art-029.md': '1 Jede Person hat Anspruch auf gleiche und gerechte Behandlung.\n'
+        cls.v2020 = law.commit('AS 2020 5', {'landesrecht/1/101/art-029.md': '1 Jede Person hat Anspruch auf gleiche und gerechte Behandlung.\n'
                                                                '2 Die Parteien haben Anspruch auf rechtliches Gehör.\n'},
                                In_force='2020-01-01', Kind='law')
         c = t.corpus(CASES)
@@ -82,7 +82,7 @@ class CaseLaw(unittest.TestCase):
                  'citation': 'BGE 142 II 307', 'url': 'https://example.org/2', 'how': 'Art. 29 Abs. 2 BV', 'mentions': 2, 'decision': D2},
                 {'decided': '2022-03-03', 'name': 'Bundesgericht 4A_123/2022', 'court': 'Bundesgericht', 'citation': '4A_123/2022',
                  'url': 'https://example.org/3', 'how': 'Art. 29 BV', 'mentions': 1, 'decision': D3, 'law_commit': cls.v2020}]
-        c.commit('Lexifina', {f'judgments/{LAW}/101/art-029.jsonl': ''.join(json.dumps(r) + '\n' for r in rows),
+        c.commit('Lexifina', {f'judgments/{LAW}/landesrecht/1/101/art-029.jsonl': ''.join(json.dumps(r) + '\n' for r in rows),
                               'corpus.json': json.dumps({'corpus': 'ch/bund/caselaw', 'kind': 'judgments', 'name': 'Case law',
                                                          'in_force_trailer': 'In-force'})},
                  Kind='documentation')
@@ -222,7 +222,7 @@ class CaseLaw(unittest.TestCase):
         self.assertIn(ART, text)
         self.assertIn(f'{CASES}/{D2}', text)
         self.assertIn(f'{CASES}/{D1}', text)
-        self.assertIn(f'{LAW}/220/art-336.md', text)  # any SR act by its abbreviation (OR is SR 220)
+        self.assertIn(f'{LAW}/landesrecht/2/220/art-336.md', text)  # any SR act by its abbreviation (OR is SR 220)
         self.assertNotIn('641.10', text)  # "StG" is a canton's tax act as often as the federal stamp duty act
 
     def test_a_decision_is_read_like_a_provision(self):

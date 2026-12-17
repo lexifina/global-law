@@ -922,6 +922,7 @@ class ScopeRules(unittest.TestCase):
                  ('artikel/079.md', 'Artikel 79 Abs. 2 und 3', 'Artikel 790'),
                  ('bv/art-010a.md', 'nach Art. 10a Abs. 2', 'Art. 10'),
                  ('235.1/art-010a.md', 'nach Art. 10a Abs. 2', 'Art. 10'),
+                 ('landesrecht/2/235.1/art-010a.md', 'nach Art. 10a Abs. 2', 'Art. 10'),
                  ('ukpga/2014/6/section/37.md', 'under section 37(1)', 'section 370')]
         for rel, hit, miss in cases:
             folder, pattern = self.m.citation_pattern(rel)
@@ -930,14 +931,19 @@ class ScopeRules(unittest.TestCase):
         self.assertEqual(self.m.defined_terms('(2) The term "debtor in possession" means the debtor; "court" means'), ['debtor in possession'])
 
     def test_swiss_acts_move_to_sr_numbers(self):
-        # Three Swiss acts were their own folders (bv/, dsg/, schkg/); the full SR holds them under SR numbers.
+        # Three Swiss acts were their own folders (bv/, dsg/, schkg/); the full SR holds them under SR numbers, filed
+        # by SR group (landesrecht/<first digit>/) since 2026-12-17.
         real = self.m._folders
         try:
             self.m._folders = lambda _head: (frozenset({'switzerland'}), {'ch/bund/acts': 'switzerland/bund/acts'},
                                              {'ch': 'switzerland'})
-            self.assertEqual(self.m.here('ch/bund/swiss-law/bv/art-008.md'), 'switzerland/bund/acts/101/art-008.md')
-            self.assertEqual(self.m.here('switzerland/bund/swiss-law/schkg'), 'switzerland/bund/acts/281.1')
-            self.assertEqual(self.m.here('ch/bund/swiss-law/dsg/art-010a.md'), 'switzerland/bund/acts/235.1/art-010a.md')
+            self.assertEqual(self.m.here('ch/bund/swiss-law/bv/art-008.md'), 'switzerland/bund/acts/landesrecht/1/101/art-008.md')
+            self.assertEqual(self.m.here('switzerland/bund/swiss-law/schkg'), 'switzerland/bund/acts/landesrecht/2/281.1')
+            self.assertEqual(self.m.here('ch/bund/swiss-law/dsg/art-010a.md'),
+                             'switzerland/bund/acts/landesrecht/2/235.1/art-010a.md')
+            self.assertEqual([self.m.ch_sr_folder(sr) for sr in ('101', '822.11', '0.101', '0.653.228.5')],
+                             ['landesrecht/1/101', 'landesrecht/8/822.11', 'internationales-recht/0.1/0.101',
+                              'internationales-recht/0.6/0.653.228.5'])
             # While the three-act corpus is still in the tree, its paths stay as they are.
             self.m._folders = lambda _head: (frozenset({'switzerland'}), {'ch/bund/swiss-law': 'switzerland/bund/swiss-law'},
                                              {'ch': 'switzerland'})
@@ -5115,10 +5121,11 @@ class ProvisionByActAndNumber(unittest.TestCase):
     @needs('united-states/federal/cfr')
     def test_a_cfr_citation_with_a_subsection_is_its_section(self):
         # (global-law#39: California's Code of Civil Procedure § 42 and 17 CFR 210.10-01 were given)
-        for query, want in (('42 CFR 410.79(a)', 'title-42-part-0410/sec-0079.md'),
-                            ('40 CFR 202.10(g)', 'title-40-part-0202/sec-0010.md'),
-                            ('10 CFR 50.46(a)(1)', 'title-10-part-0050/sec-0046.md')):
+        for query, want in (('42 CFR 410.79(a)', 'title-42/part-0410/sec-0079.md'),
+                            ('40 CFR 202.10(g)', 'title-40/part-0202/sec-0010.md'),
+                            ('10 CFR 50.46(a)(1)', 'title-10/part-0050/sec-0046.md')):
             self.assertEqual(f'united-states/federal/cfr/{want}', self.find(query, 'united-states')['results'][0]['path'], query)
+        m = self.m
         self.assertEqual([m.file_groups(f) for f in ('neni-092.md', 'clanak-077.md', 'clen-159.md')], [['92'], ['77'], ['159']])
         self.assertEqual(m.unit_groups('L221-18'), ['l', '221', '18'])
         self.assertEqual(m.unit_groups('35-9A-421'), ['35', '9', 'a', '421'])
