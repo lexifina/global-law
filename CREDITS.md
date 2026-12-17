@@ -8,3 +8,4 @@ People whose reports fixed this repository or the law it holds, with the issues 
 - **appleoppa**: China: several acts started at a later amendment instead of their adoption ([#17](https://github.com/lexifina/global-law/issues/17))
 - **jutas**: the MCP server no longer started on Python 3.9 and 3.10 ([#25](https://github.com/lexifina/global-law/issues/25))
 - **HearthCore**: the checks had never passed, and 9 tests failed in a fresh clone ([#30](https://github.com/lexifina/global-law/issues/30))
+- **muuvmuuv**: the local server timed out on Germany's 6.1 million files ([#37](https://github.com/lexifina/global-law/issues/37))
