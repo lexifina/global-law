@@ -10,3 +10,4 @@ People whose reports fixed this repository or the law it holds, with the issues 
 - **HearthCore**: the checks had never passed, and 9 tests failed in a fresh clone ([#30](https://github.com/lexifina/global-law/issues/30))
 - **muuvmuuv**: the local server timed out on Germany's 6.1 million files ([#37](https://github.com/lexifina/global-law/issues/37))
 - **nickmimic**: find_provision resolved a CFR citation with a subsection to an unrelated provision ([#39](https://github.com/lexifina/global-law/issues/39))
+- **DUCKJAIII**: Hong Kong: only superseded versions were read, leaving out 2,911 current consolidations ([#44](https://github.com/lexifina/global-law/issues/44))
