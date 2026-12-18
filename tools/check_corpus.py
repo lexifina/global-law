@@ -137,27 +137,50 @@ def reader():
         if cand and Path(cand).is_file() and 'def act_ends' in Path(cand).read_text(encoding='utf-8', errors='replace'):
             found = Path(cand)
             break
-    if found is None:
-        tmp = Path(tempfile.mkdtemp(prefix='check-corpus-law-'))
-        if not git('init', '-q', '--bare', cwd=tmp).returncode and                 not git('fetch', '-q', '--depth', '1', LAW_PY_URL, 'main', cwd=tmp).returncode:
-            shown = git('show', 'FETCH_HEAD:tools/law.py', cwd=tmp)
-            if not shown.returncode:
-                found = tmp / 'law.py'
-                found.write_text(shown.stdout, encoding='utf-8')
     mod = None
-    if found is not None:
-        try:
-            spec = importlib.util.spec_from_file_location('_check_corpus_law', found)
-            mod = importlib.util.module_from_spec(spec)
-            sys.modules[spec.name] = mod  # dataclasses look their module up by name
-            spec.loader.exec_module(mod)
-        except Exception:
-            mod = None
-    if tmp is not None:
-        import shutil
-        shutil.rmtree(tmp, ignore_errors=True)
+    try:
+        if found is None:
+            # Only tools/law.py is needed: a blobless, depth-1 fetch, so the one blob is all that is downloaded.
+            tmp = Path(tempfile.mkdtemp(prefix='check-corpus-law-'))
+            if (not git('init', '-q', '--bare', cwd=tmp).returncode
+                    and not git('remote', 'add', 'origin', LAW_PY_URL, cwd=tmp).returncode
+                    and not git('config', 'remote.origin.promisor', 'true', cwd=tmp).returncode
+                    and not git('config', 'remote.origin.partialclonefilter', 'blob:none', cwd=tmp).returncode
+                    and not git('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', 'main',
+                                cwd=tmp).returncode):
+                shown = git('show', 'FETCH_HEAD:tools/law.py', cwd=tmp)
+                if not shown.returncode:
+                    found = tmp / 'law.py'
+                    found.write_text(shown.stdout, encoding='utf-8')
+        if found is not None:
+            try:
+                spec = importlib.util.spec_from_file_location('_check_corpus_law', found)
+                mod = importlib.util.module_from_spec(spec)
+                sys.modules[spec.name] = mod  # dataclasses look their module up by name
+                spec.loader.exec_module(mod)
+            except Exception:
+                mod = None
+    finally:
+        if tmp is not None:
+            _remove_tree(tmp)
     _LAW.append(mod)
     return mod
+
+
+def _remove_tree(path: Path) -> None:
+    """Delete a temporary folder, read-only git objects included (Windows refuses to delete read-only files, and
+    shutil.rmtree(ignore_errors=True) then leaves every pack behind)."""
+    import os
+    import shutil
+    import stat
+
+    def writable(func, p, _exc):
+        try:
+            os.chmod(p, stat.S_IWRITE)
+            func(p)
+        except OSError:
+            pass
+    shutil.rmtree(path, onerror=writable)
 
 
 def _known_kinds():
