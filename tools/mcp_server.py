@@ -3912,6 +3912,12 @@ def _act_names(corpus: str, sha: str) -> tuple[tuple[list, dict, dict, dict], bo
             numbers.setdefault(key, []).append((folder, frozenset(w for w in path_words if not w.isdigit())))
         if last.startswith('law-') and last[4:].isalpha() and len(last) >= 7:
             codes[last[4:]] = folder
+    # A layout move that renamed act folders (european-union-law's gdpr/ is regulation/2016/679/ since 2026-12-17):
+    # the name the act had, as the corpus's data/paths.json maps it to its folder now, still names it.
+    held = set(dirs)
+    for old, now in (br_act_folders(corpus, sha) if held else {}).items():
+        if isinstance(now, str) and now in held and now.rsplit('/', 1)[-1] != old and re.search('[a-z]{3}', old):
+            add(now, old.replace('-', ' ').replace('_', ' '))
     lone = [n for n in names if n.endswith('.md') and 1 <= n.count('/') <= 2 and LONE_ACT.fullmatch(n.rsplit('/', 2)[-2] + '/' + n.rsplit('/', 1)[-1])]
     heads: dict = {}
     if len(lone) >= 50:
@@ -5235,9 +5241,11 @@ def provision_refs(path: str) -> list[str]:
     n = stem.removeprefix('art-').lstrip('0') or stem
     if '/title-' in path:
         return [f'§{n}']
-    if '/regulation/' in path:
+    # (the UK's file is the regulation itself, uksi/2014/1530/regulation/13.md; the EU's regulation/2016/679/ is a
+    # kind of act, its files articles)
+    if Path(path).parent.name == 'regulation':
         return [f'reg. {n}']
-    if '/section/' in path:
+    if Path(path).parent.name == 'section':
         return [f's. {n}', f'section {n}']
     m = re.fullmatch(r'(\d+)-(\d+)', n)  # an inserted article: art-006-1.md is Art. 6^1 (Romania)
     if m:

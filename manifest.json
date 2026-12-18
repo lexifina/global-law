@@ -72,7 +72,6 @@
     "ecuador/national/caselaw",
     "equatorial-guinea/national/acts",
     "eswatini/national/acts",
-    "european-union/union/acts",
     "gabon/national/acts",
     "germany/bremen/acts",
     "germany/saxony/acts",
@@ -9493,11 +9492,11 @@
       "code": "EU",
       "iso_path": "eu/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "acts": 10070,
+      "described_by": "corpus.json",
+      "acts": 44798,
       "history_from": "1001-01-01",
       "history": "in-force",
-      "coverage": "10070 acts, 10627 dated versions from 1001-01-01 to 2026-11-02",
+      "coverage": "44798 acts, 45355 dated versions from 1001-01-01 to 2026-12-07",
       "record_to": "2026-11-03",
       "checked_on": "2026-11-03",
       "derived": [
@@ -9508,7 +9507,8 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "en"
     },
     {
       "path": "faroe-islands/national/acts",
@@ -13345,7 +13345,7 @@
       "history": "in-force",
       "tool": "tools/v_sile_na.py",
       "citation": {
-        "file": "([a-z0-9-]+)/statya-0*([0-9]+)\\.md",
+        "file": "(?:code/|act/[0-9]{4}/)?([a-z0-9-]+)/statya-0*([0-9]+)\\.md",
         "cites": "([Сс]тать[а-яё]*|ст\\.) ?{n}([^0-9]|$)"
       },
       "scope": {

@@ -951,6 +951,25 @@ class ScopeRules(unittest.TestCase):
         finally:
             self.m._folders = real
 
+    def test_renamed_act_folders_keep_their_old_names(self):
+        # european-union-law filed its named acts by kind, year and number on 2026-12-17 (gdpr/ is regulation/2016/679/,
+        # tfeu/ is treaties/tfeu/): the name data/paths.json keeps for each still names the act. A fourth level is an
+        # act only under a folder that holds no law file (new-zealand-law's acts/public/1993/companies-act).
+        from unittest import mock
+        names = ('acts/public/1993/companies-act/sec-131.md', 'regulation/2016/679/README.md',
+                 'regulation/2016/679/art-006.md', 'regulation/2016/679/annex/art-001.md', 'treaties/tfeu/art-101.md')
+        with mock.patch.object(self.m, 'names_of', lambda c, s: names), \
+                mock.patch.object(self.m, 'folder_titles', lambda c, s: {}), \
+                mock.patch.object(self.m, 'act_titles', lambda c, s: {}), \
+                mock.patch.object(self.m, 'read_headings', lambda c, s, n: {}), \
+                mock.patch.object(self.m, 'br_act_folders', lambda c, s: {'gdpr': 'regulation/2016/679', 'tfeu': 'treaties/tfeu'}):
+            dirs = self.m.act_dirs('x/union/acts', 'renamed-act-folders')
+            entries = self.m._act_names('x/union/acts', 'renamed-act-folders')[0][0]
+        self.assertIn('acts/public/1993/companies-act', dirs)
+        self.assertNotIn('regulation/2016/679/annex', dirs)
+        self.assertIn((('gdpr',), 'regulation/2016/679'), [(w, f) for w, f, _ in entries])
+        self.assertIn((('tfeu',), 'treaties/tfeu'), [(w, f) for w, f, _ in entries])
+
     def test_regex_memory_bombs_are_refused(self):
         # POSIX ERE compiles {m,n} into n copies of the automaton, per git grep thread: .{1,32000}x took git past
         # 8 GB in 15 s. These shapes are refused before git sees them; ordinary patterns still pass.
