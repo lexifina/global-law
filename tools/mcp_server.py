@@ -2948,13 +2948,16 @@ def opening_titles(corpus: str, sha: str) -> dict[str, str]:
         title = re.sub(r'(?:\s*\[\d+\])+', '', first.lstrip('#')).strip()
         if '/' in path and 3 <= len(title) <= 200 and not NOT_LAW.search(path) and not OPENING_NUMBER.fullmatch(title):
             out.setdefault(path.rsplit('/', 1)[0], title)
-    if done.returncode in (0, 1):
+    if done.returncode in (0, 1) and b'unable to read' not in (done.stderr or b''):  # (as readme_titles)
         try:
             cache.parent.mkdir(parents=True, exist_ok=True)
             cache.write_text(json.dumps(out, ensure_ascii=False), encoding='utf-8')
         except OSError:
             pass
     return out
+
+
+TITLES_UNREAD: set = set()  # (corpus, commit) whose README titles git could not read (readme_titles)
 
 
 def readme_titles(corpus: str, sha: str) -> dict[str, str]:
@@ -2980,6 +2983,13 @@ def readme_titles(corpus: str, sha: str) -> dict[str, str]:
             out.setdefault(path.rsplit('/', 1)[0], h)
     if len(out) > 50_000:
         out = {}
+    if done.returncode not in (0, 1) or b'unable to read' in (done.stderr or b''):
+        # git grep failed, or could not read some READMEs (a blob-less clone whose blobs it cannot fetch: it then
+        # says "unable to read <blob>" and still exits 1, as for no match): what it printed is no full list of
+        # titles, and kept by commit it would leave the corpus without act names for good (canada-law's acts read
+        # with no titles in a blob-less test, 2026-12-18). Not kept: the next call asks git again.
+        TITLES_UNREAD.add((corpus, sha))
+        return out
     try:
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_text(json.dumps(out, ensure_ascii=False), encoding='utf-8')
@@ -3948,7 +3958,8 @@ def _act_names(corpus: str, sha: str) -> tuple[tuple[list, dict, dict, dict], bo
         for w in set(words):
             by_word.setdefault(w, []).append(i)
     # (firm: nothing here waited on a heading index that was not built yet, so the table is the commit's own)
-    return (entries, by_word, numbers, codes), len(lone) < 50 or bool(heads)
+    # (nor a table made while the README titles could not be read: it would be kept without the acts' names)
+    return (entries, by_word, numbers, codes), (len(lone) < 50 or bool(heads)) and (corpus, sha) not in TITLES_UNREAD
 
 
 INFLECTED_MOST = 20000  # titles looked at for a name in another case, past which none is

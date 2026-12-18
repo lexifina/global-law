@@ -5027,16 +5027,18 @@ def _rename_repair(changes: str) -> dict[str, str]:
 
 
 def _extend(corpus: str, cwd: Path, data: dict, revs: str, skip: frozenset = frozenset(),
-            paths: tuple = (), keep: bool = False) -> None:
+            paths: tuple = (), keep: bool = False, first_parent: bool = False) -> None:
     """Add the commits in `revs` to a corpus index, oldest first: one `git log --raw` for every commit and file.
     Commits in `skip` are left out (a forked future branch's copies of main's commits: _future_index). With `paths`,
     only the commits that touch those files, and only their changes (a case-law decision read on its own:
-    _focused_index)."""
+    _focused_index). With first_parent (a future branch: _future_index), only the first-parent chain, merge commits
+    left out: a branch moved forward by a merge whose second parent is its earlier tip (the same changes re-made on
+    a later main, e.g. in its new folders) reads only the commits on its first-parent line."""
     info = corpus_info(corpus)
     fmt = '--format=%x1d%H%x1f%an%x1f%aI%x1f%s%x1f%(trailers:only,unfold)%x1e'
     # keep: the log of two fixed commits (a future branch read beside main, _future_index, in every process) is kept
     # on disk, gzipped: reading Brazil's future branch took 1.1 s of each call (2026-11-08).
-    disk = _store() / f'future-log-v1-{_cl_name(corpus)}-{revs.replace("..", "-")}.txt.gz' if keep and not paths and re.fullmatch(r'[0-9a-f]{40}\.\.[0-9a-f]{40}', revs) else None
+    disk = _store() / f'future-log-v2-{_cl_name(corpus)}-{revs.replace("..", "-")}.txt.gz' if keep and not paths and re.fullmatch(r'[0-9a-f]{40}\.\.[0-9a-f]{40}', revs) else None
     raw = None
     if disk is not None and disk.exists():
         import gzip
@@ -5045,13 +5047,14 @@ def _extend(corpus: str, cwd: Path, data: dict, revs: str, skip: frozenset = fro
         except (OSError, ValueError, EOFError):
             raw = None
     if raw is None:
-        raw = git('log', '--reverse', '--raw', '--find-renames=100%', '--no-abbrev', fmt, revs,
+        raw = git('log', *(['--first-parent', '--no-merges'] if first_parent else []), '--reverse', '--raw',
+                  '--find-renames=100%', '--no-abbrev', fmt, revs,
                   *(['--', *paths] if paths else []), cwd=cwd)
         if disk is not None:
             import gzip
             try:
                 _write_atomic(disk, gzip.compress(raw.encode('utf-8'), 6))
-                for old in sorted(_store().glob(f'future-log-v1-{_cl_name(corpus)}-*.txt.gz'), key=lambda f: f.stat().st_mtime)[:-3]:
+                for old in sorted(_store().glob(f'future-log-v2-{_cl_name(corpus)}-*.txt.gz'), key=lambda f: f.stat().st_mtime)[:-3]:
                     old.unlink(missing_ok=True)
             except OSError:
                 pass
@@ -5460,7 +5463,8 @@ def _future_due(corpus: str, pin: str, fut: str, only: set | None) -> str:
     import datetime as dt
     today = dt.date.today().isoformat()
     due = []
-    for line in git('log', '--reverse', f'--format=%H%x1f%(trailers:key={trailer},valueonly,separator=)%x1f%s',
+    for line in git('log', '--first-parent', '--no-merges', '--reverse',
+                    f'--format=%H%x1f%(trailers:key={trailer},valueonly,separator=)%x1f%s',
                     f'{pin}..{fut}', cwd=cwd).splitlines():
         sha, day, subject = (line.split('', 2) + ['', ''])[:3]
         day = day.strip()[:10]
@@ -5545,7 +5549,7 @@ def _replays(cwd: Path, pin: str, fut: str, trailer: str = 'In-force') -> tuple[
 
     def keyed(*revs: str) -> dict:
         out = {}
-        for chunk in git('log', '--date=raw', fmt, *revs, cwd=cwd).split('\x1d')[1:]:
+        for chunk in git('log', '--first-parent', '--no-merges', '--date=raw', fmt, *revs, cwd=cwd).split('\x1d')[1:]:
             sha, author, day, body = chunk.split('\x1f', 3)
             out[sha] = ((author, body.strip()), day.strip()[:10])
         return out
@@ -5594,8 +5598,8 @@ def _unread(cwd: Path, pin: str, fut: str, skip: frozenset) -> tuple:
     the reading has already (Czechia's own build of 199/2026 leaves main's text of the act and amends two others); a
     later commit at the same path that starts from an unread one's text is not read either."""
     seq = []
-    for chunk in git('log', '--reverse', '--raw', '--no-renames', '--no-abbrev', '--format=%x1d%H', f'{pin}..{fut}',
-                     cwd=cwd).split('\x1d')[1:]:
+    for chunk in git('log', '--first-parent', '--no-merges', '--reverse', '--raw', '--no-renames', '--no-abbrev',
+                     '--format=%x1d%H', f'{pin}..{fut}', cwd=cwd).split('\x1d')[1:]:
         sha, *lines = chunk.strip().split('\n')
         ch = []
         for line in lines:
@@ -5630,7 +5634,7 @@ def _future_check(corpus: str, cwd: Path, pin: str, fut: str) -> dict:
         # Kept on disk too, keyed by both commits (a check of two fixed commits never changes): read in every fresh
         # process it cost 1.4 s a call on Swiss law and 9 s on law.py world with three forked branches (2026-11-07).
         trailer = corpus_info(corpus).get('in_force_trailer') or 'In-force'
-        disk = _store() / f'future-check-v1-{_cl_name(corpus)}-{pin[:16]}-{fut[:16]}-{trailer}.json'
+        disk = _store() / f'future-check-v2-{_cl_name(corpus)}-{pin[:16]}-{fut[:16]}-{trailer}.json'
         got = None
         try:
             raw = json.loads(disk.read_text(encoding='utf-8'))
@@ -5801,7 +5805,7 @@ def _future_index(corpus: str, cwd: Path, data: dict, branch: str, fut: str) -> 
         if k in data:
             over[k] = _Pos(over['rows'], data[k]._own) if k == 'pos' and lazy and isinstance(data[k], _Pos) else type(data[k])(data[k])
     before = len(over['rows'])
-    _extend(corpus, cwd, over, f'{pin}..{fut}', skip=skip, keep=True)
+    _extend(corpus, cwd, over, f'{pin}..{fut}', skip=skip, keep=True, first_parent=True)
     over['at'] = f'{pin}+{fut}'
     over['future'] = {'branch': branch, 'sha': fut, 'linear': linear, 'commits': len(over['rows']) - before,
                       'replays_skipped': len(check['skip']), 'unread': len(check['unread'])}

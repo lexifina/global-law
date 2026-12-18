@@ -886,6 +886,33 @@ class CourtRank(unittest.TestCase):
             self.assertEqual(rank(path), want, path)
 
 
+class TitlesNotKeptWhenUnread(unittest.TestCase):
+    """README titles that git grep could not read (a blob-less clone: "unable to read <blob>", exit 1 as for no
+    match) are not kept on disk by commit, and the act-name table made then is not firm; titles read whole are kept."""
+
+    def test_unread_titles_are_not_kept(self):
+        import tempfile
+        from unittest import mock
+        sys.path.insert(0, str(ROOT / 'tools'))
+        sys.dont_write_bytecode = True
+        import mcp_server as m
+        store = Path(tempfile.mkdtemp(prefix='gl-titles-'))
+        corpus, sha = 'zz/national/acts', 'a' * 40
+        failed = subprocess.CompletedProcess([], 1, b'', b"error: 'x:acts/C-46/README.md': unable to read 0123abcd\n")
+        read = subprocess.CompletedProcess([], 0, f'{sha}:acts/C-46/README.md:# Criminal Code\n'.encode(), b'')
+        try:
+            with mock.patch.object(m.law, '_store', return_value=store), mock.patch.object(m, 'git_run', return_value=failed):
+                self.assertEqual(m.readme_titles(corpus, sha), {})
+                self.assertEqual(list(store.glob('titles-*')), [])
+                self.assertIn((corpus, sha), m.TITLES_UNREAD)
+            m.TITLES_UNREAD.discard((corpus, sha))
+            with mock.patch.object(m.law, '_store', return_value=store), mock.patch.object(m, 'git_run', return_value=read):
+                self.assertEqual(m.readme_titles(corpus, sha), {'acts/C-46': 'Criminal Code'})
+                self.assertEqual(len(list(store.glob('titles-*'))), 1)
+        finally:
+            shutil.rmtree(store, ignore_errors=True)
+
+
 class ScopeRules(unittest.TestCase):
     """The applicability rules on their own, with the record's own trailer format (no corpus has it yet)."""
 

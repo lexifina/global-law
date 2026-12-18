@@ -194,7 +194,7 @@ def fetch(repo: Path, url: str, branch: str, pin: str) -> str | None:
 # ---- classification -----------------------------------------------------------------------------------------------
 
 def commits(repo: Path, *rng: str) -> dict[str, dict]:
-    raw = git('log', '--first-parent', '--date=raw',
+    raw = git('log', '--first-parent', '--no-merges', '--date=raw',
               '--format=%x1d%H%x1f%an <%ae> %ad%x1f%(trailers:key=Kind,valueonly,separator=)'
               '%x1f%(trailers:key=In-force,valueonly,separator=)%x1f%B', *rng, cwd=repo)
     out = {}
@@ -286,8 +286,8 @@ def unread_commits(repo: Path, pin: str, fut: str, skip: set) -> list[str]:
     because at a path one changes it starts from text that is neither main's at the pin nor one that an earlier read
     commit left (the branch is behind main there), and the text it leaves is neither either. Trees only: works in the
     blob-less clones."""
-    raw = git('-c', 'core.quotePath=false', 'log', '--reverse', '--raw', '--no-renames', '--no-abbrev', '--format=%x1d%H',
-              f'{pin}..{fut}', cwd=repo)
+    raw = git('-c', 'core.quotePath=false', 'log', '--first-parent', '--no-merges', '--reverse', '--raw', '--no-renames',
+              '--no-abbrev', '--format=%x1d%H', f'{pin}..{fut}', cwd=repo)
     seq = []
     for chunk in raw.split('\x1d')[1:]:
         sha, *lines = chunk.strip().split('\n')

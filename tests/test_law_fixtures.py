@@ -1353,6 +1353,84 @@ class FutureCommitFetchedLater(unittest.TestCase):
             shutil.rmtree(up, onerror=lambda f, p, _: (os.chmod(p, 0o700), f(p)))
 
 
+class FutureBranchMovedForwardByAMerge(unittest.TestCase):
+    """A future branch made before main moved its act folders (data/paths.json) is re-made on the moved main (its
+    own commits lifted into the new folders, each commit's author line, date and message kept) and published
+    forward-only: a merge whose first parent is the lifted tip, whose second parent is the old-layout tip and whose
+    tree is the lifted tip's. law.py and future_pins.py walk first parents only, so only the lifted commits are read:
+    nothing at the old folders, the merge counted as no version, the branch linear."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(HERE / 'tools'))
+        import future_pins
+        cls.fp = future_pins
+        t = cls.t = Tree()
+        f = cls.f = t.corpus('lm/national/acts')
+        f.commit('Act 1 of 2010', {'act-1/s1.md': 'The fee is 10.\n'}, In_force='2010-01-01', Kind='law')
+        run('checkout', '-q', '-b', 'future', cwd=f.path)
+        old = f.commit('Act 2 of 2020', {'act-1/s1.md': 'The fee is 20.\n', 'act-2/s1.md': 'A new act.\n'},
+                       In_force='2030-06-01', Kind='law')
+        run('checkout', '-q', 'main', cwd=f.path)
+        (f.path / 'acts').mkdir()
+        run('mv', 'act-1', 'acts/act-1', cwd=f.path)
+        pin = f.commit('Lexifina', {'data/paths.json': '{"paths": {"act-1": "acts/act-1"}}\n'}, Kind='documentation')
+        # the lifted chain: the old commit's change in the new folders, its author line, dates and message kept
+        run('checkout', '-q', '-b', 'lifted', cwd=f.path)
+        (f.path / 'acts' / 'act-1' / 's1.md').write_bytes(b'The fee is 20.\n')
+        (f.path / 'acts' / 'act-2').mkdir()
+        (f.path / 'acts' / 'act-2' / 's1.md').write_bytes(b'A new act.\n')
+        run('add', 'acts', cwd=f.path)
+        committer = run('log', '-1', '--format=%cn%x00%ce%x00%cI', old, cwd=f.path).split('\0')
+        run('commit', '-q', '-C', old, cwd=f.path, env={'GIT_COMMITTER_NAME': committer[0],
+                                                       'GIT_COMMITTER_EMAIL': committer[1],
+                                                       'GIT_COMMITTER_DATE': committer[2]})
+        lifted = run('rev-parse', 'HEAD', cwd=f.path)
+        tree = run('rev-parse', f'{lifted}^{{tree}}', cwd=f.path)
+        merge = subprocess.run(['git', 'commit-tree', tree, '-p', lifted, '-p', old], cwd=f.path, capture_output=True,
+                               input=b'Future branch on the kind/year layout of main\n\nKind: documentation\n',
+                               env={**os.environ, 'GIT_AUTHOR_NAME': 'Lexifina', 'GIT_AUTHOR_EMAIL': 'lm@example.org',
+                                    'GIT_COMMITTER_NAME': 'Lexifina', 'GIT_COMMITTER_EMAIL': 'lm@example.org'}
+                               ).stdout.decode().strip()
+        run('update-ref', 'refs/heads/future', merge, cwd=f.path)
+        run('checkout', '-q', 'main', cwd=f.path)
+        cls.old, cls.lifted, cls.merge, cls.pin = old, lifted, merge, pin
+        (t.root / 'data').mkdir()
+        (t.root / 'data' / 'future-pins.tsv').write_bytes(
+            f'# corpus\tbranch\tfuture_sha\tmain_pin\nlm/national/acts\tfuture\t{merge}\t{pin}\n'.encode())
+        run('add', 'data', cwd=t.root)
+        t.pin()
+        cls.law = t.law()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.law.close_readers()
+        cls.t.close()
+
+    def test_future_pins_reads_the_lifted_commit_only(self):
+        got = self.fp.classify(self.f.path, self.pin, self.merge, '2026-12-18')
+        self.assertEqual(got['state'], 'linear', got)
+        self.assertEqual(got['future_own'], 1, got)  # the lifted commit; not the merge, not the old-layout commit
+        self.assertEqual(self.fp.unread_commits(self.f.path, self.pin, self.merge, set()), [])
+
+    def test_law_reads_the_lifted_commit_only(self):
+        law = self.law
+        ix = law._index('lm/national/acts')
+        self.assertTrue(ix['future']['linear'])
+        self.assertEqual(ix['future']['commits'], 1, ix['future'])
+        self.assertIn(self.lifted, ix['pos'])
+        self.assertNotIn(self.old, ix['pos'])
+        self.assertNotIn(self.merge, ix['pos'])
+        p = 'lm/national/acts/acts/act-1/s1.md'
+        self.assertEqual(law.text_on('2031-01-01', p), 'The fee is 20.\n')
+        self.assertEqual(law.text_on('2029-01-01', p), 'The fee is 10.\n')
+        self.assertEqual([h['in_force'] for h in law.history(p)], ['2010-01-01', '2030-06-01'])
+        self.assertEqual(law.text_on('2031-01-01', 'lm/national/acts/acts/act-2/s1.md'), 'A new act.\n')
+        self.assertIsNone(law.text_on('2031-01-01', 'lm/national/acts/act-2/s1.md'))  # nothing at the old folders
+        self.assertEqual([e.law for e in law.timeline()].count('Act 2 of 2020'), 1)
+        self.assertNotIn('Lexifina', [e.law for e in law.timeline() if e.kind != 'documentation'])
+
+
 class FutureCopiesWithOtherText(unittest.TestCase):
     """Audit row 42: a forked future branch whose "copy" of a main law has the law's author line, date and message
     but other text. Read beside main it would undo main's amendment; future_pins.py classes it diverged (no row) and
