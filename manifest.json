@@ -8058,13 +8058,13 @@
       "coverage": "from 2002-12-31",
       "in_force_trailer": "In-force",
       "history_from": "2002-12-31",
-      "record_to": "2026-09-28",
-      "checked_on": "2026-11-03",
-      "record_note": "Checked against the official source on 2026-11-03: every version, file by file and word for word. English text only.",
+      "record_to": "2026-10-29",
+      "checked_on": "2026-12-10",
+      "record_note": "Checked against the official source on 2026-12-10: every version, file by file and word for word. English text only.",
       "history": "in-force",
       "tool": "tools/on_date.py",
       "citation": {
-        "file": "([A-Z]-[0-9.]+)/s-0*([0-9]+(?:\\.[0-9]+)*)\\.md",
+        "file": "(?:acts/)?([A-Z]-[0-9.]+)/s-0*([0-9]+(?:\\.[0-9]+)*)\\.md",
         "cites": "([Ss]ections?|[Ss]ubsections?|[Pp]aragraphs?|ss?\\.) ?{n}([^0-9.]|\\.[^0-9]|$)"
       },
       "scope": {
@@ -8079,7 +8079,7 @@
       },
       "code": "CA",
       "iso_path": "ca/federal/acts",
-      "acts": 5868,
+      "acts": 5872,
       "described_by": "corpus.json",
       "kind": "legislation"
     },
