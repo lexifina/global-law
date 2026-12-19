@@ -385,7 +385,7 @@ def problems(repo: Path, until: str, pin: str | None = None, corpus_json: dict |
             derived.append(law._derive(info, sha, author, '', subject, block)[0])
         if kind == 'correction' and 'Corrects' not in t:
             no_corrects.append(sha)
-        when = t.get(trailer) or (t.get(baseline) if baseline and re.match(r'\d{4}-\d{2}-\d{2}', t.get(baseline, '')) else None)
+        when = _in_force(t, trailer) or (t.get(baseline) if baseline and re.match(r'\d{4}-\d{2}-\d{2}', t.get(baseline, '')) else None)
         if when is None:
             continue
         dated += 1
@@ -755,6 +755,15 @@ def act_ends_lost(repo: Path, pin: str, head: str = 'HEAD') -> list[str]:
             f'"{ACT_ENDS_REVIEWED}: <why>" to the commit that changes data/acts.json (MCP.md)']
 
 
+def _in_force(t: dict, trailer: str) -> str | None:
+    """The in-force value readers take (tools/law.py in_force_of): the corpus's named trailer, else, where the commit
+    has none and the corpus names another one, a valid In-force."""
+    if trailer in t or trailer == 'In-force':
+        return t.get(trailer)
+    v = t.get('In-force')
+    return v if v and ISO_DAY.match(v) else None
+
+
 def stale_at_head(repo: Path, trailer: str, until: str) -> list[str]:
     """Files whose last-committed version (what HEAD shows) is not the version in force on `until`: the version with
     the latest in-force date on or before it. Only possible once commits are out of in-force order."""
@@ -768,7 +777,7 @@ def stale_at_head(repo: Path, trailer: str, until: str) -> list[str]:
         author, block = head.split('\x1f', 1)
         t = dict(re.findall(r'^([A-Z][A-Za-z0-9-]*): (.*)$', block, re.M))
         doc = author == 'Lexifina' or t.get('Kind', '').lower() == 'documentation'
-        when = (t.get(trailer) or '')[:10]
+        when = (_in_force(t, trailer) or '')[:10]
         for line in changes.splitlines():
             if not line.startswith(':'):
                 continue

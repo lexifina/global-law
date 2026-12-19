@@ -743,6 +743,45 @@ class RedatedVersions(unittest.TestCase):
         self.assertIn('version of', out)
 
 
+class NamedTrailerFallsBackToInForce(unittest.TestCase):
+    """A corpus that names another in-force trailer (germany-law: In-Kraft) and also holds commits written with the
+    standard In-force only (court decisions and Land law merged in): those are dated by In-force; a commit with the
+    named trailer keeps it, even beside a different In-force."""
+
+    @classmethod
+    def setUpClass(cls):
+        t = cls.t = Tree()
+        a = t.corpus('dd/bund/acts')
+        a.commit('BGBl. I 2010', {'bund/g.md': 'G 2010\n'}, In_Kraft='2010-01-01')
+        a.commit('Land law 2012', {'laender/x.md': 'X 2012\n'}, In_force='2012-05-01', Kind='law')
+        a.commit('BGBl. I 2014', {'bund/g.md': 'G 2014\n'}, In_Kraft='2014-01-01', In_force='2013-01-01')
+        a.commit('Land law, no date', {'laender/y.md': 'Y\n'}, In_force='unknown', Kind='law')
+        (t.root / 'manifest.json').write_text(json.dumps({'corpora': [
+            {'path': 'dd/bund/acts', 'name': 'DD', 'language': 'de', 'in_force_trailer': 'In-Kraft'}]}),
+            encoding='utf-8')
+        t.pin()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.t.close()
+
+    def test_in_force_dates_a_commit_without_the_named_trailer(self):
+        out, err, code = self.t.cli('show', '2012-04-30', 'dd/bund/acts/laender/x.md')
+        self.assertNotEqual(out, 'X 2012\n', err)
+        out, err, code = self.t.cli('show', '2012-05-01', 'dd/bund/acts/laender/x.md')
+        self.assertEqual(out, 'X 2012\n', err)
+
+    def test_the_named_trailer_wins(self):
+        out, err, code = self.t.cli('show', '2013-06-01', 'dd/bund/acts/bund/g.md')
+        self.assertEqual(out, 'G 2010\n', err)
+        out, err, code = self.t.cli('show', '2014-01-01', 'dd/bund/acts/bund/g.md')
+        self.assertEqual(out, 'G 2014\n', err)
+
+    def test_an_in_force_that_is_no_date_dates_nothing(self):
+        out, err, code = self.t.cli('show', '2026-01-01', 'dd/bund/acts/laender/y.md')
+        self.assertNotEqual(out, 'Y\n', err)
+
+
 class SameDayVersions(unittest.TestCase):
     """Two laws in force the same day (#12): the first build kept only the last version, so the earlier law's
     version is appended, dated that day, and the last one re-asserted (Re-asserts: <commit>). The text in force

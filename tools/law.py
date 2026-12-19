@@ -4850,7 +4850,18 @@ def credit(author: str, kind: str) -> str:
     return CREDIT.get(kind, '{}').format(author)
 
 
-INDEX_VERSION = 11  # raise when what the index keeps changes: old indexes are then rebuilt
+INDEX_VERSION = 12  # raise when what the index keeps changes: old indexes are then rebuilt
+
+
+def in_force_of(t: dict, trailer: str) -> str | None:
+    """A commit's in-force value: the trailer its corpus names (manifest `in_force_trailer`); where the commit has no
+    such trailer and the corpus names another one, a valid `In-force:` (the standard trailer). germany-law names
+    In-Kraft, and since the restructure it also holds court decisions and Land law written with In-force only
+    (223,581 commits on 2026-12-19, none of which were read). A present named trailer is never overridden."""
+    if trailer in t or trailer == 'In-force':
+        return t.get(trailer)
+    v = t.get('In-force')
+    return v if v and ISO_DAY.match(v) else None
 
 
 def _index_version() -> str:
@@ -4878,7 +4889,7 @@ def _derive(info: dict, commit: str, author: str, when: str, subject: str, block
     # one is a version, credited to its Law: trailer or the act its subject names (and, for a restated version, the
     # law of the version it restates: _extend).
     if kind == 'documentation' and author == MAINTAINER and raw.lower() != 'documentation' and \
-            (ISO_DAY.match(t.get(trailer) or '') or ISO_DAY.match(t.get('Text-as-of') or '')):
+            (ISO_DAY.match(in_force_of(t, trailer) or '') or ISO_DAY.match(t.get('Text-as-of') or '')):
         kind, unknown = kind_of(raw, '')
         author = maintainer_credit(t, subject)
     if kind == 'documentation':
@@ -4887,7 +4898,7 @@ def _derive(info: dict, commit: str, author: str, when: str, subject: str, block
     # law explains ("... (unexplained)", Words-changed: yes): the second is a change no law is named for.
     if raw.lower() == 'publisher' and ('(unexplained)' in subject or t.get('Words-changed', '').lower() == 'yes'):
         kind = 'uncredited'
-    in_force = t.get(trailer)
+    in_force = in_force_of(t, trailer)
     # A text read on a day, with no in-force day of its own: Text-as-of alone, or In-force set to that same day, or
     # In-force-basis saying the source gives no date. It is a starting text: before it the record does not reach.
     as_of = t.get('Text-as-of', '')[:10] if ISO_DAY.match(t.get('Text-as-of', '')) else None
@@ -5464,10 +5475,11 @@ def _future_due(corpus: str, pin: str, fut: str, only: set | None) -> str:
     today = dt.date.today().isoformat()
     due = []
     for line in git('log', '--first-parent', '--no-merges', '--reverse',
-                    f'--format=%H%x1f%(trailers:key={trailer},valueonly,separator=)%x1f%s',
+                    f'--format=%H%x1f%(trailers:key={trailer},valueonly,separator=)%x1f'
+                    '%(trailers:key=In-force,valueonly,separator=)%x1f%s',
                     f'{pin}..{fut}', cwd=cwd).splitlines():
-        sha, day, subject = (line.split('', 2) + ['', ''])[:3]
-        day = day.strip()[:10]
+        sha, day, std, subject = (line.split('', 3) + ['', '', ''])[:4]
+        day = (day if day.strip() or trailer == 'In-force' else std).strip()[:10]  # in_force_of's fallback
         if (sha in only if only is not None else sha not in skip) and ISO_DAY.match(day) and day <= today:
             due.append(f'{day} {subject.strip()} ({sha[:10]})')
     if not due:
