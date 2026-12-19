@@ -18,7 +18,6 @@
     "argentina/buenos-aires/general-lavalle/acts",
     "argentina/buenos-aires/general-villegas/acts",
     "argentina/buenos-aires/lanus/acts",
-    "argentina/buenos-aires/las-flores/acts",
     "argentina/buenos-aires/lincoln/acts",
     "argentina/buenos-aires/loberia/acts",
     "argentina/buenos-aires/lujan/acts",
@@ -31,7 +30,6 @@
     "argentina/buenos-aires/quilmes/acts",
     "argentina/buenos-aires/saavedra/acts",
     "argentina/buenos-aires/saladillo/acts",
-    "argentina/buenos-aires/salto/acts",
     "argentina/buenos-aires/san-vicente/acts",
     "argentina/buenos-aires/suipacha/acts",
     "argentina/buenos-aires/tandil/acts",
@@ -40,8 +38,6 @@
     "argentina/entre-rios/acts",
     "argentina/formosa/acts",
     "australia/new-south-wales/acts",
-    "belgium/flanders/acts",
-    "belgium/national/acts",
     "bosnia-and-herzegovina/federation/tuzla-canton/acts",
     "brazil/amapa/municipal/acts",
     "brazil/bahia/acts",
@@ -65,21 +61,13 @@
     "brazil/rondonia/cacoal/acts",
     "brazil/santa-catarina/acts",
     "brazil/sao-paulo/acts",
-    "bulgaria/national/acts",
     "costa-rica/national/acts",
-    "cote-divoire/national/acts",
-    "dr-congo/national/acts",
     "ecuador/national/caselaw",
-    "equatorial-guinea/national/acts",
-    "eswatini/national/acts",
-    "gabon/national/acts",
     "germany/bremen/acts",
     "germany/saxony/acts",
     "ghana/national/acts",
     "greece/national/acts",
     "guernsey/national/acts",
-    "haiti/national/acts",
-    "honduras/national/acts",
     "honduras/national/caselaw",
     "hungary/national/acts",
     "india/maharashtra/acts",
@@ -96,18 +84,14 @@
     "indonesia/west-sumatra/padang/acts",
     "indonesia/west-sumatra/regional/acts",
     "indonesia/yogyakarta/acts",
-    "isle-of-man/national/acts",
     "israel/national/acts",
-    "italy/emilia-romagna/acts",
     "italy/lazio/acts",
     "italy/sardinia/acts",
     "kenya/garissa/acts",
     "kenya/tana-river/acts",
     "kiribati/national/acts",
     "kuwait/national/acts",
-    "lithuania/national/acts",
     "malawi/national/acts",
-    "malaysia/national/acts",
     "malaysia/sabah/acts",
     "malaysia/sarawak/acts",
     "mexico/chiapas/acts",
@@ -125,7 +109,6 @@
     "mexico/zacatecas/acts",
     "moldova/gagauzia/acts",
     "montenegro/national/acts",
-    "mozambique/national/acts",
     "netherlands/national/acts",
     "nigeria/anambra/acts",
     "nigeria/ebonyi/acts",
@@ -135,8 +118,6 @@
     "nigeria/osun/acts",
     "oman/national/acts",
     "pakistan/balochistan/acts",
-    "palestine/national/acts",
-    "papua-new-guinea/national/acts",
     "peru/apurimac/acts",
     "peru/ayacucho/acts",
     "peru/callao/acts",
@@ -151,7 +132,6 @@
     "russia/national/acts",
     "saint-kitts-and-nevis/national/acts",
     "sao-tome-and-principe/national/acts",
-    "senegal/national/acts",
     "somalia/national/acts",
     "south-africa/national/acts",
     "spain/aragon/acts",
@@ -183,7 +163,6 @@
     "switzerland/zurich/acts",
     "switzerland/zurich/kloten/acts",
     "united-arab-emirates/abu-dhabi/acts",
-    "united-arab-emirates/dubai/acts",
     "uruguay/national/acts",
     "uzbekistan/national/acts",
     "vietnam/national/acts",
@@ -1824,7 +1803,7 @@
       "code": "AR-B-LAS-FLORES",
       "iso_path": "ar-b-las-flores/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 623,
       "history_from": "2018-02-17",
       "history": "as-enacted",
@@ -1839,7 +1818,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/lincoln/acts",
@@ -2603,7 +2587,7 @@
       "code": "AR-B-SALTO",
       "iso_path": "ar-b-salto/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 489,
       "history_from": "2017-01-01",
       "history": "in-force",
@@ -2618,7 +2602,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/san-andres-de-giles/acts",
@@ -4344,7 +4333,7 @@
       "code": "BE-VLG",
       "iso_path": "be-vlg/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 148,
       "history_from": "2006-06-01",
       "history": "in-force",
@@ -4359,7 +4348,8 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "nl"
     },
     {
       "path": "belgium/german-speaking-community/acts",
@@ -4402,7 +4392,7 @@
       "code": "BE",
       "iso_path": "be/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 29,
       "history_from": "1981-04-28",
       "history": "in-force",
@@ -4417,7 +4407,8 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "fr"
     },
     {
       "path": "belize/national/acts",
@@ -7738,7 +7729,7 @@
       "url": "https://github.com/lexifina/bulgaria-law.git",
       "name": "Bulgaria",
       "label": "Bulgaria",
-      "language": "",
+      "language": "bg",
       "coverage": "17368 acts, 17377 dated versions from 2000-01-01 to 2026-11-09",
       "in_force_trailer": "In-force",
       "record_to": "2026-11-11",
@@ -7750,7 +7741,7 @@
       "code": "BG",
       "iso_path": "bg/acts",
       "publisher": "Народно събрание на Република България (parliament.bg)",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 17368,
       "history_from": "2000-01-01",
       "history": "in-force",
@@ -8672,8 +8663,8 @@
       "code": "CI",
       "iso_path": "ci/acts",
       "publisher": "Assemblée nationale de Côte d’Ivoire",
-      "described_by": "data/repo.json",
-      "acts": 3,
+      "described_by": "corpus.json",
+      "acts": 462,
       "history_from": "2016-11-08",
       "history": "in-force",
       "checked_on": "2026-10-30",
@@ -9093,9 +9084,9 @@
     {
       "path": "dr-congo/national/acts",
       "url": "https://github.com/lexifina/dr-congo-law.git",
-      "name": "DR Congo",
+      "name": "DR Congo law: the Constitution, the codes and the laws, ordinances, decrees and orders of the Democratic Republic of the Congo",
       "label": "DR Congo",
-      "language": "",
+      "language": "fr",
       "coverage": "4 acts, 6 dated versions from 2002-10-03 to 2024-03-12",
       "in_force_trailer": "In-force",
       "record_to": "2026-10-30",
@@ -9107,7 +9098,7 @@
       "code": "CD",
       "iso_path": "cd/acts",
       "publisher": "Journal officiel de la République démocratique du Congo",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 4,
       "history_from": "2002-10-03",
       "history": "in-force",
@@ -9120,7 +9111,11 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "citation": {
+        "file": "((?:codes/[^/]+)|(?:[a-z-]+/[0-9]{4}/[^/]+)|constitution)/art-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(article|art\\.?) ?{n}\\b"
+      }
     },
     {
       "path": "dr-congo/national/caselaw",
@@ -9242,19 +9237,19 @@
     {
       "path": "equatorial-guinea/national/acts",
       "url": "https://github.com/lexifina/equatorial-guinea-law.git",
-      "name": "Equatorial Guinea",
-      "record_note": "Publisher: Boletín Oficial del Estado de Guinea Ecuatorial.",
+      "name": "Equatorial Guinean law: the Ley Fundamental, the Spanish Código Civil as in force at independence, laws, decree-laws, decrees, orders, resolutions and treaties from the Boletín Oficial del Estado (official PDFs, and FAOLEX copies where the BOE has no usable text), and the OHADA Uniform Acts",
+      "record_note": "Each act's own PDF text layer (no OCR of ours; scanner layers say Text-source: publisher OCR). Each act is filed as enacted on the day its own entry-into-force clause gives, counted from the date of the act where the BOE publication day is unknown (In-force-basis says which). Amending acts are their own folders and are not applied. Scans without a text layer, including the Código Penal 2022, are held. Complete national coverage is not asserted.",
       "publisher": "Boletín Oficial del Estado de Guinea Ecuatorial",
       "code": "GQ",
       "iso_path": "gq/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "acts": 2,
-      "history_from": "2012-02-16",
+      "described_by": "corpus.json",
+      "acts": 9,
+      "history_from": "1968-10-12",
       "history": "as-enacted",
       "coverage": "2 acts, 2 dated versions from 2012-02-16 to 2022-03-02; each act as enacted, later changes not applied",
-      "record_to": "2026-10-30",
-      "checked_on": "2026-10-30",
+      "record_to": "2026-11-27",
+      "checked_on": "2026-11-27",
       "derived": [
         "acts",
         "checked_on",
@@ -9263,7 +9258,13 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Equatorial Guinea",
+      "language": "es",
+      "citation": {
+        "file": "((?:[a-z-]+/[0-9]{4}/[^/]+)|constitucion|codigos/[^/]+(?:/[^/]+)?|ohada/actos-uniformes/[^/]+)/art-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(Artículo|Article|art\\.?) ?{n}\\b"
+      }
     },
     {
       "path": "equatorial-guinea/national/caselaw",
@@ -9387,9 +9388,9 @@
     {
       "path": "eswatini/national/acts",
       "url": "https://github.com/lexifina/eswatini-law.git",
-      "name": "Eswatini",
+      "name": "Eswatini law: the Constitution, Acts and subsidiary legislation of the Kingdom of Eswatini",
       "label": "Eswatini",
-      "language": "",
+      "language": "en",
       "coverage": "5 acts, 7 dated versions from 2001-10-18 to 2017-08-25",
       "in_force_trailer": "In-force",
       "record_to": "2026-10-30",
@@ -9401,7 +9402,7 @@
       "code": "SZ",
       "iso_path": "sz/acts",
       "publisher": "EswatiniLII",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 5,
       "history_from": "2001-10-18",
       "history": "in-force",
@@ -9414,7 +9415,11 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "citation": {
+        "file": "((?:acts|subsidiary)/[0-9]{4}/[^/]+|constitution)/sec-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(section|s\\.?) ?{n}\\b"
+      }
     },
     {
       "path": "ethiopia/national/acts",
@@ -9878,15 +9883,15 @@
       "kind": "legislation",
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-11-25",
+        "as_of": "2026-12-19",
         "checked_against_official_source": "2026-11-25",
         "totals": {
           "acts": 119384,
           "by_status": {
             "current": 0,
             "pending-change": 0,
-            "stale": 0,
-            "unverified": 119384,
+            "stale": 119384,
+            "unverified": 0,
             "source-unavailable": 0
           }
         },
@@ -11192,8 +11197,8 @@
       "code": "HT",
       "iso_path": "ht/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "acts": 3,
+      "described_by": "corpus.json",
+      "acts": 3707,
       "history_from": "1987-03-29",
       "history": "in-force",
       "coverage": "3 acts, 4 dated versions from 1987-03-29 to 2015-10-26",
@@ -11212,13 +11217,13 @@
     {
       "path": "honduras/national/acts",
       "url": "https://github.com/lexifina/honduras-law.git",
-      "name": "Honduras",
+      "name": "Honduras: la Constitución, los códigos y los decretos y acuerdos publicados en La Gaceta",
       "record_note": "Publisher: Organización de los Estados Americanos (copia de la Constitución actualizada).",
       "publisher": "Organización de los Estados Americanos (copia de la Constitución actualizada)",
       "code": "HN",
       "iso_path": "hn/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 20,
       "history_from": "2015-03-02",
       "history": "current-only",
@@ -11233,7 +11238,13 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Honduras",
+      "language": "es",
+      "citation": {
+        "file": "((?:codigos/[^/]+)|(?:decretos/[0-9]{4}/[^/]+)|(?:decretos-ejecutivos/[0-9]{4}/[^/]+)|(?:acuerdos/[0-9]{4}/[^/]+)|constitucion)/art-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(art[ií]culo|art\\.?) ?{n}\\b"
+      }
     },
     {
       "path": "honduras/national/caselaw",
@@ -12342,18 +12353,18 @@
       "path": "isle-of-man/national/acts",
       "url": "https://github.com/lexifina/isle-of-man-law.git",
       "name": "Isle of Man",
-      "record_note": "Publisher: Wikipedia contributors (List of acts of Tynwald); citations are the Isle of Man Government's.",
+      "record_note": "Texts from Wikipedia contributors (List of acts of Tynwald); citations are the Isle of Man Government's.",
       "publisher": "Wikipedia contributors (List of acts of Tynwald); citations are the Isle of Man Government's",
       "code": "IM",
       "iso_path": "im/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
-      "acts": 7,
+      "described_by": "corpus.json",
+      "acts": 154,
       "history_from": "1645-06-25",
-      "history": "metadata-only",
-      "coverage": "7 acts, 531 dated versions from 1645-06-25 to 2026-10-30; catalogue entries only, no law text",
-      "record_to": "2026-10-30",
-      "checked_on": "2026-10-30",
+      "history": "in-force",
+      "coverage": "154 acts of Isle of Man with every dated version the source gives (689 versions), in force from 1645-06-25 to 2026-11-26",
+      "record_to": "2026-11-26",
+      "checked_on": "2026-11-27",
       "derived": [
         "acts",
         "checked_on",
@@ -12362,7 +12373,13 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "en",
+      "citation": {
+        "file": "([^/]+)/s-0*([0-9]+[a-z]?)\\.md",
+        "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+      },
+      "selection": "selected-acts"
     },
     {
       "path": "israel/national/acts",
@@ -12399,7 +12416,7 @@
       "code": "IT-45",
       "iso_path": "it-45/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 636,
       "history_from": "1971-12-28",
       "history": "in-force",
@@ -12438,7 +12455,12 @@
           }
         ]
       },
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "it",
+      "citation": {
+        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "italy/friuli-venezia-giulia/acts",
@@ -13441,15 +13463,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-02",
-        "checked_against_official_source": "2026-12-02",
+        "as_of": "2026-12-19",
+        "checked_against_official_source": "2026-12-19",
         "totals": {
-          "acts": 9611,
+          "acts": 9621,
           "by_status": {
-            "current": 8109,
+            "current": 8118,
             "pending-change": 0,
             "stale": 0,
-            "unverified": 1502,
+            "unverified": 1503,
             "source-unavailable": 0
           }
         },
@@ -13458,22 +13480,22 @@
             "source": "likumi",
             "name": "likumi.lv (Latvijas Vēstnesis): consolidated laws",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           },
           {
             "source": "saeima-data",
             "name": "data.gov.lv: the Saeima's sittings (votes, agendas, debates)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           },
           {
             "source": "eu-nim",
             "name": "EU Publications Office (Latvia's measures transposing EU directives)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           }
         ]
       },
@@ -13691,7 +13713,7 @@
       "url": "https://github.com/lexifina/lithuania-law.git",
       "name": "Lithuania",
       "label": "Lithuania",
-      "language": "",
+      "language": "lt",
       "coverage": "1 acts, 16 dated versions from 1992-11-02 to 2022-05-22",
       "in_force_trailer": "In-force",
       "record_to": "2026-10-29",
@@ -13703,7 +13725,7 @@
       "code": "LT",
       "iso_path": "lt/acts",
       "publisher": "Teisės aktų registras (e-TAR)",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 1,
       "history_from": "1992-11-02",
       "history": "in-force",
@@ -13718,15 +13740,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-02",
-        "checked_against_official_source": "2026-12-02",
+        "as_of": "2026-12-19",
+        "checked_against_official_source": "2026-12-18",
         "totals": {
-          "acts": 13023,
+          "acts": 13034,
           "by_status": {
-            "current": 11317,
+            "current": 12223,
             "pending-change": 10,
             "stale": 0,
-            "unverified": 1696,
+            "unverified": 801,
             "source-unavailable": 0
           }
         },
@@ -13735,36 +13757,37 @@
             "source": "tar",
             "name": "Register of Legal Acts (Teisės aktų registras): open data",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           },
           {
             "source": "lrs-konstitucija",
             "name": "Seimas: the Constitution (lrs.lt)",
-            "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "state": "unavailable",
+            "last_successful_check": "2026-12-18",
+            "last_successful_contact": "2026-12-18",
+            "unavailable_since": "2026-12-19"
           },
           {
             "source": "eu-nim",
             "name": "EU Publications Office (Lithuania's measures transposing EU directives)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           },
           {
             "source": "eu-nim-laws",
             "name": "EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           },
           {
             "source": "kt-nutarimai",
             "name": "Competition Council: resolutions (kt.gov.lt)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           }
         ]
       },
@@ -13819,8 +13842,8 @@
       "described_by": "corpus.json",
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-12",
-        "checked_against_official_source": "2026-12-12",
+        "as_of": "2026-12-19",
+        "checked_against_official_source": "2026-12-15",
         "totals": {
           "acts": 6918,
           "by_status": {
@@ -13836,8 +13859,8 @@
             "source": "legilux",
             "name": "Legilux open data (Journal officiel and consolidated texts)",
             "state": "available",
-            "last_successful_check": "2026-12-12",
-            "last_successful_contact": "2026-12-12"
+            "last_successful_check": "2026-12-15",
+            "last_successful_contact": "2026-12-15"
           }
         ]
       },
@@ -13978,9 +14001,9 @@
     {
       "path": "malaysia/national/acts",
       "url": "https://github.com/lexifina/malaysia-law.git",
-      "name": "Malaysia",
+      "name": "Malaysian law: the Federal Constitution, the principal Acts of Parliament in their reprints, the amending Acts as enacted and P.U. (A) subsidiary legislation (Laws of Malaysia, Attorney General's Chambers)",
       "label": "Malaysia",
-      "language": "",
+      "language": "en",
       "coverage": "3 acts, 11 dated versions from 2013-11-15 to 2025-11-30",
       "in_force_trailer": "In-force",
       "record_to": "2026-11-03",
@@ -13992,7 +14015,7 @@
       "code": "MY",
       "iso_path": "my/acts",
       "publisher": "Attorney General's Chambers of Malaysia (Laws of Malaysia)",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 3,
       "history_from": "2013-11-15",
       "history": "in-force",
@@ -14005,7 +14028,11 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "citation": {
+        "file": "((?:acts|subsidiary)/[0-9]{4}/[^/]+|constitution)/(?:s|art|reg|rule|para|by-law)-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(section|s\\.?|article|art\\.?) ?{n}\\b"
+      }
     },
     {
       "path": "malaysia/national/caselaw",
@@ -15705,13 +15732,13 @@
     {
       "path": "mozambique/national/acts",
       "url": "https://github.com/lexifina/mozambique-law.git",
-      "name": "Mozambique",
+      "name": "Mozambique: the Constitution, codes, laws, decrees and other acts as published in the Boletim da República",
       "record_note": "Publisher: Assembleia da República de Moçambique.",
       "publisher": "Assembleia da República de Moçambique",
       "code": "MZ",
       "iso_path": "mz/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 3,
       "history_from": "2005-01-21",
       "history": "in-force",
@@ -15726,7 +15753,13 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Mozambique",
+      "language": "pt",
+      "citation": {
+        "file": "((?:[a-z-]+/[0-9]{4}/[^/]+)|(?:codigos/[^/]+)|constituicao)/(?:[^/]+/)?art-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(artigo|art\\.?) ?{n}\\.?º?\\b"
+      }
     },
     {
       "path": "mozambique/national/caselaw",
@@ -17255,7 +17288,7 @@
       "code": "PS",
       "iso_path": "ps/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "history": "in-force",
       "acts": 1,
       "history_from": "1994-11-20",
@@ -17270,7 +17303,8 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "ar"
     },
     {
       "path": "panama/national/acts",
@@ -17352,13 +17386,13 @@
     {
       "path": "papua-new-guinea/national/acts",
       "url": "https://github.com/lexifina/papua-new-guinea-law.git",
-      "name": "Papua New Guinea",
+      "name": "Papua New Guinea: the Constitution, Acts of the National Parliament (and earlier Acts and Ordinances in force), subsidiary legislation and Rules of Court, each version dated by the day it took effect",
       "record_note": "Publisher: National Parliament of Papua New Guinea (Office of Legislative Counsel reprint).",
       "publisher": "National Parliament of Papua New Guinea (Office of Legislative Counsel reprint)",
       "code": "PG",
       "iso_path": "pg/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 4,
       "history_from": "2009-10-09",
       "history": "current-only",
@@ -17373,7 +17407,13 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Papua New Guinea",
+      "language": "en",
+      "citation": {
+        "file": "((?:acts|subsidiary)/[0-9]{4}/[^/]+|constitution)/s(?:ec)?-0*([0-9]+[a-z-]*)\\.md",
+        "cites": "(^|[^0-9])(section|s\\.?) ?{n}\\b"
+      }
     },
     {
       "path": "paraguay/national/acts",
@@ -18307,15 +18347,15 @@
       "described_by": "corpus.json",
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-02",
-        "checked_against_official_source": "2026-12-02",
+        "as_of": "2026-12-19",
+        "checked_against_official_source": "2026-12-19",
         "totals": {
-          "acts": 164984,
+          "acts": 165120,
           "by_status": {
-            "current": 148915,
-            "pending-change": 10,
+            "current": 149030,
+            "pending-change": 13,
             "stale": 0,
-            "unverified": 16059,
+            "unverified": 16077,
             "source-unavailable": 0
           }
         },
@@ -18324,8 +18364,8 @@
             "source": "eli-sejm",
             "name": "Sejm ELI register (Dziennik Ustaw, Monitor Polski)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           }
         ]
       },
@@ -23533,7 +23573,7 @@
       "url": "https://github.com/lexifina/senegal-law.git",
       "name": "Senegal",
       "label": "Senegal",
-      "language": "",
+      "language": "fr",
       "coverage": "2 acts, 2 dated versions from 2008-05-07 to 2016-07-19; each act as enacted, later changes not applied",
       "in_force_trailer": "In-force",
       "record_to": "2026-10-29",
@@ -23545,8 +23585,8 @@
       "code": "SN",
       "iso_path": "sn/acts",
       "publisher": "Journal officiel de la République du Sénégal",
-      "described_by": "data/repo.json",
-      "acts": 2,
+      "described_by": "corpus.json",
+      "acts": 10027,
       "history_from": "2008-05-07",
       "history": "as-enacted",
       "checked_on": "2026-10-29",
@@ -23765,7 +23805,7 @@
       "described_by": "corpus.json",
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-19",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 27090,
@@ -23789,15 +23829,15 @@
             "source": "slov-lex-op",
             "name": "Slov-Lex: Register of measures (Register opatrení)",
             "state": "available",
-            "last_successful_check": "2026-12-17",
-            "last_successful_contact": "2026-12-17"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           },
           {
             "source": "bratislava-vzn",
             "name": "Bratislava: register of generally binding regulations (VZN)",
             "state": "available",
-            "last_successful_check": "2026-12-17",
-            "last_successful_contact": "2026-12-17"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           },
           {
             "source": "zilina-vzn",
@@ -23817,8 +23857,8 @@
             "source": "nitra-vzn",
             "name": "Nitra: register of generally binding regulations (VZN)",
             "state": "available",
-            "last_successful_check": "2026-12-17",
-            "last_successful_contact": "2026-12-17"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           }
         ]
       },
@@ -29524,7 +29564,7 @@
       "code": "AE-DU",
       "iso_path": "ae-du/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 110,
       "history_from": "1992-01-28",
       "history": "as-enacted",
@@ -29539,7 +29579,8 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "en"
     },
     {
       "path": "united-arab-emirates/national/acts",
