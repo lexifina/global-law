@@ -9345,15 +9345,15 @@
       "described_by": "corpus.json",
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-02",
-        "checked_against_official_source": "2026-12-02",
+        "as_of": "2026-12-19",
+        "checked_against_official_source": "2026-12-18",
         "totals": {
-          "acts": 13110,
+          "acts": 13498,
           "by_status": {
             "current": 0,
-            "pending-change": 0,
+            "pending-change": 20,
             "stale": 0,
-            "unverified": 13110,
+            "unverified": 13478,
             "source-unavailable": 0
           }
         },
@@ -9362,22 +9362,23 @@
             "source": "riigi-teataja",
             "name": "Riigi Teataja (consolidated texts)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           },
           {
             "source": "riigikogu",
             "name": "Riigikogu open data (drafts and adopted laws)",
-            "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "state": "unavailable",
+            "last_successful_check": "2026-12-18",
+            "last_successful_contact": "2026-12-18",
+            "unavailable_since": "2026-12-19"
           },
           {
             "source": "eu-nim",
             "name": "EU Publications Office (Estonia's measures transposing EU directives)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           }
         ]
       },
@@ -10107,15 +10108,15 @@
     {
       "path": "gabon/national/acts",
       "url": "https://github.com/lexifina/gabon-law.git",
-      "name": "Gabon",
+      "name": "Gabonese law: the Constitution, the codes and the texts of the Journal officiel de la République gabonaise",
       "record_note": "Publisher: Journal Officiel de la République Gabonaise (journal-officiel.ga).",
       "publisher": "Journal Officiel de la République Gabonaise (journal-officiel.ga)",
       "code": "GA",
-      "iso_path": "ga/acts",
+      "iso_path": "ga/national/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 3,
-      "history_from": "2017-08-03",
+      "history_from": "1960-01-01",
       "history": "in-force",
       "coverage": "3 acts, 5 dated versions from 2017-08-03 to 2021-09-16",
       "record_to": "2026-10-30",
@@ -10128,7 +10129,9 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "label": "Gabon",
+      "language": "fr"
     },
     {
       "path": "gabon/national/caselaw",
@@ -10445,15 +10448,15 @@
       "kind": "legislation",
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-02",
-        "checked_against_official_source": "2026-12-02",
+        "as_of": "2026-12-18",
+        "checked_against_official_source": "2026-12-18",
         "totals": {
-          "acts": 6156,
+          "acts": 6163,
           "by_status": {
-            "current": 858,
-            "pending-change": 23,
+            "current": 855,
+            "pending-change": 27,
             "stale": 0,
-            "unverified": 5275,
+            "unverified": 5281,
             "source-unavailable": 0
           }
         },
@@ -10462,8 +10465,8 @@
             "source": "gii",
             "name": "Gesetze im Internet (Federal Ministry of Justice)",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-18",
+            "last_successful_contact": "2026-12-18"
           }
         ]
       }
@@ -13031,17 +13034,17 @@
       "path": "kazakhstan/national/acts",
       "url": "https://github.com/lexifina/kazakhstan-law.git",
       "name": "Kazakh law: the Constitution, codes, constitutional laws, laws, decrees with the force of law and normative resolutions, every dated edition, as the Adilet legal information system of the Ministry of Justice publishes them (Russian text)",
-      "record_note": "One commit per Adilet edition, dated the day of that edition (Adilet's revision date); the first edition by the text's own commencement article where it can be read, else its adoption day. Editorial notes (Сноска, Примечание ИЗПИ) are left out. Kazakh text not yet built. Editions dated after the build day are held. Complete national coverage is not asserted.",
+      "record_note": "One commit per Adilet edition, dated the day of that edition (Adilet's revision date); the first edition by the text's own commencement article where it can be read, else its adoption day. Editorial notes (Сноска, Примечание ИЗПИ) are left out. Kazakh text only where Adilet has no Russian text. Editions dated after the build day are held. Court resolutions are in kazakhstan-law-caselaw. Complete national coverage is not asserted.",
       "publisher": "Adilet legal information system (Ministry of Justice of Kazakhstan)",
       "code": "KZ",
       "iso_path": "kz/national/acts",
       "in_force_trailer": "In-force",
       "described_by": "corpus.json",
-      "acts": 3,
-      "history_from": "1995-09-06",
+      "acts": 7,
+      "history_from": "1971-12-17",
       "history": "current-only",
       "coverage": "7 acts, 7 dated versions from 2026-07-01 to 2026-09-09; current text only, as the publisher gave it",
-      "record_to": "2026-10-21",
+      "record_to": "2026-12-01",
       "checked_on": "2026-10-30",
       "derived": [
         "acts",
@@ -23865,19 +23868,19 @@
       },
       "code": "SI",
       "iso_path": "si/national/acts",
-      "acts": 1973,
+      "acts": 1975,
       "described_by": "corpus.json",
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-02",
-        "checked_against_official_source": "2026-12-02",
+        "as_of": "2026-12-19",
+        "checked_against_official_source": "2026-12-19",
         "totals": {
-          "acts": 3823,
+          "acts": 3827,
           "by_status": {
-            "current": 55,
-            "pending-change": 5,
+            "current": 48,
+            "pending-change": 12,
             "stale": 0,
-            "unverified": 3763,
+            "unverified": 3767,
             "source-unavailable": 0
           }
         },
@@ -23886,8 +23889,8 @@
             "source": "pisrs",
             "name": "PISRS: Register of regulations and the Uradni list RS",
             "state": "available",
-            "last_successful_check": "2026-12-02",
-            "last_successful_contact": "2026-12-02"
+            "last_successful_check": "2026-12-19",
+            "last_successful_contact": "2026-12-19"
           }
         ]
       },
