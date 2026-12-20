@@ -88,6 +88,7 @@ whether the text a decision applied is still in force, and
 - [Visualisations](visualisations/): charts and bridges across the world's law
 - [World courts](https://github.com/lexifina/world-courts#coverage): the world's courts, each at its seat, and how complete the list is
 - [Vulnerabilities](vulnerabilities/): mistakes in legislation as published
+- [Global law compiler](https://github.com/lexifina/global-law-compiler): the world's law parsed, checked and formalised in one versioned system, with every confirmed error and its proof ([search them](https://lexifina.com/errors))
 - [Lean proofs](lean-proofs/): the vulnerabilities stated as theorems and checked with Lean 4 (`cd lean-proofs && lake build`)
 - [Videos](videos/): every video demonstrating what global-law does, from its features and one country's law to the archive on one date and how updates are checked
 
