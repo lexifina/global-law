@@ -1,13 +1,17 @@
 <p>Mistakes in the law itself, from a reference to a section that no longer exists to a loophole nobody intended. This page is a directory: the explorers, the data and the proofs are linked below.</p>
 
+<p>Every confirmed error, each counted once with its record, is now kept in the <a href="https://github.com/lexifina/global-law-compiler">global law compiler</a>, with the parser, the checks and the proofs. Search them at <a href="https://lexifina.com/errors">lexifina.com/errors</a>.</p>
+
 <h2>Explore the errors</h2>
 
 <table>
-<tr><td><a href="https://lexifina.com/watch/us-law-errors"><b>United States</b></a></td><td>Every error found in US federal law, in its sentence, typed by kind and traced to the law that introduced it</td></tr>
+<tr><td><a href="https://lexifina.com/errors"><b>Every country</b></a></td><td>Every confirmed error in one list, to search and filter by country, kind and level, with downloads</td></tr>
+<tr><td><a href="https://lexifina.com/errors?country=united-states"><b>United States</b></a></td><td>Every error found in US federal law, in its sentence, typed by kind and traced to the law that introduced it</td></tr>
 <tr><td><a href="https://lexifina.com/watch/brazil-law-errors"><b>Brazil</b></a></td><td>The same for Brazilian federal law</td></tr>
 <tr><td><a href="https://lexifina.com/watch/errors"><b>Every explorer</b></a></td><td>All of them, with the US states and Romania</td></tr>
 <tr><td><a href="COUNTRIES.md"><b>Country by country</b></a></td><td>Each country repository's own <code>vulnerabilities/</code> folder, and which hold results so far</td></tr>
 <tr><td><a href="data/"><b>All flags</b></a></td><td>CSV, JSON Lines and Parquet, by <a href="data/by_category.csv">category</a> and <a href="data/by_jurisdiction.csv">jurisdiction</a>, with the <a href="data/confirmed.csv">confirmed cases</a> and <a href="data/html/index.html">browsable pages</a></td></tr>
+<tr><td><a href="https://github.com/lexifina/global-law-compiler"><b>Global law compiler</b></a></td><td>The parser, the checks and every confirmed error with its record and proof</td></tr>
 <tr><td><a href="TAXONOMY.md"><b>Taxonomy</b></a></td><td>The kinds of legislative error and how each one is found</td></tr>
 </table>
 
@@ -28,6 +32,7 @@
 <h2>More</h2>
 
 <ul>
+<li><a href="https://github.com/lexifina/global-law-compiler">global-law-compiler</a>: the world's law parsed, checked and formalised in one versioned system, with every confirmed error</li>
 <li><a href="https://github.com/lexifina/lean-us-law">lean-us-law</a>: US federal and state law in force, in Lean 4, with every error typed and the proved ones checked by the prover</li>
 <li><a href="https://github.com/lexifina/lean-brazil-law">lean-brazil-law</a>: Brazilian federal law in force, in Lean 4</li>
 <li><a href="https://github.com/lexifina/lean-romania-law">lean-romania-law</a>: Romanian law in force, in Lean 4</li>
