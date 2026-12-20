@@ -65,7 +65,6 @@
     "ecuador/national/caselaw",
     "germany/bremen/acts",
     "germany/saxony/acts",
-    "ghana/national/acts",
     "greece/national/acts",
     "guernsey/national/acts",
     "honduras/national/caselaw",
@@ -10802,7 +10801,7 @@
       "url": "https://github.com/lexifina/ghana-law.git",
       "name": "Ghana",
       "label": "Ghana",
-      "language": "",
+      "language": "en",
       "coverage": "149 acts, 150 dated versions from 1960-08-09 to 2021-03-31",
       "in_force_trailer": "In-force",
       "record_to": "2026-11-06",
@@ -10814,7 +10813,7 @@
       "code": "GH",
       "iso_path": "gh/acts",
       "publisher": "GhaLII",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 149,
       "history_from": "1960-08-09",
       "history": "in-force",
@@ -10827,7 +10826,7 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "acts"
     },
     {
       "path": "gibraltar/national/acts",
