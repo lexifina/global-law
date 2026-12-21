@@ -313,3 +313,60 @@ class CitationRule(unittest.TestCase):
         good = check_corpus.citation_problems({'file': '()chapter-[0-9]/part-[a-z]/(?P<n>[0-9][A-Z][0-9]+\\.[0-9]+)\\.md',
                                                'cites': '(USSG|§|section) ?(§ ?)?{n}([^0-9]|$)'})
         self.assertEqual(good, [])
+
+
+class BoundedMemory(unittest.TestCase):
+    """A history past check_corpus.HUGE is read as it streams, with only new commits' rows and redated commits indexed:
+    the verdicts must match the ordinary read's (what is already pinned may only lose its publisher audit warning)."""
+
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp(prefix='gl-bounded-'))
+        self.addCleanup(lambda: check_corpus._remove_tree(self.d))
+        c = self.c = Corpus(self.d / 'repo')
+        (c.path / 'REPRODUCE.md').write_text('x', encoding='utf-8')
+        (c.path / 'corpus.json').write_text(json.dumps({
+            'corpus': 'xx/national/acts', 'name': 'XX', 'language': 'en', 'history_from': '2000-01-01',
+            'record_to': '2026-11-01', 'in_force_trailer': 'In-force', 'publisher': 'XX Gazette'}), encoding='utf-8')
+        run('add', '-A', cwd=c.path)
+        c.commit('XX Gazette', {'a/s1.md': 'A0\n'}, In_force='2000-01-01', Kind='baseline')
+        self.typo = c.commit('Act 2 of 2005', {'a/s1.md': 'A1\n'}, In_force='0205-03-01', Enacted='2005-02-01')
+        c.commit('XX Gazette', {'b/s1.md': 'B1\n'}, In_force='2006-01-01')  # read as the publisher's change
+        c.commit('Act 9 of 2010', {'a/s1.md': 'A2\n'}, In_force='2010-01-01')
+        c.commit('Act 3 of 2004', {'c/s1.md': 'C1\n', 'a/s1.md': 'A1b\n'}, In_force='2004-06-01')  # end block, stale
+        c.commit('Act 4 of 2011', {'d/s1.md': 'D\n'}, In_force='1 March 2011', Kind='correction')
+        self.head = c.commit('Lexifina', {'README.md': 'r\n'}, Kind='documentation',
+                             Redates=[f'{self.typo[:9]} 2005-03-01'])
+
+    def both(self, pin):
+        saved = check_corpus.HUGE
+        try:
+            check_corpus.HUGE = 10 ** 9
+            plain = check_corpus.problems(self.c.path, UNTIL, pin)
+            check_corpus.HUGE = 0
+            bounded = check_corpus.problems(self.c.path, UNTIL, pin)
+        finally:
+            check_corpus.HUGE = saved
+        return plain, bounded
+
+    def test_unpinned_history_reads_the_same(self):
+        plain, bounded = self.both(None)
+        self.assertEqual(plain, bounded)
+        self.assertTrue(any('end blocks' in w for w in plain[1]), plain[1])
+        self.assertTrue(any('older version at HEAD' in w for w in plain[1]), plain[1])
+
+    def test_pinned_history_differs_only_in_the_publisher_audit(self):
+        plain, bounded = self.both(self.head)
+        self.assertEqual(plain[0], bounded[0])
+        keep = lambda ws: [w for w in ws if 'credited to the publisher' not in w and 'bounded memory' not in w]  # noqa: E731
+        self.assertEqual(keep(plain[1]), keep(bounded[1]))
+        self.assertTrue(any('bounded memory' in w for w in bounded[1]), bounded[1])
+
+    def test_sparse_redates_index_matches(self):
+        self.assertEqual(check_corpus.reader_redates(self.c.path), check_corpus.reader_redates(self.c.path, sparse=True))
+        self.assertEqual(check_corpus.reader_redates(self.c.path)['applied'][0][1], self.typo)
+
+    def test_records_stream_like_split(self):
+        out = subprocess.run(['git', 'log', '--format=%x1d%H%x1f%s'], cwd=self.c.path, capture_output=True,
+                             encoding='utf-8').stdout
+        self.assertEqual(list(check_corpus.git_records('log', '--format=%x1d%H%x1f%s', cwd=self.c.path)),
+                         out.split('\x1d')[1:])

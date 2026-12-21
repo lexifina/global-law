@@ -72,6 +72,63 @@ PATH_FURNITURE = re.compile(r'(?:^|-)\d+-(?:views|downloads)(?:-|$)|(?:^|-)lihat
 # Record-standard refusals are warnings unless strict: GITLAW_STRICT_RECORD=1 or --strict (a deliberate check, such as a
 # contributor's corpus before its first pin). The pointer loop calls problems() without it, so it never holds a pin.
 STRICT = os.environ.get('GITLAW_STRICT_RECORD') == '1'
+# A history longer than this is checked in bounded memory (India's 15.4 million commits, Turkey's 11 million): only the
+# commits added since the pin keep a row for the publisher checks, and the Redates index holds only redated commits.
+HUGE = int(os.environ.get('CHECK_CORPUS_HUGE', '1000000'))
+
+
+def git_records(*args: str, cwd: Path, sep: str = '\x1d'):
+    """Each record of a git command's output, split on `sep`, read as it streams: a long history's log is never held
+    whole in memory. The text before the first separator is dropped, as `stdout.split(sep)[1:]` does."""
+    proc = subprocess.Popen(['git', *args], cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                            encoding='utf-8', errors='replace')
+    buf, first = '', True
+    try:
+        while True:
+            chunk = proc.stdout.read(1 << 20)
+            if not chunk:
+                break
+            buf += chunk
+            *done, buf = buf.split(sep)
+            for rec in done:
+                if first:
+                    first = False
+                    continue
+                yield rec
+        if not first:
+            yield buf
+    finally:
+        proc.stdout.close()
+        proc.wait()
+
+
+class Tally:
+    """A list of commits kept as its count and its first item: what every report line uses (len and [0])."""
+    __slots__ = ('n', 'first')
+
+    def __init__(self) -> None:
+        self.n, self.first = 0, None
+
+    def append(self, item) -> None:
+        if not self.n:
+            self.first = item
+        self.n += 1
+
+    def __len__(self) -> int:
+        return self.n
+
+    def __bool__(self) -> bool:
+        return self.n > 0
+
+    def __getitem__(self, i):
+        if i != 0 or not self.n:
+            raise IndexError(i)
+        return self.first
+
+
+def commit_count(repo: Path) -> int:
+    done = git('rev-list', '--count', '--first-parent', 'HEAD', cwd=repo)
+    return int(done.stdout.strip() or 0) if not done.returncode else 0
 
 
 def refused(code: str, text: str) -> str:
@@ -210,18 +267,33 @@ def reader_retroactive(block: str) -> bool:
     return sha in data.get('retroactive', set())
 
 
-def reader_redates(repo: Path) -> dict[str, list]:
+def _redated_targets(repo: Path) -> tuple[set[str], set[str]]:
+    """The commits any Redates: line names, as (full hashes, short prefixes): one cheap pass over the trailers."""
+    full, short = set(), set()
+    for rec in git_records('log', '--format=%x1d%(trailers:key=Redates,valueonly,unfold)', cwd=repo):
+        for line in rec.splitlines():
+            word = line.strip().split(' ', 1)[0].lower()
+            if re.fullmatch(r'[0-9a-f]{4,40}', word):
+                (full if len(word) == 40 else short).add(word)
+    return full, short
+
+
+def reader_redates(repo: Path, sparse: bool = False) -> dict[str, list]:
     """Every Redates: line, applied as law.py _extend applies them while it indexes a corpus (all commits of HEAD,
     oldest first, only the maintainer's, each line through _redate): {'applied': [(commit, target, day)],
     'enacted': [(commit, target, day)] for `Redates: <commit> enacted <day>`, 'author', 'malformed', 'target',
     'outside'} with the commits whose lines readers ignore, and why."""
     law = reader()
     out: dict[str, list] = {'applied': [], 'enacted': [], 'author': [], 'malformed': [], 'target': [], 'outside': []}
-    log = git('log', '--reverse', '--format=%x1d%H%x1f%an%x1f%(trailers:only,unfold)%x1f%B', cwd=repo)
+    # sparse (a huge history): only the commits some Redates: line names get a position and a row, so the index is the
+    # size of the corrections, not of the history; _redate looks a target up by its position only.
+    full, short = _redated_targets(repo) if sparse else (set(), set())
+    lengths = sorted({len(s) for s in short})
     data: dict = {'pos': {}}
-    rows: list = []
-    for chunk in log.stdout.split('')[1:]:
-        sha, author, block, body = chunk.split('', 3)
+    rows: dict | list = {} if sparse else []
+    n = 0
+    for chunk in git_records('log', '--reverse', '--format=%x1d%H%x1f%an%x1f%(trailers:only,unfold)%x1f%B', cwd=repo):
+        sha, author, block, body = chunk.split('\x1f', 3)
         lines = [line for line in block.splitlines() if line.startswith('Redates:')]
         if any(line.strip().startswith('Redates:') and line.strip() not in lines for line in body.splitlines()):
             out['outside'].append(sha)  # in the message, but not in git's trailer block: readers never see it
@@ -241,8 +313,13 @@ def reader_redates(repo: Path) -> dict[str, list]:
                     out['applied'].append((sha, target, day_))
                 for target, (_, day_) in one.get('redated_enacted', {}).items():
                     out['enacted'].append((sha, target, day_))
-        data['pos'][sha] = len(rows)
-        rows.append((sha, author, '', '', 'law', None, '', None, None, None))
+        if not sparse:
+            data['pos'][sha] = len(rows)
+            rows.append((sha, author, '', '', 'law', None, '', None, None, None))
+        elif sha in full or any(sha[:k] in short for k in lengths):
+            data['pos'][sha] = n
+            rows[n] = (sha, author, '', '', 'law', None, '', None, None, None)
+        n += 1
     return out
 
 
@@ -275,13 +352,19 @@ def problems(repo: Path, until: str, pin: str | None = None, corpus_json: dict |
     fatal: list[str] = []
     warn: list[str] = []
     # law.py reads a commit's trailers from git's own trailer block (%(trailers:only,unfold)), not the whole message.
-    log = git('log', '--first-parent', '--reverse', '--format=%x1d%H%x1f%an%x1f%s%x1f%(trailers:only,unfold)%x1f%B',
-              cwd=repo)
-    if log.returncode:
-        return [f'not a readable git repo: {log.stderr.strip()[:200]}'], []
-    commits = [r.split('\x1f', 4) for r in log.stdout.split('\x1d')[1:]]
-    if len(commits) <= 1 and (not commits or commits[0][2].endswith(PLACEHOLDER)):
-        return ['placeholder: sources only, no law yet'], []
+    head = git('rev-parse', '--verify', 'HEAD^{commit}', cwd=repo)
+    if head.returncode:
+        return [f'not a readable git repo: {head.stderr.strip()[:200]}'], []
+    size = commit_count(repo)
+    huge = size > HUGE
+    # The log is read as it streams (git_records), so a history of any length is checked in bounded memory.
+    commits = (r.split('\x1f', 4) for r in git_records(
+        'log', '--first-parent', '--reverse', '--format=%x1d%H%x1f%an%x1f%s%x1f%(trailers:only,unfold)%x1f%B', cwd=repo))
+    if size <= 1:
+        only = next(commits, None)
+        if only is None or only[2].endswith(PLACEHOLDER):
+            return ['placeholder: sources only, no law yet'], []
+        commits = iter([only])
 
     files = set(git('ls-tree', '--name-only', 'HEAD', cwd=repo).stdout.split())
     if 'REPRODUCE.md' not in files:
@@ -333,10 +416,11 @@ def problems(repo: Path, until: str, pin: str | None = None, corpus_json: dict |
         if key and not re.fullmatch(r'[A-Z][A-Za-z0-9-]*', str(key)):
             warn.append(f'corpus.json {field} {key!r} is not a trailer key (one word, such as Consolidated), so '
                         'readers never find it')
-    last, future, dated, early = '', 0, 0, []
-    before_act, ancient, not_dates, odd_kinds, no_corrects = [], [], {}, {}, []
-    neither: dict[str, list[str]] = {}  # a date-or-link trailer that holds neither
-    link_only: list[str] = []  # no in-force day, and a baseline trailer holding a link: readers cannot date it
+    # Commit lists that are only reported as a count and their first commit are kept as a Tally (bounded memory).
+    last, future, dated, early = '', 0, 0, Tally()
+    before_act, ancient, not_dates, odd_kinds, no_corrects = Tally(), Tally(), {}, {}, Tally()
+    neither: dict[str, Tally] = {}  # a date-or-link trailer that holds neither
+    link_only = Tally()  # no in-force day, and a baseline trailer holding a link: readers cannot date it
     days: dict[str, int] = {}
     starting = 0
     known = _known_kinds()
@@ -347,15 +431,19 @@ def problems(repo: Path, until: str, pin: str | None = None, corpus_json: dict |
     derived: list[tuple] = []  # each commit as readers index it (law.py _derive), for the publisher checks
     versions = compiled = 0  # dated versions, and those that name the publisher's own compilation (COMPILED_TRAILERS)
     # Redates: as law.py applies them (reader_redates); a version redated `no-date` is a starting text to readers.
-    redates = reader_redates(repo) if law else {}
+    redates = reader_redates(repo, sparse=huge) if law else {}
     no_date = {target for _, target, d in redates.get('applied', []) if d == 'no-date'}
     unreal_redates = [f'{c[:7]}->{target[:7]} {d}' for c, target, d in redates.get('applied', []) + redates.get('enacted', [])
                       if d != 'no-date' and not real_day(d)]
     # Redates: <commit> enacted <day>: the act's own date readers use instead of the commit's Enacted/Adopted/...
     enacted_fix = {target: (None if d == 'no-date' else d) for _, target, d in redates.get('enacted', [])}
-    retro_bad: list[str] = []  # Retroactive: trailers readers do not take as yes
-    outside: dict[str, list[str]] = {}  # trailer lines readers never see: in the message, not in git's trailer block
-    unreal: list[str] = []  # in-force days that are no day of the calendar
+    retro_bad = Tally()  # Retroactive: trailers readers do not take as yes
+    outside: dict[str, Tally] = {}  # trailer lines readers never see: in the message, not in git's trailer block
+    unreal = Tally()  # in-force days that are no day of the calendar
+    # A huge history keeps a row only for the commits added since the pin (the publisher checks refuse only those),
+    # plus one row per name the corpus gives its starting texts, which is all the publisher audit reads of the rest.
+    kept_names: set[tuple[str, str]] = set()
+    pinned_rows_skipped = 0
     watched = {trailer, *(k for k in (baseline,) if k), *_LAW_TRAILERS} - {'Redates'}  # Redates: reader_redates
     for sha, author, subject, block, body in commits:
         t = law.trailer_lines(block) if law else dict(re.findall(r'^([A-Z][A-Za-z0-9-]*): (.*)$', block, re.M))
@@ -366,23 +454,32 @@ def problems(repo: Path, until: str, pin: str | None = None, corpus_json: dict |
             for line in body.splitlines():
                 m = law._TRAILER.match(line)
                 if m and m.group(1) in watched and (m.group(1), m.group(2).strip()) not in in_block:
-                    outside.setdefault(m.group(1), []).append(sha)
+                    outside.setdefault(m.group(1), Tally()).append(sha)
         doc = t.get('Kind', '').lower() == 'documentation' or author == 'Lexifina'
         kind = t.get('Kind', '').strip().lower()
+        fresh = new is None or sha in new
         # Date-named trailers hold dates (YYYY-MM-DD); a link belongs in Text-source: or Source: (corpus standard).
         for key in DATE_TRAILERS:
             if key in t and not ISO_DAY.match(t[key]):
-                not_dates.setdefault(key, []).append(sha)
+                not_dates.setdefault(key, Tally()).append(sha)
         for key in DATE_OR_LINK_TRAILERS:
             if key in t and not ISO_DAY.match(t[key]) and not LINK.match(t[key]):
-                neither.setdefault(key, []).append(sha)
+                neither.setdefault(key, Tally()).append(sha)
         if baseline and not doc and baseline in t and not ISO_DAY.match(t[baseline]) and not t.get(trailer) \
                 and not ISO_DAY.match(t.get('Text-as-of', '')):
             link_only.append(sha)
         if not doc and known is not None and kind and known(kind)[1] is not None:
-            odd_kinds.setdefault(kind, []).append(sha)
+            # a huge history keeps only the new commits' names; a pinned one is counted (None), never refused
+            odd_kinds.setdefault(kind, []).append(sha if fresh or not huge else None)
         if law:
-            derived.append(law._derive(info, sha, author, '', subject, block)[0])
+            row = law._derive(info, sha, author, '', subject, block)[0]
+            if not huge or fresh:
+                derived.append(row)
+            elif row[4] in ('baseline', 'uncredited') and (row[1], row[4]) not in kept_names:
+                kept_names.add((row[1], row[4]))
+                derived.append(row[:5] + (None,) + row[6:])  # its name only: no day, so no check counts it
+            else:
+                pinned_rows_skipped += 1
         if kind == 'correction' and 'Corrects' not in t:
             no_corrects.append(sha)
         when = _in_force(t, trailer) or (t.get(baseline) if baseline and re.match(r'\d{4}-\d{2}-\d{2}', t.get(baseline, '')) else None)
@@ -419,6 +516,9 @@ def problems(repo: Path, until: str, pin: str | None = None, corpus_json: dict |
         last = max(last, when)
         if when > until:
             future += 1
+    if pinned_rows_skipped:
+        warn.append(f'a history of {size:,} commits is checked in bounded memory: the publisher audit of the '
+                    f'{pinned_rows_skipped:,} commits already pinned (reported only, never refused) was skipped')
     if not dated:
         # A metadata-only corpus holds catalogue entries, not law text: it has nothing to date.
         (warn if history == 'metadata-only' else fatal).append(f'no commit carries the {trailer} trailer')
@@ -766,15 +866,14 @@ def _in_force(t: dict, trailer: str) -> str | None:
 
 def stale_at_head(repo: Path, trailer: str, until: str) -> list[str]:
     """Files whose last-committed version (what HEAD shows) is not the version in force on `until`: the version with
-    the latest in-force date on or before it. Only possible once commits are out of in-force order."""
-    log = git('log', '--reverse', '--raw', '--find-renames=100%', '--no-abbrev', '--first-parent',
-              '--format=%x1d%an%x1f%(trailers:only,unfold)%x1e', cwd=repo)
-    if log.returncode:
-        return []
-    files: dict[str, list] = {}
-    for order, chunk in enumerate(log.stdout.split('\x1d')[1:]):
+    the latest in-force date on or before it. Only possible once commits are out of in-force order. The log streams,
+    and each file keeps only its last version and its version in force (bounded by the files, not the history)."""
+    files: dict[str, list] = {}  # path -> [in force on `until` or None, last version]
+    for order, chunk in enumerate(git_records('log', '--reverse', '--raw', '--find-renames=100%', '--no-abbrev',
+                                              '--first-parent', '--format=%x1d%an%x1f%(trailers:only,unfold)%x1e',
+                                              cwd=repo)):
         head, _, changes = chunk.partition('\x1e')
-        author, block = head.split('\x1f', 1)
+        author, _, block = head.partition('\x1f')
         t = dict(re.findall(r'^([A-Z][A-Za-z0-9-]*): (.*)$', block, re.M))
         doc = author == 'Lexifina' or t.get('Kind', '').lower() == 'documentation'
         when = (_in_force(t, trailer) or '')[:10]
@@ -784,17 +883,17 @@ def stale_at_head(repo: Path, trailer: str, until: str) -> list[str]:
             meta, *paths = line.split('\t')
             f = meta.split()
             if f[4].startswith('R') and doc:
-                files[paths[1]] = files.pop(paths[0], [])
+                files[paths[1]] = files.pop(paths[0], [None, None])
                 continue
-            files.setdefault(paths[-1], []).append((order, when, doc, None if f[4].startswith('D') else f[3],
-                                                    t.get('Kind', '').lower()))
+            v = (order, when, doc, None if f[4].startswith('D') else f[3], t.get('Kind', '').lower())
+            st = files.setdefault(paths[-1], [None, None])
+            st[1] = v  # orders only grow: the newest version is the last one seen
+            if v[1] and not v[2] and v[1] <= until and (st[0] is None or (v[1], v[0]) >= (st[0][1], st[0][0])):
+                st[0] = v
     out = []
-    for path, vs in files.items():
-        dated = [v for v in vs if v[1] and not v[2] and v[1] <= until]
-        if not dated:
+    for path, (in_force, last) in files.items():
+        if in_force is None or last is None:
             continue
-        in_force = max(dated, key=lambda v: (v[1], v[0]))
-        last = max(vs, key=lambda v: v[0])
         if last[3] != in_force[3] and last[1] and last[1] <= until and not last[2] and last[4] != 'correction':
             out.append(path)
     return out
@@ -888,9 +987,12 @@ def targets(args: list[str]) -> tuple[list[str], int]:
 
 def check_one(target: str, until: str, pin_arg: str | None, pins: dict[str, str]) -> tuple[list[str], list[str]]:
     """Check one repo folder or URL and print its result; (fatal, warnings)."""
-    with tempfile.TemporaryDirectory() as tmp:
+    tmp = tempfile.mkdtemp(prefix='check-corpus-')
+    try:
         if re.match(r'https?://|git@', target):
-            if git('clone', '-q', '--bare', target, tmp, cwd=Path('.')).returncode:
+            # Blobless: every check reads commits, trees and a few small files (fetched on demand), so the clone of
+            # a corpus of millions of commits (Brazil, India, Turkey) stays a fraction of its size.
+            if git('clone', '-q', '--bare', '--filter=blob:none', target, tmp, cwd=Path('.')).returncode:
                 print(f'FAIL: cannot clone {target}')
                 return [f'cannot clone {target}'], []
             repo = Path(tmp)
@@ -901,6 +1003,8 @@ def check_one(target: str, until: str, pin_arg: str | None, pins: dict[str, str]
             name = url.rstrip('/').removesuffix('.git').rsplit('/', 1)[-1] if url else target
         pin = pin_arg or pins.get(name) or pin_held_by(repo, pins)
         fatal, warn = problems(repo, until, pin)
+    finally:
+        _remove_tree(Path(tmp))  # git packs are read-only on Windows: TemporaryDirectory would leave them behind
     for w in warn:
         print(f'warning: {w}')
     for f in fatal:
