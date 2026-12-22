@@ -2714,6 +2714,49 @@ class Romania(unittest.TestCase):
         self.assertFalse(r.get('isError'), r)
 
 
+KG = 'kyrgyzstan/national/acts'
+
+
+@needs(KG)
+class ScopeFollowsMovedFolders(unittest.TestCase):
+    """A folder a layout move renamed is read at its new place as a scope too, as read_law reads its paths: a search
+    of the Tax Code's folder from before December 2026 found nothing, which reads as no such law."""
+    ACT = 'nalogovyy-kodeks-kyrgyzskoy-respubliki-ot-18-yanvarya-2022-g'  # now in code/
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT / 'tools'))
+        sys.dont_write_bytecode = True
+        import mcp_server
+        cls.m = mcp_server
+        cls.s = Server(GLOBAL_LAW_JURISDICTIONS='kyrgyzstan')
+        cls.s.send('initialize', {'protocolVersion': '2025-06-18', 'capabilities': {}, 'clientInfo': {'name': 'test', 'version': '0'}})
+        cls.s.send('notifications/initialized', notify=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.s.close()
+
+    def scope(self, path):
+        return self.m.scope_arg({'jurisdiction': path})
+
+    def test_a_search_of_the_old_folder_finds_what_the_new_one_does(self):
+        found = []
+        for folder in (f'{KG}/{self.ACT}', f'{KG}/code/{self.ACT}'):
+            r = self.s.call('search_law', query='ставка налога', jurisdiction=folder)
+            self.assertFalse(r.get('isError'), r)
+            found.append([(h['path'], h['line']) for h in r['structuredContent']['results']])
+        self.assertTrue(found[0])
+        self.assertEqual(found[0], found[1])
+
+    def test_a_scope_is_moved_only_when_its_folder_is_gone(self):
+        self.assertEqual(self.scope(f'{KG}/{self.ACT}'), f'{KG}/code/{self.ACT}')
+        self.assertEqual(self.scope(f'{KG}/{self.ACT}/'), f'{KG}/code/{self.ACT}')
+        self.assertEqual(self.scope(f'{KG}/{self.ACT}/statya-368.md'), f'{KG}/code/{self.ACT}/statya-368.md')
+        for same in ('kyrgyzstan', KG, f'{KG}/code', f'{KG}/code/{self.ACT}', f'{KG}/no-such-act'):
+            self.assertEqual(self.scope(same), same)
+
+
 class DescriptionExamplesResolve(unittest.TestCase):
     """Audit row 89: the tool descriptions, the instructions and the prompts are the only paths a model sees before it
     calls, so every example path or scope in them is a path of the tree now: a manifest corpus, a folder above one, or
