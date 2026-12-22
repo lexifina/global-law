@@ -4,17 +4,17 @@ Law changes after a corpus is built. Every corpus here records when it was last 
 so an answer about today's law can say how current it is.
 
 <!-- freshness-summary -->
-**56 of 1118 corpora current** on 2026-12-20: 0.7% checked against their official source in the last 7 days, 22.1% in the last 30.
+**27 of 1122 corpora current** on 2026-12-22: 2.1% checked against their official source in the last 7 days, 22.2% in the last 30.
 
 | | Corpora | Current | Pending a change | Stale | Unverified | Checked in 7 days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 1118 | 56 | 492 | 523 | 47 | 0.7% |
-| National | 432 | 8 | 153 | 225 | 46 | 1.9% |
-| Subnational | 686 | 48 | 339 | 298 | 1 | 0.0% |
+| All | 1122 | 27 | 524 | 520 | 51 | 2.1% |
+| National | 436 | 1 | 163 | 222 | 50 | 2.3% |
+| Subnational | 686 | 26 | 361 | 298 | 1 | 2.0% |
 
-National law longest since a check: `armenia/national/acts` (2026-10-28), `azerbaijan/national/acts` (2026-10-28), `bermuda/national/acts` (2026-10-28), `china/national/acts` (2026-10-28), `monaco/national/acts` (2026-10-28), `nicaragua/national/acts` (2026-10-28).
+National law longest since a check: `armenia/national/acts` (2026-10-28), `azerbaijan/national/acts` (2026-10-28), `bermuda/national/acts` (2026-10-28), `monaco/national/acts` (2026-10-28), `nicaragua/national/acts` (2026-10-28), `paraguay/national/acts` (2026-10-28).
 
-Never checked: `algeria/national/caselaw`, `andorra/national/caselaw`, `angola/national/caselaw`, `antigua-and-barbuda/national/caselaw`, `bahamas/national/caselaw`, `bangladesh/national/caselaw`, `belarus/national/caselaw`, `benin/national/caselaw` and 39 more.
+Never checked: `algeria/national/caselaw`, `andorra/national/caselaw`, `angola/national/caselaw`, `antigua-and-barbuda/national/caselaw`, `bahamas/national/caselaw`, `bangladesh/national/caselaw`, `belarus/national/caselaw`, `benin/national/caselaw` and 43 more.
 <!-- /freshness-summary -->
 
 ## Check one

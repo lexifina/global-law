@@ -6,7 +6,8 @@
   "path": "sao-tome-and-principe/national",
   "jurisdictions": [],
   "corpora": [
-    "sao-tome-and-principe/national/acts"
+    "sao-tome-and-principe/national/acts",
+    "sao-tome-and-principe/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "sao-tome-and-principe/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/sao-tome-and-principe-law"
+    },
+    {
+      "path": "sao-tome-and-principe/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/sao-tome-and-principe-law-caselaw"
     }
   ]
 }

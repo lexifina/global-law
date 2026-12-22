@@ -5,7 +5,8 @@
   "path": "paraguay/national",
   "jurisdictions": [],
   "corpora": [
-    "paraguay/national/acts"
+    "paraguay/national/acts",
+    "paraguay/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "paraguay/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/paraguay-law"
+    },
+    {
+      "path": "paraguay/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/paraguay-law-caselaw"
     }
   ]
 }

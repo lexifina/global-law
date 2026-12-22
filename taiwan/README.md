@@ -3,14 +3,20 @@
 
 [global-law](../) / Taiwan
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [taiwan-law](https://github.com/lexifina/taiwan-law/tree/main) | versions for some laws, current text for others | in-force | 2026-10-02 | stale |
+| `national/acts` | [taiwan-law](https://github.com/lexifina/taiwan-law/tree/main) | versions for some laws, current text for others | in-force | 2026-10-02 | pending-change |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [taiwan-law-caselaw](https://github.com/lexifina/taiwan-law-caselaw/tree/main) | 492,305 interpretations and decisions of 司法院大法官, 憲法法庭, 最高法院 and 最高行政法院, one file and one commit each, dated the decision day | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
-- [Taiwan: national law](national/) (1 repository)
+- [Taiwan: national law](national/) (2 repositories)

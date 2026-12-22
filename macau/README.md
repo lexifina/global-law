@@ -3,14 +3,20 @@
 
 [global-law](../) / Macau
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [macau-law](https://github.com/lexifina/macau-law/tree/main) | 64 acts, 64 dated versions from 1999-12-20 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |
+| `national/acts` | [macau-law](https://github.com/lexifina/macau-law/tree/main) | 64 acts, 64 dated versions from 1999-12-20 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [macau-law-caselaw](https://github.com/lexifina/macau-law-caselaw/tree/main) | 17,274 decisions of the Macau courts (TUI, TSI, TA, TJB), one file and one commit each, dated the decision day | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
-- [Macau](national/) (1 repository)
+- [Macau](national/) (2 repositories)
