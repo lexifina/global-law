@@ -3,19 +3,20 @@
 
 [global-law](../../) / [Brazil](../) / Rio De Janeiro
 
-7 repositories under this folder (7 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+8 repositories under this folder (8 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
-## Legislation, subdivisions (7)
+## Legislation, subdivisions (8)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `barra-do-pirai/acts` | [brazil-barra-do-pirai-city-law](https://github.com/lexifina/brazil-barra-do-pirai-city-law/tree/main) | 107 acts, 107 dated versions from 2022-03-16 to 2026-09-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `barra-mansa/acts` | [brazil-barra-mansa-city-law](https://github.com/lexifina/brazil-barra-mansa-city-law/tree/main) | 29 acts, 60 dated versions from 1990-04-05 to 2026-09-03 | in-force | 2026-11-05 | pending-change |
-| `belford-roxo/acts` | [brazil-belford-roxo-city-law](https://github.com/lexifina/brazil-belford-roxo-city-law/tree/main) | 5 acts, 5 dated versions from 2021-08-11 to 2023-07-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
-| `municipal/acts` | [brazil-rio-de-janeiro-municipal-law](https://github.com/lexifina/brazil-rio-de-janeiro-municipal-law/tree/main) | 40 acts, 40 dated versions from 2026-05-11 to 2026-10-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
-| `petropolis/acts` | [brazil-petropolis-city-law](https://github.com/lexifina/brazil-petropolis-city-law/tree/main) | 319 acts, 332 dated versions from 2012-12-10 to 2024-09-17 | in-force | 2026-11-06 | current |
-| `sao-joao-de-meriti/acts` | [brazil-sao-joao-de-meriti-city-law](https://github.com/lexifina/brazil-sao-joao-de-meriti-city-law/tree/main) | 303 acts, 303 dated versions from 2011-05-10 to 2026-08-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `volta-redonda/acts` | [brazil-volta-redonda-city-law](https://github.com/lexifina/brazil-volta-redonda-city-law/tree/main) | 8 acts, 69 dated versions from 1990-04-05 to 2026-10-01 | in-force | 2026-11-06 | pending-change |
+| `acts` | [brazil-rio-de-janeiro-law](https://github.com/lexifina/brazil-rio-de-janeiro-law/tree/main) | 225 acts: 225 dated by their own heading, from 1977-10-25 to 2026-12-10; current text only, as the publisher gave it | current-only | 2026-12-13 | current |
+| `barra-do-pirai/acts` | [brazil-barra-do-pirai-city-law](https://github.com/lexifina/brazil-barra-do-pirai-city-law/tree/main) | 107 acts, 107 dated versions from 2022-03-16 to 2026-09-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `barra-mansa/acts` | [brazil-barra-mansa-city-law](https://github.com/lexifina/brazil-barra-mansa-city-law/tree/main) | 29 acts, 60 dated versions from 1990-04-05 to 2026-09-03 | in-force | 2026-11-05 | stale |
+| `belford-roxo/acts` | [brazil-belford-roxo-city-law](https://github.com/lexifina/brazil-belford-roxo-city-law/tree/main) | 5 acts, 5 dated versions from 2021-08-11 to 2023-07-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |
+| `municipal/acts` | [brazil-rio-de-janeiro-municipal-law](https://github.com/lexifina/brazil-rio-de-janeiro-municipal-law/tree/main) | 40 acts, 40 dated versions from 2026-05-11 to 2026-10-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `petropolis/acts` | [brazil-petropolis-city-law](https://github.com/lexifina/brazil-petropolis-city-law/tree/main) | 319 acts, 332 dated versions from 2012-12-10 to 2024-09-17 | in-force | 2026-11-06 | stale |
+| `sao-joao-de-meriti/acts` | [brazil-sao-joao-de-meriti-city-law](https://github.com/lexifina/brazil-sao-joao-de-meriti-city-law/tree/main) | 303 acts, 303 dated versions from 2011-05-10 to 2026-08-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `volta-redonda/acts` | [brazil-volta-redonda-city-law](https://github.com/lexifina/brazil-volta-redonda-city-law/tree/main) | 8 acts, 69 dated versions from 1990-04-05 to 2026-10-01 | in-force | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

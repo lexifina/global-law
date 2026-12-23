@@ -3,7 +3,7 @@
 
 [global-law](../) / [Brazil](README.md) / Jurisdictions
 
-The 24 jurisdictions in this folder. Back to [Brazil](README.md).
+The 25 jurisdictions in this folder. Back to [Brazil](README.md).
 
 - [Alagoas](alagoas/) (2 repositories)
 - [Amapa](amapa/) (1 repository)
@@ -13,7 +13,7 @@ The 24 jurisdictions in this folder. Back to [Brazil](README.md).
 - [Espirito Santo](espirito-santo/) (2 repositories)
 - [Distrito Federal](federal-district/) (1 repository)
 - [Goiás](goias/) (2 repositories)
-- [Mato Grosso](mato-grosso/) (3 repositories)
+- [Mato Grosso](mato-grosso/) (4 repositories)
 - [Mato Grosso do Sul](mato-grosso-do-sul/) (1 repository)
 - [Minas Gerais](minas-gerais/) (6 repositories)
 - [Brazil: national law](national/) (13 repositories)
@@ -21,11 +21,12 @@ The 24 jurisdictions in this folder. Back to [Brazil](README.md).
 - [Paraiba](paraiba/) (2 repositories)
 - [Paraná](parana/) (7 repositories)
 - [Pernambuco](pernambuco/) (5 repositories)
-- [Rio De Janeiro](rio-de-janeiro/) (7 repositories)
-- [Rio Grande Do Norte](rio-grande-do-norte/) (2 repositories)
+- [Rio De Janeiro](rio-de-janeiro/) (8 repositories)
+- [Rio Grande Do Norte](rio-grande-do-norte/) (3 repositories)
 - [Rio Grande Do Sul](rio-grande-do-sul/) (1 repository)
 - [Rondônia](rondonia/) (5 repositories)
-- [Roraima](roraima/) (1 repository)
+- [Roraima](roraima/) (2 repositories)
 - [Santa Catarina](santa-catarina/) (1 repository)
 - [São Paulo](sao-paulo/) (7 repositories)
+- [Sergipe](sergipe/) (1 repository)
 - [Tocantins](tocantins/) (1 repository)

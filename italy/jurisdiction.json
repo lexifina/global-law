@@ -7,6 +7,9 @@
   "iso_path": "it",
   "path": "italy",
   "jurisdictions": [
+    "italy/abruzzo",
+    "italy/basilicata",
+    "italy/bolzano",
     "italy/emilia-romagna",
     "italy/friuli-venezia-giulia",
     "italy/lazio",
@@ -19,11 +22,27 @@
   ],
   "corpora": [],
   "histories": [
+    "as-enacted",
     "current-only",
     "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/italy",
   "repos": [
+    {
+      "path": "italy/abruzzo/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/italy-abruzzo-law"
+    },
+    {
+      "path": "italy/basilicata/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/italy-basilicata-law"
+    },
+    {
+      "path": "italy/bolzano/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/italy-bolzano-law"
+    },
     {
       "path": "italy/emilia-romagna/acts",
       "kind": "legislation, subdivisions",

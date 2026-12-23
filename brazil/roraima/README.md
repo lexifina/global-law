@@ -3,13 +3,14 @@
 
 [global-law](../../) / [Brazil](../) / Roraima
 
-1 repository under this folder (1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (2 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
-## Legislation, subdivisions (1)
+## Legislation, subdivisions (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `boa-vista/acts` | [brazil-boa-vista-city-law](https://github.com/lexifina/brazil-boa-vista-city-law/tree/main) | 13 acts, 35 dated versions from 1992-07-11 to 2026-08-21 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-roraima-law](https://github.com/lexifina/brazil-roraima-law/tree/main) | 118 acts: 94 dated by their own heading, from 1991-01-26 to 2003-02-13; 24 undated; current text only, as the publisher gave it | current-only | 2026-12-13 | current |
+| `boa-vista/acts` | [brazil-boa-vista-city-law](https://github.com/lexifina/brazil-boa-vista-city-law/tree/main) | 13 acts, 35 dated versions from 1992-07-11 to 2026-08-21 | in-force | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

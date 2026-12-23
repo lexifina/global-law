@@ -3,15 +3,16 @@
 
 [global-law](../../) / [Brazil](../) / Mato Grosso
 
-3 repositories under this folder (3 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+4 repositories under this folder (4 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
-## Legislation, subdivisions (3)
+## Legislation, subdivisions (4)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caceres/acts` | [brazil-caceres-city-law](https://github.com/lexifina/brazil-caceres-city-law/tree/main) | 348 acts, 348 dated versions from 1997-11-27 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `municipal/acts` | [brazil-mato-grosso-municipal-law](https://github.com/lexifina/brazil-mato-grosso-municipal-law/tree/main) | 2 acts, 2 dated versions from 2026-04-20 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `tangara-da-serra/acts` | [brazil-tangara-da-serra-city-law](https://github.com/lexifina/brazil-tangara-da-serra-city-law/tree/main) | 9 acts, 9 dated versions from 2025-01-23 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | pending-change |
+| `acts` | [brazil-mato-grosso-law](https://github.com/lexifina/brazil-mato-grosso-law/tree/main) | 5366 acts: 3099 dated by their own heading, from 1966-12-19 to 2026-12-07; 2267 undated; current text only, as the publisher gave it | current-only | 2026-12-14 | current |
+| `caceres/acts` | [brazil-caceres-city-law](https://github.com/lexifina/brazil-caceres-city-law/tree/main) | 348 acts, 348 dated versions from 1997-11-27 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `municipal/acts` | [brazil-mato-grosso-municipal-law](https://github.com/lexifina/brazil-mato-grosso-municipal-law/tree/main) | 2 acts, 2 dated versions from 2026-04-20 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `tangara-da-serra/acts` | [brazil-tangara-da-serra-city-law](https://github.com/lexifina/brazil-tangara-da-serra-city-law/tree/main) | 9 acts, 9 dated versions from 2025-01-23 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

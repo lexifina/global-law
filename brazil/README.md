@@ -3,9 +3,9 @@
 
 [global-law](../) / Brazil
 
-85 repositories under this folder (1 legislation, whole country, 72 legislation, subdivisions, 12 case law): see [REPOSITORIES.md](REPOSITORIES.md).
+90 repositories under this folder (1 legislation, whole country, 77 legislation, subdivisions, 12 case law): see [REPOSITORIES.md](REPOSITORIES.md).
 
 ## More
 
-- [REPOSITORIES.md](REPOSITORIES.md): all 85 repositories by kind (1 legislation, whole country, 72 legislation, subdivisions, 12 case law), with coverage, history, how far each record runs, freshness and a link to its `main`
-- [JURISDICTIONS.md](JURISDICTIONS.md): the 24 jurisdictions in this folder, each with its own page
+- [REPOSITORIES.md](REPOSITORIES.md): all 90 repositories by kind (1 legislation, whole country, 77 legislation, subdivisions, 12 case law), with coverage, history, how far each record runs, freshness and a link to its `main`
+- [JURISDICTIONS.md](JURISDICTIONS.md): the 25 jurisdictions in this folder, each with its own page

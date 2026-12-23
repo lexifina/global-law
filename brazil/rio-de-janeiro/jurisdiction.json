@@ -13,13 +13,21 @@
     "brazil/rio-de-janeiro/sao-joao-de-meriti",
     "brazil/rio-de-janeiro/volta-redonda"
   ],
-  "corpora": [],
+  "corpora": [
+    "brazil/rio-de-janeiro/acts"
+  ],
   "histories": [
     "as-enacted",
+    "current-only",
     "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/brazil/rio-de-janeiro",
   "repos": [
+    {
+      "path": "brazil/rio-de-janeiro/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/brazil-rio-de-janeiro-law"
+    },
     {
       "path": "brazil/rio-de-janeiro/barra-do-pirai/acts",
       "kind": "legislation, subdivisions",

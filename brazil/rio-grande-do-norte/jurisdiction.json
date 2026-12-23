@@ -8,12 +8,19 @@
     "brazil/rio-grande-do-norte/municipal",
     "brazil/rio-grande-do-norte/natal"
   ],
-  "corpora": [],
+  "corpora": [
+    "brazil/rio-grande-do-norte/acts"
+  ],
   "histories": [
     "as-enacted"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/brazil/rio-grande-do-norte",
   "repos": [
+    {
+      "path": "brazil/rio-grande-do-norte/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/brazil-rio-grande-do-norte-law"
+    },
     {
       "path": "brazil/rio-grande-do-norte/municipal/acts",
       "kind": "legislation, subdivisions",

@@ -3,7 +3,7 @@
 
 [global-law](../) / Italy
 
-9 repositories under this folder (1 legislation, whole country, 8 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+12 repositories under this folder (1 legislation, whole country, 11 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,21 +21,27 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [italy-law](https://github.com/lexifina/italy-law/tree/main) | from 1947-02-22 | in-force | 2026-06-23 | stale |
 
-## Legislation, subdivisions (8)
+## Legislation, subdivisions (11)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `emilia-romagna/acts` | [italy-emilia-romagna-law](https://github.com/lexifina/italy-emilia-romagna-law/tree/main) | 636 acts, 820 dated versions from 1971-12-28 to 2026-10-30 | in-force | 2026-10-30 | pending-change |
+| `abruzzo/acts` | [italy-abruzzo-law](https://github.com/lexifina/italy-abruzzo-law/tree/main) | 2199 acts: 2199 dated by their own heading, from 1987-08-27 to 2026-05-07; text as enacted | as-enacted | 2026-12-14 | current |
+| `basilicata/acts` | [italy-basilicata-law](https://github.com/lexifina/italy-basilicata-law/tree/main) | 786 acts: 786 dated by their own heading, from 1986-09-04 to 2019-12-30; text as enacted | as-enacted | 2026-12-14 | current |
+| `bolzano/acts` | [italy-bolzano-law](https://github.com/lexifina/italy-bolzano-law/tree/main) | 1590 acts: 1590 dated by their own heading, from 1987-09-07 to 2025-12-22; text as enacted | as-enacted | 2026-12-14 | current |
+| `emilia-romagna/acts` | [italy-emilia-romagna-law](https://github.com/lexifina/italy-emilia-romagna-law/tree/main) | 636 acts, 820 dated versions from 1971-12-28 to 2026-10-30 | in-force | 2026-10-30 | current |
 | `friuli-venezia-giulia/acts` | [italy-friuli-venezia-giulia-law](https://github.com/lexifina/italy-friuli-venezia-giulia-law/tree/main) | 1312 acts, 1312 dated versions from 2026-11-02 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
-| `lazio/acts` | [italy-lazio-law](https://github.com/lexifina/italy-lazio-law/tree/main) | 1908 acts, 1908 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
+| `lazio/acts` | [italy-lazio-law](https://github.com/lexifina/italy-lazio-law/tree/main) | 1908 acts, 1908 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
 | `marche/acts` | [italy-marche-law](https://github.com/lexifina/italy-marche-law/tree/main) | 1180 acts, 1180 dated versions from 2026-10-30 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
 | `piedmont/acts` | [italy-piedmont-law](https://github.com/lexifina/italy-piedmont-law/tree/main) | 983 acts, 983 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
-| `sardinia/acts` | [italy-sardinia-law](https://github.com/lexifina/italy-sardinia-law/tree/main) | 1938 acts, 1938 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
+| `sardinia/acts` | [italy-sardinia-law](https://github.com/lexifina/italy-sardinia-law/tree/main) | 1938 acts, 1938 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
 | `sicily/acts` | [italy-sicily-law](https://github.com/lexifina/italy-sicily-law/tree/main) | 1 acts, 1 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
 | `tuscany/acts` | [italy-tuscany-law](https://github.com/lexifina/italy-tuscany-law/tree/main) | 1332 acts, 1471 dated versions from 2026-10-30 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Jurisdictions in this folder
 
+- [Abruzzo](abruzzo/) (1 repository)
+- [Basilicata](basilicata/) (1 repository)
+- [Provincia autonoma di Bolzano](bolzano/) (1 repository)
 - [Emilia-Romagna](emilia-romagna/) (1 repository)
 - [Friuli-Venezia Giulia](friuli-venezia-giulia/) (1 repository)
 - [Lazio](lazio/) (1 repository)

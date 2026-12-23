@@ -7,12 +7,20 @@
   "jurisdictions": [
     "brazil/roraima/boa-vista"
   ],
-  "corpora": [],
+  "corpora": [
+    "brazil/roraima/acts"
+  ],
   "histories": [
+    "current-only",
     "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/brazil/roraima",
   "repos": [
+    {
+      "path": "brazil/roraima/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/brazil-roraima-law"
+    },
     {
       "path": "brazil/roraima/boa-vista/acts",
       "kind": "legislation, subdivisions",

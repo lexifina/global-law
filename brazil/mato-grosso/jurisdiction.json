@@ -9,12 +9,20 @@
     "brazil/mato-grosso/municipal",
     "brazil/mato-grosso/tangara-da-serra"
   ],
-  "corpora": [],
+  "corpora": [
+    "brazil/mato-grosso/acts"
+  ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "current-only"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/brazil/mato-grosso",
   "repos": [
+    {
+      "path": "brazil/mato-grosso/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/brazil-mato-grosso-law"
+    },
     {
       "path": "brazil/mato-grosso/caceres/acts",
       "kind": "legislation, subdivisions",

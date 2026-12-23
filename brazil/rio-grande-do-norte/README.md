@@ -3,14 +3,15 @@
 
 [global-law](../../) / [Brazil](../) / Rio Grande Do Norte
 
-2 repositories under this folder (2 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (3 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
-## Legislation, subdivisions (2)
+## Legislation, subdivisions (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `municipal/acts` | [brazil-rio-grande-do-norte-municipal-law](https://github.com/lexifina/brazil-rio-grande-do-norte-municipal-law/tree/main) | 1 acts, 1 dated versions from 2025-09-24 to 2025-09-24; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `natal/acts` | [brazil-natal-city-law](https://github.com/lexifina/brazil-natal-city-law/tree/main) | 194 acts, 194 dated versions from 2020-12-23 to 2026-10-21; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-rio-grande-do-norte-law](https://github.com/lexifina/brazil-rio-grande-do-norte-law/tree/main) | 2216 acts: 2207 dated by their own heading, from 1986-10-01 to 2026-10-26; 9 undated; text as enacted | as-enacted | 2026-12-13 | current |
+| `municipal/acts` | [brazil-rio-grande-do-norte-municipal-law](https://github.com/lexifina/brazil-rio-grande-do-norte-municipal-law/tree/main) | 1 acts, 1 dated versions from 2025-09-24 to 2025-09-24; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `natal/acts` | [brazil-natal-city-law](https://github.com/lexifina/brazil-natal-city-law/tree/main) | 194 acts, 194 dated versions from 2020-12-23 to 2026-10-21; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 
