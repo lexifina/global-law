@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Isle of Man](../) / Isle of Man
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [isle-of-man-law](https://github.com/lexifina/isle-of-man-law/tree/main) | 7 acts, 531 dated versions from 1645-06-25 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | pending-change |
+| `acts` | [isle-of-man-law](https://github.com/lexifina/isle-of-man-law/tree/main) | 154 acts of Isle of Man with every dated version the source gives (689 versions), in force from 1645-06-25 to 2026-11-26 | in-force | 2026-11-26 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [isle-of-man-law-caselaw](https://github.com/lexifina/isle-of-man-law-caselaw/tree/main) | 2,781 judgments of the Isle of Man courts and tribunals (Judgments Online, judgments.im) and Privy Council appeals from the Island, one file and one commit each, dated the judgment day | in-force | – | unverified |

@@ -6,10 +6,12 @@
   "path": "el-salvador/national",
   "jurisdictions": [],
   "corpora": [
-    "el-salvador/national/acts"
+    "el-salvador/national/acts",
+    "el-salvador/national/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/el-salvador/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "el-salvador/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/el-salvador-law"
+    },
+    {
+      "path": "el-salvador/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/el-salvador-law-caselaw"
     }
   ]
 }

@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Argentina](../) / Argentina: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-law](https://github.com/lexifina/argentina-law/tree/main) | 139 acts, 624 dated versions from 1933-10-09 to 2026-09-21 | in-force | 2026-11-05 | pending-change |
+| `acts` | [argentina-law](https://github.com/lexifina/argentina-law/tree/main) | 527 acts of Argentina with every dated version the source gives (1163 versions), in force from 1933-10-09 to 2026-11-28 | in-force | 2026-11-28 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [argentina-law-caselaw](https://github.com/lexifina/argentina-law-caselaw/tree/main) | 1,944 decisions of the Corte Suprema de Justicia de la Nación, one file and one commit each, dated the day decided, from 1957-11-22 to 2026-07-02 | in-force | – | unverified |

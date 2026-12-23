@@ -5,7 +5,8 @@
   "path": "argentina/national",
   "jurisdictions": [],
   "corpora": [
-    "argentina/national/acts"
+    "argentina/national/acts",
+    "argentina/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "argentina/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/argentina-law"
+    },
+    {
+      "path": "argentina/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/argentina-law-caselaw"
     }
   ]
 }

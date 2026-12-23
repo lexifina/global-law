@@ -6,7 +6,8 @@
   "jurisdictions": [],
   "corpora": [
     "chile/national/acts",
-    "chile/national/caselaw"
+    "chile/national/caselaw",
+    "chile/national/normas"
   ],
   "histories": [
     "in-force"
@@ -22,6 +23,11 @@
       "path": "chile/national/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/chile-law-caselaw"
+    },
+    {
+      "path": "chile/national/normas",
+      "kind": "other records",
+      "repo": "https://github.com/lexifina/chile-law-normas"
     }
   ]
 }

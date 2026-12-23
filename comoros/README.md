@@ -3,7 +3,7 @@
 
 [global-law](../) / Comoros
 
-2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+5 repositories under this folder (1 legislation, whole country, 3 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,12 +11,23 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [comoros-law](https://github.com/lexifina/comoros-law/tree/main) | 4 acts, 108 dated versions from 1844-07-05 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
 
+## Legislation, subdivisions (3)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `mwali/acts` | [comoros-mwali-law](https://github.com/lexifina/comoros-mwali-law/tree/main) | the Loi fondamentale (basic law) of the autonomous island of Mwali (Mohéli) of 2002-03-10, one file per article, from a secondary copy (comores-droit.com) | in-force | – | unverified |
+| `ndzuwani/acts` | [comoros-ndzuwani-law](https://github.com/lexifina/comoros-ndzuwani-law/tree/main) | the Loi fondamentale (basic law) of the autonomous island of Ndzuwani (Anjouan) of 2002-03-10, one file per article, from a secondary copy (Anjouan.net) | in-force | – | unverified |
+| `ngazidja/acts` | [comoros-ngazidja-law](https://github.com/lexifina/comoros-ngazidja-law/tree/main) | the Loi fondamentale (basic law) of the autonomous island of Ngazidja (Grande Comore) of 2002-04-07, one file per article, from a secondary copy (comores-droit.com) | in-force | – | unverified |
+
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 10 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 22 published decisions of the courts of Comoros and of international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
+- [Mwali (Mohéli)](mwali/) (1 repository)
 - [Comoros](national/) (2 repositories)
+- [Ndzuwani (Anjouan)](ndzuwani/) (1 repository)
+- [Ngazidja (Grande Comore)](ngazidja/) (1 repository)

@@ -5,6 +5,7 @@
   "jurisdictions": [
     "united-states/puerto-rico/appellate",
     "united-states/puerto-rico/codes",
+    "united-states/puerto-rico/leyes",
     "united-states/puerto-rico/spanish"
   ],
   "corpora": [
@@ -36,6 +37,11 @@
       "path": "united-states/puerto-rico/codes/acts",
       "kind": "legislation, subdivisions",
       "repo": "https://github.com/lexifina/puerto-rico-law"
+    },
+    {
+      "path": "united-states/puerto-rico/leyes/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/puerto-rico-law-leyes"
     },
     {
       "path": "united-states/puerto-rico/spanish/caselaw",

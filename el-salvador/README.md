@@ -3,7 +3,7 @@
 
 [global-law](../) / El Salvador
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [el-salvador-law](https://github.com/lexifina/el-salvador-law/tree/main) | 1532 acts, 1532 dated versions from 1934-11-23 to 2026-11-03; each act as enacted, later changes not applied | as-enacted | 2026-11-03 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [el-salvador-law-caselaw](https://github.com/lexifina/el-salvador-law-caselaw/tree/main) | 86 decisions of the Corte Suprema de Justicia and other courts from web-archive copies of the Centro de Documentación Judicial PDFs, one file each, dated the day decided | in-force | 2022-09-19 | unverified |
+
 ## Jurisdictions in this folder
 
-- [El Salvador](national/) (1 repository)
+- [El Salvador](national/) (2 repositories)

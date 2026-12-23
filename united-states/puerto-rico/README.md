@@ -3,14 +3,15 @@
 
 [global-law](../../) / [United States](../) / Puerto Rico
 
-5 repositories under this folder (2 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+6 repositories under this folder (3 legislation, subdivisions, 3 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
-## Legislation, subdivisions (2)
+## Legislation, subdivisions (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [united-states-puerto-rico-law](https://github.com/lexifina/united-states-puerto-rico-law/tree/main) | 14,300 dated versions of 14,276 files from 1895-05-10 to 2026-12-01: constitution 11 files; code 3 files; session laws 6,726 files, 1895-2026; administrative code 706 files; register 248 files, 1957-2026; court rules 23 files; city codes (1 city) 6,559 files | in-force | 2026-12-01 | current |
-| `codes/acts` | [puerto-rico-law](https://github.com/lexifina/puerto-rico-law/tree/main) | 12 acts, 12 dated versions from 2024-04-15 to 2026-08-21; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |
+| `codes/acts` | [puerto-rico-law](https://github.com/lexifina/puerto-rico-law/tree/main) | 13 acts, 13 dated versions from 2023-03-21 to 2026-08-21; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |
+| `leyes/acts` | [puerto-rico-law-leyes](https://github.com/lexifina/puerto-rico-law-leyes/tree/main) | laws and joint resolutions by approval date, 13,947 dated texts from 1902-02-27 to 2026-11-17, from LexJuris, the OGP Biblioteca Virtual and SUTRA | in-force | 2026-11-17 | unverified |
 
 ## Case law (3)
 
@@ -24,4 +25,5 @@
 
 - [Intermediate appellate courts of Puerto Rico](appellate/) (1 repository)
 - [Puerto Rico: codes and laws (Oficina de Gerencia y Presupuesto compilation)](codes/) (1 repository)
+- [Puerto Rico: laws and joint resolutions by approval date](leyes/) (1 repository)
 - [Tribunal Supremo de Puerto Rico: official Spanish texts](spanish/) (1 repository)

@@ -7,7 +7,10 @@
   "iso_path": "km",
   "path": "comoros",
   "jurisdictions": [
-    "comoros/national"
+    "comoros/mwali",
+    "comoros/national",
+    "comoros/ndzuwani",
+    "comoros/ngazidja"
   ],
   "corpora": [],
   "histories": [
@@ -17,6 +20,11 @@
   "page": "https://github.com/lexifina/global-law/tree/main/comoros",
   "repos": [
     {
+      "path": "comoros/mwali/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/comoros-mwali-law"
+    },
+    {
       "path": "comoros/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/comoros-law"
@@ -25,6 +33,16 @@
       "path": "comoros/national/caselaw",
       "kind": "case law",
       "repo": "https://github.com/lexifina/comoros-law-caselaw"
+    },
+    {
+      "path": "comoros/ndzuwani/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/comoros-ndzuwani-law"
+    },
+    {
+      "path": "comoros/ngazidja/acts",
+      "kind": "legislation, subdivisions",
+      "repo": "https://github.com/lexifina/comoros-ngazidja-law"
     }
   ]
 }

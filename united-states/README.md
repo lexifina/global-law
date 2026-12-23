@@ -3,7 +3,7 @@
 
 [global-law](../) / United States
 
-217 repositories under this folder (1 legislation, whole country, 57 legislation, subdivisions, 2 regulations and guidance, 153 case law, 4 other records): see [REPOSITORIES.md](REPOSITORIES.md).
+218 repositories under this folder (1 legislation, whole country, 58 legislation, subdivisions, 2 regulations and guidance, 153 case law, 4 other records): see [REPOSITORIES.md](REPOSITORIES.md).
 
 ## See also
 
@@ -210,5 +210,5 @@ Totals are the publishers' own counts where they exist (eCFR, the Federal Regist
 
 ## More
 
-- [REPOSITORIES.md](REPOSITORIES.md): all 217 repositories by kind (1 legislation, whole country, 57 legislation, subdivisions, 2 regulations and guidance, 153 case law, 4 other records), with coverage, history, how far each record runs, freshness and a link to its `main`
+- [REPOSITORIES.md](REPOSITORIES.md): all 218 repositories by kind (1 legislation, whole country, 58 legislation, subdivisions, 2 regulations and guidance, 153 case law, 4 other records), with coverage, history, how far each record runs, freshness and a link to its `main`
 - [JURISDICTIONS.md](JURISDICTIONS.md): the 59 jurisdictions in this folder, each with its own page

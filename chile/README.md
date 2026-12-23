@@ -3,7 +3,7 @@
 
 [global-law](../) / Chile
 
-2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, whole country, 1 case law, 1 other records). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -15,8 +15,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [chile-law-caselaw](https://github.com/lexifina/chile-law-caselaw/tree/main) | 14,883 decisions of Chilean courts (Tribunal Constitucional, TDLC, Tribunales Ambientales, Corte Suprema rulings they publish), one file and one commit each, dated the day decided | – | – | – |
+| `national/caselaw` | [chile-law-caselaw](https://github.com/lexifina/chile-law-caselaw/tree/main) | 14,883 decisions of Chilean courts (Tribunal Constitucional, TDLC, Tribunales Ambientales, Corte Suprema rulings they publish), one file and one commit each, dated the day decided | – | – | unverified |
+
+## Other records (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/normas` | [chile-law-normas](https://github.com/lexifina/chile-law-normas/tree/main) | norms that LeyChile publishes and chile-law does not hold: leyes, decretos ley, decretos con fuerza de ley, decretos and resoluciones, one folder per norm, one commit per version (400,689 versions), dated the day each took effect as LeyChile records it | in-force | 2026-12-03 | unverified |
 
 ## Jurisdictions in this folder
 
-- [Chile: national law](national/) (2 repositories)
+- [Chile: national law](national/) (3 repositories)

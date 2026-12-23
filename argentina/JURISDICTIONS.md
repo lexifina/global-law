@@ -15,7 +15,7 @@ The 18 jurisdictions in this folder. Back to [Argentina](README.md).
 - [Jujuy](jujuy/) (1 repository)
 - [La Rioja](la-rioja/) (1 repository)
 - [Misiones](misiones/) (1 repository)
-- [Argentina: national law](national/) (1 repository)
+- [Argentina: national law](national/) (2 repositories)
 - [Río Negro](rio-negro/) (1 repository)
 - [Salta](salta/) (1 repository)
 - [San Juan](san-juan/) (1 repository)

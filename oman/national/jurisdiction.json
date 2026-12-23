@@ -6,7 +6,8 @@
   "path": "oman/national",
   "jurisdictions": [],
   "corpora": [
-    "oman/national/acts"
+    "oman/national/acts",
+    "oman/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "oman/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/oman-law"
+    },
+    {
+      "path": "oman/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/oman-law-caselaw"
     }
   ]
 }

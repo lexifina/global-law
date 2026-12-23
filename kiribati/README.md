@@ -3,14 +3,20 @@
 
 [global-law](../) / Kiribati
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [kiribati-law](https://github.com/lexifina/kiribati-law/tree/main) | 1 acts, 1 dated versions from 1979-07-12 to 1979-07-12; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | pending-change |
+| `national/acts` | [kiribati-law](https://github.com/lexifina/kiribati-law/tree/main) | 1 acts, 1 dated versions from 1979-07-12 to 1979-07-12; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [kiribati-law-caselaw](https://github.com/lexifina/kiribati-law-caselaw/tree/main) | 852 decisions of the High Court and the Court of Appeal of Kiribati (PacLII copies), one file and one commit each, dated the day decided, from 1979-10-19 to 2024-09-17 | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
-- [Kiribati](national/) (1 repository)
+- [Kiribati](national/) (2 repositories)
