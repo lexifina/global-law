@@ -1853,7 +1853,32 @@ def scope_arg(args: dict, key: str = 'jurisdiction') -> str:
     shut = scope and unserved_answer(scope)
     if shut:
         raise UserError(shut)
+    # A folder from before a corpus's layout move is read at its new place, as path_arg reads a path: a search of
+    # kyrgyzstan-law's old nalogovyy-kodeks-... (now code/nalogovyy-kodeks-...) found nothing, which reads as no such
+    # law. Asked only of a folder that holds no file now, so a scope in today's layout costs no look at the moves.
+    corpus = next((c['path'] for c in full if scoped(c['path'], scope)), None)
+    if corpus and '/caselaw' not in corpus and not scope_holds(scope):
+        now = moved_to(corpus, scoped(corpus, scope).rstrip('/'))
+        if now:
+            return f'{corpus}/{now}'
     return scope
+
+
+def moved_to(corpus: str, rel: str) -> str | None:
+    """Where a path from before a corpus's layout move is now: a file by the move recorded for it, a folder (an act) by
+    the folder its files moved to. None when nothing moved it."""
+    now = run_law(law.moves, corpus).get(rel)
+    if now is not None:
+        return now
+    folders = run_law(law._folder_moves, corpus)
+    whole = rel.rstrip('/')
+    if any(whole == f or whole.startswith(f + '/') for f in set(folders.values())):
+        return None  # already a path in the new layout (huuli/2016/11712 begins with the old folder huuli/2016)
+    parts = whole.split('/')
+    for i in range(len(parts), 0, -1):  # the folder itself, else the longest moved folder the path is inside
+        if '/'.join(parts[:i]) in folders:
+            return '/'.join([folders['/'.join(parts[:i])], *parts[i:]])
+    return None
 
 
 def path_arg(value) -> str:
@@ -1871,23 +1896,9 @@ def path_arg(value) -> str:
         raise UserError(shut)
     corpus, rel = run_law(law.corpus_of, path)
     # A path from before a corpus's layout move (japan-law's minpo/art-005.md, now act/1896/089/art-005.md) reads at
-    # its new place: a file by the move recorded for it, a folder (an act) by the folder its files moved to.
+    # its new place.
     if '/caselaw/' not in path:
-        now = run_law(law.moves, corpus).get(rel)
-        folders = run_law(law._folder_moves, corpus) if now is None else {}
-        whole = rel.rstrip('/')
-        current = set(folders.values())
-        if now is None and any(whole == f or whole.startswith(f + '/') for f in current):
-            pass  # already a path in the new layout (huuli/2016/11712 begins with the old folder huuli/2016)
-        elif now is None:
-            if whole in folders:
-                now = folders[whole]
-            else:  # the longest moved folder the path is inside
-                parts = whole.split('/')
-                for i in range(len(parts) - 1, 0, -1):
-                    if '/'.join(parts[:i]) in folders:
-                        now = folders['/'.join(parts[:i])] + '/' + '/'.join(parts[i:])
-                        break
+        now = moved_to(corpus, rel)
         if now:
             return f'{corpus}/{now}'
     if '/caselaw/decisions/' in path:  # a decision moved to another corpus (decision-relations.tsv) is read at its new place
