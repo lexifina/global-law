@@ -1,5 +1,7 @@
 # Git for Global Law
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lexifina-global-law-49d25f73/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lexifina-global-law-49d25f73)
+
 **The world's law in one git history. Every word traced to the law that wrote it for any country and any date.**
 
 An expansion of the same for the US Code, [#1 on Hacker News (28/10/26)](https://news.ycombinator.com/item?id=50268380).
