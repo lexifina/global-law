@@ -190,6 +190,21 @@ class ResolverForms(unittest.TestCase):
         self.assertIn('month only', self.m.day_shown('1900-01-01', 'month'))
 
 
+    def test_section_numbers_and_rules_are_read(self):
+        m = self.m
+        self.assertEqual(m._section_key('0054-0086a'), '54-86a')
+        self.assertEqual(m._section_key('10-100'), '10-100')
+        for q in ('54-86a', '§ 53a-54a', 'Sec. 39-19', '42a-1-101'):
+            self.assertTrue(m.US_SECTION_NUMBER.fullmatch(q), q)
+        for q in ('1182', 'No. 77-440', '2:19-cv-01234', '11 U.S.C. § 1182'):
+            self.assertIsNone(m.US_SECTION_NUMBER.fullmatch(q), q)
+        rules = 'united-states/federal/court-rules/court-rules'
+        for text, want in (('Fed. R. Evid. 404(b)', 'evidence/rule-404.md'), ('Fed. R. Civ. P. 12(b)(6)', 'civil-procedure/rule-12.md'),
+                           ('Rule 11 of the Federal Rules of Criminal Procedure', 'criminal-procedure/rule-11.md'),
+                           ('Fed. R. Civ. P. 23.1', 'civil-procedure/rule-23.1.md')):
+            self.assertEqual([h['path'] for h in m.citations_in(text) if h['path']], [f'{rules}/{want}'], text)
+
+
 def decision(name: str, text: str, **fm) -> str:
     head = ''.join(f'{k}: {json.dumps(v)}\n' for k, v in {'court': COURT, **fm}.items())
     return f'---\n{head}---\n\n# {name}\n\n## Opinion\n\n{text}\n'
@@ -348,6 +363,73 @@ class LinksOnATree(unittest.TestCase):
                              ('resolve_citations', {'text': '11 U.S.C. § 1182(1)'}))
         self.assertIn('did not exist then', r['data']['citations'][0]['status'])
         self.assertEqual(gone['data']['citations'][0]['status'], 'in force')
+
+
+CT = 'united-states/connecticut/acts'
+CT_CASES = 'united-states/connecticut/caselaw'
+
+
+class ConnecticutOnATree(unittest.TestCase):
+    """Section numbers that look like dockets, and state citations, over a small Connecticut record."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT))
+        from tests.test_law_fixtures import Tree, run
+        t = cls.t = Tree()
+        for name in ('mcp_server.py', 'countries.py', 'freshness.py'):
+            shutil.copy(ROOT / 'tools' / name, t.root / 'tools' / name)
+        (t.root / 'jurisdiction.json').write_text('{"name": "fixture", "jurisdictions": []}', encoding='utf-8')
+        (t.root / 'data').mkdir()
+        (t.root / 'data' / 'us-reporters.json').write_text('{"reporters": ["Conn."]}', encoding='utf-8')
+        (t.root / 'manifest.json').write_text(json.dumps({'corpora': [
+            {'path': CT, 'name': 'Connecticut', 'language': 'en', 'in_force_trailer': 'In-force', 'code': 'US'},
+            {'path': CT_CASES, 'name': 'Case law: Connecticut', 'language': 'en', 'kind': 'judgments',
+             'in_force_trailer': 'In-force', 'correction_trailer': 'Corrected', 'code': 'US'}]}), encoding='utf-8')
+        run('add', 'jurisdiction.json', 'data', cwd=t.root)
+        t.corpus(CT).commit('Connecticut', {
+            'code/title-54/0054-0086a.md': '# Sec. 54-86a. Certain evidence to be made available to defendant.\n\nText.\n',
+            'code/title-53a/0053a-0054a.md': '# Sec. 53a-54a. Murder.\n\nText.\n',
+            'administrative-code/title-46a/46a-54/46a-54-86a.md': '# 46a-54-86a\n\nText.\n',
+            'court-rules/practice-book/chapter-39.md': '# Chapter 39\n\nSec. 39-19. Acceptance of Plea\n\nText.\n'},
+            In_force='2026-01-01')
+        path = 'decisions/connecticut-supreme-court/1980/180-Conn-1.md'
+        c = t.corpus(CT_CASES)
+        c.commit('180 Conn. 1', {path: decision('State v. Example', 'Affirmed.', decided='1980-01-01', citations=['180 Conn. 1'],
+                                                docket='54-86')},
+                 Kind='court', In_force='1980-01-01', Decided='1980-01-01', Court=COURT, Citation='180 Conn. 1', Docket='54-86')
+        c.commit('Lexifina', {'decision-index.tsv': f'reference\tpath\n54-86\t{path}\n',
+                              'corpus.json': json.dumps({'corpus': 'us/connecticut/caselaw', 'kind': 'judgments',
+                                                         'name': 'Case law: Connecticut', 'in_force_trailer': 'In-force'})},
+                 Kind='documentation')
+        t.pin()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.t.close()
+
+    calls = LinksOnATree.calls
+
+    def test_a_bare_section_number_names_the_section(self):
+        scope = {'jurisdiction': 'united-states/connecticut'}
+        a, b, docket = self.calls(('find_provision', {'query': '54-86a', **scope}), ('find_provision', {'query': '39-19', **scope}),
+                                  ('find_provision', {'query': '54-86', **scope}))
+        self.assertEqual([r['path'] for r in a['data']['results']], [f'{CT}/code/title-54/0054-0086a.md'])
+        self.assertEqual([r['path'] for r in b['data']['results']], [f'{CT}/court-rules/practice-book/chapter-39.md'])
+        self.assertIn('State v. Example', docket['text'])  # no section has the number: still a docket
+
+    def test_connecticut_citations_resolve(self):
+        r, gone, nc, other = self.calls(
+            ('resolve_citations', {'text': 'Conn. Gen. Stat. § 54-86a (b); General Statutes § 53a-54a (a); Practice Book § 39-19.'}),
+            ('resolve_citations', {'text': 'Conn. Gen. Stat. § 99-9999'}),
+            ('resolve_citations', {'text': 'N.C. General Statutes § 54-86a'}),
+            ('resolve_citations', {'text': 'Cal. Penal Code § 187'}))
+        self.assertEqual({h['path'] for h in r['data']['citations']},
+                         {f'{CT}/code/title-54/0054-0086a.md', f'{CT}/code/title-53a/0053a-0054a.md',
+                          f'{CT}/court-rules/practice-book/chapter-39.md'})
+        self.assertIn('Connecticut statutes are held', gone['text'])
+        self.assertNotIn('connecticut', nc['text'].lower())
+        self.assertIn('holds no California statutes', other['text'])
 
 
 if __name__ == '__main__':

@@ -4556,6 +4556,22 @@ def t_find_provision(args: dict) -> tuple[str, dict]:
         return ('\n'.join(f"{r['path']}  {r['heading']}" for r in rows) + (f'\n{more}' if more else '') + tail,
                 {'summary': lead, 'results': rows, 'page': place, **extra})
 
+    # A section number alone within US law ("54-86a", "39-19", "§ 53a-54a") has a docket's form too: the sections of
+    # that number come first, then the decisions a docket of that number names.
+    sm = US_SECTION_NUMBER.fullmatch(query) if _under(scope, 'united-states') else None
+    if sm:
+        numbered = us_sections_numbered(sm.group('n'), scope)
+        if numbered:
+            dockets = rank_docket(sm.group('n'), query, 0, len(query), scope)['candidates'] if DOCKET_QUERY.fullmatch(query) else []
+            dockets = [p for p in dockets if p.startswith(scope.rstrip('/') + '/') and p not in numbered]
+            meta = decision_meta(dockets[:MAX_ITEMS])
+            rows = []
+            for p in numbered:
+                corpus, rel = law.corpus_of(p)
+                rows.append({'path': p, 'heading': read_headings(corpus, corpus_head(corpus), (rel,)).get(rel, ''), 'score': 100})
+            rows += [{'path': p, 'heading': f"{(meta.get(p) or {}).get('name', '')}  (docket {sm.group('n')})".lstrip(), 'score': 90}
+                     for p in dockets]
+            return listed(rows, read_as='section number')
     # A query that is a citation ("artículo 155 de la Constitución", "art. 14 CE", "Art. 10a BV", "11 U.S.C. § 1182")
     # is read as resolve_citations reads it, and the provision it names comes first: a heading search finds another
     # norm's article 155 (Spain has thousands of norms).
@@ -11582,8 +11598,8 @@ def usc_hits(text: str) -> list[dict]:
 
 
 # A statute of a US state ("Cal. Civ. Code § 1714(a)", "N.Y. Gen. Oblig. Law § 15-108", "735 ILCS 5/2-1001", "O.C.G.A.
-# § 9-3-33", "42 Pa. C.S. § 5524", "Mass. Gen. Laws ch. 93A, § 9"): global-law holds no state's statutes, and an answer
-# that names them as not held is better than silence.
+# § 9-3-33", "42 Pa. C.S. § 5524", "Mass. Gen. Laws ch. 93A, § 9"). Where the state numbers its whole code in one series
+# (US_ONE_SERIES) the citation is placed; otherwise the answer says whether the state's statutes are held.
 US_STATES = {'Ala': 'Alabama', 'Alaska': 'Alaska', 'Ariz': 'Arizona', 'Ark': 'Arkansas', 'Cal': 'California', 'Colo': 'Colorado',
              'Conn': 'Connecticut', 'Del': 'Delaware', 'D.C.': 'the District of Columbia', 'Fla': 'Florida', 'Ga': 'Georgia',
              'Haw': 'Hawaii', 'Idaho': 'Idaho', 'Ill': 'Illinois', 'Ind': 'Indiana', 'Iowa': 'Iowa', 'Kan': 'Kansas', 'Ky': 'Kentucky',
@@ -11616,6 +11632,111 @@ def state_statutes(text: str) -> list[dict]:
             state = US_STATES.get(key) or US_STATES.get(key + '.') or US_STATES.get(m.group('state').replace(' ', ''), key)
         out.append({'at': m.start(), 'end': m.end(), 'citation': m.group(0).strip().rstrip('.,;'), 'state': state})
     return out
+
+
+# States whose section number alone names one section of the whole code, with the folder of the code in the state's acts.
+# Elsewhere a number repeats between titles or codes ("42 Pa. C.S. § 5524"), so it is not placed by number.
+US_ONE_SERIES = {'Connecticut': ('united-states/connecticut/acts', 'code/')}
+US_SECTION_NUMBER = re.compile(r'\s*(?:(?:[Ss]ections?|[Ss]ecs?\.?|§§?)\s*)?(?P<n>\d{1,3}[A-Za-z]{0,2}(?:-\d{1,4}[A-Za-z]{0,3}){1,3})\s*')
+SECTION_REACH = 12  # bodies of law a bare section number is looked up in: a state's, not the whole country's
+
+
+def _section_key(number: str) -> str:
+    """A section number without the zeros file names pad it with: "0054-0086a" and "54-86a" are one number."""
+    return re.sub(r'(?<!\d)0+(?=\d)', '', number).lower()
+
+
+@lru_cache(maxsize=32)
+def _numbered_files(corpus: str, sha: str) -> dict[str, tuple[str, ...]]:
+    """Section number -> the files of that number, from the file names."""
+    out: dict[str, list[str]] = {}
+    for rel in names_of(corpus, sha):
+        key = _section_key(rel.rsplit('/', 1)[-1][:-3])  # (the zeros go first: "0054-0086a" is longer than a number is)
+        if US_SECTION_NUMBER.fullmatch(key):
+            out.setdefault(key, []).append(rel)
+    return {k: tuple(v) for k, v in out.items()}
+
+
+def _state_law(place: str) -> list[str]:
+    """The corpora served at or under a place, case law left out."""
+    return [c['path'] for c in law.manifest()['corpora'] if not law.is_caselaw(c) and (ROOT / c['path'] / '.git').exists()
+            and (_under(c['path'], place) or _under(place, c['path']))]
+
+
+def us_sections_numbered(number: str, scope: str) -> list[str]:
+    """Every provision of that number in a scope of US law; [] where the scope reaches more than SECTION_REACH corpora."""
+    corpora = _state_law(scope.rstrip('/'))
+    if len(corpora) > SECTION_REACH:
+        return []
+    paths = [f'{c}/{rel}' for c in corpora for rel in _numbered_files(c, corpus_head(c)).get(_section_key(number), ())]
+    if _under(scope, 'united-states/connecticut'):
+        paths += [p for p in ct_practice_book_paths(number) if p not in paths]
+    return [p for p in paths if _under(p, scope.rstrip('/'))]
+
+
+def us_statute_path(state: str, citation: str) -> str | None:
+    """The section a state citation names, where the state numbers its code in one series and one file has the number."""
+    corpus, folder = US_ONE_SERIES.get(state, (None, ''))
+    m = re.search(r'(\d[\w-]*)(?:\(\w+\))*$', citation)
+    if not corpus or not m or not (ROOT / corpus / '.git').exists():
+        return None
+    files = [r for r in _numbered_files(corpus, corpus_head(corpus)).get(_section_key(m.group(1)), ()) if r.startswith(folder)]
+    return f'{corpus}/{files[0]}' if len(files) == 1 else None
+
+
+def state_statutes_held(state: str) -> bool:
+    slug = re.sub(r'^the ', '', state).lower().replace(' ', '-')
+    return any(c.endswith('/acts') for c in _state_law(f'united-states/{slug}'))
+
+
+# Connecticut's courts cite their statutes without the state's name: "General Statutes § 53a-54a". North Carolina uses
+# the same words, so a text that names North Carolina is left alone.
+CT_STATUTE = re.compile(r'(?<!Conn\. )(?<!Connecticut )\bGeneral\s+Statutes\s*(?:\([^)]{1,20}\)\s*)?§§?\s*(?P<n>\d{1,2}[a-z]?-\d{1,4}[a-z]{0,3})(?:\(\w+\))*')
+CT_PRACTICE_BOOK = re.compile(r"\b(?:Conn(?:\.|ecticut)\s+)?(?:Practice\s+Book|Prac\.\s+Book|P\.\s?B\.)\s*(?:\([^)]{1,20}\)\s*)?(?:§§?|[Ss]ections?|[Ss]ec\.)\s*"
+                              r'(?P<n>\d{1,2}[A-Z]?-\d{1,3}[A-Z]{0,2})(?:\s?\(\w+\))*')
+
+
+def ct_statute_paths(m) -> list[str]:
+    if re.search(r'North\s+Carolina|\bN\.\s?C\.', m.string):
+        return []
+    path = us_statute_path('Connecticut', m.group('n'))
+    return [path] if path else []
+
+
+@lru_cache(maxsize=512)
+def _has_section(corpus: str, sha: str, rel: str, number: str) -> bool:
+    text = law.git('show', f'{sha}:{rel}', cwd=ROOT / corpus, check=False)
+    return bool(re.search(rf'(?m)^\W*Sec\.\s*{re.escape(number)}\.', text))
+
+
+def ct_practice_book_paths(number: str) -> list[str]:
+    """A Practice Book section: its own file where a corpus files the book by section, else the chapter that has it."""
+    if not re.fullmatch(r'\d{1,2}[A-Z]?-\d{1,3}[A-Z]{0,2}', number):
+        return []
+    chapters = []
+    for c in _state_law('united-states/connecticut'):
+        sha = corpus_head(c)
+        own = [r for r in _numbered_files(c, sha).get(_section_key(number), ()) if '/practice-book/' in f'/{r}']
+        if own:
+            return [f'{c}/{own[0]}']
+        rel = f"court-rules/practice-book/chapter-{number.split('-')[0].lower()}.md"
+        if has_file(c, sha, rel) and _has_section(c, sha, rel, number):
+            chapters.append(f'{c}/{rel}')
+    return chapters[:1]
+
+
+# The federal rules of procedure and evidence: "Fed. R. Evid. 404(b)", "Fed. R. Civ. P. 12(b)(6)", "Rule 11 of the Federal
+# Rules of Criminal Procedure"; one file per rule.
+US_RULE_SETS = {'civ': 'civil-procedure', 'cri': 'criminal-procedure', 'evi': 'evidence', 'app': 'appellate-procedure',
+                'ban': 'bankruptcy-procedure'}
+_RULE_SET = r'(?:Civ(?:\.|il)|Crim(?:\.|inal)|App(?:\.|ellate)|Bankr(?:\.|uptcy))\s*(?:P\.|Proc(?:\.|edure))|Evid(?:\.|ence)'
+US_FEDERAL_RULE = re.compile(rf'\b(?:Fed\.\s?R\.\s?|Federal\s+Rules?\s+of\s+)(?P<set>{_RULE_SET})\s*(?:[Rr]ules?\s+)?(?P<n>\d{{1,4}}(?:\.\d+)?)(?:\(\w+\))*'
+                             rf'|\bRule\s+(?P<n2>\d{{1,4}}(?:\.\d+)?)(?:\(\w+\))*,?\s+(?:of\s+the\s+)?(?:Federal\s+Rules\s+of\s+|Fed\.\s?R\.\s?)(?P<set2>{_RULE_SET})')
+
+
+def us_federal_rule_path(m) -> str:
+    folder = US_RULE_SETS[(m.group('set') or m.group('set2'))[:3].lower()]
+    return f"united-states/federal/court-rules/court-rules/{folder}/rule-{m.group('n') or m.group('n2')}.md"
 
 
 # Puerto Rico's own law cited in Spanish ("Art. 1802 del Código Civil"): the Civil Code of Puerto Rico, not Spain's.
@@ -12074,6 +12195,12 @@ CITATION_REGISTRY = [
     # "USSG §5K2.0, p.s."; one file per guideline section, chapter-<n>/part-<letter>/<section>.md (global-law #46).
     CitationForm('us', USSG, lambda m: f"{USSG_CORPUS}/chapter-{m.group('n')[0]}/part-{m.group('n')[1].lower()}/{m.group('n')}.md",
                  ('USSG §2D1.1', 'U.S.S.G. § 3E1.1(b)', 'USSG §5K2.0, p.s.', 'U.S. Sentencing Guidelines Manual § 4B1.1')),
+    # The federal rules of procedure and evidence, and Connecticut's statutes and Practice Book as its courts cite them.
+    CitationForm('us', US_FEDERAL_RULE, us_federal_rule_path,
+                 ('Fed. R. Evid. 404(b)', 'Fed. R. Civ. P. 12(b)(6)', 'Rule 11 of the Federal Rules of Criminal Procedure')),
+    CitationForm('us', CT_STATUTE, ct_statute_paths, ('General Statutes § 53a-54a', 'General Statutes (Rev. to 2025) § 54-86a')),
+    CitationForm('us', CT_PRACTICE_BOOK, lambda m: ct_practice_book_paths(m.group('n')),
+                 ('Practice Book § 39-19', 'Conn. Practice Book § 10-30 (a)', 'P.B. § 4-1A')),
     CitationForm('us', US_DOCKET, lambda m: decision_paths(re.sub(r'^Nos?\.\s+', '', m.group(0)), 'united-states/'),
                  ('No. 70-18', 'Nos. 19-1392'), find=us_docket_hits),
     # Polish judgments by case number (sygnatura), to the judgment's file in the case law served (decision-index.tsv).
@@ -12170,6 +12297,7 @@ CITATION_OVERLAPS = {
 CITATION_COUNTRY_MARKS = {
     'mx': re.compile(r'Mexican[oa]s?\b|\bCPEUM\b|Distrito\s+Federal|Ciudad\s+de\s+M[ée]xico|de\s+la\s+Federaci[óo]n|(?-i:Federal)\b'
                      r'|(?:del|para\s+el)\s+Estado\s+de\b|Ley\s+General\s+de\s+Salud', re.I),
+    'us': re.compile(r'\bFederal\s+Rules?\s+of\b'),  # "Federal" alone is Mexico's mark above
     'ar': re.compile(r'Constituci[óo]n\s+Nacional|Comercial\s+de\s+la\s+Naci[óo]n|Argentin[oa]', re.I),
     'co': re.compile(r'\bColombia', re.I), 'cl': re.compile(r'\bChile\b|Rep[úu]blica\s+de\s+Chile', re.I),
     'pe': re.compile(r'\bPer[úu]\b', re.I), 've': re.compile(r'\bVenezuela', re.I), 'ec': re.compile(r'\bEcuador', re.I),
@@ -12243,13 +12371,14 @@ def citations_in(text: str, forms: list | None = None) -> list[dict]:
         return served[h['country']] or not any(served[o['country']] for o in rivals)
 
     out = [h for h in hits if kept(h)]
-    # Statutes of a US state, which the record does not hold: named as such, not dropped in silence.
+    # Statutes of a US state: placed where the number alone names the section, else named, not dropped in silence.
     if forms is None:
         taken = [(h['at'], h['end']) for h in out]
         for st in state_statutes(text):
             if not any(a < st['end'] and st['at'] < b for a, b in taken):
-                out.append({'at': st['at'], 'end': st['end'], 'path': None, 'citation': st['citation'], 'country': 'us',
-                            'note': None, 'not_held': st['state'], 'named': False})
+                path = us_statute_path(st['state'], st['citation'])
+                out.append({'at': st['at'], 'end': st['end'], 'path': path, 'citation': st['citation'], 'country': 'us',
+                            'note': None, 'named': False, **({} if path else {'not_held': st['state']})})
     for h in out:
         h.pop('named', None)
     return sorted(out, key=lambda h: h['at'])  # by place in the text; a list keeps its own order (the sort is stable)
@@ -12346,7 +12475,8 @@ def t_resolve_citations(args: dict) -> tuple[str, dict]:
             ambiguous.append({'citation': h['citation'], 'at': h['at'], **h['ambiguous']})
             continue
         if h.get('not_held'):
-            not_held.append({'citation': h['citation'], 'at': h['at'], 'jurisdiction': h['not_held']})
+            not_held.append({'citation': h['citation'], 'at': h['at'], 'jurisdiction': h['not_held'],
+                             **({'statutes_held': True} if state_statutes_held(h['not_held']) else {})})
             continue
         if (h['path'], h['citation']) not in seen:
             seen.add((h['path'], h['citation']))
@@ -12372,7 +12502,9 @@ def t_resolve_citations(args: dict) -> tuple[str, dict]:
                      + '; '.join(f"{c['path']} ({c.get('court') or '?'}, {c.get('decided') or '?'})" for c in a['candidates'])
                      + '. Give the court, the year or the reporter citation.')
     for n in not_held:
-        extra.append(f"- {n['citation']}: cites {n['jurisdiction']} statute; global-law holds no {n['jurisdiction']} statutes.")
+        extra.append(f"- {n['citation']}: cites {n['jurisdiction']} statute; " + (
+            f"{n['jurisdiction']} statutes are held, but this citation could not be placed: try find_provision or search_law there."
+            if n.get('statutes_held') else f"global-law holds no {n['jurisdiction']} statutes."))
     side = {**({'old_numbering': old_numbering} if old_numbering else {}), **({'ambiguous': ambiguous} if ambiguous else {}),
             **({'not_held': not_held} if not_held else {})}
     if not found and extra:
