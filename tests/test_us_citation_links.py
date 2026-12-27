@@ -391,7 +391,8 @@ class ConnecticutOnATree(unittest.TestCase):
             'code/title-54/0054-0086a.md': '# Sec. 54-86a. Certain evidence to be made available to defendant.\n\nText.\n',
             'code/title-53a/0053a-0054a.md': '# Sec. 53a-54a. Murder.\n\nText.\n',
             'administrative-code/title-46a/46a-54/46a-54-86a.md': '# 46a-54-86a\n\nText.\n',
-            'court-rules/practice-book/chapter-39.md': '# Chapter 39\n\nSec. 39-19. Acceptance of Plea\n\nText.\n'},
+            'court-rules/practice-book/chapter-39.md': '# Chapter 39\n\nSec. 39-19. Acceptance of Plea\n\nText.\n',
+            'court-rules/practice-book/chapter-35a.md': '# Chapter 35a\n\nSec. 35a-5. Notice and Right To Be Heard\n\nText.\n'},
             In_force='2026-01-01')
         path = 'decisions/connecticut-supreme-court/1980/180-Conn-1.md'
         c = t.corpus(CT_CASES)
@@ -417,6 +418,10 @@ class ConnecticutOnATree(unittest.TestCase):
         self.assertEqual([r['path'] for r in a['data']['results']], [f'{CT}/code/title-54/0054-0086a.md'])
         self.assertEqual([r['path'] for r in b['data']['results']], [f'{CT}/court-rules/practice-book/chapter-39.md'])
         self.assertIn('State v. Example', docket['text'])  # no section has the number: still a docket
+
+    def test_a_practice_book_chapter_with_a_lowercase_letter(self):
+        r, = self.calls(('resolve_citations', {'text': 'Practice Book § 35a-5 (b)'}))
+        self.assertEqual([h['path'] for h in r['data']['citations']], [f'{CT}/court-rules/practice-book/chapter-35a.md'])
 
     def test_connecticut_citations_resolve(self):
         r, gone, nc, other = self.calls(

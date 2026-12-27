@@ -11693,7 +11693,7 @@ def state_statutes_held(state: str) -> bool:
 # the same words, so a text that names North Carolina is left alone.
 CT_STATUTE = re.compile(r'(?<!Conn\. )(?<!Connecticut )\bGeneral\s+Statutes\s*(?:\([^)]{1,20}\)\s*)?§§?\s*(?P<n>\d{1,2}[a-z]?-\d{1,4}[a-z]{0,3})(?:\(\w+\))*')
 CT_PRACTICE_BOOK = re.compile(r"\b(?:Conn(?:\.|ecticut)\s+)?(?:Practice\s+Book|Prac\.\s+Book|P\.\s?B\.)\s*(?:\([^)]{1,20}\)\s*)?(?:§§?|[Ss]ections?|[Ss]ec\.)\s*"
-                              r'(?P<n>\d{1,2}[A-Z]?-\d{1,3}[A-Z]{0,2})(?:\s?\(\w+\))*')
+                              r'(?P<n>\d{1,2}[A-Za-z]?-\d{1,3}[A-Z]{0,2})(?:\s?\(\w+\))*')
 
 
 def ct_statute_paths(m) -> list[str]:
@@ -11711,7 +11711,7 @@ def _has_section(corpus: str, sha: str, rel: str, number: str) -> bool:
 
 def ct_practice_book_paths(number: str) -> list[str]:
     """A Practice Book section: its own file where a corpus files the book by section, else the chapter that has it."""
-    if not re.fullmatch(r'\d{1,2}[A-Z]?-\d{1,3}[A-Z]{0,2}', number):
+    if not re.fullmatch(r'\d{1,2}[A-Za-z]?-\d{1,3}[A-Z]{0,2}', number):
         return []
     chapters = []
     for c in _state_law('united-states/connecticut'):
