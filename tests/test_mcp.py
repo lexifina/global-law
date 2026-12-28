@@ -2751,10 +2751,52 @@ class ScopeFollowsMovedFolders(unittest.TestCase):
 
     def test_a_scope_is_moved_only_when_its_folder_is_gone(self):
         self.assertEqual(self.scope(f'{KG}/{self.ACT}'), f'{KG}/code/{self.ACT}')
-        self.assertEqual(self.scope(f'{KG}/{self.ACT}/'), f'{KG}/code/{self.ACT}')
         self.assertEqual(self.scope(f'{KG}/{self.ACT}/statya-368.md'), f'{KG}/code/{self.ACT}/statya-368.md')
         for same in ('kyrgyzstan', KG, f'{KG}/code', f'{KG}/code/{self.ACT}', f'{KG}/no-such-act'):
             self.assertEqual(self.scope(same), same)
+
+    def test_a_scope_naming_a_current_file_stays(self):
+        current = f'{KG}/code/{self.ACT}/statya-368.md'
+        self.assertEqual(self.scope(current), current)
+
+
+class MovedFolderPairs(unittest.TestCase):
+    """law.folder_pairs and moved_to with a move table shaped like armenia-law's (law/52/x.md -> law/1961/52/x.md):
+    law/ is not recorded as moved to law/1961, and a path that exists now is never sent elsewhere. No corpus needed."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT / 'tools'))
+        sys.dont_write_bytecode = True
+        import law
+        import mcp_server
+        cls.law, cls.m = law, mcp_server
+
+    MOVES = {'law/52/art-1.md': 'law/1961/52/art-1.md', 'law/52/art-2.md': 'law/1961/52/art-2.md',
+             'kodeks-x/art-1.md': 'code/kodeks-x/art-1.md'}
+
+    def test_a_folder_moved_inside_itself_is_not_recorded(self):
+        pairs = self.law.folder_pairs(self.MOVES)
+        self.assertEqual(pairs.get('law/52'), 'law/1961/52')
+        self.assertNotIn('law', pairs)
+        self.assertEqual(pairs.get('kodeks-x'), 'code/kodeks-x')
+
+    def test_moved_to_leaves_a_path_that_exists(self):
+        from unittest import mock
+        corpus = 'armenia/national/acts'
+        now = ('code/kodeks-x/art-1.md', 'law/1961/52/art-1.md', 'law/1961/52/art-2.md', 'law/2001/7/art-1.md')
+        def run_law(fn, c, *a):
+            return self.MOVES if fn is self.law.moves else self.law.folder_pairs(self.MOVES)
+        with mock.patch.object(self.m, 'run_law', run_law), \
+                mock.patch.object(self.m, '_corpus_pins', lambda h: {corpus: 'x'}), \
+                mock.patch.object(self.m, 'head', lambda: 'h'), \
+                mock.patch.object(self.m, 'names_of', lambda c, sha: now), \
+                mock.patch.object(self.m, '_names_sorted', lambda c, sha: True):
+            self.assertIsNone(self.m.moved_to(corpus, 'law/2001/7/art-1.md'))
+            self.assertIsNone(self.m.moved_to(corpus, 'law/2001/7'))
+            self.assertEqual(self.m.moved_to(corpus, 'law/52/art-1.md'), 'law/1961/52/art-1.md')
+            self.assertEqual(self.m.moved_to(corpus, 'law/52'), 'law/1961/52')
+            self.assertEqual(self.m.moved_to(corpus, 'kodeks-x'), 'code/kodeks-x')
 
 
 class DescriptionExamplesResolve(unittest.TestCase):

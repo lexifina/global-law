@@ -1637,16 +1637,25 @@ def _folder_moves(corpus: str) -> dict[str, str]:
     mv = moves(corpus)
     key = ('folder-moves', f"{corpus}@{_at(_index(corpus))}")
     if key not in _CACHE:
-        out: dict[str, str] = {}
-        for old, new in mv.items():
-            a, b = old.split('/')[:-1], new.split('/')[:-1]  # the folders the file sat in
-            while a and b and a != b:
-                out.setdefault('/'.join(a), '/'.join(b))
-                if a[-1] != b[-1] or len(a) == 1 or len(b) == 1:
-                    break  # the folder itself was renamed (slug -> number): nothing above it moved with it
-                a, b = a[:-1], b[:-1]
-        _CACHE[key] = out
+        _CACHE[key] = folder_pairs(mv)
     return _CACHE[key]  # type: ignore[return-value]
+
+
+def folder_pairs(mv: dict[str, str]) -> dict[str, str]:
+    """_folder_moves from a file-move table (old path -> new path). A pair whose new folder lies inside the old one
+    (armenia's law -> law/1961, from law/52/x.md -> law/1961/52/x.md) is not a move of that folder: law/ still holds
+    every act added after the move, so it is never recorded, and the climb stops there."""
+    out: dict[str, str] = {}
+    for old, new in mv.items():
+        a, b = old.split('/')[:-1], new.split('/')[:-1]  # the folders the file sat in
+        while a and b and a != b:
+            if '/'.join(b).startswith('/'.join(a) + '/'):
+                break  # the new folder is inside the old one: the old one did not move
+            out.setdefault('/'.join(a), '/'.join(b))
+            if a[-1] != b[-1] or len(a) == 1 or len(b) == 1:
+                break  # the folder itself was renamed (slug -> number): nothing above it moved with it
+            a, b = a[:-1], b[:-1]
+    return out
 
 
 def _moved_fix(corpus: str, fix: dict) -> dict:

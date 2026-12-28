@@ -1866,7 +1866,23 @@ def scope_arg(args: dict, key: str = 'jurisdiction') -> str:
 
 def moved_to(corpus: str, rel: str) -> str | None:
     """Where a path from before a corpus's layout move is now: a file by the move recorded for it, a folder (an act) by
-    the folder its files moved to. None when nothing moved it."""
+    the folder its files moved to. None when nothing moved it, and for a path that exists at the pin (a file, or a
+    folder that holds files): a scope naming a file in today's layout reaches here, and a folder move recorded above
+    it must not send it elsewhere."""
+    pin = _corpus_pins(head()).get(corpus)
+    if pin:
+        try:
+            whole = rel.rstrip('/')
+            names = names_of(corpus, pin)
+            if _names_sorted(corpus, pin):
+                k = bisect.bisect_left(names, whole)
+                is_file = k < len(names) and names[k] == whole
+            else:
+                is_file = whole in names
+            if is_file or names_under(corpus, pin, whole):
+                return None
+        except (SystemExit, OSError, subprocess.SubprocessError):
+            pass  # names not readable here: the moves decide, as before
     now = run_law(law.moves, corpus).get(rel)
     if now is not None:
         return now
