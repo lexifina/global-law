@@ -203,6 +203,10 @@ class ResolverForms(unittest.TestCase):
                            ('Rule 11 of the Federal Rules of Criminal Procedure', 'criminal-procedure/rule-11.md'),
                            ('Fed. R. Civ. P. 23.1', 'civil-procedure/rule-23.1.md')):
             self.assertEqual([h['path'] for h in m.citations_in(text) if h['path']], [f'{rules}/{want}'], text)
+        # (a year after the rules' name is not a rule: the civil, criminal and appellate rules stop below 100)
+        self.assertEqual([h for h in m.citations_in('the Federal Rules of Civil Procedure 1938 edition') if h['path']], [])
+        self.assertEqual([h['path'] for h in m.citations_in('Fed. R. Bankr. P. 2004') if h['path']],
+                         [f'{rules}/bankruptcy-procedure/rule-2004.md'])
 
 
 def decision(name: str, text: str, **fm) -> str:
@@ -367,6 +371,7 @@ class LinksOnATree(unittest.TestCase):
 
 CT = 'united-states/connecticut/acts'
 CT_CASES = 'united-states/connecticut/caselaw'
+FR = 'united-states/federal/federal-register'
 
 
 class ConnecticutOnATree(unittest.TestCase):
@@ -385,8 +390,15 @@ class ConnecticutOnATree(unittest.TestCase):
         (t.root / 'manifest.json').write_text(json.dumps({'corpora': [
             {'path': CT, 'name': 'Connecticut', 'language': 'en', 'in_force_trailer': 'In-force', 'code': 'US'},
             {'path': CT_CASES, 'name': 'Case law: Connecticut', 'language': 'en', 'kind': 'judgments',
-             'in_force_trailer': 'In-force', 'correction_trailer': 'Corrected', 'code': 'US'}]}), encoding='utf-8')
+             'in_force_trailer': 'In-force', 'correction_trailer': 'Corrected', 'code': 'US'},
+            {'path': FR, 'name': 'The Federal Register', 'language': 'en', 'in_force_trailer': 'In-force', 'code': 'US'},
+            # (in the tree, not checked out here)
+            {'path': 'united-states/california/acts', 'name': 'California', 'language': 'en', 'in_force_trailer': 'In-force',
+             'code': 'US', 'url': 'https://example.org/united-states-california-law.git'}]}), encoding='utf-8')
         run('add', 'jurisdiction.json', 'data', cwd=t.root)
+        # The Federal Register names its files by document number, which has a docket's form.
+        t.corpus(FR).commit('Federal Register', {'federal-register/2003/03-6257.md': '# Notice of proposed rulemaking\n\nText.\n'},
+                            In_force='2003-03-14')
         t.corpus(CT).commit('Connecticut', {
             'code/title-54/0054-0086a.md': '# Sec. 54-86a. Certain evidence to be made available to defendant.\n\nText.\n',
             'code/title-53a/0053a-0054a.md': '# Sec. 53a-54a. Murder.\n\nText.\n',
@@ -434,7 +446,37 @@ class ConnecticutOnATree(unittest.TestCase):
                           f'{CT}/court-rules/practice-book/chapter-39.md'})
         self.assertIn('Connecticut statutes are held', gone['text'])
         self.assertNotIn('connecticut', nc['text'].lower())
-        self.assertIn('holds no California statutes', other['text'])
+        self.assertIn('California statutes are not served here', other['text'])
+        self.assertIn('united-states/california/acts', other['data']['not_held'][0]['how_to_add'])
+
+    def test_a_docket_at_federal_scope_is_not_a_section_number(self):
+        """A Federal Register document's number ("03-6257") is not a section: the scope is no state that numbers its code
+        in one series, so the query stays a docket."""
+        r, wide = self.calls(('find_provision', {'query': '03-6257', 'jurisdiction': 'united-states/federal'}),
+                             ('find_provision', {'query': '54-86a', 'jurisdiction': 'united-states'}))
+        self.assertNotEqual(r['data'].get('read_as'), 'section number')
+        self.assertFalse([x for x in r['data'].get('results', []) if x['path'].startswith(FR)], r['text'])
+        self.assertNotEqual(wide['data'].get('read_as'), 'section number')
+
+    def test_north_carolina_elsewhere_in_the_text(self):
+        """A North Carolina reporter citation elsewhere in a brief leaves its Connecticut statutes Connecticut's; North
+        Carolina's name just before "General Statutes", or a North Carolina statute cited in the text, does not."""
+        brief, named, cited = self.calls(
+            ('resolve_citations', {'text': 'See State v. Smith, 300 N.C. 1 (1980). The defendant was charged under '
+                                           'General Statutes § 53a-54a.'}),
+            ('resolve_citations', {'text': 'North Carolina General Statutes § 54-86a'}),
+            ('resolve_citations', {'text': 'N.C. Gen. Stat. § 15A-1340; General Statutes § 54-86a'}))
+        self.assertEqual([h['path'] for h in brief['data']['citations']], [f'{CT}/code/title-53a/0053a-0054a.md'])
+        for r in (named, cited):
+            self.assertFalse([h for h in r['data'].get('citations', []) if h['path'].startswith(CT)], r['text'])
+
+    def test_connecticut_named_in_full_or_abbreviated(self):
+        texts = ('Connecticut General Statutes § 54-86a', 'the General Statutes of Connecticut, § 54-86a', 'C.G.S. § 54-86a (b)',
+                 'C.G.S.A. § 54-86a')
+        for text, r in zip(texts, self.calls(*(('resolve_citations', {'text': t}) for t in texts))):
+            self.assertEqual([h['path'] for h in r['data']['citations']], [f'{CT}/code/title-54/0054-0086a.md'], text)
+        nc, = self.calls(('resolve_citations', {'text': 'N.C.G.S. § 54-86a'}))
+        self.assertFalse([h for h in nc['data'].get('citations', []) if h['path'].startswith(CT)], nc['text'])
 
 
 if __name__ == '__main__':
