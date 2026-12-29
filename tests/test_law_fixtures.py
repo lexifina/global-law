@@ -2957,5 +2957,58 @@ class NamedFilesScale(unittest.TestCase):
             slow.close_readers()
 
 
+class CorrectionRemovals(unittest.TestCase):
+    """Another law's text was published for a version (Mexican states, 29 December 2026): a correction names the wrong
+    files, which the tip may have lost already, and a withdrawal says the right text is not held."""
+
+    C = 'mx/state/acts'
+
+    @classmethod
+    def setUpClass(cls):
+        t = cls.t = Tree()
+        a = t.corpus(cls.C)
+        reason = "another law's text was published for this version; "
+        a.commit('Act 1', {'act/s1.md': 'one\n', 'lost/s1.md': 'lost one\n'}, In_force='2010-01-01', Kind='law')
+        wrong = a.commit('Act 2', {'act/s1.md': 'traffic one\n', 'act/s9.md': 'traffic nine\n'}, In_force='2012-01-01',
+                         Kind='law')
+        a.commit('Act 3', {'act/s1.md': 'one, now\n', 'act/s9.md': None}, In_force='2014-01-01', Kind='law')
+        last = a.commit('Act 4', {'lost/s1.md': 'budget of another state\n'}, In_force='2015-01-01', Kind='law')
+        a.commit('Publisher', {'act/s1.md': 'one\n'}, Kind='correction', In_force='2012-01-01',
+                 Corrects='act 2012-01-01..2013-12-31', Supersedes=wrong, Reason=reason + 'rebuilt', Act_path='act',
+                 Files=['act/s1.md', 'act/s9.md'])
+        a.commit('Publisher', {'act/s1.md': 'one, now\n'}, Kind='correction', In_force='2014-01-01',
+                 Corrects='act 2014-01-01..', Reason='the text in force now', Act_path='act', Files='act/s1.md')
+        a.commit('Publisher', {'lost/s1.md': None}, Kind='correction', In_force='2015-01-01', Corrects='lost 2015-01-01..',
+                 Supersedes=last, Reason=reason + 'withdrawn, the right text is not held', Act_path='lost',
+                 Files='lost/s1.md')
+        t.pin()
+        cls.law = t.law()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.law.close_readers()
+        cls.t.close()
+
+    def names(self, date):
+        tree = self.law.corpus_tree(date, self.C)
+        return self.law.git('ls-tree', '-r', '--name-only', tree, cwd=self.law.corpus_dir(self.C)).split()
+
+    def test_a_named_file_the_correction_lacks_is_removed(self):
+        self.assertEqual(self.names('2011-01-01'), ['act/s1.md', 'lost/s1.md'])
+        self.assertEqual(self.names('2013-01-01'), ['act/s1.md', 'lost/s1.md'])  # act/s9.md is the other law's
+        self.assertIsNone(self.law.text_on('2013-01-01', f'{self.C}/act/s9.md'))
+        self.assertEqual(self.law.text_on('2013-01-01', f'{self.C}/act/s1.md'), 'one\n')
+        self.assertEqual(self.names('2016-01-01'), ['act/s1.md'])
+
+    def test_a_withdrawn_text_is_said_to_be_missing_not_repealed(self):
+        said = self.law.explain_missing('2016-01-01', f'{self.C}/lost/s1.md')
+        self.assertIn('does not hold the text', said)
+        self.assertNotIn('not in force on', said)
+        self.assertIsNotNone(self.law.withdrawn_on(self.C, 'lost', '2016-01-01'))
+        self.assertIsNone(self.law.withdrawn_on(self.C, 'lost', '2014-12-31'))
+        self.assertIsNone(self.law.withdrawn_on(self.C, 'act', '2013-01-01'))
+        self.assertEqual(self.law.text_on('2014-12-31', f'{self.C}/lost/s1.md'), 'lost one\n')
+
+
 if __name__ == '__main__':
     unittest.main()

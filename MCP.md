@@ -375,7 +375,8 @@ Then overlay corrections apply, file by file. An overlay correction commit carri
 `Corrects: <act> <from>..<to>`, `Supersedes: <commit or none>`, `Reason:`, `Act-path: <the act's folder or file>` and one
 `Files: <path>` trailer for each file it sets. Its text replaces the ordinary version of each file it names on every
 day its range covers, even when git shows no change to that file (a late-found version can equal the text the tip
-already has). An open range (`<from>..`) ends the day before the act's next ordinary commit, the next commit by
+already has). A file it names that its own tree lacks is removed for those days. A `Reason:` that says "the right text is not
+held" withdraws a version: the server then says the text is missing, not that the provision was not in force. An open range (`<from>..`) ends the day before the act's next ordinary commit, the next commit by
 in-force date that touches `Act-path` (or, without it, the folders of its `Files`). The latest correction covering a
 day wins, and `read_law` says that a correction applies, with what it supersedes and why.
 

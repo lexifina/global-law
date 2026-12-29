@@ -7847,6 +7847,9 @@ def t_list_provisions(args: dict) -> tuple[str, dict]:
         matched = sorted({n[len(base):].strip('/').split('/')[0] for n in names_of(corpus, sha) if n.startswith(head) and '/' in n[len(base):].strip('/')})
         items = [it for f in matched for it in provisions(corpus, sha, f'{base}/{f}'.strip('/'))]
         partial = True
+    if not items and not gone and (fix := law.withdrawn_on(corpus, inner, date)):
+        text = law.not_held(prefix, date, fix['commit'], fix['from'])
+        return text, {'date': date, 'corpus': corpus, 'count': 0, 'folders': [], 'provisions': [], 'note': text}
     # The folders at the top of what is listed. Where the list is the corpus's own names under one folder, in git's
     # sorted order, they are read off that order (_first_folders); each name was cut up for it on every call: 2.4
     # million splits for a list of Romania's acts, most of the 1.8 s it took.

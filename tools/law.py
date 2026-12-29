@@ -1904,6 +1904,10 @@ def _overlays(corpus: str, ix: dict, touched: dict) -> list:
         if fix['files']:
             names = {mv.get(f, f) for f in fix['files']}
             files = {p: v for p, v in files.items() if p in names}
+            # Named, and not in the correction's tree: removed on the days it covers. Git shows no deletion when the
+            # tip had already lost the file (a wrong text of a past version, replaced since): the tree of a past day
+            # kept 77 articles of a traffic law in Colima's law on alcohol sales (29 December 2026).
+            files.update({p: (None, '100644') for p in names if p not in files and p in ix['files']})
         overlays.append((_moved_fix(corpus, fix), order, files))
     return overlays
 
@@ -3749,6 +3753,29 @@ def _close_paths(rel: str, files) -> list[str]:
     return difflib.get_close_matches(rel, pool, n=3, cutoff=0.6)
 
 
+# In the Reason: of a correction that withdraws a version because the text published for it was another law's
+# (mexico-sonora-law's ley-de-procedimiento-administrativo held a law of Puebla): the days it covers have no text,
+# which is not the same as the provision not being in force.
+NOT_HELD = 'the right text is not held'
+
+
+def not_held(path: str, date: str, commit: str, since: str) -> str:
+    return (f"The record does not hold the text of {path} on {date}. The text first published for the version of {since} "
+            f"was another law's and was withdrawn (commit {commit[:10]}). This does not say whether the provision was in "
+            "force: read the official text.")
+
+
+def withdrawn_on(corpus: str, inner: str, date: str) -> dict | None:
+    """The correction that withdraws the text of the act at folder `inner` (or that holds it) on `date`, if any."""
+    inner = inner.strip('/')
+    hit = None
+    for fix in corrections(corpus) if inner else []:
+        act = (fix.get('act_path') or '').strip('/')
+        if act and (inner == act or inner.startswith(act + '/')) and fix['from'] <= date <= correction_end(corpus, fix, inner):
+            hit = fix  # the last correction that covers the day is the one read
+    return hit if hit and NOT_HELD in (hit.get('reason') or '') else None
+
+
 def explain_missing(date: str, path: str) -> str:
     """Why there is no text: a mistyped path, before the record, not yet in force, or repealed."""
     corpus, rel = corpus_of(path)
@@ -3778,6 +3805,9 @@ def explain_missing(date: str, path: str) -> str:
     gone = max((x for x in h if x['in_force'] <= date), key=lambda x: x['in_force'])
     back = min((x for x in h if x['in_force'] > date), key=lambda x: x['in_force'], default=None)
     latest_that_day = max((x for x in h if x['in_force'] == gone['in_force']), key=lambda x: x['order'])
+    if NOT_HELD in (latest_that_day.get('reason') or ''):  # its text was withdrawn as wrong: nothing is known of the day
+        until = f" The record has its text again from {back['in_force']} ({back['law']})." if back else ''
+        return not_held(path, date, latest_that_day['commit'], gone['in_force']) + until
     if latest_that_day.get('restates'):  # a correction says the version first published for that day was not in force
         until = f" It takes effect on {back['in_force']} ({back['law']})." if back else ''
         return (f"{path} was not in force on {date}. The record first gave it a version from {gone['in_force']}, but a "
@@ -5073,9 +5103,12 @@ def _layout_map(corpus: str, changes: str) -> dict[str, str]:
         f = meta.split()
         if path == LAYOUT_MAP and len(f) == 5 and f[4] in ('A', 'M'):
             try:
-                got = json.loads(read_object(corpus, f[3]) or '{}').get('paths')
+                doc = json.loads(read_object(corpus, f[3]) or '{}')
+                got, between = doc.get('paths'), doc.get('former')
             except (ValueError, AttributeError):
                 return {}
+            if isinstance(got, dict) and isinstance(between, dict):  # folders an act had between two moves
+                got = {**between, **got}
             return {a.strip('/'): b.strip('/') for a, b in got.items() if isinstance(b, str)} if isinstance(got, dict) else {}
     return {}
 
