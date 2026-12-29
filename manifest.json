@@ -27,7 +27,6 @@
     "argentina/buenos-aires/suipacha/acts",
     "argentina/buenos-aires/tandil/acts",
     "argentina/buenos-aires/tres-lomas/acts",
-    "argentina/entre-rios/acts",
     "brazil/amapa/municipal/acts",
     "brazil/espirito-santo/cachoeiro-de-itapemirim/acts",
     "brazil/goias/formosa/acts",
@@ -2950,7 +2949,7 @@
       "code": "AR-E",
       "iso_path": "ar-e/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 58,
       "history_from": "2008-11-01",
       "history": "current-only",
@@ -2965,7 +2964,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/formosa/acts",
@@ -6774,7 +6778,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -7124,7 +7128,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -7262,7 +7266,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -7681,7 +7685,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -11639,7 +11643,7 @@
       "kind": "legislation",
       "language": "en",
       "citation": {
-        "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
         "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -11971,7 +11975,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12308,7 +12312,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12430,7 +12434,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12522,7 +12526,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12867,7 +12871,7 @@
       "kind": "legislation",
       "language": "it",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
       }
     },
@@ -13148,7 +13152,7 @@
       "kind": "legislation",
       "language": "it",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
       }
     },
@@ -14486,7 +14490,7 @@
       "kind": "legislation",
       "language": "en",
       "citation": {
-        "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
         "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -14875,7 +14879,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -14938,7 +14942,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15063,7 +15067,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15095,7 +15099,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15126,7 +15130,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15157,7 +15161,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15220,7 +15224,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15283,7 +15287,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15495,7 +15499,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15526,7 +15530,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15619,7 +15623,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15650,7 +15654,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15712,7 +15716,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15743,7 +15747,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15867,7 +15871,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15899,7 +15903,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -15930,7 +15934,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -17769,7 +17773,7 @@
       "kind": "legislation",
       "language": "en",
       "citation": {
-        "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
         "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -18099,7 +18103,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18161,7 +18165,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18534,7 +18538,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18679,7 +18683,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18741,7 +18745,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -26240,7 +26244,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 38,
@@ -26265,7 +26269,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -26351,12 +26355,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 258,
@@ -26442,12 +26446,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 406,
@@ -26589,7 +26593,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 62,
@@ -26614,7 +26618,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -26645,12 +26649,12 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 72,
@@ -26734,7 +26738,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 51,
@@ -26759,7 +26763,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "selection": "selected-acts"
@@ -26790,7 +26794,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 102,
@@ -26815,7 +26819,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -27029,12 +27033,12 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 58,
@@ -27426,12 +27430,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 402,
@@ -27572,7 +27576,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 62,
@@ -27597,7 +27601,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -27689,12 +27693,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 588,
@@ -27841,12 +27845,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 398,
@@ -27932,12 +27936,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 379,
@@ -28023,12 +28027,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 424,
@@ -28148,12 +28152,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 385,
@@ -28238,7 +28242,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 96,
@@ -28263,7 +28267,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -28350,7 +28354,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 70,
@@ -28375,7 +28379,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -28440,7 +28444,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 90,
@@ -28465,7 +28469,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -28496,12 +28500,12 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 173,
@@ -28551,7 +28555,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 65,
@@ -28576,7 +28580,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -28762,12 +28766,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 377,
@@ -29086,7 +29090,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 40,
@@ -29111,7 +29115,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "selection": "selected-acts"
@@ -29176,7 +29180,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 49,
@@ -29201,7 +29205,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -29232,12 +29236,12 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 42,
@@ -29287,7 +29291,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 51,
@@ -29312,7 +29316,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -29343,7 +29347,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 51,
@@ -29368,7 +29372,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "selection": "selected-acts"
@@ -29401,12 +29405,12 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 51,
@@ -29456,7 +29460,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 80,
@@ -29481,7 +29485,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -29576,7 +29580,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 92,
@@ -29601,7 +29605,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -29632,7 +29636,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 49,
@@ -29657,7 +29661,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -29688,7 +29692,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 151,
@@ -29713,7 +29717,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
