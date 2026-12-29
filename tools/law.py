@@ -4997,12 +4997,13 @@ def _redate(data: dict, rows: list, block: str) -> None:
             data.setdefault('retroactive', set()).add(r[0])
 
 
-def _rename_repair(changes: str) -> dict[str, str]:
+def _rename_repair(changes: str, folders: dict[str, str] | None = None) -> dict[str, str]:
     """old -> new for the exact renames of a documentation commit that moves folders, re-paired by folder. git pairs
     files of identical text arbitrarily (two acts' identical closing article: argentina-general-villegas-city-law's
     ordenanza-00-2025/art-036.md was paired with ordenanza-6507-2024's new path), which would give one act the
-    other's history. Each old folder moves to one new folder, learnt from its files whose text is unique in the commit;
-    within a group of identical files each old path then takes the same file name under its folder's new place, and a
+    other's history. Each old folder moves to one new folder, learnt from its files whose text is unique in the commit,
+    or else as the commit's own map says (`folders`, _layout_map: austria-burgenland-law's rpeg had one file left, an
+    empty titel.md as every act has); within a group of identical files each old path then takes the same file name under its folder's new place, and a
     file left over takes the new path left over. {} when every pair already agrees."""
     pairs = []
     for line in changes.splitlines():
@@ -5030,7 +5031,7 @@ def _rename_repair(changes: str) -> dict[str, str]:
         if len(by_blob[blob]) == 1:  # text found once: git had only one way to pair it
             of, nf, _ = split(old, new)
             votes[of][nf] += 1
-    target = {of: c.most_common(1)[0][0] for of, c in votes.items()}
+    target = {**(folders or {}), **{of: c.most_common(1)[0][0] for of, c in votes.items()}}
     out: dict[str, str] = {}
     for blob, group in by_blob.items():
         if len(group) < 2:
@@ -5063,6 +5064,20 @@ def _rename_repair(changes: str) -> dict[str, str]:
             if old in given and given[old] != new:
                 out[old] = given[old]
     return out
+
+
+def _layout_map(corpus: str, changes: str) -> dict[str, str]:
+    """old folder -> new, as the data/paths.json a commit wrote gives it ({} where it wrote none)."""
+    for line in changes.splitlines():
+        meta, _, path = line.partition('\t')
+        f = meta.split()
+        if path == LAYOUT_MAP and len(f) == 5 and f[4] in ('A', 'M'):
+            try:
+                got = json.loads(read_object(corpus, f[3]) or '{}').get('paths')
+            except (ValueError, AttributeError):
+                return {}
+            return {a.strip('/'): b.strip('/') for a, b in got.items() if isinstance(b, str)} if isinstance(got, dict) else {}
+    return {}
 
 
 def _extend(corpus: str, cwd: Path, data: dict, revs: str, skip: frozenset = frozenset(),
@@ -5133,7 +5148,7 @@ def _extend(corpus: str, cwd: Path, data: dict, revs: str, skip: frozenset = fro
                 row = row[:4] + (row[4] if kind == 'law' else kind, day_) + row[6:]
         order = len(rows)
         rows.append(row)
-        repair = _rename_repair(changes) if row[4] == 'documentation' else {}
+        repair = _rename_repair(changes, _layout_map(corpus, changes)) if row[4] == 'documentation' else {}
         for line in changes.splitlines():
             if not line.startswith(':') or '\t' not in line:
                 continue

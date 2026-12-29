@@ -5601,7 +5601,10 @@ def act_title(corpus: str, rel: str) -> str:
     titles = act_titles(corpus, sha)
     parts = rel.split('/')[:-1]
     folders = ['/'.join(parts[:i]) for i in range(len(parts), 0, -1)]
-    for f in folders:
+    # An act that ended before a layout move keeps its provisions' old names, and its title is filed under the new one.
+    moved = run_law(law._folder_moves, corpus) if '/caselaw' not in corpus else {}
+    now = [moved[f] for f in folders if f in moved]
+    for f in [*folders, *now]:
         if f in titles:
             return titles[f]
         if f == 'grundgesetz':  # Germany's index files the Grundgesetz as gg, as its publisher does; since the
@@ -5611,14 +5614,15 @@ def act_title(corpus: str, rel: str) -> str:
     # The two folders' READMEs in one git process, and kept for the commit (a file at a commit never changes): each
     # was asked for in a process of its own, every time, and most acts have neither (Romania: 27 processes, 0.35 s
     # of a new search's 0.86 s, for the titles of the acts among its results).
-    wanted = [f for f in folders[:2] if (corpus, sha, f) not in _readme_headings]
+    named = [*folders[:2], *now[:2]]
+    wanted = [f for f in named if (corpus, sha, f) not in _readme_headings]
     if wanted:
         got = read_headings(corpus, sha, tuple(f'{f}/README.md' for f in wanted))
         if len(_readme_headings) > 50000:
             _readme_headings.clear()
         for f in wanted:
             _readme_headings[corpus, sha, f] = got.get(f'{f}/README.md')
-    for f in folders[:2]:
+    for f in named:
         heading = _readme_headings.get((corpus, sha, f))
         if heading and heading.strip().lower() != f.rsplit('/', 1)[-1].lower():  # not "# Artikel" over artikel/
             return heading
@@ -6213,7 +6217,9 @@ def read_many(date: str, paths: list[str], args: dict, folder: str = '', held: i
         blob = version.get('blob') if version and 'blob' in version else None
         rows.append({'path': path, 'in_force': bool(sha), 'changes_count': len(hist),
                      'last_change': version and {'law': version['law'], 'in_force': version['in_force'], 'commit': version['commit'][:12]}})
-        specs.append((corpus, blob or f'{sha}:{rel}') if sha and (blob or 'blob' not in (version or {})) else None)
+        # (a correction that names the file without changing it: read in that commit, by the name the file had there)
+        specs.append((corpus, blob or f'{sha}:{law._name_at(corpus, sha, rel)}')
+                     if sha and (blob or 'blob' not in (version or {})) else None)
     texts = iter(law.read_texts_of([s for s in specs if s]))
     blocks, at = [], 0
     for row, spec in zip(rows, specs):
@@ -7831,7 +7837,9 @@ def t_list_provisions(args: dict) -> tuple[str, dict]:
         prefix = f'{corpus}/{inner}'
     limit = num(args, 'max_results', 200, 2000)
     items, base, partial = provisions(corpus, sha, inner), inner, False
-    if not items and inner:
+    # Repealed before a layout move, so in the record under the folder's old name: listed with the rest.
+    gone = [n for f in names_before_move(corpus, sha, inner) for n in provisions(corpus, sha, f)]
+    if not items and inner and not gone:
         # A partial name ("sl/586." for every instrument made under Cap. 586): the folders that start with it.
         base, _, part = inner.rpartition('/')
         head = f'{base}/{part}' if base else part
@@ -7848,8 +7856,6 @@ def t_list_provisions(args: dict) -> tuple[str, dict]:
                      key=lambda f: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', f)])
     offset = offset_arg(args)
     by_folder = bool(folders and (args.get('by_folder') or partial or len(items) > limit) and args.get('by_folder') is not False)
-    # Repealed before a layout move, so in the record under the folder's old name: listed with the rest.
-    gone = [n for f in names_before_move(corpus, sha, inner) for n in provisions(corpus, sha, f)] if not partial else []
     if gone and not by_folder:
         items = [*items, *gone]
     total = len(folders) if by_folder else len(items)

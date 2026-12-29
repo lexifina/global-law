@@ -2879,6 +2879,58 @@ class HistoryFollowsMovedFolders(unittest.TestCase):
         self.both('list_provisions', 'path', lambda d: (d['count'], d['folder']['changes']) if d.get('folder') else None)
 
 
+class AnswersAcrossALayoutMove(unittest.TestCase):
+    """What a corpus answered before it moved its folders, it answers after, by the old name and the new."""
+    CALL = UnreadableCheckouts.CALL
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT))
+        from tests.test_law_fixtures import FutureBranches, Tree, run
+        t = cls.t = Tree()
+        shutil.copy(ROOT / 'tools' / 'mcp_server.py', t.root / 'tools' / 'mcp_server.py')
+        (t.root / 'jurisdiction.json').write_text('{"name": "fixture", "jurisdictions": []}', encoding='utf-8')
+        run('add', 'jurisdiction.json', cwd=t.root)
+        c = t.corpus('mv/national/acts')
+        c.commit('Act 1 of 2010', {'act-1/s1.md': 'The fee is 10.\n', 'act-1/s2.md': 'Rule two.\n'}, In_force='2010-01-01', Kind='law')
+        c.commit('Act 2 of 2011', {'act-2/s1.md': 'The toll is 5.\n', 'act-2/s2.md': 'Rule three.\n'}, In_force='2011-01-01', Kind='law')
+        c.commit('Lexifina', {'act-1/s2.md': 'Rule 2.\n'}, Kind='correction', In_force='2010-01-01',
+                 Corrects='act-1 2010-01-01..', Act_path='act-1', Files=['act-1/s1.md', 'act-1/s2.md'], Reason='misprint')
+        c.commit('Act 3 of 2015', {'act-2/s1.md': None, 'act-2/s2.md': None}, In_force='2015-01-01', Kind='law')
+        c.commit('Lexifina', {'act-1/README.md': '# The Fees Act\n', 'act-2/README.md': '# The Tolls Act\n'}, Kind='documentation')
+        (c.path / 'act').mkdir()
+        run('mv', 'act-2', 'act/2', cwd=c.path)
+        FutureBranches.move(c, 'act-1', 'act/1', '{"paths": {"act-1": "act/1", "act-2": "act/2"}}\n')
+        t.pin()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.t.close()
+
+    def calls(self, *calls) -> list[dict]:
+        done = subprocess.run([sys.executable, '-X', 'utf8', '-c', self.CALL], cwd=self.t.root, input=json.dumps(calls),
+                              capture_output=True, encoding='utf-8', timeout=300)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        return json.loads(done.stdout)
+
+    def test_a_provision_a_correction_only_names_is_in_force(self):
+        for r in self.calls(*[('read_law', {'path': f'mv/national/acts/{f}'}) for f in ('act/1', 'act-1')]):
+            self.assertEqual(r['data'].get('not_in_force'), None, r['text'])
+            self.assertIn('The fee is 10.', r['text'])
+            self.assertIn('Rule 2.', r['text'])
+
+    def test_an_act_that_ended_before_the_move_is_listed_on_a_day_it_applied(self):
+        for r in self.calls(*[('list_provisions', {'path': f'mv/national/acts/{f}', 'date': '2012-01-01'}) for f in ('act/2', 'act-2')]):
+            self.assertEqual(r['data']['count'], 2, r['text'])
+            self.assertEqual([p['path'] for p in r['data']['provisions']],
+                             ['mv/national/acts/act-2/s1.md', 'mv/national/acts/act-2/s2.md'])
+
+    def test_its_provisions_are_cited_by_its_title(self):
+        for r in self.calls(*[('read_law', {'path': f'mv/national/acts/{f}/s1.md', 'date': '2012-01-01'}) for f in ('act/2', 'act-2')]):
+            self.assertIn('The toll is 5.', r['text'])
+            self.assertIn('The Tolls Act', r['data']['cite']['pincite'])
+
+
 class NoChildReadsTheServersInput(unittest.TestCase):
     """A process the server starts never inherits its stdin: that carries the client's messages, and on Windows git
     waits on it for as long as the server is reading it, so the call hangs (changes_between's git write-tree did)."""

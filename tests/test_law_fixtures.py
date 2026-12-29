@@ -1413,6 +1413,50 @@ class ChangeAcrossALayoutMove(unittest.TestCase):
         self.assertIn('[-10.-]{+20.+}', self.law.diff_between('2012-01-01', '2016-01-01', path))
         self.assertEqual(self.law.diff_between('2016-01-01', '2017-01-01', path), '')
 
+    def test_files_of_the_same_text_keep_their_own_act(self):
+        """git pairs files of one text as it likes. An act with no other file left was given another act's folder
+        (austria-burgenland-law's rpeg): the commit's data/paths.json says where each went."""
+        t = Tree()
+        c = t.corpus('mv/national/acts')
+        names = ['b-act', 'a-act', 'd-act', 'c-act']
+        c.commit('Act 1 of 2010', {f'{n}/title.md': '' for n in names}, In_force='2010-01-01', Kind='law')
+        c.commit('Act 2 of 2011', {'a-act/s1.md': 'Rule of a.\n'}, In_force='2011-01-01', Kind='law')
+        to = dict(zip(names, ['law/2009/a', 'law/2012/z', 'law/2001/c', 'law/2020/b']))
+        for old, new in to.items():
+            (c.path / new).parent.mkdir(parents=True, exist_ok=True)
+            run('mv', old, new, cwd=c.path)
+        c.commit('Lexifina', {'data/paths.json': json.dumps({'paths': to})}, Kind='documentation')
+        t.pin()
+        law = t.law()
+        try:
+            self.assertEqual({k: v for k, v in law.moves('mv/national/acts').items() if k.endswith('title.md')},
+                             {f'{a}/title.md': f'{b}/title.md' for a, b in to.items()})
+        finally:
+            law.close_readers()
+            t.close()
+
+    def test_a_correction_that_only_names_a_file_is_read_by_its_name_then(self):
+        """read_law of a folder read such a file as <correction>:<today's name>, which that commit does not have, and
+        gave the act as not in force (brazil-sao-paulo-city-law's Lei 16.951)."""
+        t = Tree()
+        c = t.corpus('mv/national/acts')
+        c.commit('Act 1 of 2010', {'act-1/s1.md': 'The fee is 10.\n', 'act-1/s2.md': 'Rule two.\n'}, In_force='2010-01-01', Kind='law')
+        c.commit('Lexifina', {'act-1/s2.md': 'Rule 2.\n'}, Kind='correction', In_force='2010-01-01',
+                 Corrects='act-1 2010-01-01..', Act_path='act-1', Files=['act-1/s1.md', 'act-1/s2.md'], Reason='misprint')
+        FutureBranches.move(c, 'act-1', 'act', '{"paths": {"act-1": "act"}}\n')
+        t.pin()
+        law = t.law()
+        try:
+            for name in ('s1.md', 's2.md'):
+                path = f'mv/national/acts/act/{name}'
+                sha = law.file_commit('2020-01-01', path)
+                rel = law._name_at('mv/national/acts', sha, f'act/{name}')
+                self.assertEqual(rel, f'act-1/{name}')
+                self.assertTrue(law.read_texts_of([('mv/national/acts', f'{sha}:{rel}')])[0])
+        finally:
+            law.close_readers()
+            t.close()
+
     def test_a_file_of_a_tree_built_for_a_day_is_read_by_its_name(self):
         """<tree>:<path> of a tree kept beside the corpus (corpus_tree), as first_lines reads it: git was given the
         other corpora's objects in place of that store, and every such file read as missing."""

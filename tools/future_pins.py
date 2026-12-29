@@ -275,10 +275,23 @@ def names_at_pin(repo: Path, pin: str, fork: str):
     raw = git('-c', 'core.quotePath=false', 'log', '--first-parent', '--no-merges', '--reverse', '--raw', '--no-abbrev',
               '--find-renames=100%', '--diff-filter=R', '--format=%x1d%(trailers:key=Kind,valueonly,separator=)', pin,
               f'^{fork}', cwd=repo)
+    try:
+        folders = json.loads(git('show', f'{pin}:{LAYOUT_MAP}', cwd=repo)).get('paths') or {}
+    except Exception:  # no map, or not one this reads: git's own pairing
+        folders = {}
+
+    def mapped(old: str) -> str | None:
+        parts = old.split('/')
+        return next((f"{folders['/'.join(parts[:i])]}/" + '/'.join(parts[i:]) for i in range(len(parts) - 1, 0, -1)
+                     if isinstance(folders.get('/'.join(parts[:i])), str)), None)
     for chunk in raw.split('\x1d')[1:]:
         kind, *lines = chunk.split('\n')
         if kind.strip() == 'documentation':
-            step.update(line.split('\t')[1:3] for line in lines if line.startswith(':') and line.count('\t') == 2)
+            pairs = [line.split('\t')[1:3] for line in lines if line.startswith(':') and line.count('\t') == 2]
+            news = {new for _, new in pairs}
+            for old, new in pairs:  # git pairs files of the same text as it likes: the map says which folder each went to
+                want = mapped(old)
+                step[old] = want if want in news else new
 
     def now(path: str) -> str:
         seen = {path}
