@@ -6310,6 +6310,8 @@ def t_read_law(args: dict) -> tuple[str, dict]:
         sha = law.pinned(law.root_on(date, law.timeline()), corpus) if corpus else None
         names = provisions(corpus, sha, inner) if sha and inner else []
         names = [*names, *(n for f in (names_before_move(corpus, sha, inner) if sha else []) for n in provisions(corpus, sha, f))]
+        if not names and inner and (fix := law.withdrawn_on(corpus, inner, date)):
+            raise UserError(law.not_held(path, date, fix['commit'], fix['from']))
         if not names:
             raise UserError(f'{path} is not a provision file (they end in .md), nor a folder inside a corpus that holds '
                             f'any on {date}; list_provisions shows what a folder holds.')

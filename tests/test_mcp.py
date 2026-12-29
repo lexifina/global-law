@@ -2897,6 +2897,9 @@ class AnswersAcrossALayoutMove(unittest.TestCase):
         c.commit('Lexifina', {'act-1/s2.md': 'Rule 2.\n'}, Kind='correction', In_force='2010-01-01',
                  Corrects='act-1 2010-01-01..', Act_path='act-1', Files=['act-1/s1.md', 'act-1/s2.md'], Reason='misprint')
         c.commit('Act 3 of 2015', {'act-2/s1.md': None, 'act-2/s2.md': None}, In_force='2015-01-01', Kind='law')
+        wrong = c.commit('Act 4 of 2016', {'act/9/s1.md': "Another act's words.\n"}, In_force='2016-01-01', Kind='law')
+        c.commit('Lexifina', {'act/9/s1.md': None}, Kind='correction', In_force='2016-01-01', Corrects='act/9 2016-01-01..',
+                 Supersedes=wrong, Reason='withdrawn, the right text is not held', Act_path='act/9', Files='act/9/s1.md')
         c.commit('Lexifina', {'act-1/README.md': '# The Fees Act\n', 'act-2/README.md': '# The Tolls Act\n'}, Kind='documentation')
         (c.path / 'act').mkdir()
         run('mv', 'act-2', 'act/2', cwd=c.path)
@@ -2931,6 +2934,11 @@ class AnswersAcrossALayoutMove(unittest.TestCase):
             self.assertEqual(r['data'].get('not_in_force'), None, r['text'])
             self.assertIn('The fee is 10.', r['text'])
             self.assertIn('Rule 2.', r['text'])
+
+    def test_an_act_whose_text_was_withdrawn_is_said_to_be_missing(self):
+        asked = {'path': 'mv/national/acts/act/9'}
+        for r in self.calls(('read_law', asked), ('list_provisions', asked), ('read_law', {'path': 'mv/national/acts/act/9/s1.md'})):
+            self.assertIn('does not hold the text', r['text'])
 
     def test_an_act_that_ended_before_the_move_is_listed_on_a_day_it_applied(self):
         for r in self.calls(*[('list_provisions', {'path': f'mv/national/acts/{f}', 'date': '2012-01-01'}) for f in ('act/2', 'act-2')]):

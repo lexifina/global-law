@@ -4924,7 +4924,8 @@ def in_force_of(t: dict, trailer: str) -> str | None:
 
 # Corpora whose layout commit moved files of identical text that git pairs with another act's: an index made before
 # 29 December 2026 keeps that pairing, and a new pin only extends it. Theirs are rebuilt, the others kept.
-REPAIRED_INDEXES = {'albania/national/acts', 'mongolia/national/acts'}
+REPAIRED_INDEXES = {'albania/national/acts', 'china/national/acts', 'mongolia/national/acts',
+                    'montenegro/national/acts', 'turkey/national/acts'}
 
 
 def _index_version(corpus: str = '') -> str:
@@ -5097,6 +5098,13 @@ def _rename_repair(changes: str, folders: dict[str, str] | None = None) -> dict[
                 given[old] = want
             elif new is not None:  # (a deleted file without a place of its own is deleted)
                 left.append((old, new))
+        # a file renamed as well as moved (china-law: art-060.md to 第060条.md): the one path left in its act's new folder
+        for old, new in left[:]:
+            home = next((target[f] for f in _folders_above(old) if f in target), None)
+            own = [n for n in news if home is not None and n.startswith(home + '/') and n not in given.values()]
+            if len(own) == 1:
+                given[old] = own[0]
+                left.remove((old, new))
         rest = [n for n in sorted(news) if n not in given.values()]
         if len(left) == 1 and len(rest) == 1:
             given[left[0][0]] = rest[0]
@@ -5114,8 +5122,16 @@ def _rename_repair(changes: str, folders: dict[str, str] | None = None) -> dict[
     return out
 
 
+def _folders_above(path: str) -> list[str]:
+    """The folders a file is in, the nearest first."""
+    parts = path.split('/')[:-1]
+    return ['/'.join(parts[:i]) for i in range(len(parts), 0, -1)]
+
+
 def _layout_map(corpus: str, changes: str) -> dict[str, str]:
-    """old folder -> new, as the data/paths.json a commit wrote gives it ({} where it wrote none)."""
+    """old folder -> new, as the data/paths.json a commit wrote gives it ({} where it wrote none). A second move's map
+    names an act's first folder (its id), not the one it leaves: that is the act's folder in the map the commit
+    replaced (montenegro-law 6cf3504: odluka/1995/349866 to odluka/1995/05/349866, map "odluka-1995-349866")."""
     for line in changes.splitlines():
         meta, _, path = line.partition('\t')
         f = meta.split()
@@ -5127,7 +5143,17 @@ def _layout_map(corpus: str, changes: str) -> dict[str, str]:
                 return {}
             if isinstance(got, dict) and isinstance(between, dict):  # folders an act had between two moves
                 got = {**between, **got}
-            return {a.strip('/'): b.strip('/') for a, b in got.items() if isinstance(b, str)} if isinstance(got, dict) else {}
+            if not isinstance(got, dict):
+                return {}
+            before = None
+            if f[4] == 'M':
+                try:
+                    before = json.loads(read_object(corpus, f[2]) or '{}').get('paths')
+                except (ValueError, AttributeError):
+                    pass
+            if isinstance(before, dict):
+                got = {**{was: got[act] for act, was in before.items() if isinstance(was, str) and act in got}, **got}
+            return {a.strip('/'): b.strip('/') for a, b in got.items() if isinstance(b, str)}
     return {}
 
 

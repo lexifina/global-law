@@ -2997,6 +2997,35 @@ class LayoutMoveBesideAWithdrawal(unittest.TestCase):
                          f':100644 000000 {b} {z} D\tlaw-40/s2.md'])
         self.assertEqual(law._rename_repair(raw, {'law-32': '2016/32', 'law-40': '2016/40'}),
                          {'law-113/s2.md': None, 'law-32/s2.md': '2016/32/s2.md', 'law-40/s2.md': '2016/40/s2.md'})
+        # Renamed as well as moved (china-law 2b03041): two acts' closing articles swapped.
+        raw = '\n'.join([f':100644 100644 {b} {b} R100\ta/art-060.md\tl/B/no60.md',
+                         f':100644 100644 {b} {b} R100\tb/art-060.md\tl/A/no60.md'])
+        self.assertEqual(law._rename_repair(raw, {'a': 'l/A', 'b': 'l/B'}), {'a/art-060.md': 'l/A/no60.md', 'b/art-060.md': 'l/B/no60.md'})
+
+
+class SecondLayoutMove(unittest.TestCase):
+    """A corpus moved twice: the second map names each act's first folder, and the folder it leaves is in the map before
+    (montenegro-law 6cf3504, where git credited 7,254 files to other acts of the same wording)."""
+
+    def test_each_act_keeps_its_own_file(self):
+        t = Tree()
+        self.addCleanup(t.close)
+        a = t.corpus('me/acts')
+        same = 'This decision enters into force on the day it is published.\n'
+        ids = [f'odluka-{n}' for n in range(1, 9)]
+        for k, i in enumerate(ids):
+            a.commit(i, {f'{i}/s1.md': same}, In_force=f'20{10 + k}-01-01', Kind='law')
+        month = {i: f'odluka/{len(ids) - k:02d}/{i[7:]}' for k, i in enumerate(ids)}  # the order git pairs by, reversed
+        year = {i: f'odluka/{i[7:]}' for i in ids}
+        for was, now in (({i: i for i in ids}, year), (year, month)):
+            a.commit('Maintainers', {**{f'{was[i]}/s1.md': None for i in ids}, **{f'{now[i]}/s1.md': same for i in ids},
+                                     'data/paths.json': json.dumps({'layout': 'x', 'paths': now})}, Kind='documentation')
+        t.pin()
+        law = t.law()
+        self.addCleanup(law.close_readers)
+        for k, i in enumerate(ids):
+            self.assertEqual([v['in_force'] for v in law.history(f'me/acts/{month[i]}/s1.md') if v['kind'] == 'law'],
+                             [f'20{10 + k}-01-01'], i)
 
 
 class RepairedIndexes(unittest.TestCase):
