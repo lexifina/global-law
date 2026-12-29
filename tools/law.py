@@ -1318,7 +1318,10 @@ def _read_texts_git(rows: list[tuple[str, str]]) -> list[str | None]:
         groups[-1].append((c, blob))
     def one(gd):
         group, ds = gd
-        return _cat_batch(ROOT / group[0][0], [b for _, b in group], env={'GIT_ALTERNATE_OBJECT_DIRECTORIES': os.pathsep.join(ds[1:])})
+        # Beside the stores of the trees built for a day, which git reads by the same variable: without them a file
+        # named by such a tree (<tree>:<path>) reads as missing, and its row was listed with no heading.
+        dirs_ = [*ds[1:], *([_alternates()] if _alternates() else [])]
+        return _cat_batch(ROOT / group[0][0], [b for _, b in group], env={'GIT_ALTERNATE_OBJECT_DIRECTORIES': os.pathsep.join(dirs_)})
     if len(groups) == 1:
         parts = [one((groups[0], dirs[0]))]
     else:
@@ -3484,6 +3487,14 @@ def words_on(date: str, path: str, check=None) -> list[tuple[str, str]]:
 EMPTY_TREE = '4b825dc642cb6eb9a060e54bf8d69288fbee4904'  # git's empty tree: "nothing yet", before a record starts
 
 
+def _name_at(corpus: str, commit: str, rel: str) -> str:
+    """The name a file of today's layout has in a commit: today's, or an earlier one where only that is there."""
+    earlier = sorted(_earlier_names(corpus, rel) - {rel}) if commit != EMPTY_TREE else []
+    if not earlier or read_object(corpus, f'{commit}:{rel}') is not None:
+        return rel
+    return next((n for n in earlier if read_object(corpus, f'{commit}:{n}') is not None), rel)
+
+
 def diff_between(date_a: str, date_b: str, path: str) -> str:
     corpus, rel = corpus_of(path)
     a, b = file_commit(date_a, path), file_commit(date_b, path)
@@ -3495,7 +3506,15 @@ def diff_between(date_a: str, date_b: str, path: str) -> str:
     a, b = (EMPTY_TREE if date_a in gone else a), (EMPTY_TREE if date_b in gone else b)
     if a == b:
         return ''
-    out = git('diff', '--word-diff=plain', a or EMPTY_TREE, b or EMPTY_TREE, '--', rel, cwd=corpus_dir(corpus))
+    a, b = a or EMPTY_TREE, b or EMPTY_TREE
+    was, now = _name_at(corpus, a, rel), _name_at(corpus, b, rel)
+    # A commit from before a layout move holds the file under its earlier name: asked for today's, git compared nothing
+    # with nothing and the change read as none.
+    if EMPTY_TREE in (a, b) or was == now:
+        sides = (a, b, '--', now if a == EMPTY_TREE else was)
+    else:
+        sides = (f'{a}:{was}', f'{b}:{now}')
+    out = git('diff', '--word-diff=plain', *sides, cwd=corpus_dir(corpus))
     return ''.join(f'{explain_missing(d, path)}\n' for d in gone) + out if out else out
 
 
@@ -5553,7 +5572,7 @@ def _holds(cwd: Path, sha: str, change: frozenset) -> bool:
     return all(have.get(path, ZERO_SHA) == blob for path, blob in want.items())
 
 
-def _replays(cwd: Path, pin: str, fut: str, trailer: str = 'In-force') -> tuple[frozenset, tuple]:
+def _replays(cwd: Path, pin: str, fut: str, trailer: str = 'In-force', now=str) -> tuple[frozenset, tuple]:
     """Commits of pin..fut that copy a main commit made after the fork: a forked future branch replays main's laws so
     that it reads whole on its own; read beside main they would be doubles. A copy has the main commit's author line,
     raw date and message, and leaves each path the main commit changes at the main commit's blob (the same change,
@@ -5589,35 +5608,57 @@ def _replays(cwd: Path, pin: str, fut: str, trailer: str = 'In-force') -> tuple[
         and any(c != sha and set(candidates[c]) & set(candidates[sha])
                 and subprocess.run(['git', 'merge-base', '--is-ancestor', sha, c], cwd=cwd).returncode == 0
                 for c in copies))
-    published = frozenset(_published(cwd, pin, main_after, {s: v for s, v in branch.items() if s not in candidates}))
+    published = frozenset(_published(cwd, pin, main_after, {s: v for s, v in branch.items() if s not in candidates}, now))
     return (copies | superseded | published,
             tuple(sha for sha in candidates if sha not in copies and sha not in superseded))
 
 
-def _published(cwd: Path, pin: str, main_after: dict, own: dict) -> list[str]:
+def _published(cwd: Path, pin: str, main_after: dict, own: dict, now=str) -> list[str]:
     """Branch commits of their own (`own`: sha -> (key, in-force day)) that main has since published under another
     message: every path the commit changes is at the commit's blob in the pin's tree (absent, for a deletion), and a
     main commit after the fork (`main_after`, the same shape) makes that very change with the same in-force day.
-    Read beside main they would log and list main's law a second time; main alone gives the same text."""
+    Read beside main they would log and list main's law a second time; main alone gives the same text. `now` gives a
+    path's name at the pin (_names_at_pin)."""
     dated = {s: d for s, (_, d) in own.items() if ISO_DAY.match(d)}
     if not dated or not main_after:
         return []
     made: dict[tuple, set] = {}
     for sha, ch in _tree_changes(cwd, list(main_after)).items():
         for path, _, blob in ch:
-            made.setdefault((path, blob), set()).add(main_after[sha][1])
-    return [sha for sha, ch in _tree_changes(cwd, list(dated)).items()
+            made.setdefault((now(path), blob), set()).add(main_after[sha][1])
+    changed = {sha: frozenset((now(path), mode, blob) for path, mode, blob in ch)
+               for sha, ch in _tree_changes(cwd, list(dated)).items()}
+    return [sha for sha, ch in changed.items()
             if ch and all(dated[sha] in made.get((path, blob), ()) for path, _, blob in ch) and _holds(cwd, pin, ch)]
 
 
-def _unread(cwd: Path, pin: str, fut: str, skip: frozenset) -> tuple:
+LAYOUT_MAP = 'data/paths.json'  # old folder -> new, written whole by every layout commit: never text a law was made on
+
+
+def _names_at_pin(corpus: str):
+    """path -> its name at the pin: today's, for a file a layout commit of main moved. A branch that forked before the
+    move changes the file under its old name, where the pin holds nothing."""
+    step = _main_index(corpus).get('moves') or {}
+
+    def now(path: str) -> str:
+        seen = {path}
+        while path in step and step[path] not in seen:
+            path = step[path]
+            seen.add(path)
+        return path
+    return now
+
+
+def _unread(cwd: Path, pin: str, fut: str, skip: frozenset, now=str) -> tuple:
     """Commits of a forked branch (pin..fut, less `skip`) that are not read beside main because they were made on
     text main has since changed (a branch behind main: its builder has not replayed main's later laws), so that read,
     they would undo main's change. A commit is read only if, at each path it changes, the text it starts from (its
     parent's blob, or none) or the text it leaves is one the merged reading holds there: main's at the pin, or one a
     branch commit read before it left. Its version is then main's text with the branch's change made to it, or a text
     the reading has already (Czechia's own build of 199/2026 leaves main's text of the act and amends two others); a
-    later commit at the same path that starts from an unread one's text is not read either."""
+    later commit at the same path that starts from an unread one's text is not read either. Paths are compared by
+    their name at the pin (`now`, _names_at_pin): otherwise an amendment made before main moved its act's folder is
+    read as made on text main has changed, and drops out; and the branch's own layout commit changes nothing."""
     seq = []
     for chunk in git('log', '--first-parent', '--no-merges', '--reverse', '--raw', '--no-renames', '--no-abbrev',
                      '--format=%x1d%H', f'{pin}..{fut}', cwd=cwd).split('\x1d')[1:]:
@@ -5627,7 +5668,15 @@ def _unread(cwd: Path, pin: str, fut: str, skip: frozenset) -> tuple:
             if line.startswith(':') and '\t' in line:
                 meta, _, path = line.partition('\t')
                 f = meta.split()
-                ch.append((_unquote(path), f[2], f[3]))
+                if path != LAYOUT_MAP:
+                    ch.append((now(_unquote(path)), f[2], f[3]))
+        if len({p for p, _, _ in ch}) < len(ch):  # a file moved to the name the pin has: one change, from text to text
+            one: dict[str, list] = {}
+            for p, old, new in ch:
+                was = one.setdefault(p, [ZERO_SHA, ZERO_SHA])
+                was[0] = old if old != ZERO_SHA else was[0]
+                was[1] = new if new != ZERO_SHA else was[1]
+            ch = [(p, old, new) for p, (old, new) in one.items() if old != new]
         seq.append((sha.strip(), ch))
     paths = {p for sha, ch in seq if sha not in skip for p, _, _ in ch}
     at_pin = _blobs_at(cwd, pin, paths) if paths else {}
@@ -5655,7 +5704,7 @@ def _future_check(corpus: str, cwd: Path, pin: str, fut: str) -> dict:
         # Kept on disk too, keyed by both commits (a check of two fixed commits never changes): read in every fresh
         # process it cost 1.4 s a call on Swiss law and 9 s on law.py world with three forked branches (2026-11-07).
         trailer = corpus_info(corpus).get('in_force_trailer') or 'In-force'
-        disk = _store() / f'future-check-v2-{_cl_name(corpus)}-{pin[:16]}-{fut[:16]}-{trailer}.json'
+        disk = _store() / f'future-check-v3-{_cl_name(corpus)}-{pin[:16]}-{fut[:16]}-{trailer}.json'
         got = None
         try:
             raw = json.loads(disk.read_text(encoding='utf-8'))
@@ -5667,8 +5716,9 @@ def _future_check(corpus: str, cwd: Path, pin: str, fut: str) -> dict:
         if got is None:
             linear = subprocess.run(['git', 'merge-base', '--is-ancestor', pin, fut], cwd=cwd,
                                     capture_output=True).returncode == 0
-            skip, diverged = (frozenset(), ()) if linear else _replays(cwd, pin, fut, trailer)
-            unread = () if linear or diverged else _unread(cwd, pin, fut, skip)
+            now = str if linear else _names_at_pin(corpus)
+            skip, diverged = (frozenset(), ()) if linear else _replays(cwd, pin, fut, trailer, now)
+            unread = () if linear or diverged else _unread(cwd, pin, fut, skip, now)
             got = {'linear': linear, 'skip': skip, 'diverged': diverged, 'unread': unread}
             try:
                 _write_atomic(disk, json.dumps({'pin': pin, 'fut': fut, 'linear': linear, 'skip': sorted(skip),

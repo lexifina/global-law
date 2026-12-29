@@ -1000,8 +1000,35 @@ class FutureBranches(unittest.TestCase):
         run('checkout', '-q', 'main', cwd=b.path)
         b.commit('Act 5 of 2015', {'act/s2.md': 'Other, amended.\n'}, In_force='2015-01-01', Kind='law')
         cls.rows['bh/national/acts'] = ('zukunft', fut, old)
+        # Moved: main moved the act's folder (a layout commit) after the fork; the branch changes it by its old name.
+        v = t.corpus('mv/national/acts')
+        v.commit('Act 1 of 2010', {'act-1/s1.md': 'The fee is 10.\nRule two.\n'}, In_force='2010-01-01', Kind='law')
+        run('checkout', '-q', '-b', 'zukunft', cwd=v.path)
+        v.commit('Act 2 of 2020', {'act-1/s1.md': 'The fee is 20.\nRule two.\n'}, In_force=cls.ON, Kind='law')
+        fut = v.commit('Act 3 of 2099', {'act-1/s1.md': 'The fee is 99.\nRule two.\n'}, In_force='2099-01-01', Kind='law')
+        run('checkout', '-q', 'main', cwd=v.path)
+        pin = cls.move(v, 'act-1', 'act', '{"paths": {"act-1": "act"}}\n')
+        cls.rows['mv/national/acts'] = ('zukunft', fut, pin)
+        # Moved on both, twice on main: the branch's own layout commit wrote a map that main has since written again.
+        w = t.corpus('mw/national/acts')
+        w.commit('Act 1 of 2010', {'act-1/s1.md': 'The fee is 10.\nRule two.\n', 'x/s9.md': 'Other.\n'},
+                 In_force='2010-01-01', Kind='law')
+        run('checkout', '-q', '-b', 'zukunft', cwd=w.path)
+        w.commit('Act 2 of 2020', {'act-1/s1.md': 'The fee is 20.\nRule two.\n'}, In_force=cls.ON, Kind='law')
+        cls.move(w, 'act-1', 'act', '{"paths": {"act-1": "act"}}\n')
+        fut = w.commit('Act 3 of 2099', {'act/s1.md': 'The fee is 99.\nRule two.\n'}, In_force='2099-01-01', Kind='law')
+        run('checkout', '-q', 'main', cwd=w.path)
+        cls.move(w, 'act-1', 'act', '{"paths": {"act-1": "act"}}\n')
+        pin = cls.move(w, 'x', 'y', '{"paths": {"act-1": "act", "x": "y"}}\n')
+        cls.rows['mw/national/acts'] = ('zukunft', fut, pin)
         cls.write_rows()
         t.pin()
+
+    @staticmethod
+    def move(c, old, new, paths) -> str:
+        """A layout commit: a folder renamed, its files unchanged, and the map of every folder's old name written."""
+        run('mv', old, new, cwd=c.path)
+        return c.commit('Lexifina', {'data/paths.json': paths}, Kind='documentation')
 
     @classmethod
     def write_rows(cls):
@@ -1083,6 +1110,19 @@ class FutureBranches(unittest.TestCase):
         out, err, code = self.t.cli('world', self.ON)
         self.assertRegex(out, r'st/national/acts\s+Act 1 of 2010')
         self.assertIn('st/national/acts: laws with a later in-force day are kept on its future branch', err)
+
+    def test_a_branch_made_before_a_layout_move_is_read_whole(self):
+        """The branch's laws change the act under the name main has since moved it from: compared by that name at the
+        pin, where nothing is, each read as made on text main has changed, and the announced law dropped out."""
+        for corpus in ('mv/national/acts', 'mw/national/acts'):
+            with self.subTest(corpus):
+                self.check_reads(corpus)
+                out, err, code = self.t.cli('show', self.ON, f'{corpus}/act/s1.md')
+                self.assertNotIn('behind main', err)
+        rows, summary = self.run_future_pins()
+        for corpus in ('mv/national/acts', 'mw/national/acts'):
+            got = next(c for c in summary['corpora'] if c['corpus'] == corpus)
+            self.assertEqual(got['due_unread'], 0, got)
 
     def test_a_future_commit_the_checkout_lacks_falls_back_with_the_fetch(self):
         out, err, code = self.t.cli('show', self.ON, 'mi/national/acts/act/s1.md')
@@ -1348,6 +1388,43 @@ class Checkouts(unittest.TestCase):
         out, err, code = self.t.cli('laws', '1900-01-01', '2026-12-31', 'aa')
         self.assertEqual(code, 0, err)
         self.assertNotIn('not checked out', err)
+
+
+class ChangeAcrossALayoutMove(unittest.TestCase):
+    """An act's folder renamed after its text changed: the change reads under today's name."""
+
+    @classmethod
+    def setUpClass(cls):
+        t = cls.t = Tree()
+        c = t.corpus('mv/national/acts')
+        c.commit('Act 1 of 2010', {'act-1/s1.md': 'The fee is 10.\nRule two.\n'}, In_force='2010-01-01', Kind='law')
+        c.commit('Act 2 of 2015', {'act-1/s1.md': 'The fee is 20.\nRule two.\n'}, In_force='2015-01-01', Kind='law')
+        FutureBranches.move(c, 'act-1', 'act', '{"paths": {"act-1": "act"}}\n')
+        t.pin()
+        cls.law = t.law()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.law.close_readers()
+        cls.t.close()
+
+    def test_diff_from_before_the_move(self):
+        path = 'mv/national/acts/act/s1.md'
+        self.assertIn('[-10.-]{+20.+}', self.law.diff_between('2012-01-01', '2016-01-01', path))
+        self.assertEqual(self.law.diff_between('2016-01-01', '2017-01-01', path), '')
+
+    def test_a_file_of_a_tree_built_for_a_day_is_read_by_its_name(self):
+        """<tree>:<path> of a tree kept beside the corpus (corpus_tree), as first_lines reads it: git was given the
+        other corpora's objects in place of that store, and every such file read as missing."""
+        law, corpus = self.law, 'mv/national/acts'
+        cwd = law.corpus_dir(corpus)
+        store = law._tree_store()
+        env = {**os.environ, 'GIT_OBJECT_DIRECTORY': str(store / 'objects'),
+               'GIT_ALTERNATE_OBJECT_DIRECTORIES': str(cwd / '.git' / 'objects')}
+        blob = subprocess.run(['git', 'rev-parse', 'HEAD:act/s1.md'], cwd=cwd, capture_output=True, text=True).stdout.strip()
+        tree = subprocess.run(['git', 'mktree'], cwd=cwd, env=env, input=f'100644 blob {blob}\tonly-here.md\n'.encode(),
+                              capture_output=True).stdout.decode().strip()
+        self.assertEqual(law.read_texts_of([(corpus, f'{tree}:only-here.md')]), ['The fee is 20.\nRule two.\n'])
 
 
 class FutureCommitFetchedLater(unittest.TestCase):

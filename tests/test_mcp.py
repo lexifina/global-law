@@ -2879,6 +2879,20 @@ class HistoryFollowsMovedFolders(unittest.TestCase):
         self.both('list_provisions', 'path', lambda d: (d['count'], d['folder']['changes']) if d.get('folder') else None)
 
 
+class NoChildReadsTheServersInput(unittest.TestCase):
+    """A process the server starts never inherits its stdin: that carries the client's messages, and on Windows git
+    waits on it for as long as the server is reading it, so the call hangs (changes_between's git write-tree did)."""
+
+    def test_every_direct_call_names_its_input(self):
+        import ast
+        source = (ROOT / 'tools' / 'mcp_server.py').read_text(encoding='utf-8')
+        for n in ast.walk(ast.parse(source)):
+            if (isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr in ('run', 'Popen')
+                    and getattr(n.func.value, 'id', '') == 'subprocess'):
+                named = {k.arg for k in n.keywords}  # (None: **kw, git_run's own, which sets stdin)
+                self.assertTrue(named & {'input', 'stdin', None}, f'mcp_server.py line {n.lineno}')
+
+
 class DescriptionExamplesResolve(unittest.TestCase):
     """Audit row 89: the tool descriptions, the instructions and the prompts are the only paths a model sees before it
     calls, so every example path or scope in them is a path of the tree now: a manifest corpus, a folder above one, or

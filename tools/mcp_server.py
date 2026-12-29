@@ -8237,12 +8237,12 @@ def folder_map_build(corpus: str) -> str:
     except (sqlite3.Error, OSError, TypeError):
         old_tip, shas = None, bytearray()
     if old_tip and (not re.fullmatch(r'[0-9a-f]{40}', old_tip) or subprocess.run(
-            ['git', 'merge-base', '--is-ancestor', old_tip, tip], cwd=cwd, capture_output=True).returncode != 0):
+            ['git', 'merge-base', '--is-ancestor', old_tip, tip], cwd=cwd, capture_output=True, stdin=subprocess.DEVNULL).returncode != 0):
         old_tip, shas = None, bytearray()
     known = len(shas) // 20
     found: dict[str, array] = {}
     proc = subprocess.Popen(['git', 'log', '--reverse', '--no-renames', '--name-only', '-z', '--format=%x01%H',
-                             f'{old_tip}..{tip}' if old_tip else tip], cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+                             f'{old_tip}..{tip}' if old_tip else tip], cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL)
     order, seen, rest = known - 1, set(), b''
     try:
         while True:
@@ -9390,6 +9390,22 @@ def citation_pattern(rel: str, corpus: str | None = None) -> tuple[str, str] | N
         declared = citation_from_manifest(corpus, rel)
         if declared:
             return declared
+        found = _layout_rule(rel)
+        if found:
+            return found
+        # Known by the name it had before a layout move (geneva's 21221/art-006.md is 2/21221/art-006.md): searched in
+        # the folder it is in now.
+        for old in sorted(run_law(law._earlier_names, corpus, rel) - {rel}):
+            found = _layout_rule(old)
+            if found:
+                tail = old[len(found[0]):]
+                return (rel[:-len(tail)] if tail and rel.endswith(tail) else rel.rpartition('/')[0]), found[1]
+        return None
+    return _layout_rule(rel)
+
+
+def _layout_rule(rel: str) -> tuple[str, str] | None:
+    """The built-in rule for a file layout that citation_pattern() knows, by the path alone."""
     m = re.fullmatch(r'(title-\d+[a-z]?)/(\d+[a-zA-Z0-9-]*)\.md', rel)  # US Code: "section 1182", "§ 1182"
     if m:
         n = re.escape(m.group(2))
@@ -13319,7 +13335,7 @@ def _small_tree(corpus: str, cwd: Path, files: list[tuple]) -> str:
         run = subprocess.run(['git', 'update-index', '--add', '-z', '--index-info'], cwd=cwd, env=env, input=listing, capture_output=True)
         if run.returncode or b'Ignoring path' in run.stderr:
             raise RuntimeError(f"git update-index: {run.stderr.decode('utf-8', 'replace').strip()[:300]}")
-        tree = subprocess.run(['git', 'write-tree'], cwd=cwd, env=env, capture_output=True, encoding='utf-8')
+        tree = subprocess.run(['git', 'write-tree'], cwd=cwd, env=env, capture_output=True, encoding='utf-8', stdin=subprocess.DEVNULL)
         if tree.returncode:
             raise RuntimeError(f'git write-tree: {tree.stderr.strip()[:300]}')
         return tree.stdout.strip()

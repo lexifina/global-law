@@ -265,7 +265,31 @@ def holds(repo: Path, sha: str, change: frozenset) -> bool:
     return all(have.get(path, ZERO_SHA) == blob for path, blob in want.items())
 
 
-def published_own(repo: Path, pin: str, main_after: dict, own: dict) -> set[str]:
+LAYOUT_MAP = 'data/paths.json'  # as tools/law.py
+
+
+def names_at_pin(repo: Path, pin: str, fork: str):
+    """As tools/law.py _names_at_pin: path -> its name at the pin, for a file a documentation commit of main moved
+    (unchanged) after the fork."""
+    step: dict[str, str] = {}
+    raw = git('-c', 'core.quotePath=false', 'log', '--first-parent', '--no-merges', '--reverse', '--raw', '--no-abbrev',
+              '--find-renames=100%', '--diff-filter=R', '--format=%x1d%(trailers:key=Kind,valueonly,separator=)', pin,
+              f'^{fork}', cwd=repo)
+    for chunk in raw.split('\x1d')[1:]:
+        kind, *lines = chunk.split('\n')
+        if kind.strip() == 'documentation':
+            step.update(line.split('\t')[1:3] for line in lines if line.startswith(':') and line.count('\t') == 2)
+
+    def now(path: str) -> str:
+        seen = {path}
+        while path in step and step[path] not in seen:
+            path = step[path]
+            seen.add(path)
+        return path
+    return now
+
+
+def published_own(repo: Path, pin: str, main_after: dict, own: dict, now=str) -> set[str]:
     """The branch's own commits (another message than any main commit) that main has since published: every path one
     changes is at its blob in the pin's tree (absent, for a deletion), and a main commit after the fork makes that
     very change with the same In-force day (audit row 59: Czechia's branch built a repeal before main published it).
@@ -276,12 +300,14 @@ def published_own(repo: Path, pin: str, main_after: dict, own: dict) -> set[str]
     made: dict[tuple, set] = {}
     for sha, ch in tree_changes(repo, list(main_after)).items():
         for path, _, blob in ch:
-            made.setdefault((path, blob), set()).add(main_after[sha]['in_force'])
-    return {sha for sha, ch in tree_changes(repo, list(dated)).items()
+            made.setdefault((now(path), blob), set()).add(main_after[sha]['in_force'])
+    changed = {sha: frozenset((now(path), mode, blob) for path, mode, blob in ch)
+               for sha, ch in tree_changes(repo, list(dated)).items()}
+    return {sha for sha, ch in changed.items()
             if ch and all(dated[sha] in made.get((path, blob), ()) for path, _, blob in ch) and holds(repo, pin, ch)}
 
 
-def unread_commits(repo: Path, pin: str, fut: str, skip: set) -> list[str]:
+def unread_commits(repo: Path, pin: str, fut: str, skip: set, now=str) -> list[str]:
     """As tools/law.py _unread: the commits of pin..fut (less `skip`, the copies of main's) that law.py does not read,
     because at a path one changes it starts from text that is neither main's at the pin nor one that an earlier read
     commit left (the branch is behind main there), and the text it leaves is neither either. Trees only: works in the
@@ -296,7 +322,15 @@ def unread_commits(repo: Path, pin: str, fut: str, skip: set) -> list[str]:
             if line.startswith(':') and '\t' in line:
                 meta, _, path = line.partition('\t')
                 f = meta.split()
-                ch.append((path, f[2], f[3]))
+                if path != LAYOUT_MAP:
+                    ch.append((now(path), f[2], f[3]))
+        if len({p for p, _, _ in ch}) < len(ch):  # a file moved to the name the pin has: one change, from text to text
+            one: dict[str, list] = {}
+            for p, old, new in ch:
+                was = one.setdefault(p, [ZERO_SHA, ZERO_SHA])
+                was[0] = old if old != ZERO_SHA else was[0]
+                was[1] = new if new != ZERO_SHA else was[1]
+            ch = [(p, old, new) for p, (old, new) in one.items() if old != new]
         seq.append((sha.strip(), ch))
     want = sorted({p for sha, ch in seq if sha not in skip for p, _, _ in ch})
     at_pin: dict[str, str] = {}
@@ -333,7 +367,8 @@ def classify(repo: Path, pin: str, fut: str, today: str) -> dict:
     held = {c['key'] for c in fut_rows.values()}
     main_keys = {c['key'] for c in main_after.values()}
     own = {s: c for s, c in fut_rows.items() if c['key'] not in main_keys}
-    published = set() if linear else published_own(repo, pin, main_after, own)
+    now = str if linear else names_at_pin(repo, pin, fork)
+    published = set() if linear else published_own(repo, pin, main_after, own, now)
     own = {s: c for s, c in own.items() if s not in published}
 
     def is_due(c: dict) -> bool:
@@ -344,7 +379,7 @@ def classify(repo: Path, pin: str, fut: str, today: str) -> dict:
     missing = main_law - held
     if missing:
         # law.py reads of it only its own commits made on main's text at the pin (unread_commits)
-        unread = unread_commits(repo, pin, fut, published | {s for s, c in fut_rows.items() if c['key'] in main_keys})
+        unread = unread_commits(repo, pin, fut, published | {s for s, c in fut_rows.items() if c['key'] in main_keys}, now)
         return {'state': 'behind', 'reason': f'{len(missing)} law commit(s) of main after the fork not on the branch',
                 **result, 'due_unread': sum(1 for s in unread if s in own and is_due(own[s]))}
     # A commit counts as a copy of main's only if its tree also holds main's blob at each path main's commit changes
@@ -381,7 +416,7 @@ def classify(repo: Path, pin: str, fut: str, today: str) -> dict:
         if deleted or overlap:
             bad.append(f"{sha[:10]} ({len(deleted)} deleted, {len(overlap)} touched by the branch's own commits"
                        f"{': ' + ', '.join((deleted + overlap)[:3]) if deleted or overlap else ''})")
-    unread = unread_commits(repo, pin, fut, published | set(candidates))
+    unread = unread_commits(repo, pin, fut, published | set(candidates), now)
     result['due_unread'] = sum(1 for s in unread if s in own and is_due(own[s]))
     if bad:
         return {'state': 'behind', 'reason': 'docs commit(s) of main not on the branch delete or overlap: '
