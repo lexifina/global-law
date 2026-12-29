@@ -4,13 +4,13 @@ Law changes after a corpus is built. Every corpus here records when it was last 
 so an answer about today's law can say how current it is.
 
 <!-- freshness-summary -->
-**208 of 1140 corpora current** on 2026-12-29: 0.6% checked against their official source in the last 7 days, 20.0% in the last 30.
+**208 of 1140 corpora current** on 2026-12-29: 1.0% checked against their official source in the last 7 days, 20.0% in the last 30.
 
 | | Corpora | Current | Pending a change | Stale | Unverified | Checked in 7 days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 1140 | 208 | 0 | 793 | 136 | 0.6% |
+| All | 1140 | 208 | 0 | 793 | 136 | 1.0% |
 | National | 442 | 1 | 0 | 308 | 130 | 0.2% |
-| Subnational | 698 | 207 | 0 | 485 | 6 | 0.9% |
+| Subnational | 698 | 207 | 0 | 485 | 6 | 1.4% |
 
 National law longest since a check: `angola/national/acts` (2026-10-28), `armenia/national/acts` (2026-10-28), `azerbaijan/national/acts` (2026-10-28), `bermuda/national/acts` (2026-10-28), `china/national/acts` (2026-10-28), `fiji/national/acts` (2026-10-28).
 

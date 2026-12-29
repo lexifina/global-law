@@ -7566,7 +7566,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -8370,7 +8370,7 @@
       "checked_on": "2026-11-06",
       "in_force_trailer": "In-force",
       "citation": {
-        "file": "([0-9a-z]+)/s-0*([0-9]+(\\.[0-9]+)*)\\.md",
+        "file": "(?:.+/)?([0-9a-z]+)/s-0*([0-9]+(\\.[0-9]+)*)\\.md",
         "cites": "([Ss]ections?|[Ss]ubsections?|ss?\\.) {n}([^0-9.]|\\.[^0-9]|$)"
       },
       "scope": {
@@ -10963,8 +10963,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 877,
           "by_status": {
@@ -10980,15 +10980,15 @@
             "source": "recht-nrw",
             "name": "RECHT.NRW (Ministry of the Interior of North Rhine-Westphalia)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
         "cites": "§ ?{n}([^0-9a-z]|$)"
       }
     },
@@ -18481,7 +18481,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -24820,8 +24820,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 242,
           "by_status": {
@@ -24837,15 +24837,15 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -24985,8 +24985,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 265,
           "by_status": {
@@ -25002,15 +25002,15 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25316,7 +25316,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 378,
@@ -25341,7 +25341,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25482,7 +25482,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 217,
@@ -25507,7 +25507,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25817,8 +25817,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 232,
           "by_status": {
@@ -25834,15 +25834,15 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25872,7 +25872,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 263,
@@ -25897,7 +25897,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -37402,7 +37402,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
