@@ -6,26 +6,18 @@
   "countries": 208,
   "awaiting_corpus_json": [
     "argentina/buenos-aires/baradero/acts",
-    "argentina/buenos-aires/campana/acts",
     "argentina/buenos-aires/chacabuco/acts",
     "argentina/buenos-aires/chivilcoy/acts",
     "argentina/buenos-aires/florentino-ameghino/acts",
     "argentina/buenos-aires/general-guido/acts",
-    "argentina/buenos-aires/general-lavalle/acts",
-    "argentina/buenos-aires/lanus/acts",
-    "argentina/buenos-aires/loberia/acts",
-    "argentina/buenos-aires/lujan/acts",
     "argentina/buenos-aires/mar-chiquita/acts",
-    "argentina/buenos-aires/patagones/acts",
     "argentina/buenos-aires/pellegrini/acts",
-    "argentina/buenos-aires/pilar/acts",
     "argentina/buenos-aires/pinamar/acts",
     "argentina/buenos-aires/quilmes/acts",
     "argentina/buenos-aires/saavedra/acts",
     "argentina/buenos-aires/saladillo/acts",
     "argentina/buenos-aires/san-vicente/acts",
     "argentina/buenos-aires/suipacha/acts",
-    "argentina/buenos-aires/tandil/acts",
     "argentina/buenos-aires/tres-lomas/acts",
     "brazil/amapa/municipal/acts",
     "brazil/espirito-santo/cachoeiro-de-itapemirim/acts",
@@ -34,7 +26,6 @@
     "brazil/parana/almirante-tamandare/acts",
     "brazil/pernambuco/caruaru/acts",
     "brazil/rio-de-janeiro/barra-mansa/acts",
-    "brazil/rio-de-janeiro/volta-redonda/acts",
     "brazil/rondonia/cacoal/acts",
     "ecuador/national/caselaw",
     "greece/national/acts",
@@ -423,7 +414,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -516,7 +507,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -579,7 +570,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -611,7 +602,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -838,7 +829,7 @@
       "code": "AR-B-CAMPANA",
       "iso_path": "ar-b-campana/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 208,
       "history_from": "2019-01-01",
       "history": "as-enacted",
@@ -853,7 +844,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/capitan-sarmiento/acts",
@@ -1033,7 +1029,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -1466,7 +1462,7 @@
       "code": "AR-B-GENERAL-LAVALLE",
       "iso_path": "ar-b-general-lavalle/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 196,
       "history_from": "2017-07-09",
       "history": "as-enacted",
@@ -1482,7 +1478,12 @@
         "record_to"
       ],
       "future_branch": "futuro",
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/general-paz/acts",
@@ -1605,7 +1606,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -1680,7 +1681,7 @@
       "code": "AR-B-LANUS",
       "iso_path": "ar-b-lanus/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 108,
       "history_from": "2024-09-25",
       "history": "in-force",
@@ -1695,7 +1696,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/las-flores/acts",
@@ -1768,7 +1774,7 @@
       "code": "AR-B-LOBERIA",
       "iso_path": "ar-b-loberia/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 962,
       "history_from": "2017-03-31",
       "history": "current-only",
@@ -1783,7 +1789,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/lobos/acts",
@@ -1826,7 +1837,7 @@
       "code": "AR-B-LUJAN",
       "iso_path": "ar-b-lujan/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 199,
       "history_from": "2020-09-18",
       "history": "in-force",
@@ -1841,7 +1852,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/magdalena/acts",
@@ -1959,7 +1975,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -2097,7 +2113,7 @@
       "code": "AR-B-PATAGONES",
       "iso_path": "ar-b-patagones/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 231,
       "history_from": "2024-11-08",
       "history": "as-enacted",
@@ -2112,7 +2128,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/pellegrini/acts",
@@ -2181,7 +2202,7 @@
       "code": "AR-B-PILAR",
       "iso_path": "ar-b-pilar/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 113,
       "history_from": "2017-11-03",
       "history": "in-force",
@@ -2196,7 +2217,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/pinamar/acts",
@@ -2402,7 +2428,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -2486,7 +2512,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -2518,7 +2544,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -2615,7 +2641,7 @@
       "code": "AR-B-TANDIL",
       "iso_path": "ar-b-tandil/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 251,
       "history_from": "2019-12-28",
       "history": "as-enacted",
@@ -2630,7 +2656,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/tapalque/acts",
@@ -2660,7 +2691,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -2692,7 +2723,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -2781,7 +2812,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -3660,7 +3691,7 @@
       "checked_on": "2026-11-05",
       "in_force_trailer": "In-force",
       "citation": {
-        "file": "((?:subordinate/)?[a-z0-9-]+)/s-0*([0-9]+[A-Z]*)\\.md",
+        "file": "(?:.+/)?((?:subordinate/)?[a-z0-9-]+)/s-0*([0-9]+[A-Z]*)\\.md",
         "cites": "(section|s\\.?) ?{n}([^0-9A-Za-z]|$)"
       },
       "scope": {
@@ -3722,7 +3753,7 @@
       "checked_on": "2026-10-29",
       "in_force_trailer": "In-force",
       "citation": {
-        "file": "([a-z0-9-]+)/s-0*([0-9]+[A-Z]*)\\.md",
+        "file": "(?:.+/)?([a-z0-9-]+)/s-0*([0-9]+[A-Z]*)\\.md",
         "cites": "(section|s\\.?) ?{n}([^0-9A-Za-z]|$)"
       },
       "scope": {
@@ -3966,11 +3997,11 @@
       "language": "de",
       "history": "in-force",
       "history_from": "1919-09-01",
-      "record_to": "2026-11-05",
-      "checked_on": "2026-11-10",
+      "record_to": "2026-12-01",
+      "checked_on": "2026-12-04",
       "in_force_trailer": "In-force",
       "citation": {
-        "file": "(par|art)-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?(par|art)-0*([0-9]+[a-z]?)\\.md",
         "cites": "(§|Art\\.) ?{n}([^0-9a-z]|$)"
       },
       "scope": {
@@ -3985,7 +4016,7 @@
       },
       "acts": 1429,
       "future_branch": "future",
-      "record_note": "checked against the RIS OGD data retrieved 2026-11-10",
+      "record_note": "checked against the RIS OGD data retrieved 2026-12-04",
       "iso_path": "at/burgenland/acts",
       "described_by": "corpus.json",
       "code": "AT-1",
@@ -7141,7 +7172,7 @@
       "code": "BR-RJ-VOLTA-REDONDA",
       "iso_path": "br-rj-volta-redonda/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 8,
       "history_from": "1990-04-05",
       "history": "in-force",
@@ -7156,7 +7187,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "pt",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "brazil/rio-grande-do-norte/acts",
@@ -7498,7 +7534,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -7716,7 +7752,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -10484,7 +10520,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-12-17",
         "totals": {
           "acts": 768,
@@ -10509,7 +10545,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
         "cites": "§ ?{n}([^0-9a-z]|$)"
       }
     },
@@ -10539,15 +10575,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 1123,
           "by_status": {
-            "current": 38,
+            "current": 18,
             "pending-change": 20,
             "stale": 0,
-            "unverified": 1065,
+            "unverified": 1085,
             "source-unavailable": 0
           }
         },
@@ -10556,15 +10592,15 @@
             "source": "bravors",
             "name": "BRAVORS (Brandenburg state government)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
         "cites": "§ ?{n}([^0-9a-z]|$)"
       }
     },
@@ -10983,13 +11019,13 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 792,
           "by_status": {
-            "current": 757,
-            "pending-change": 35,
+            "current": 717,
+            "pending-change": 75,
             "stale": 0,
             "unverified": 0,
             "source-unavailable": 0
@@ -11000,15 +11036,15 @@
             "source": "revosax",
             "name": "REVOSax (Saxon State Chancellery)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
         "cites": "§ ?{n}([^0-9a-z]|$)"
       }
     },
@@ -18258,7 +18294,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18320,7 +18356,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18351,7 +18387,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18476,7 +18512,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18569,7 +18605,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18601,7 +18637,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -24839,8 +24875,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 260,
           "by_status": {
@@ -24856,15 +24892,15 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -24894,8 +24930,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 143,
           "by_status": {
@@ -24911,15 +24947,15 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25004,7 +25040,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 200,
@@ -25029,7 +25065,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25060,7 +25096,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 198,
@@ -25085,7 +25121,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25115,7 +25151,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-12-03",
         "totals": {
           "acts": 152,
@@ -25140,7 +25176,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25170,8 +25206,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 196,
           "by_status": {
@@ -25187,15 +25223,15 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25225,7 +25261,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 161,
@@ -25250,7 +25286,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25390,7 +25426,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 184,
@@ -25415,7 +25451,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25501,8 +25537,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
-        "checked_against_official_source": "2026-12-21",
+        "as_of": "2026-12-23",
+        "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 139,
           "by_status": {
@@ -25518,15 +25554,15 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-21",
-            "last_successful_contact": "2026-12-21"
+            "last_successful_check": "2026-12-23",
+            "last_successful_contact": "2026-12-23"
           }
         ]
       },
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25667,7 +25703,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-12-03",
         "totals": {
           "acts": 179,
@@ -25692,7 +25728,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -26154,12 +26190,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 394,
@@ -26537,7 +26573,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 859,
@@ -26562,7 +26598,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "selection": "selected-acts"
@@ -26850,12 +26886,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 903,
@@ -26941,12 +26977,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 710,
@@ -27164,7 +27200,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 792,
@@ -27339,12 +27375,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 448,
@@ -28299,7 +28335,7 @@
       "language": "de",
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 731,
@@ -28324,7 +28360,7 @@
       "selection": "selected-acts",
       "kind": "legislation",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -28611,12 +28647,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 450,
@@ -28702,7 +28738,7 @@
       "kind": "legislation",
       "language": "it",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
       }
     },
@@ -28857,7 +28893,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 692,
@@ -29033,12 +29069,12 @@
       ],
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 618,
@@ -29516,7 +29552,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
