@@ -2799,6 +2799,86 @@ class MovedFolderPairs(unittest.TestCase):
             self.assertEqual(self.m.moved_to(corpus, 'kodeks-x'), 'code/kodeks-x')
 
 
+class FolderNames(unittest.TestCase):
+    """folder_names: a folder under every name it has had, so its history does not start at a layout move (issue #54).
+    Tables made up here, no corpus needed."""
+    MOVES = {'codigo-civil/art-1.md': 'codigos/codigo-civil/art-1.md', 'codigo-civil/libro-2/art-9.md': 'codigos/codigo-civil/libro-2/art-9.md',
+             'ley-1/art-1.md': 'leyes/ley-1/art-1.md',
+             'constitution/art-1.md': 'constitution/constitution/art-1.md', 'constitution/art-2.md': 'constitution/constitution/art-2.md'}
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT / 'tools'))
+        sys.dont_write_bytecode = True
+        import law
+        import mcp_server
+        cls.law, cls.m = law, mcp_server
+
+    def names(self, sub, corpus='paraguay/national/acts'):
+        from unittest import mock
+        pairs = self.law.folder_pairs(self.MOVES)
+        with mock.patch.object(self.m, 'run_law', lambda fn, c: self.MOVES if fn is self.law.moves else pairs), \
+                mock.patch.object(self.m, '_MOVED_FOLDERS', {}), \
+                mock.patch.object(self.law, '_earlier_names', lambda c, rel: {rel, *(o for o, n in self.MOVES.items() if n == rel)}):
+            return self.m.folder_names(corpus, sub)
+
+    def test_an_act_has_its_old_folder(self):
+        self.assertEqual(self.names('codigos/codigo-civil'), ['codigos/codigo-civil', 'codigo-civil'])
+        self.assertEqual(self.names('codigos/codigo-civil/libro-2'), ['codigos/codigo-civil/libro-2', 'codigo-civil/libro-2'])
+
+    def test_a_folder_of_a_kind_has_those_of_its_acts(self):
+        self.assertEqual(self.names('codigos'), ['codigos', 'codigo-civil'])
+
+    def test_a_file_has_its_old_path(self):
+        self.assertEqual(self.names('leyes/ley-1/art-1.md'), ['leyes/ley-1/art-1.md', 'ley-1/art-1.md'])
+
+    def test_a_folder_moved_inside_itself_has_its_files(self):
+        self.assertEqual(self.names('constitution/constitution'),
+                         ['constitution/constitution', 'constitution/art-1.md', 'constitution/art-2.md'])
+
+    def test_a_command_line_is_not_overrun(self):
+        self.assertTrue(self.m.fit_a_command(['a'] * 400))
+        self.assertFalse(self.m.fit_a_command(['a'] * 401))
+        self.assertFalse(self.m.fit_a_command(['a' * 100] * 300))
+
+    def test_what_never_moved_has_one_name(self):
+        for same in ('decretos/decreto-5', 'codigo-civil-viejo'):
+            self.assertEqual(self.names(same), [same])
+
+
+@unittest.skipUnless((ROOT / KG / '.git').exists(), 'Kyrgyzstan is not checked out (python tools/countries.py add kyrgyzstan)')
+class HistoryFollowsMovedFolders(unittest.TestCase):
+    """The history tools, asked for an act's folder by today's name or the one before the layout move, give the changes
+    from before the move (issue #54)."""
+    ACT = ScopeFollowsMovedFolders.ACT
+
+    @classmethod
+    def setUpClass(cls):
+        cls.s = Server(GLOBAL_LAW_JURISDICTIONS='kyrgyzstan')
+        cls.s.send('initialize', {'protocolVersion': '2025-06-18', 'capabilities': {}, 'clientInfo': {'name': 'test', 'version': '0'}})
+        cls.s.send('notifications/initialized', notify=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.s.close()
+
+    def both(self, tool, key, count, **args):
+        got = []
+        for folder in (f'{KG}/{self.ACT}', f'{KG}/code/{self.ACT}'):
+            r = self.s.call(tool, **{key: folder}, **args)
+            self.assertFalse(r.get('isError'), r)
+            got.append(count(r['structuredContent']))
+        self.assertTrue(got[0], tool)
+        self.assertEqual(got[0], got[1], tool)
+
+    def test_search_changes(self):
+        self.both('search_changes', 'jurisdiction', lambda d: [c['commit'] for c in d['changes']],
+                  query='налог', start='2022-01-01', end='2026-12-31')
+
+    def test_list_provisions_and_its_history(self):
+        self.both('list_provisions', 'path', lambda d: (d['count'], d['folder']['changes']) if d.get('folder') else None)
+
+
 class DescriptionExamplesResolve(unittest.TestCase):
     """Audit row 89: the tool descriptions, the instructions and the prompts are the only paths a model sees before it
     calls, so every example path or scope in them is a path of the tree now: a manifest corpus, a folder above one, or
@@ -4701,6 +4781,8 @@ class ChangedBetweenDates(unittest.TestCase):
             days = table[0]
             cwd = law.corpus_dir(path)
             folder = sorted(index)[len(index) // 2].split('/')[0]
+            if not m.fit_a_command(m.folder_names(path, folder)):  # (a kind that took in hundreds of folders)
+                folder = sorted(index)[len(index) // 2].rpartition('/')[0]
             third = len(days) // 3
             for a, b, inner in ((days[0], days[-1], None), (days[third], days[2 * third], None), (days[-2], days[-1], None),
                                 (days[1], days[1], None), (days[0], days[-1], folder), (days[third], days[-1], folder)):
@@ -4708,7 +4790,7 @@ class ChangedBetweenDates(unittest.TestCase):
                     got = m.changed_files(path, a, b, inner)
                     self.assertIsNotNone(got)
                     ta, tb = law.corpus_tree(a, path), law.corpus_tree(b, path)
-                    want = [] if ta == tb else law.git('diff', '--name-status', ta or law.EMPTY_TREE, tb, *(['--', inner] if inner else []), cwd=cwd).splitlines()
+                    want = [] if ta == tb else law.git('diff', '--name-status', ta or law.EMPTY_TREE, tb, *(['--', *m.folder_names(path, inner)] if inner else []), cwd=cwd).splitlines()
                     self.assertEqual(got, want)
                     compared += bool(want)
             self.assertIsNone(m.changed_files(path, '0001-01-01', days[-1], None))  # before its record: the trees say

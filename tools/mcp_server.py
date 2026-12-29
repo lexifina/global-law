@@ -986,7 +986,100 @@ def in_scope(path: str, scope: str) -> bool:
 
 def touching(cwd: Path, sub: str, *revs: str) -> set[str]:
     """Corpus commits that change a folder within the corpus."""
-    return set(law.git('log', '--format=%H', *revs, '--', sub, cwd=cwd).split()) if sub else set()
+    return set(folder_log(cwd, sub, *revs)) if sub else set()
+
+
+FOLDER_NAMES, FOLDER_CHARS = 400, 20000  # names of one folder a git command is given (Windows takes 32,767 characters)
+
+
+def fit_a_command(names: list[str]) -> bool:
+    return len(names) <= FOLDER_NAMES and sum(len(n) + 3 for n in names) <= FOLDER_CHARS
+
+
+def moved_folders(corpus: str) -> list[tuple[str, str]]:
+    """(new folder, old name) for each folder a layout move renamed, sorted: law._folder_moves read backwards. A folder
+    moved inside itself (nepal's constitution/ is constitution/constitution/) is no pair of folders there, as the old
+    one goes on holding others; its files are given one by one, each by its old name."""
+    moves = run_law(law._folder_moves, corpus)
+    if not moves and not run_law(law.moves, corpus):
+        return []
+    kept = _MOVED_FOLDERS.get(corpus)
+    if kept is None or kept[0] is not moves:
+        pairs = {(now, was) for was, now in moves.items()}
+        for was, now in run_law(law.moves, corpus).items():
+            a, b = was.rpartition('/')[0], now.rpartition('/')[0]
+            if a and b.startswith(a + '/'):
+                pairs.add((b, was))
+        kept = _MOVED_FOLDERS[corpus] = (moves, sorted(pairs))
+    return kept[1]
+
+
+_MOVED_FOLDERS: dict[str, tuple] = {}  # corpus -> (the table read, its pairs)
+
+
+def folder_names(corpus: str, sub: str) -> list[str]:
+    """A folder (or file) within a corpus under every name it has had: its own first, then, for what a layout move
+    brought into it, the folder or file each part came from (law._folder_moves and law.moves, read backwards). A
+    history asked for today's name alone starts at the move: "No law took effect" for Paraguay's Civil Code, which 19
+    laws have changed (issue #54). None of the others is inside another."""
+    sub = sub.strip('/')
+    if not sub or '/caselaw' in corpus:
+        return [sub]
+    if sub.endswith('.md'):
+        return [sub, *sorted(law._earlier_names(corpus, sub) - {sub})]
+    pairs = moved_folders(corpus)
+    old = set()
+    i = bisect.bisect_left(pairs, (sub,))
+    while i < len(pairs) and pairs[i][0] == sub:
+        old.add(pairs[i][1])
+        i += 1
+    i = bisect.bisect_left(pairs, (sub + '/',))
+    while i < len(pairs) and pairs[i][0].startswith(sub + '/'):
+        old.add(pairs[i][1])
+        i += 1
+    for k in [j for j, ch in enumerate(sub) if ch == '/']:  # a folder above it that moved whole
+        i = bisect.bisect_left(pairs, (sub[:k],))
+        while i < len(pairs) and pairs[i][0] == sub[:k]:
+            if not pairs[i][1].endswith('.md'):
+                old.add(pairs[i][1] + sub[k:])
+            i += 1
+    out = [sub]
+    for name in sorted(old, key=lambda n: (n.count('/'), n)):
+        parts = name.split('/')
+        if name != sub and not any('/'.join(parts[:i]) in old or '/'.join(parts[:i]) == sub for i in range(1, len(parts))):
+            out.append(name)
+    return out
+
+
+def folder_log(cwd: Path, sub: str, *args: str) -> list[str]:
+    """The commits `git log <args> -- <sub>` lists, each once, for a folder of a corpus under every name it has had."""
+    corpus = Path(cwd).relative_to(ROOT).as_posix()
+    names = folder_names(corpus, sub)
+    if fit_a_command(names):
+        return law.git('log', '--format=%H', *args, '--', *names, cwd=cwd).split()
+    # A folder of kinds or years (lege/) holds what were thousands of folders: more than a command line takes.
+    ix = law._index(corpus)
+    commit_of = law._row_commit(ix['rows'])
+    inside = {commit_of(o) for o in _orders_under(corpus, ix, names)}
+    return [sha for sha in law.git('log', '--format=%H', *args, cwd=cwd).split() if sha in inside]
+
+
+def _orders_under(corpus: str, ix: dict, names: list[str]) -> set[int]:
+    """The places in the history (rows of the corpus index) of the commits that changed a file under these folders."""
+    files, out = _folder_files(corpus, ix), set()
+    for name in names:
+        out.update(o for o, *_ in ix['files'].get(name, []))
+        i = bisect.bisect_left(files, name + '/')
+        while i < len(files) and files[i].startswith(name + '/'):
+            out.update(o for o, *_ in ix['files'][files[i]])
+            i += 1
+    return out
+
+
+def names_before_move(corpus: str, sha: str, inner: str) -> list[str]:
+    """The earlier names of a folder under which a corpus still holds files as in force on a past date: provisions
+    repealed before the layout move. The move renamed the files there were, so these keep their old folder."""
+    return [n for n in folder_names(corpus, inner)[1:] if not n.endswith('.md') and names_under(corpus, sha, n)] if inner else []
 
 
 def checked_out(corpora: list[dict], missing: list[str]) -> list[tuple[dict, Path]]:
@@ -1915,6 +2008,16 @@ def path_arg(value) -> str:
     # its new place.
     if '/caselaw/' not in path:
         now = moved_to(corpus, rel)
+        # A provision repealed before the move was no file to move: the record holds it under its old name alone,
+        # whichever of the two it is asked by.
+        if rel.endswith('.md') and '/' in rel:
+            held = run_law(law._index, corpus)['files']
+            if (now or rel) not in held:
+                folder, _, name = rel.rpartition('/')
+                was = rel if now and rel in held else next(
+                    (f'{f}/{name}' for f in folder_names(corpus, folder) if f'{f}/{name}' in held), None)
+                if was:
+                    return f'{corpus}/{was}'
         if now:
             return f'{corpus}/{now}'
     if '/caselaw/decisions/' in path:  # a decision moved to another corpus (decision-relations.tsv) is read at its new place
@@ -6181,6 +6284,7 @@ def t_read_law(args: dict) -> tuple[str, dict]:
         inner = path[len(corpus) + 1:] if corpus else ''
         sha = law.pinned(law.root_on(date, law.timeline()), corpus) if corpus else None
         names = provisions(corpus, sha, inner) if sha and inner else []
+        names = [*names, *(n for f in (names_before_move(corpus, sha, inner) if sha else []) for n in provisions(corpus, sha, f))]
         if not names:
             raise UserError(f'{path} is not a provision file (they end in .md), nor a folder inside a corpus that holds '
                             f'any on {date}; list_provisions shows what a folder holds.')
@@ -6956,6 +7060,9 @@ def t_search_law(args: dict) -> tuple[str, dict]:
             except SystemExit as e:  # a checkout broken since it was served (issue #7): named, and the rest searched
                 left_out.append(str(e.code))
     pins = [(c, sha) for c, sha in pins if sha]
+    # On a past date a folder is searched under its names from before a layout move too: what was repealed by then.
+    before = {c: names_before_move(c, sha, scoped(c, scope)) for c, sha in pins
+              if scope and scoped(c, scope) and not today and not sha.startswith('@') and '/caselaw' not in c}
     if not pins:
         return f'Nothing is in the record on {date}.' + ''.join(f'\nLeft out: {n}' for n in left_out) + caselaw_note(caselaw), \
             {'results': [], 'left_out': left_out, **caselaw_fields(caselaw)}
@@ -6983,6 +7090,9 @@ def t_search_law(args: dict) -> tuple[str, dict]:
         inner = scoped(corpus, scope) if scope else ''
         if not inner:
             return ['*.md']
+        return [spec for f in (inner, *before.get(corpus, [])) for spec in folder_specs(f)]
+
+    def folder_specs(inner):
         if inner.endswith('.md'):
             return [f':(literal){inner}']
         # The folder itself, or a file the scope names without .md: never its siblings that share the prefix
@@ -7002,7 +7112,10 @@ def t_search_law(args: dict) -> tuple[str, dict]:
             # (Germany's 6.1 million files, issue #37).
             # Read part by part, the largest folders last, and what was read by the time is the answer (grep_law).
             inner = (scoped(corpus, scope) or '') if scope else ''
-            return corpus, sha, grep_law(corpus, sha, [*flags, '-e', pattern], grep_parts(corpus, inner, within(corpus)),
+            parts = grep_parts(corpus, inner, within(corpus))
+            if before.get(corpus) and parts[0][1] != within(corpus):  # (read folder by folder: these are one more part)
+                parts = [*parts, (before[corpus][0], [spec for f in before[corpus] for spec in folder_specs(f)], False)]
+            return corpus, sha, grep_law(corpus, sha, [*flags, '-e', pattern], parts,
                                          min(GIT_TIMEOUT, SCAN_ALONE_SECONDS if alone else SCAN_SECONDS),
                                          GREP_THREADS if alone else 1, partly, offset + limit + 1 if alone else None)
         _call.deadline = deadline
@@ -7097,7 +7210,9 @@ def t_search_law(args: dict) -> tuple[str, dict]:
             rel, _, rest = line.removeprefix(sha + ':').partition(':')
             if rel != last:  # git prints a file's lines together: each file is judged once
                 last, path = rel, f'{corpus}/{rel}'
-                keep = not (NOT_LAW.search(path) or (scope and not in_scope(path, scope)) or not path.endswith('.md')
+                keep = not (NOT_LAW.search(path) or (scope and not in_scope(path, scope)
+                                                     and not any(in_scope(rel, f) for f in before.get(corpus, [])))
+                            or not path.endswith('.md')
                             or path.count('/') < 3)  # files at the top of a corpus or of the tree are documentation
                 if keep and ask:
                     try:
@@ -7711,6 +7826,9 @@ def t_list_provisions(args: dict) -> tuple[str, dict]:
     if sha is None:
         return f'{corpus} has nothing in force on {date}.', {'provisions': []}
     inner = prefix[len(corpus):].strip('/')
+    if inner and '/caselaw' not in corpus and not scope_holds(prefix):  # a folder from before a layout move
+        inner = moved_to(corpus, inner) or inner
+        prefix = f'{corpus}/{inner}'
     limit = num(args, 'max_results', 200, 2000)
     items, base, partial = provisions(corpus, sha, inner), inner, False
     if not items and inner:
@@ -7730,6 +7848,10 @@ def t_list_provisions(args: dict) -> tuple[str, dict]:
                      key=lambda f: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', f)])
     offset = offset_arg(args)
     by_folder = bool(folders and (args.get('by_folder') or partial or len(items) > limit) and args.get('by_folder') is not False)
+    # Repealed before a layout move, so in the record under the folder's old name: listed with the rest.
+    gone = [n for f in names_before_move(corpus, sha, inner) for n in provisions(corpus, sha, f)] if not partial else []
+    if gone and not by_folder:
+        items = [*items, *gone]
     total = len(folders) if by_folder else len(items)
     if offset and total and offset >= total:  # one step past the last part: an empty last part, not a refusal
         what = 'folders' if by_folder else 'provision files'
@@ -7742,6 +7864,10 @@ def t_list_provisions(args: dict) -> tuple[str, dict]:
         text, data = list_folders(corpus, sha, base, items, folders, date, prefix, limit, offset, whole)
         place = page_of(len(folders), len(data['folders']), offset)
         more = more_note(place, 'folders')
+        if gone:
+            text += (f'\n{len(gone)} more file(s) in force on {date} were repealed before the corpus moved its folders, and keep '
+                     f'their old names, for example {corpus}/{gone[0]}.')
+            data = {**data, 'under_old_names': [f'{corpus}/{n}' for n in gone[:200]]}
         return text + (f'\n{more}' if more else ''), {
             **data, 'page': place, 'note': 'A "first version in the record" is where the record starts for it, not the day it was made.'}
     past_end(offset, len(items))
@@ -8027,7 +8153,17 @@ def _folder_commits(corpus: str, inner: str) -> list[str]:
                 i += 1
             commit_of = law._row_commit(rows)
             return [commit_of(o) for o in sorted(orders, reverse=True) if o < main]  # each commit once, newest first
-    return law.git('log', '--format=%H', law.reachable_tip(corpus), '--', inner, cwd=law.corpus_dir(corpus)).split()
+        names = folder_names(corpus, inner)
+        if len(names) > 1:  # moved by a layout commit: one git log for each of a list's folders was 26 s for 21
+            try:
+                ix = law._index(corpus)
+                if not ix.get('focused') and ix.get('files'):
+                    main = len(ix['rows']) - (ix['future']['commits'] if ix.get('future') else 0)
+                    commit_of = law._row_commit(ix['rows'])
+                    return [commit_of(o) for o in sorted(_orders_under(corpus, ix, names), reverse=True) if o < main]
+            except (SystemExit, OSError, KeyError):
+                pass  # git answers
+    return folder_log(law.corpus_dir(corpus), inner, law.reachable_tip(corpus))
 
 
 def _folder_map_file(corpus: str) -> Path:
@@ -8609,6 +8745,8 @@ def t_search_changes(args: dict) -> tuple[str, dict]:
     # as many as the page asked could need. The corpora it does not answer for are read as before.
     paged, texts, more_total = {}, {}, 0
     pages = getattr(commit_index, 'pages', None)
+    # A folder that has had other names is not asked of the index, which knows a commit by the names it touched.
+    renamed = {c['path'] for c, _ in laws if scoped(c['path'], scope) and len(folder_names(c['path'], scoped(c['path'], scope))) > 1}
     skip = args.get('offset') or 0
     most = skip + limit if isinstance(skip, int) and not isinstance(skip, bool) and skip >= 0 else None
     if callable(pages) and laws and most is not None and most <= 2000:
@@ -8616,7 +8754,7 @@ def t_search_changes(args: dict) -> tuple[str, dict]:
             wanted = []
             for c, cwd in laws:
                 at = corpus_head(c['path'])
-                if at and re.fullmatch(r'[0-9a-f]{40,64}', at):
+                if at and re.fullmatch(r'[0-9a-f]{40,64}', at) and c['path'] not in renamed:
                     wanted.append((c['path'], at, scoped(c['path'], scope) or None))
             got = pages(wanted, query, start, end, most) if wanted else None
             if isinstance(got, dict):
@@ -8640,13 +8778,13 @@ def t_search_changes(args: dict) -> tuple[str, dict]:
         if c['path'] in paged:
             return [(e, corpus, sha, cwd) for e, corpus, sha in paged[c['path']] if courts_too or e.kind != 'court']
         sub = scoped(c['path'], scope)
-        named = indexed_message_hits(c['path'], cwd, query, sub)
+        named = indexed_message_hits(c['path'], cwd, query, sub) if c['path'] not in renamed else None
         if named is not None:
             noted, read_at[c['path']] = named
         else:
             # (within a folder git walks the commits that touch it, by its index of changed paths: left to the one log)
-            noted = (law.git('log', '--format=%H', '-i', '--fixed-strings', f'--grep={query}', '--', sub, cwd=cwd) if sub else
-                     split_log(c['path'], cwd, ['--format=%H', '-i', '--fixed-strings', f'--grep={query}'])).split()
+            noted = (folder_log(cwd, sub, '-i', '--fixed-strings', f'--grep={query}') if sub else
+                     split_log(c['path'], cwd, ['--format=%H', '-i', '--fixed-strings', f'--grep={query}']).split())
         got = []
         for sha in noted:
             e = by_commit.get((c['path'], sha))
@@ -9008,13 +9146,11 @@ def caselaw_phrase(c: dict, cwd: Path, pattern: str, sub: str | None, by_commit:
 def former_folders(corpus: str, sub: str) -> list[str]:
     """The earlier names of a folder whose files the corpus moved (law.moves): romania-law's lege/1990/31 was
     legea-31-1990 before November 2026."""
-    out = []
-    for old, new in law.moves(corpus).items():
-        if new.startswith(sub + '/'):
-            rest = new[len(sub):]
-            if old.endswith(rest) and old[:-len(rest)] not in out and old[:-len(rest)] != sub:
-                out.append(old[:-len(rest)])
-    return out
+    names = folder_names(corpus, sub)[1:]
+    folders = [n for n in names if not n.endswith('.md')]
+    # A folder moved inside itself: the old one, whose other files are not told apart from its own.
+    folders += sorted({n.rpartition('/')[0] for n in names if n.endswith('.md')} - set(folders))
+    return folders if fit_a_command([f'{f}/*.md' for f in folders]) else []  # (more than a command line holds: a folder of kinds or years)
 
 
 GREP_BLOBS = 200  # file versions one git grep is given, by blob id
@@ -13218,8 +13354,8 @@ def changed_files(corpus: str, a: str, b: str, inner: str | None) -> list[str] |
             return None
         touched = {path for d in days[i:j] for path in by_day[d]}
         if inner:
-            inner = inner.rstrip('/')
-            touched = {path for path in touched if path == inner or path.startswith(inner + '/')}
+            names = set(folder_names(corpus, inner))
+            touched = {path for path in touched if path in names or any(path[:i] in names for i, ch in enumerate(path) if ch == '/')}
         if len(touched) > CHANGED_MOST:
             return None
         index, _ = law.file_index(corpus)
@@ -13276,7 +13412,12 @@ def t_changes_between(args: dict) -> tuple[str, dict]:
             pa, pb = law.pinned(ra, c['path']), law.pinned(rb, c['path'])
             if pa == pb:
                 continue
-            names = law.git('diff', '--name-status', pa or law.EMPTY_TREE, pb, *(['--', sub] if sub else []), cwd=law.corpus_dir(c['path'])).splitlines()
+            within = folder_names(c['path'], sub) if sub else []
+            names = law.git('diff', '--name-status', pa or law.EMPTY_TREE, pb, *(['--', *within] if within and fit_a_command(within) else []),
+                            cwd=law.corpus_dir(c['path'])).splitlines()
+            if within and not fit_a_command(within):
+                held = set(within)
+                names = [l for l in names if any(p in held or any(p[:i] in held for i, ch in enumerate(p) if ch == '/') for p in l.split('\t')[1:])]
         elif not names:
             continue
         cwd = law.corpus_dir(c['path'])
