@@ -3,7 +3,7 @@
   "scheme": "country (its English name; the ISO 3166-1 code is `code`) / level (federal, national, or an ISO 3166-2 subdivision) / corpus",
   "date_rule": "Each corpus is read from its own history at the commit the tree pins: the In-force trailer of each commit is authoritative (git cannot store dates before 1970). Root commits up to 2 November 2026 are in in-force order; since then each one moves pins forward.",
   "future_rule": "Most corpora keep laws not yet in force on a future branch; a few keep them on main, dated ahead, and the tools show them only from that date.",
-  "countries": 206,
+  "countries": 208,
   "awaiting_corpus_json": [
     "argentina/buenos-aires/baradero/acts",
     "argentina/buenos-aires/campana/acts",
@@ -652,7 +652,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -7390,7 +7390,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -18201,7 +18201,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -25531,7 +25531,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "checked_against_official_source": "2026-12-04",
         "totals": {
           "acts": 184,
@@ -25556,7 +25556,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -39234,8 +39234,6 @@
   "countries_rule": "countries counts the country folders with at least one corpus that holds law text; countries_listed counts every country folder, countries_catalogue_only names those whose corpora hold catalogue entries only, countries_without_corpus those with no corpus yet (only SOURCES.md).",
   "countries_listed": 212,
   "countries_catalogue_only": [
-    "costa-rica",
-    "isle-of-man",
     "laos",
     "north-korea",
     "samoa",
