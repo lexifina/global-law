@@ -13,11 +13,9 @@
     "argentina/buenos-aires/general-guido/acts",
     "argentina/buenos-aires/general-lavalle/acts",
     "argentina/buenos-aires/lanus/acts",
-    "argentina/buenos-aires/lincoln/acts",
     "argentina/buenos-aires/loberia/acts",
     "argentina/buenos-aires/lujan/acts",
     "argentina/buenos-aires/mar-chiquita/acts",
-    "argentina/buenos-aires/mar-del-plata/acts",
     "argentina/buenos-aires/patagones/acts",
     "argentina/buenos-aires/pellegrini/acts",
     "argentina/buenos-aires/pilar/acts",
@@ -30,16 +28,12 @@
     "argentina/buenos-aires/tandil/acts",
     "argentina/buenos-aires/tres-lomas/acts",
     "argentina/entre-rios/acts",
-    "argentina/formosa/acts",
-    "australia/new-south-wales/acts",
     "brazil/amapa/municipal/acts",
-    "brazil/bahia/vitoria-da-conquista/acts",
     "brazil/espirito-santo/cachoeiro-de-itapemirim/acts",
     "brazil/goias/formosa/acts",
     "brazil/national/acts",
     "brazil/parana/almirante-tamandare/acts",
     "brazil/pernambuco/caruaru/acts",
-    "brazil/pernambuco/sao-lourenco-da-mata/acts",
     "brazil/rio-de-janeiro/barra-mansa/acts",
     "brazil/rio-de-janeiro/volta-redonda/acts",
     "brazil/rondonia/cacoal/acts",
@@ -49,8 +43,6 @@
     "hungary/national/acts",
     "india/national/acts",
     "romania/national/acts",
-    "sri-lanka/northern/acts",
-    "sri-lanka/uva/acts",
     "united-arab-emirates/abu-dhabi/acts",
     "uzbekistan/national/acts"
   ],
@@ -953,7 +945,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -1520,7 +1512,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -1551,7 +1543,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -1746,7 +1738,7 @@
       "code": "AR-B-LINCOLN",
       "iso_path": "ar-b-lincoln/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 1,
       "history_from": "2017-01-11",
       "history": "as-enacted",
@@ -1761,7 +1753,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/loberia/acts",
@@ -1913,7 +1910,7 @@
       "code": "AR-B-MAR-DEL-PLATA",
       "iso_path": "ar-b-mar-del-plata/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 323,
       "history_from": "2019-06-02",
       "history": "as-enacted",
@@ -1928,7 +1925,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/buenos-aires/mercedes/acts",
@@ -2051,7 +2053,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -2974,7 +2976,7 @@
       "code": "AR-P",
       "iso_path": "ar-p/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 2,
       "history_from": "2025-09-08",
       "history": "current-only",
@@ -2989,7 +2991,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "es",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "argentina/jujuy/acts",
@@ -3257,7 +3264,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -3288,7 +3295,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -3549,7 +3556,7 @@
       "code": "AU-NSW",
       "iso_path": "au-nsw/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 668,
       "history_from": "1881-12-16",
       "history": "in-force",
@@ -3564,7 +3571,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "en",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+      }
     },
     {
       "path": "australia/northern-territory/acts",
@@ -5336,7 +5348,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -5380,7 +5392,7 @@
       "code": "BR-BA-VITORIA-DA-CONQUISTA",
       "iso_path": "br-ba-vitoria-da-conquista/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 28,
       "history_from": "2022-08-29",
       "history": "as-enacted",
@@ -5395,7 +5407,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "pt",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "brazil/ceara/acts",
@@ -5744,7 +5761,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -6483,7 +6500,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -6514,7 +6531,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -6633,7 +6650,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -6889,7 +6906,7 @@
       "code": "BR-PE-SAO-LOURENCO-DA-MATA",
       "iso_path": "br-pe-sao-lourenco-da-mata/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 14,
       "history_from": "2008-10-02",
       "history": "in-force",
@@ -6904,7 +6921,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "pt",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+      }
     },
     {
       "path": "brazil/rio-de-janeiro/acts",
@@ -7009,7 +7031,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -8292,7 +8314,7 @@
       "kind": "legislation",
       "language": "en",
       "citation": {
-        "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
         "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -11735,7 +11757,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -11859,7 +11881,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -11889,7 +11911,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -11980,7 +12002,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12071,7 +12093,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12195,7 +12217,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12226,7 +12248,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12256,7 +12278,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -12377,7 +12399,7 @@
       "kind": "legislation",
       "language": "id",
       "citation": {
-        "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
         "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -14495,7 +14517,7 @@
       "kind": "legislation",
       "language": "en",
       "citation": {
-        "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
         "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -15535,7 +15557,7 @@
       "kind": "legislation",
       "language": "es",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -17274,7 +17296,7 @@
       "kind": "legislation",
       "language": "en",
       "citation": {
-        "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
         "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
       }
     },
@@ -25921,7 +25943,7 @@
       "code": "LK-4",
       "iso_path": "lk-4/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 12,
       "history_from": "2014-11-27",
       "history": "as-enacted",
@@ -25936,7 +25958,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "en",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+      }
     },
     {
       "path": "sri-lanka/uva/acts",
@@ -25947,7 +25974,7 @@
       "code": "LK-8",
       "iso_path": "lk-8/acts",
       "in_force_trailer": "In-force",
-      "described_by": "data/repo.json",
+      "described_by": "corpus.json",
       "acts": 27,
       "history_from": "2010-12-02",
       "history": "as-enacted",
@@ -25962,7 +25989,12 @@
         "history_from",
         "record_to"
       ],
-      "kind": "legislation"
+      "kind": "legislation",
+      "language": "en",
+      "citation": {
+        "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+        "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+      }
     },
     {
       "path": "sudan/national/acts",
@@ -26263,7 +26295,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 32,
@@ -26288,7 +26320,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
@@ -27450,7 +27482,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-26",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 29,
@@ -27475,7 +27507,7 @@
       "kind": "legislation",
       "language": "de",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+        "file": "(?:.+/)?([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
         "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
       }
     },
