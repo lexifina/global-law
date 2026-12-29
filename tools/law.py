@@ -4922,14 +4922,20 @@ def in_force_of(t: dict, trailer: str) -> str | None:
     return v if v and ISO_DAY.match(v) else None
 
 
-def _index_version() -> str:
+# Corpora whose layout commit moved files of identical text that git pairs with another act's: an index made before
+# 29 December 2026 keeps that pairing, and a new pin only extends it. Theirs are rebuilt, the others kept.
+REPAIRED_INDEXES = {'albania/national/acts', 'mongolia/national/acts'}
+
+
+def _index_version(corpus: str = '') -> str:
     """INDEX_VERSION and a fingerprint of the tables a commit's kind is read with: the index keeps each commit's kind,
     so an index built before a Kind word was added kept calling it unknown (Romania's "referendum" note, 3 November
     2026, long after the word was known). A change to the tables now rebuilds the index by itself."""
     import hashlib
     tables = repr([sorted(t) for t in (_LAW_KINDS, _START_KINDS, _UNCREDITED_KINDS, _COURT_KINDS, _END_KINDS)]
                   + [list(t) for t in (_START_WORDS, _UNCREDITED_WORDS, _CORRECTION_WORDS, _LAW_WORDS)] + [MAINTAINER])
-    return f'{INDEX_VERSION}-{hashlib.sha256(tables.encode("utf-8")).hexdigest()[:12]}'
+    return f'{INDEX_VERSION}-{hashlib.sha256(tables.encode("utf-8")).hexdigest()[:12]}' + (
+        '-paired' if corpus in REPAIRED_INDEXES else '')
 
 
 def _derive(info: dict, commit: str, author: str, when: str, subject: str, block: str) -> tuple[tuple, str | None]:
@@ -5027,22 +5033,28 @@ def _redate(data: dict, rows: list, block: str) -> None:
             data.setdefault('retroactive', set()).add(r[0])
 
 
-def _rename_repair(changes: str, folders: dict[str, str] | None = None) -> dict[str, str]:
+def _rename_repair(changes: str, folders: dict[str, str] | None = None) -> dict[str, str | None]:
     """old -> new for the exact renames of a documentation commit that moves folders, re-paired by folder. git pairs
     files of identical text arbitrarily (two acts' identical closing article: argentina-general-villegas-city-law's
     ordenanza-00-2025/art-036.md was paired with ordenanza-6507-2024's new path), which would give one act the
     other's history. Each old folder moves to one new folder, learnt from its files whose text is unique in the commit,
     or else as the commit's own map says (`folders`, _layout_map: austria-burgenland-law's rpeg had one file left, an
     empty titel.md as every act has); within a group of identical files each old path then takes the same file name under its folder's new place, and a
-    file left over takes the new path left over. {} when every pair already agrees."""
+    file left over takes the new path left over. A file of that text the commit deletes counts too: albania-law withdrew
+    ligji-113-2015 as it moved its folders, git paired its closing article with ligj/2016/32's, and that act's own
+    seemed deleted; here the own file takes the path, and the withdrawn act's maps to None (deleted). {} when every pair
+    already agrees."""
     pairs = []
+    deleted = []
     for line in changes.splitlines():
         if line.startswith(':') and '\t' in line:
             meta, *ps = line.split('\t')
             m = meta.split()
             if m[4].startswith('R') and len(ps) == 2:
                 pairs.append((_unquote(ps[0]), _unquote(ps[1]), m[3]))
-    if len(pairs) < 2:
+            elif m[4] == 'D':
+                deleted.append((_unquote(ps[0]), m[2]))
+    if len(pairs) + len(deleted) < 2:
         return {}
     from collections import Counter, defaultdict
 
@@ -5056,20 +5068,23 @@ def _rename_repair(changes: str, folders: dict[str, str] | None = None) -> dict[
     by_blob = defaultdict(list)
     for p in pairs:
         by_blob[p[2]].append(p)
+    gone = defaultdict(list)
+    for old, blob in deleted:
+        if blob in by_blob:
+            gone[blob].append(old)
     votes: dict[str, Counter] = defaultdict(Counter)
     for old, new, blob in pairs:
-        if len(by_blob[blob]) == 1:  # text found once: git had only one way to pair it
+        if len(by_blob[blob]) == 1 and blob not in gone:  # text found once: git had only one way to pair it
             of, nf, _ = split(old, new)
             votes[of][nf] += 1
     target = {**(folders or {}), **{of: c.most_common(1)[0][0] for of, c in votes.items()}}
-    out: dict[str, str] = {}
+    out: dict[str, str | None] = {}
     for blob, group in by_blob.items():
-        if len(group) < 2:
+        if len(group) + len(gone.get(blob, ())) < 2:
             continue
         news = {new for _, new, _ in group}
         left, given = [], {}
-        for old, new, _ in group:
-            of, _, tail = split(old, new)
+        for old, new in [(o, n) for o, n, _ in group] + [(o, None) for o in gone.get(blob, ())]:
             parts = old.split('/')
             # the old folder: the longest prefix of the old path that has a known target
             want = None
@@ -5080,7 +5095,7 @@ def _rename_repair(changes: str, folders: dict[str, str] | None = None) -> dict[
                     break
             if want in news and want not in given.values():
                 given[old] = want
-            else:
+            elif new is not None:  # (a deleted file without a place of its own is deleted)
                 left.append((old, new))
         rest = [n for n in sorted(news) if n not in given.values()]
         if len(left) == 1 and len(rest) == 1:
@@ -5090,9 +5105,12 @@ def _rename_repair(changes: str, folders: dict[str, str] | None = None) -> dict[
                 if new in rest:
                     given[old] = new
                     rest.remove(new)
+                else:  # its path is another act's own
+                    given[old] = None
         for old, new, _ in group:
-            if old in given and given[old] != new:
+            if given[old] != new:
                 out[old] = given[old]
+        out.update((old, given[old]) for old in gone.get(blob, ()) if old in given)
     return out
 
 
@@ -5190,6 +5208,10 @@ def _extend(corpus: str, cwd: Path, data: dict, revs: str, skip: frozenset = fro
             if f[4].startswith('R') and len(paths) == 2:
                 old, new = _unquote(paths[0]), _unquote(paths[1])
                 new = repair.get(old, new)
+                if new is None:  # not moved but deleted: its text stood in for another act's
+                    put_back[old] = files.pop(old, [])
+                    data['withdrawn'][old] = commit
+                    continue
                 if row[4] == 'documentation':
                     # A file moved unchanged by a documentation commit (a corpus renaming its folders) keeps its
                     # history: the new path takes the old one's versions, which are read by blob, not by path.
@@ -5200,6 +5222,10 @@ def _extend(corpus: str, cwd: Path, data: dict, revs: str, skip: frozenset = fro
                 files.setdefault(new, []).append((order, f[3], f[1]))  # f[1]: the new side's mode (f[2] is a blob id)
                 continue
             path = _unquote(paths[0])
+            if f[4] == 'D' and repair.get(path):  # deleted for git, which gave its new path to another act's file
+                files[repair[path]] = files.get(repair[path], []) + files.pop(path, [])
+                data['moves'][path] = repair[path]
+                continue
             if data['moves'] and path in data['moves'] and row[4] != 'documentation':
                 # A law commit read after a documentation commit moved its path (a future branch that forked before
                 # a layout move, read over the moved main: japan-law's mishiko): its version is the moved file's.
@@ -5287,7 +5313,7 @@ def _main_index(corpus: str) -> dict:
     changed = False
     try:
         data = _load_index(source, whole=source != path)  # (an index of an earlier pin is read to be extended)
-        if data.get('v') != _index_version():
+        if data.get('v') != _index_version(corpus):
             data = None
         elif data['pin'] != sha and isinstance(data['rows'], _Rows):
             data['files'].close()
@@ -5297,7 +5323,7 @@ def _main_index(corpus: str) -> dict:
         try:  # an index kept in one piece (until 4 November 2026): read once, and kept in pieces from now on
             with open(path.with_suffix('.pickle'), 'rb') as f:
                 data = _unpickle(f.read())
-            changed = data.get('v') == _index_version() or None
+            changed = data.get('v') == _index_version(corpus) or None
             data = data if changed else None
         except Exception:
             data = None
@@ -5320,7 +5346,7 @@ def _main_index(corpus: str) -> dict:
     if data is None:
         # moves: old path -> new, one step each (moves()); withdrawn: path -> the commit that removed it; restates:
         # correction -> the commit it restates; pos: commit -> its row.
-        data = {'v': _index_version(), 'pin': sha, 'rows': [], 'files': {}, 'unknown': set(), 'moves': {}, 'withdrawn': {},
+        data = {'v': _index_version(corpus), 'pin': sha, 'rows': [], 'files': {}, 'unknown': set(), 'moves': {}, 'withdrawn': {},
                 'restates': {}, 'pos': {}, 'retroactive': set()}
         _extend(corpus, cwd, data, sha)
         changed = True
@@ -5438,7 +5464,7 @@ def _focused_index(corpus: str, cwd: Path, sha: str) -> dict | None:
         return None
     # 'at' keys every cache built from this index (_at), so nothing derived from a few files is later taken for the
     # whole corpus by a long-running reader (the assistant server).
-    data = {'v': _index_version(), 'pin': sha, 'rows': [], 'files': {}, 'unknown': set(), 'moves': {}, 'withdrawn': {},
+    data = {'v': _index_version(corpus), 'pin': sha, 'rows': [], 'files': {}, 'unknown': set(), 'moves': {}, 'withdrawn': {},
             'restates': {}, 'pos': {}, 'retroactive': set(), 'focused': rels,
             'at': f'{sha}~focus:{"|".join(rels)}'}
     _extend(corpus, cwd, data, sha, paths=rels)

@@ -2907,11 +2907,24 @@ class AnswersAcrossALayoutMove(unittest.TestCase):
     def tearDownClass(cls):
         cls.t.close()
 
-    def calls(self, *calls) -> list[dict]:
-        done = subprocess.run([sys.executable, '-X', 'utf8', '-c', self.CALL], cwd=self.t.root, input=json.dumps(calls),
+    def calls(self, *calls, call=None) -> list[dict]:
+        done = subprocess.run([sys.executable, '-X', 'utf8', '-c', call or self.CALL], cwd=self.t.root, input=json.dumps(calls),
                               capture_output=True, encoding='utf-8', timeout=300)
         self.assertEqual(done.returncode, 0, done.stderr)
         return json.loads(done.stdout)
+
+    def test_a_long_history_read_by_the_index_answers_as_git_does(self):
+        """Past LONG_HISTORY commits the index names the commits of a folder, not git log (Chile: minutes for one law)."""
+        asked = [(tool, {**args, 'jurisdiction': f'mv/national/acts/{f}'}) for f in ('act/1', 'act-1', 'act/2', 'act-2') for tool, args in (
+            ('laws_between', {'start': '1900-01-01', 'end': '2030-01-01'}), ('search_changes', {'query': 'Act'}),
+            ('phrase_history', {'query': 'rule'}), ('changes_between', {'date_a': '2009-01-01', 'date_b': '2016-01-01'}))]
+        by_index = re.sub(r'(import mcp_server\w*(?: as (\w+))?)', lambda m: f"{m[1]}; {m[2] or 'mcp_server'}.LONG_HISTORY = 0", self.CALL, count=1)
+        self.assertIn('LONG_HISTORY = 0', by_index)
+        git, index = self.calls(*asked), self.calls(*asked, call=by_index)
+        for (tool, args), a, b in zip(asked, git, index):
+            self.assertFalse(a['error'], a['text'])
+            self.assertEqual(a['text'], b['text'], (tool, args))
+        self.assertIn('Act 1 of 2010', git[0]['text'])
 
     def test_a_provision_a_correction_only_names_is_in_force(self):
         for r in self.calls(*[('read_law', {'path': f'mv/national/acts/{f}'}) for f in ('act/1', 'act-1')]):

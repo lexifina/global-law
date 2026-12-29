@@ -1055,13 +1055,32 @@ def folder_log(cwd: Path, sub: str, *args: str) -> list[str]:
     """The commits `git log <args> -- <sub>` lists, each once, for a folder of a corpus under every name it has had."""
     corpus = Path(cwd).relative_to(ROOT).as_posix()
     names = folder_names(corpus, sub)
-    if fit_a_command(names):
+    if fit_a_command(names) and not long_history(corpus):
         return law.git('log', '--format=%H', *args, '--', *names, cwd=cwd).split()
     # A folder of kinds or years (lege/) holds what were thousands of folders: more than a command line takes.
+    inside = commits_under(corpus, names)
+    return [sha for sha in law.git('log', '--format=%H', *args, cwd=cwd).split() if sha in inside]
+
+
+LONG_HISTORY = 50_000  # commits: past this the index, not git, says which of them touched a folder
+
+
+def long_history(corpus: str) -> bool:
+    """Git finds a folder's commits by comparing the top folders of every commit with the one before: over two minutes
+    for one law of chile/national/normas (400,000 commits of 22,000 folders). The index has them at once.
+    Not for a history with merges, which git simplifies as it walks (_no_merges)."""
+    try:
+        ix = law._index(corpus)
+        return len(ix['rows']) > LONG_HISTORY and _no_merges(corpus, ix['pin'])
+    except (SystemExit, OSError, KeyError):
+        return False  # no index to read: git answers
+
+
+def commits_under(corpus: str, names: list[str]) -> set[str]:
+    """The commits that changed a file under these folders (names a folder has had), as the corpus index has them."""
     ix = law._index(corpus)
     commit_of = law._row_commit(ix['rows'])
-    inside = {commit_of(o) for o in _orders_under(corpus, ix, names)}
-    return [sha for sha in law.git('log', '--format=%H', *args, cwd=cwd).split() if sha in inside]
+    return {commit_of(o) for o in _orders_under(corpus, ix, names)}
 
 
 def _orders_under(corpus: str, ix: dict, names: list[str]) -> set[int]:
@@ -8517,7 +8536,8 @@ LOG_PARTS = max(2, min(8, (os.cpu_count() or 4) * 2 // 3))  # git log processes 
 LOG_SPLIT_COMMITS = 1000  # a history of fewer commits is read by one process, as ever
 
 
-def split_log(corpus: str, cwd: Path, args: list[str], paths: list[str] | None = None, rev: str | None = None) -> str:
+def split_log(corpus: str, cwd: Path, args: list[str], paths: list[str] | None = None, rev: str | None = None,
+              only: set[str] | None = None) -> str:
     """What `git log <args> [-- <paths>]` prints for a corpus's history from its HEAD (or `rev`), the history read in parts side
     by side where it is long: its commits are listed once (git rev-list) and handed in runs to LOG_PARTS git log
     processes (--no-walk), whose outputs are joined in the history's order. For searches that look into every commit
@@ -8525,14 +8545,19 @@ def split_log(corpus: str, cwd: Path, args: list[str], paths: list[str] | None =
     read and diffed; 99 s for Japan's 50,000 commits, 168 s for the Netherlands', in one process, past a hosted
     call's time; 24 and 45 s side by side) and search_changes' search of the notes (--grep: 7 s for Romania's
     631,000). Only for a history without merges, where a walk limited to paths shows the same commits as the list
-    (with merges git simplifies the history it walks); any other is read by the one git log."""
+    (with merges git simplifies the history it walks); any other is read by the one git log. `only`: the commits to
+    look into, where the caller knows them (a folder's, commits_under)."""
     tail = ['--', *paths] if paths else []
     try:
         head = rev or law.git('rev-parse', 'HEAD', cwd=cwd).strip()
         commits = law.git('rev-list', head, cwd=cwd).split() if re.fullmatch(r'[0-9a-f]{40}', head) and _no_merges(corpus, head) else []
     except (SystemExit, OSError, ValueError, subprocess.SubprocessError):
         commits = []
-    if len(commits) < LOG_SPLIT_COMMITS:
+    if only is not None and commits:
+        commits = [c for c in commits if c in only]
+        if not commits:
+            return ''
+    elif len(commits) < LOG_SPLIT_COMMITS:
         return law.git('log', *([rev] if rev else []), *args, *tail, cwd=cwd)
     size = -(-len(commits) // (LOG_PARTS * 4))  # shorter runs than processes: the busy stretches of a history are shared out
     runs = [commits[i:i + size] for i in range(0, len(commits), size)]
@@ -8899,7 +8924,8 @@ def t_phrase_history(args: dict) -> tuple[str, dict]:
         log_args = ['--format=@%H %P', '--name-status', '-M', '-i', '--extended-regexp', f'-G{pattern}']
         named = history_rows(c['path'], cwd, words, [sub, *former_folders(c['path'], sub)] if sub else None, log_args, specs, holding,
                              lambda sha, corpus=c['path']: getattr(by_commit.get((corpus, sha)), 'kind', 'documentation') != 'documentation')
-        rows, more = named if named is not None else (status_pairs(split_log(c['path'], cwd, log_args, specs)), False)
+        only = commits_under(c['path'], folder_names(c['path'], sub)) if sub and named is None and long_history(c['path']) else None
+        rows, more = named if named is not None else (status_pairs(split_log(c['path'], cwd, log_args, specs, only=only)), False)
         pairs, blobs = [], {}
         for sha, parent, name, old, *known in rows:
             e = by_commit.get((c['path'], sha))

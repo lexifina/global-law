@@ -2957,6 +2957,69 @@ class NamedFilesScale(unittest.TestCase):
             slow.close_readers()
 
 
+class LayoutMoveBesideAWithdrawal(unittest.TestCase):
+    """A layout commit that also withdraws an act whose article reads like another's (albania-law 2f0762e): git pairs
+    the withdrawn act's file with the other act's new path."""
+
+    C = 'al/acts'
+
+    def test_the_act_keeps_its_own_article(self):
+        t = Tree()
+        self.addCleanup(t.close)
+        a = t.corpus(self.C)
+        same = 'This law enters into force 15 days after publication.\n'
+        for name, day in (('law-113', '2015-01-01'), ('law-32', '2016-01-01'), ('law-40', '2016-06-01')):
+            a.commit(name, {f'{name}/s1.md': f'{name} one\n', f'{name}/s2.md': same}, In_force=day, Kind='law')
+        a.commit('Maintainers', {
+            **{f'{n}/s{i}.md': None for n in ('law-113', 'law-32', 'law-40') for i in (1, 2)},
+            **{f'2016/{n}/s1.md': f'law-{n} one\n' for n in (32, 40)}, **{f'2016/{n}/s2.md': same for n in (32, 40)},
+            'data/paths.json': json.dumps({'layout': 'year', 'paths': {'law-32': '2016/32', 'law-40': '2016/40'}}),
+        }, Kind='documentation')
+        t.pin()
+        law = t.law()
+        self.addCleanup(law.close_readers)
+        for n, day in ((32, '2016-01-01'), (40, '2016-06-01')):
+            for i in (1, 2):
+                made = [v for v in law.history(f'{self.C}/2016/{n}/s{i}.md') if v['kind'] == 'law']
+                self.assertEqual([v['in_force'] for v in made], [day], (n, i))
+
+    def test_git_giving_the_path_to_the_withdrawn_act(self):
+        t = Tree()
+        self.addCleanup(t.close)
+        t.corpus(self.C).commit('law-1', {'law-1/s1.md': 'one\n'}, In_force='2015-01-01', Kind='law')
+        t.pin()
+        law = t.law()
+        self.addCleanup(law.close_readers)
+        b = 'a' * 40
+        z = '0' * 40
+        raw = '\n'.join([f':100644 100644 {b} {b} R100\tlaw-113/s2.md\t2016/32/s2.md',
+                         f':100644 100644 {b} {b} R100\tlaw-32/s2.md\t2016/40/s2.md',
+                         f':100644 000000 {b} {z} D\tlaw-40/s2.md'])
+        self.assertEqual(law._rename_repair(raw, {'law-32': '2016/32', 'law-40': '2016/40'}),
+                         {'law-113/s2.md': None, 'law-32/s2.md': '2016/32/s2.md', 'law-40/s2.md': '2016/40/s2.md'})
+
+
+class RepairedIndexes(unittest.TestCase):
+    """An index that keeps a wrong pairing of identical files (REPAIRED_INDEXES) is rebuilt, also at the same pin."""
+
+    def test_an_index_of_a_named_corpus_is_rebuilt(self):
+        t = Tree()
+        self.addCleanup(t.close)
+        for c in ('mn/acts', 'xx/acts'):
+            t.corpus(c).commit('Act 1', {'act/s1.md': 'one\n'}, In_force='2010-01-01', Kind='law')
+        t.pin()
+        law = t.law()
+        self.addCleanup(law.close_readers)
+        before = {c: law._index(c)['v'] for c in ('mn/acts', 'xx/acts')}
+        kept = law.REPAIRED_INDEXES
+        self.addCleanup(setattr, law, 'REPAIRED_INDEXES', kept)
+        law.REPAIRED_INDEXES = {'mn/acts'}
+        law.close_readers()
+        law._CACHE.clear()
+        self.assertEqual(law._index('mn/acts')['v'], before['mn/acts'] + '-paired')
+        self.assertEqual(law._index('xx/acts')['v'], before['xx/acts'])
+
+
 class CorrectionRemovals(unittest.TestCase):
     """Another law's text was published for a version (Mexican states, 29 December 2026): a correction names the wrong
     files, which the tip may have lost already, and a withdrawal says the right text is not held."""

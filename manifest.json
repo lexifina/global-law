@@ -8271,7 +8271,7 @@
       "checked_on": "2026-10-29",
       "in_force_trailer": "In-force",
       "citation": {
-        "file": "((?:RSNL|SNL)[0-9]{4}-c[A-Z0-9.-]+|regulations/[A-Za-z0-9.-]+)/s([0-9]+(?:\\.[0-9]+)*)\\.md",
+        "file": "((?:rsnl|snl|acts|cnlr|nlr|nfldreg|regulations)/.+)/s([0-9]+(?:\\.[0-9]+)*)\\.md",
         "cites": "([Ss]ections?|[Ss]ubsections?|[Pp]aragraphs?|ss?\\.) ?{n}([^0-9.]|\\.[^0-9]|$)"
       },
       "scope": {
@@ -8627,7 +8627,7 @@
       "record_to": "2026-12-03",
       "in_force_trailer": "In-force",
       "citation": {
-        "file": "(?:.*/)?([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:.+/)?(?:.*/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
       },
       "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
@@ -10520,15 +10520,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-12-17",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
-          "acts": 768,
+          "acts": 0,
           "by_status": {
-            "current": 25,
+            "current": 0,
             "pending-change": 0,
             "stale": 0,
-            "unverified": 743,
+            "unverified": 0,
             "source-unavailable": 0
           }
         },
@@ -10537,8 +10537,8 @@
             "source": "bayern-recht",
             "name": "BAYERN.RECHT (Bavarian State Chancellery)",
             "state": "available",
-            "last_successful_check": "2026-12-17",
-            "last_successful_contact": "2026-12-17"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -10575,15 +10575,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
-        "checked_against_official_source": "2026-12-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
-          "acts": 1123,
+          "acts": 0,
           "by_status": {
-            "current": 18,
-            "pending-change": 20,
+            "current": 0,
+            "pending-change": 0,
             "stale": 0,
-            "unverified": 1085,
+            "unverified": 0,
             "source-unavailable": 0
           }
         },
@@ -10592,8 +10592,8 @@
             "source": "bravors",
             "name": "BRAVORS (Brandenburg state government)",
             "state": "available",
-            "last_successful_check": "2026-12-23",
-            "last_successful_contact": "2026-12-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -10963,7 +10963,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-23",
         "totals": {
           "acts": 877,
@@ -11340,7 +11340,7 @@
       "kind": "legislation",
       "language": "pt",
       "citation": {
-        "file": "([^/]+)/art-0*([0-9]+)\\.md",
+        "file": "(?:textos-constitucionais/)?([^/]+)/art-0*([0-9]+)\\.md",
         "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
       }
     },
@@ -24820,15 +24820,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
-        "checked_against_official_source": "2026-12-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 242,
           "by_status": {
-            "current": 8,
+            "current": 1,
             "pending-change": 0,
             "stale": 0,
-            "unverified": 234,
+            "unverified": 241,
             "source-unavailable": 0
           }
         },
@@ -24837,8 +24837,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-23",
-            "last_successful_contact": "2026-12-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -24875,8 +24875,8 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
-        "checked_against_official_source": "2026-12-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 260,
           "by_status": {
@@ -24892,8 +24892,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-23",
-            "last_successful_contact": "2026-12-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -24930,15 +24930,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
-        "checked_against_official_source": "2026-12-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 143,
           "by_status": {
-            "current": 5,
-            "pending-change": 0,
+            "current": -8,
+            "pending-change": 9,
             "stale": 0,
-            "unverified": 138,
+            "unverified": 142,
             "source-unavailable": 0
           }
         },
@@ -24947,8 +24947,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-23",
-            "last_successful_contact": "2026-12-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -24985,15 +24985,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
-        "checked_against_official_source": "2026-12-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 265,
           "by_status": {
-            "current": 8,
+            "current": 1,
             "pending-change": 0,
             "stale": 0,
-            "unverified": 257,
+            "unverified": 264,
             "source-unavailable": 0
           }
         },
@@ -25002,8 +25002,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-23",
-            "last_successful_contact": "2026-12-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25040,15 +25040,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-11-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 200,
           "by_status": {
             "current": 0,
             "pending-change": 1,
-            "stale": 200,
-            "unverified": 0,
+            "stale": 0,
+            "unverified": 199,
             "source-unavailable": 0
           }
         },
@@ -25057,8 +25057,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-11-23",
-            "last_successful_contact": "2026-11-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25096,15 +25096,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-11-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 198,
           "by_status": {
-            "current": 0,
-            "pending-change": 21,
-            "stale": 198,
-            "unverified": 0,
+            "current": -18,
+            "pending-change": 20,
+            "stale": 0,
+            "unverified": 196,
             "source-unavailable": 0
           }
         },
@@ -25113,8 +25113,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-11-23",
-            "last_successful_contact": "2026-11-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25151,15 +25151,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-12-03",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 152,
           "by_status": {
-            "current": 0,
-            "pending-change": 0,
-            "stale": 152,
-            "unverified": 0,
+            "current": -2,
+            "pending-change": 3,
+            "stale": 0,
+            "unverified": 151,
             "source-unavailable": 0
           }
         },
@@ -25168,8 +25168,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-03",
-            "last_successful_contact": "2026-12-03"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25206,15 +25206,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
-        "checked_against_official_source": "2026-12-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 196,
           "by_status": {
-            "current": 6,
+            "current": 0,
             "pending-change": 1,
             "stale": 0,
-            "unverified": 189,
+            "unverified": 195,
             "source-unavailable": 0
           }
         },
@@ -25223,8 +25223,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-23",
-            "last_successful_contact": "2026-12-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25261,15 +25261,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-11-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 161,
           "by_status": {
-            "current": 0,
-            "pending-change": 23,
-            "stale": 161,
-            "unverified": 0,
+            "current": -36,
+            "pending-change": 37,
+            "stale": 0,
+            "unverified": 160,
             "source-unavailable": 0
           }
         },
@@ -25278,8 +25278,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-11-23",
-            "last_successful_contact": "2026-11-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25316,15 +25316,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-11-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 378,
           "by_status": {
-            "current": 0,
-            "pending-change": 112,
-            "stale": 378,
-            "unverified": 0,
+            "current": -115,
+            "pending-change": 117,
+            "stale": 0,
+            "unverified": 376,
             "source-unavailable": 0
           }
         },
@@ -25333,8 +25333,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-11-23",
-            "last_successful_contact": "2026-11-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25426,15 +25426,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-11-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 184,
           "by_status": {
-            "current": 0,
-            "pending-change": 5,
-            "stale": 184,
-            "unverified": 0,
+            "current": -5,
+            "pending-change": 6,
+            "stale": 0,
+            "unverified": 183,
             "source-unavailable": 0
           }
         },
@@ -25443,8 +25443,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-11-23",
-            "last_successful_contact": "2026-11-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25482,15 +25482,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-12-10",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 217,
           "by_status": {
-            "current": 0,
-            "pending-change": 1,
-            "stale": 217,
-            "unverified": 0,
+            "current": -4,
+            "pending-change": 5,
+            "stale": 0,
+            "unverified": 216,
             "source-unavailable": 0
           }
         },
@@ -25499,8 +25499,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-10",
-            "last_successful_contact": "2026-12-10"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25537,15 +25537,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
-        "checked_against_official_source": "2026-12-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 139,
           "by_status": {
-            "current": 5,
+            "current": 1,
             "pending-change": 0,
             "stale": 0,
-            "unverified": 134,
+            "unverified": 138,
             "source-unavailable": 0
           }
         },
@@ -25554,8 +25554,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-23",
-            "last_successful_contact": "2026-12-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25593,15 +25593,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-12-04",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 184,
           "by_status": {
-            "current": 0,
-            "pending-change": 1,
-            "stale": 184,
-            "unverified": 0,
+            "current": -10,
+            "pending-change": 12,
+            "stale": 0,
+            "unverified": 182,
             "source-unavailable": 0
           }
         },
@@ -25610,8 +25610,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-04",
-            "last_successful_contact": "2026-12-04"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25703,15 +25703,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
-        "checked_against_official_source": "2026-12-03",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 179,
           "by_status": {
-            "current": 0,
-            "pending-change": 0,
-            "stale": 179,
-            "unverified": 0,
+            "current": -1,
+            "pending-change": 2,
+            "stale": 0,
+            "unverified": 178,
             "source-unavailable": 0
           }
         },
@@ -25720,8 +25720,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-03",
-            "last_successful_contact": "2026-12-03"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25817,15 +25817,15 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-23",
-        "checked_against_official_source": "2026-12-23",
+        "as_of": "2026-12-29",
+        "checked_against_official_source": "2026-12-29",
         "totals": {
           "acts": 232,
           "by_status": {
-            "current": 7,
+            "current": 1,
             "pending-change": 0,
             "stale": 0,
-            "unverified": 225,
+            "unverified": 231,
             "source-unavailable": 0
           }
         },
@@ -25834,8 +25834,8 @@
             "source": "boe-autonomico",
             "name": "BOE consolidated legislation, autonomous communities (open data)",
             "state": "available",
-            "last_successful_check": "2026-12-23",
-            "last_successful_contact": "2026-12-23"
+            "last_successful_check": "2026-12-29",
+            "last_successful_contact": "2026-12-29"
           }
         ]
       },
@@ -25872,7 +25872,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-11-23",
         "totals": {
           "acts": 263,
@@ -26487,7 +26487,7 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 406,
@@ -26573,7 +26573,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 859,
@@ -26830,7 +26830,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 102,
@@ -26891,7 +26891,7 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 903,
@@ -26982,7 +26982,7 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 710,
@@ -27200,7 +27200,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 792,
@@ -27886,7 +27886,7 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 398,
@@ -28068,7 +28068,7 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 424,
@@ -28541,7 +28541,7 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 173,
@@ -28591,7 +28591,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 65,
@@ -28652,7 +28652,7 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 450,
@@ -29074,7 +29074,7 @@
       },
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 618,
@@ -29383,7 +29383,7 @@
       ],
       "freshness": {
         "schema": "lexifina-trail-freshness/1",
-        "as_of": "2026-12-26",
+        "as_of": "2026-12-29",
         "checked_against_official_source": "2026-12-10",
         "totals": {
           "acts": 51,
