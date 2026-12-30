@@ -6,10 +6,12 @@
   "path": "eurasian-economic-union/union",
   "jurisdictions": [],
   "corpora": [
-    "eurasian-economic-union/union/acts"
+    "eurasian-economic-union/union/acts",
+    "eurasian-economic-union/union/caselaw"
   ],
   "histories": [
-    "as-enacted"
+    "as-enacted",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/eurasian-economic-union/union",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "eurasian-economic-union/union/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/eurasian-economic-union-law"
+    },
+    {
+      "path": "eurasian-economic-union/union/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/eurasian-economic-union-law-caselaw"
     }
   ]
 }

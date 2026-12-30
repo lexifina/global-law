@@ -3,14 +3,20 @@
 
 [global-law](../) / Eurasian Economic Union
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `union/acts` | [eurasian-economic-union-law](https://github.com/lexifina/eurasian-economic-union-law/tree/main) | 326 selected supplied text records and 1 editorial withdrawal; 215 Board decisions are as-published HTML, including 158 partial records with separate PDF attachments outside the corpus. Most older records are as-signed/as-adopted; one source consolidation is a labelled publisher baseline. Current consolidation and complete breadth are not claimed. | as-enacted | 2021-04-05 | stale |
+| `union/acts` | [eurasian-economic-union-law](https://github.com/lexifina/eurasian-economic-union-law/tree/main) | 799 selected acts, one text each: 100 treaties, 666 decisions and 33 recommendations. Mostly as signed or adopted; 14 lack an annex. Not a complete collection, and later changes are not worked in. | as-enacted | 2026-06-29 | current |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `union/caselaw` | [eurasian-economic-union-law-caselaw](https://github.com/lexifina/eurasian-economic-union-law-caselaw/tree/main) | 309 documents of the Court of the Eurasian Economic Union in 111 cases, 2015-03-25 to 2026-12-10: 67 judgments, 38 advisory opinions, 194 orders and 10 separate opinions of judges, one file and one commit each, dated the day of the document | in-force | 2026-12-10 | unverified |
 
 ## Jurisdictions in this folder
 
-- [Union law](union/) (1 repository)
+- [Union law](union/) (2 repositories)

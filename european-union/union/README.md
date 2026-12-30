@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [european-union-law](https://github.com/lexifina/european-union-law/tree/main) | 10070 acts, 10627 dated versions from 1001-01-01 to 2026-11-02 | in-force | 2026-11-03 | pending-change |
+| `acts` | [european-union-law](https://github.com/lexifina/european-union-law/tree/main) | 53492 acts (8451 of them no longer in force), 54049 dated versions from 1952-02-20 to 2026-12-22 | in-force | 2026-12-07 | current |
