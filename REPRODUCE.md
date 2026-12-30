@@ -44,13 +44,13 @@ be repeated hash for hash: most of the country repositories it read were rewritt
 fast-forward rule, so the commits it pinned are not all published any more. Never publish its output over this
 repository: it would replace the whole history. What follows is the record of that build as it was written then.
 
-The script is kept for reference. It does not run from this repository alone. It was written to sit in Lexifina's own
-repository, beside `check_corpus.py` (as shipped then: blob `df05a76154489dda2f7644651b3c37bd009d773e` in
-`0e10db05b17`, not the newer `tools/check_corpus.py`), a `repo/` folder of README and REPRODUCE templates, and a
-`../world-law/` folder holding `countries.json`, `register.json` and `build_countries.py`. Only the first is in this
-repository. It also lists corpora with `gh repo list lexifina`, clones each repository's current default branch rather
-than the commit pinned then, and reads global-law's current pins for its append-only check, so even with those files
-it builds from today's repositories, not from the commits in the table below. As it was run then, from that folder:
+The script is kept for reference. It does not run from this repository alone. It was written to sit beside
+`check_corpus.py` (as shipped then: blob `df05a76154489dda2f7644651b3c37bd009d773e` in `0e10db05b17`, not the newer
+`tools/check_corpus.py`), a `repo/` folder of README and REPRODUCE templates, and a `../world-law/` folder holding
+`countries.json`, `register.json` and `build_countries.py`. Only the first is in this repository. It also lists
+corpora with `gh repo list lexifina`, clones each repository's current default branch rather than the commit pinned
+then, and reads global-law's current pins for its append-only check, so even with those files it builds from today's
+repositories, not from the commits in the table below. As it was run then, from that folder:
 
 ```sh
 python scripts/global-law/build.py ../rebuilt --date 2026-10-28   # in Lexifina's repository, on 28-29 October 2026
@@ -212,7 +212,7 @@ The build script was `tools/build.py`, now `tools/archive/build-2026-10-29.py`. 
 5. A fresh `git clone --recurse-submodules` from GitHub, then the tests again. All passed.
 
 The build and the tools use only the Python standard library and git. They were run with Python 3.12.10 and git
-2.46.0 on Windows 11. No AI model or other service is involved in building or reading the history.
+2.46.0 on Windows 11.
 
 ### How that history was derived
 
@@ -260,9 +260,7 @@ Everything below was done by the build script, deterministically. The same corpu
 
 ### What an AI model did
 
-This repository was built on 28 October 2026 by an AI model. The model was working from a goal set by the user at Lexifina: to design a git
-repository of "global law", with jurisdictions inside it and the law of each inside those, built from Lexifina's
-existing corpus repositories, then to test it and publish a page about it.
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 The model:
 
@@ -277,10 +275,8 @@ The model did **not**:
 
 - **Write or change any legal text.** This repository holds none. The text is in the corpus repositories, where it
   was copied by their own scripts from the official publishers, as their REPRODUCE.md files record.
-- **Take part in building or reading the history.** No AI model is called by the build, the tools or the tests.
 
-The user decided the scope, the owner (the Lexifina organisation) and that the repository was private (it is public now). The work was not
-reviewed line by line by a lawyer. For anything that matters, the legislation itself should be read.
+The work was not reviewed line by line by a lawyer. For anything that matters, the legislation itself should be read.
 
 ### The tests then
 
@@ -317,8 +313,6 @@ reviewed line by line by a lawyer. For anything that matters, the legislation it
   build script added.
 - **29 October to 2 November 2026.** The country repositories were cleaned of private material and rewritten, and
   this repository stopped being rebuilt: each commit since then adds corpora or moves pins (part one).
-- **2 November 2026.** No force-push from then on, here or in any country repository, without the owner's yes for
-  that repository.
 - **3 November 2026.** `tools/build.py` moved, unchanged, to `tools/archive/build-2026-10-29.py`; `tools/verify.py`
   and `tools/describe.py` added; 173 corpora moved to the folders their own `jurisdiction.json` gives
   (`data/moved-paths.tsv`).
