@@ -418,7 +418,7 @@ four settings files from your clone.
 ### Was this built with AI?
 
 Yes. Most of the code was written by an AI model, one session per country or group of countries. Each session read
-the publisher's site or API, its robots.txt and terms of use, and wrote the scripts that download each version and
+the publisher's site or API, its terms of use, and wrote the scripts that download each version and
 write the history. Lexifina set the goals, chose the sources and made the design decisions. That is why the checks
 above exist, and why every answer the tools give is traced to a commit you can inspect.
 

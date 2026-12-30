@@ -50,8 +50,7 @@ Official law published only as scans waits in public OCR queues: [OCR-BACKLOG.md
 
 ### Builders and scrapers
 
-- Use the publisher's own site, API or bulk download. Follow its terms of use, `robots.txt` and rate limits, and never
-  get around a login, a paywall or a CAPTCHA.
+- Use the publisher's own site, API or bulk download. Follow its terms of use, and never get around a login or a paywall.
 - A country repository's `tools/` is a published copy of Lexifina's builder, rewritten by each documentation commit;
   the code that fetches from publishers is not published. Propose a builder fix there as a pull request or issue:
   Lexifina applies it to its copy, and it ships in the next documentation commit (merged as it is, that commit would

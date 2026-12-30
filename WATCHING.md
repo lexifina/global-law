@@ -21,7 +21,7 @@ those reads as checks (`act-checks`). Other countries follow the same record (sc
 1. **One page per source.** Most official publishers have a page that lists what is new, such as a gazette feed, an
    edition or issue list, a "recently changed" API, a sitemap or a dated list. Many corpora share one page. For example,
    one national gazette feed can cover a country and all of its regions.
-2. **A daily poll.** The detector reads that page once a day, politely: it respects robots.txt, waits between requests
+2. **A daily poll.** The detector reads that page once a day, politely: it waits between requests
    and asks only whether the page has changed since the last poll.
 3. **A short answer.** The poll records either "nothing new since *date*" or a list of the new items.
 4. **What follows.** "Nothing new" is recorded as a fresh check for the corpus. "Something new" marks the corpus as
@@ -47,7 +47,6 @@ Every other corpus has a recorded reason why it isn't covered:
 
 - **The source doesn't answer from our current network** (about 125 corpora). These detectors are written and may work
   from another network.
-- **The source blocks automated readers**, or its robots.txt forbids the only list of new law (about 30).
 - **The only list of new law is a search form** (a handful). Reading it needs a different kind of request.
 - **Excluded for now** (2), and a few sources with no official list of new law at all.
 
