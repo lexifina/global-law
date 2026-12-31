@@ -1,0 +1,78 @@
+{
+  "name": "International law",
+  "level": "supranational",
+  "code": "INT",
+  "note": "Not a country: the law that international organisations and courts make, and treaties between states, in a folder for each body. The European Union and the Eurasian Economic Union have folders of their own.",
+  "iso_path": "international",
+  "path": "international",
+  "jurisdictions": [
+    "international/benelux-union",
+    "international/caribbean-court-of-justice",
+    "international/cemac",
+    "international/ecowas",
+    "international/efta",
+    "international/gcc",
+    "international/ohada",
+    "international/treaties",
+    "international/united-nations",
+    "international/wcpfc"
+  ],
+  "corpora": [],
+  "histories": [
+    "as-enacted",
+    "in-force"
+  ],
+  "page": "https://github.com/lexifina/global-law/tree/main/international",
+  "repos": [
+    {
+      "path": "international/benelux-union/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/benelux-union-law"
+    },
+    {
+      "path": "international/caribbean-court-of-justice/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/caribbean-court-of-justice-law-caselaw"
+    },
+    {
+      "path": "international/cemac/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/cemac-law"
+    },
+    {
+      "path": "international/ecowas/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/ecowas-law"
+    },
+    {
+      "path": "international/efta/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/efta-law"
+    },
+    {
+      "path": "international/gcc/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/gcc-law"
+    },
+    {
+      "path": "international/ohada/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/ohada-law"
+    },
+    {
+      "path": "international/treaties/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/international-treaties"
+    },
+    {
+      "path": "international/united-nations/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/united-nations-law"
+    },
+    {
+      "path": "international/wcpfc/acts",
+      "kind": "legislation, international",
+      "repo": "https://github.com/lexifina/wcpfc-law"
+    }
+  ]
+}

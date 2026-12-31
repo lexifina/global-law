@@ -36,6 +36,10 @@ class CorpusRow(unittest.TestCase):
         r = freshness.corpus_row(entry(checked_on='2026-10-28', derived=['checked_on']), PIN, None, D)
         self.assertEqual(r['status'], 'stale')
 
+    def test_an_international_body_is_not_a_subdivision(self):
+        self.assertEqual(freshness.level({'code': 'INT-UN'}), 'international')
+        self.assertEqual(freshness.level({'code': 'IN-KA'}), 'subnational')
+
     def test_subnational_has_thirty_days(self):
         r = freshness.corpus_row(entry('br/ba/acts', 'BR-BA', checked_on='2026-10-28'), PIN, None, D)
         self.assertEqual((r['status'], r['method']), ('current', 'stated'))

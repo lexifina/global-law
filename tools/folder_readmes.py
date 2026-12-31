@@ -34,12 +34,15 @@ def kind_of(path: str) -> str:
     if leaf in REGULATION:
         return 'regulations and guidance'
     if leaf in LEGISLATION:
+        if path.startswith('international/'):  # an international organisation's law, or treaties: no country's
+            return 'legislation, international'
         whole = path.count('/') >= 2 and path.split('/')[1] in LEVELS_WHOLE
         return 'legislation, whole country' if whole else 'legislation, subdivisions'
     return 'other records'
 
 
-ORDER = ['legislation, whole country', 'legislation, subdivisions', 'regulations and guidance', 'case law', 'other records']
+ORDER = ['legislation, whole country', 'legislation, international', 'legislation, subdivisions',
+         'regulations and guidance', 'case law', 'other records']
 
 
 def cell(s) -> str:

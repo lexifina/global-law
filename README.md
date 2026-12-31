@@ -26,6 +26,7 @@ global-law/
 ├── germany/brandenburg/acts/           a state's
 ├── argentina/buenos-aires/salto/acts/  a city's
 ├── germany/bgh/caselaw/                a court's decisions
+├── international/united-nations/acts/  an international body's law
 ├── tools/                              law.py, the MCP server, countries.py
 └── …
 ```

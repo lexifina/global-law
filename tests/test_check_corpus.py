@@ -144,6 +144,7 @@ class RecordStandard(unittest.TestCase):
     def test_corpus_id_three_or_four_parts(self):
         # Zug's cities (ch/zug/baar/acts) were refused while four-part paths were already in use (2026-12-02).
         for cid, ok in (('ch/zug/baar/acts', True), ('xx/national/acts', True), ('xx/acts', False),
+                        ('international/ohada/acts', True),
                         ('ch/zug/baar/x/acts', False)):
             c = self.corpus({'corpus': cid, 'history': 'in-force'})
             c.commit('Register', {'a/s1.md': 'one\n'}, In_force='2001-01-01')

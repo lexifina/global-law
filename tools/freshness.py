@@ -49,7 +49,7 @@ COLUMNS = ('path', 'level', 'status','last_verified', 'check_due', 'method', 'pi
            'acts_pending', 'acts_stale', 'acts_unverified', 'per_act', 'official_source')
 # Days a check stays good. A country's own law changes most and is read most; sub-national and municipal law is
 # checked less often. A corpus may state its own (`freshness_days` in corpus.json, carried into manifest.json).
-THRESHOLDS = {'national': 7, 'subnational': 30}
+THRESHOLDS = {'national': 7, 'subnational': 30, 'international': 30}
 METHODS = {
     'act-checks': "the corpus checks each act against its official source and publishes the result per act "
                   "(the corpus's data/freshness.json); `last_verified` is the day of its latest check",
@@ -80,8 +80,11 @@ def today_utc() -> dt.date:
 
 
 def level(entry: dict) -> str:
-    """national for a country's own law (ISO 3166-1 code, or the EU), subnational for an ISO 3166-2 code."""
+    """national for a country's own law (ISO 3166-1 code, or the EU), subnational for an ISO 3166-2 code,
+    international for the law of an international body (INT-UN)."""
     code = str(entry.get('code') or '')
+    if code.split('-')[0] == 'INT':
+        return 'international'
     return 'subnational' if '-' in code else 'national'
 
 
