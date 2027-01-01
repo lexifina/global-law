@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [efta-law](https://github.com/lexifina/efta-law/tree/main) | 940 acts, 1970 to 2026: decisions of the EFTA Surveillance Authority, trade agreements of the EFTA states, the agreements that set up the EFTA institutions, and a few EFTA Council decisions | as-enacted | 2026-12-09 | current |
+| `acts` | [efta-law](https://github.com/lexifina/efta-law/tree/main) | 945 acts, 1970 to 2026: decisions of the EFTA Surveillance Authority, trade agreements of the EFTA states, the agreements that set up the EFTA institutions, and a few EFTA Council decisions | as-enacted | 2026-12-09 | current |

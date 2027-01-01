@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-nations-law](https://github.com/lexifina/united-nations-law/tree/main) | Charter of the United Nations and Statute of the International Court of Justice; 2,834 Security Council resolutions from 1946; 9,716 General Assembly resolutions, nearly all from 1990 on | as-enacted | 2026-12-07 | current |
+| `acts` | [united-nations-law](https://github.com/lexifina/united-nations-law/tree/main) | Charter of the United Nations and Statute of the International Court of Justice; 2,834 Security Council resolutions from 1946; 16,798 General Assembly resolutions, from 1946 | as-enacted | 2026-12-07 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [benelux-union-law](https://github.com/lexifina/benelux-union-law/tree/main) | 831 acts of the Benelux Union: founding treaties, and the decisions, recommendations and agreements in its legal register, 1960 to 2026 | as-enacted | 2026-11-10 | current |
+| `acts` | [benelux-union-law](https://github.com/lexifina/benelux-union-law/tree/main) | 832 acts of the Benelux Union: founding treaties, and the decisions, recommendations and agreements in its legal register, 1960 to 2026 | as-enacted | 2026-11-10 | current |

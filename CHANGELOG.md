@@ -8,6 +8,11 @@ Status words:
 - **Open:** found and reported, not yet fixed.
 - **Checked:** a test that passed.
 
+## 1 January 2027
+- **Changed (United Nations, `international/united-nations/acts`), 7,082 General Assembly resolutions added.** They were adopted from 1946 to 1993 and were read from the official volumes of resolutions. Two resolutions filed under a wrong year (48/161 and 53/216) now stand under the right one, each with a labelled correction.
+- **Changed (Gulf Cooperation Council, `international/gcc/acts`), 76 acts added to the 13 held.** They are the common laws on customs, trade, patents, health, farming and the environment, the regulations made under them, and agreements between the member states. Most come from the official gazettes of Bahrain and Oman, which print the Council's text.
+- **Changed (`international/treaties/acts`, `international/ecowas/acts`, `international/efta/acts`, `international/benelux-union/acts`), treaties and acts added whose day of entry into force has now been found.** Where a source gives only the month, or two days, the record uses the later day and `In-force-basis:` says so.
+
 ## 31 December 2026
 - **Added (`international/`), the law of international bodies, in a folder for each: 10 repositories, about 15,900 texts.** The United Nations (the Charter, the Statute of the International Court of Justice, 2,834 Security Council and 9,716 General Assembly resolutions), the European Free Trade Association (940 acts), the Benelux Union (831), ECOWAS (253), the Western and Central Pacific Fisheries Commission (143), CEMAC (75), OHADA (44), the Gulf Cooperation Council (13) and the Caribbean Court of Justice (372 judgments). `international/treaties/acts` holds 630 treaties and decisions of bodies with no repository of their own. The European Union and the Eurasian Economic Union keep their folders. Texts are as adopted: later amendments are not worked in. An act whose day of effect, or whose text, could not be established is left out, with the reason, in each repository's `data/pending.json`. General Assembly resolutions before late 1993 are nearly all missing.
 - **Changed (the tools), a corpus of an international body.** `tools/check_corpus.py` accepts a path that begins `international/`; the folder pages and the freshness record name its kind and level as international, not as a subdivision of a country.
