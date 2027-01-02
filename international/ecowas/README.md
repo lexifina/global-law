@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [ecowas-law](https://github.com/lexifina/ecowas-law/tree/main) | 254 acts, 1975 to 2026: treaties and protocols, supplementary acts, decisions of the Authority, and regulations, directives and decisions of the Council of Ministers | as-enacted | 2026-07-17 | current |
+| `acts` | [ecowas-law](https://github.com/lexifina/ecowas-law/tree/main) | 262 acts, 1975 to 2026: treaties and protocols, supplementary acts, decisions of the Authority, and regulations, directives and decisions of the Council of Ministers | as-enacted | 2026-07-17 | current |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [ohada-law](https://github.com/lexifina/ohada-law/tree/main) | 44 acts, 1995 to 2024: the treaty and its revision, the uniform acts, and regulations and decisions of the Council of Ministers and of the Common Court of Justice and Arbitration | as-enacted | 2024-02-16 | current |
+| `acts` | [ohada-law](https://github.com/lexifina/ohada-law/tree/main) | 45 acts, 1995 to 2024: the treaty and its revision, the uniform acts, and regulations and decisions of the Council of Ministers and of the Common Court of Justice and Arbitration | as-enacted | 2024-02-16 | current |

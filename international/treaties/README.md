@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [international-treaties](https://github.com/lexifina/international-treaties/tree/main) | 851 texts, 1939 to 2027: treaties, protocols and decisions of international organisations and treaty groups that have no repository of their own | as-enacted | 2027-01-01 | current |
+| `acts` | [international-treaties](https://github.com/lexifina/international-treaties/tree/main) | 928 texts, 1939 to 2027: treaties, protocols and decisions of international organisations and treaty groups that have no repository of their own | as-enacted | 2027-01-01 | current |

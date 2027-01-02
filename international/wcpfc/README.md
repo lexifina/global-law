@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [wcpfc-law](https://github.com/lexifina/wcpfc-law/tree/main) | 143 acts, 2004 to 2026: the Convention, conservation and management measures, resolutions and rules | as-enacted | 2026-02-16 | current |
+| `acts` | [wcpfc-law](https://github.com/lexifina/wcpfc-law/tree/main) | 149 acts, 2004 to 2026: the Convention, conservation and management measures, resolutions and rules | as-enacted | 2026-02-16 | current |

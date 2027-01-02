@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [gcc-law](https://github.com/lexifina/gcc-law/tree/main) | 89 acts, 1981 to 2026: the Charter, agreements, common laws and regulations, model laws and trade notices | as-enacted | 2026-11-02 | current |
+| `acts` | [gcc-law](https://github.com/lexifina/gcc-law/tree/main) | 112 acts, 1981 to 2026: the Charter, agreements, common laws and regulations, model laws and trade notices | as-enacted | 2026-11-02 | current |

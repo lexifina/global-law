@@ -4,12 +4,12 @@ Law changes after a corpus is built. Every corpus here records when it was last 
 so an answer about today's law can say how current it is.
 
 <!-- freshness-summary -->
-**175 of 1191 corpora current** on 2027-01-02: 2.8% checked against their official source in the last 7 days, 15.6% in the last 30.
+**175 of 1191 corpora current** on 2027-01-02: 2.9% checked against their official source in the last 7 days, 15.6% in the last 30.
 
 | | Corpora | Current | Pending a change | Stale | Unverified | Checked in 7 days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| All | 1191 | 175 | 0 | 837 | 177 | 2.8% |
-| International | 10 | 10 | 0 | 0 | 0 | 20.0% |
+| All | 1191 | 175 | 0 | 837 | 177 | 2.9% |
+| International | 10 | 10 | 0 | 0 | 0 | 30.0% |
 | National | 483 | 9 | 0 | 301 | 171 | 1.9% |
 | Subnational | 698 | 156 | 0 | 536 | 6 | 3.2% |
 

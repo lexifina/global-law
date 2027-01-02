@@ -8,6 +8,12 @@ Status words:
 - **Open:** found and reported, not yet fixed.
 - **Checked:** a test that passed.
 
+## 2 January 2027
+- **Changed (United Nations, `international/united-nations/acts`), 293 resolutions of the General Assembly added.** Some of the older resolutions were read again and corrected, each with a labelled correction.
+- **Changed (Gulf Cooperation Council, `international/gcc/acts`), 23 acts added**, and reading errors corrected in others.
+- **Changed (`international/treaties/acts`), 77 treaties and decisions added.** Words split or joined at the end of a printed line, misread days and passages a first reading had left out are corrected, each with a labelled correction.
+- **Changed (ECOWAS, the Western and Central Pacific Fisheries Commission, EFTA and OHADA), 16 acts added:** eight, six, one and one. Their records, and those of the Benelux Union and CEMAC, also have labelled corrections of reading errors.
+
 ## 1 January 2027
 - **Fixed (`manifest.json`, the folder pages, `data/freshness.tsv`), 40 court repositories listed.** The national case law of 40 countries, from Afghanistan to Yemen, was pinned here but missing from the lists and the pages. The run that writes them had stopped on one slow network answer; `tools/describe.py` now tries again. Every folder page is rewritten from the current lists. `tests/test_manifest_schema.py` now fails when a pinned repository is not listed.
 - **Fixed (European Union, Eurasian Economic Union), no longer labelled or counted as countries.** Both have the level `supranational`, as `international/` has, and their pages call their law international, not that of a whole country.
