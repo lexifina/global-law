@@ -3,7 +3,7 @@
 
 [global-law](../) / Namibia
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [namibia-law](https://github.com/lexifina/namibia-law/tree/main) | 6 acts, 14 dated versions from 2012-08-01 to 2024-10-01 | in-force | 2026-10-29 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [namibia-law-caselaw](https://github.com/lexifina/namibia-law-caselaw/tree/main) | 8,828 judgments of the Supreme Court, the High Court and the Labour Court of Namibia, one file and one commit each, dated the day of judgment | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Namibia: national law](national/) (1 repository)
+- [Namibia: national law](national/) (2 repositories)

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-minas-gerais-municipal-law](https://github.com/lexifina/brazil-minas-gerais-municipal-law/tree/main) | 250 acts, 250 dated versions from 2021-04-30 to 2026-10-28; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-minas-gerais-municipal-law](https://github.com/lexifina/brazil-minas-gerais-municipal-law/tree/main) | 250 acts, 250 dated versions from 2021-04-30 to 2026-10-28; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

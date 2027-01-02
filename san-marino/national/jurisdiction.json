@@ -4,10 +4,12 @@
   "path": "san-marino/national",
   "jurisdictions": [],
   "corpora": [
-    "san-marino/national/acts"
+    "san-marino/national/acts",
+    "san-marino/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/san-marino/national",
   "repos": [
@@ -15,6 +17,12 @@
       "path": "san-marino/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/san-marino-law"
+    },
+    {
+      "path": "san-marino/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/san-marino-law-caselaw"
     }
-  ]
+  ],
+  "iso_path": "sm/national"
 }

@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-nevada-law](https://github.com/lexifina/united-states-nevada-law/tree/main) | 12,819 dated versions of 60,686 files from 1953-01-01 to 2026-12-01: constitution 220 files; code 49,183 files; session laws 9,369 files, 1977-2026; administrative code 413 files; register 1,378 files, 1998-2026; court rules 41 files; executive orders 29 files; city codes (2 cities) 53 files | in-force | 2026-12-01 | current |
+| `acts` | [united-states-nevada-law](https://github.com/lexifina/united-states-nevada-law/tree/main) | 12,819 dated versions of 60,686 files from 1953-01-01 to 2026-12-01: constitution 220 files; code 49,183 files; session laws 9,369 files, 1977-2026; administrative code 413 files; register 1,378 files, 1998-2026; court rules 41 files; executive orders 29 files; city codes (2 cities) 53 files | in-force | 2026-12-01 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-nevada-caselaw](https://github.com/lexifina/united-states-nevada-caselaw/tree/main) | 13707 published decisions, one file each, dated the day decided: 11714 with their opinion text and 1993 with CAP head matter only (CAP holds no opinion text for them); 63 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-nevada-caselaw](https://github.com/lexifina/united-states-nevada-caselaw/tree/main) | 13707 published decisions, one file each, dated the day decided: 11714 with their opinion text and 1993 with CAP head matter only (CAP holds no opinion text for them); 63 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

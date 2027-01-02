@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-kingdom-law-caselaw](https://github.com/lexifina/united-kingdom-law-caselaw/tree/main) | 3,649 judgments of UK courts published under the Open Government Licence (UK Supreme Court, Privy Council, judiciary.uk), one file and one commit each, dated the judgment day | in-force | – | – |
+| `caselaw` | [united-kingdom-law-caselaw](https://github.com/lexifina/united-kingdom-law-caselaw/tree/main) | 3,655 judgments of UK courts published under the Open Government Licence (UK Supreme Court, Privy Council, judiciary.uk), one file and one commit each, dated the judgment day | in-force | – | unverified |

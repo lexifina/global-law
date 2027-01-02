@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [germany-bag-caselaw](https://github.com/lexifina/germany-bag-caselaw/tree/main) | 5624 published decisions of the Bundesarbeitsgericht, one file and one commit each, dated the day decided; 52302 citations of federal law linked to germany-law (6940 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2020-08-28 | current |
+| `caselaw` | [germany-bag-caselaw](https://github.com/lexifina/germany-bag-caselaw/tree/main) | 5624 published decisions of the Bundesarbeitsgericht, one file and one commit each, dated the day decided; 52302 citations of federal law linked to germany-law (6940 of them pinned to the article's version in force that day; the others are older than germany-law's record). | in-force | 2020-08-28 | stale |

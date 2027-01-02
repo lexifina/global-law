@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-nebraska-law](https://github.com/lexifina/united-states-nebraska-law/tree/main) | 10,282 dated versions of 15,585 files from 1857-02-02 to 2026-12-01: constitution 208 files; code 5,185 files; session laws 2,808 files, 1999-2026; administrative code 1,821 files; court rules 6 files; city codes (2 cities) 5,557 files | current-only | 2026-12-01 | current |
+| `acts` | [united-states-nebraska-law](https://github.com/lexifina/united-states-nebraska-law/tree/main) | 10,282 dated versions of 15,585 files from 1857-02-02 to 2026-12-01: constitution 208 files; code 5,185 files; session laws 2,808 files, 1999-2026; administrative code 1,821 files; court rules 6 files; city codes (2 cities) 5,557 files | current-only | 2026-12-01 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-nebraska-appellate-caselaw](https://github.com/lexifina/united-states-nebraska-appellate-caselaw/tree/main) | 1521 published decisions, one file each, dated the day decided: 1521 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 19 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-nebraska-caselaw](https://github.com/lexifina/united-states-nebraska-caselaw/tree/main) | 37385 published decisions, one file each, dated the day decided: 37383 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 116 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-nebraska-appellate-caselaw](https://github.com/lexifina/united-states-nebraska-appellate-caselaw/tree/main) | 1521 published decisions, one file each, dated the day decided: 1521 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 19 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-nebraska-caselaw](https://github.com/lexifina/united-states-nebraska-caselaw/tree/main) | 37385 published decisions, one file each, dated the day decided: 37383 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 116 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

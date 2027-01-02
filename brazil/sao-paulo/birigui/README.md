@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-birigui-city-law](https://github.com/lexifina/brazil-birigui-city-law/tree/main) | 1 acts, 22 dated versions from 1990-04-05 to 2026-09-15 | in-force | 2026-11-05 | current |
+| `acts` | [brazil-birigui-city-law](https://github.com/lexifina/brazil-birigui-city-law/tree/main) | 1 acts, 22 dated versions from 1990-04-05 to 2026-09-15 | in-force | 2026-11-05 | stale |

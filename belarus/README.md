@@ -19,7 +19,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [belarus-law](https://github.com/lexifina/belarus-law/tree/main) | Belarusian law: the Constitution and the codes, every edition shown by ETALON-ONLINE | – | – | unverified |
+| `national/acts` | [belarus-law](https://github.com/lexifina/belarus-law/tree/main) | Belarusian law: the Constitution, the codes and the laws in force, every edition shown by ETALON-ONLINE; decrees and edicts of the President from pravo.by | – | – | unverified |
 
 ## Case law (1)
 

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [bolivia-law-caselaw](https://github.com/lexifina/bolivia-law-caselaw/tree/main) | 5,372 constitutional decisions and 1,309 autos supremos, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [bolivia-law-caselaw](https://github.com/lexifina/bolivia-law-caselaw/tree/main) | 14,906 constitutional decisions and 22,019 autos supremos, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

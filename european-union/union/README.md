@@ -3,9 +3,9 @@
 
 [global-law](../../) / [European Union](../) / Union law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+1 repository under this folder (1 legislation, international). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
-## Legislation, whole country (1)
+## Legislation, international (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |

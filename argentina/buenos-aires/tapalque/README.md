@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-tapalque-city-law](https://github.com/lexifina/argentina-tapalque-city-law/tree/main) | 203 acts, 203 dated versions from 2017-11-09 to 2026-06-07; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-tapalque-city-law](https://github.com/lexifina/argentina-tapalque-city-law/tree/main) | 203 acts, 203 dated versions from 2017-11-09 to 2026-06-07; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

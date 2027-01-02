@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-araucaria-city-law](https://github.com/lexifina/brazil-araucaria-city-law/tree/main) | 603 acts, 603 dated versions from 2019-09-02 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-araucaria-city-law](https://github.com/lexifina/brazil-araucaria-city-law/tree/main) | 603 acts, 603 dated versions from 2019-09-02 to 2026-07-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

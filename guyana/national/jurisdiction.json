@@ -5,7 +5,8 @@
   "path": "guyana/national",
   "jurisdictions": [],
   "corpora": [
-    "guyana/national/acts"
+    "guyana/national/acts",
+    "guyana/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "guyana/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/guyana-law"
+    },
+    {
+      "path": "guyana/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/guyana-law-caselaw"
     }
   ]
 }

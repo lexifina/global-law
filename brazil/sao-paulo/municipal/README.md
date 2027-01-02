@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-sao-paulo-municipal-law](https://github.com/lexifina/brazil-sao-paulo-municipal-law/tree/main) | 119 acts, 119 dated versions from 2025-04-04 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-sao-paulo-municipal-law](https://github.com/lexifina/brazil-sao-paulo-municipal-law/tree/main) | 119 acts, 119 dated versions from 2025-04-04 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

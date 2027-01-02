@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-itabuna-city-law](https://github.com/lexifina/brazil-itabuna-city-law/tree/main) | 69 acts, 69 dated versions from 2013-04-26 to 2026-03-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [brazil-itabuna-city-law](https://github.com/lexifina/brazil-itabuna-city-law/tree/main) | 69 acts, 69 dated versions from 2013-04-26 to 2026-03-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

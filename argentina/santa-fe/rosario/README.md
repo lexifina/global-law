@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-rosario-city-law](https://github.com/lexifina/argentina-rosario-city-law/tree/main) | 8 acts, 12 dated versions from 2025-10-01 to 2026-09-11 | in-force | 2026-11-06 | current |
+| `acts` | [argentina-rosario-city-law](https://github.com/lexifina/argentina-rosario-city-law/tree/main) | 8 acts, 12 dated versions from 2025-10-01 to 2026-09-11 | in-force | 2026-11-06 | stale |

@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-montana-law](https://github.com/lexifina/united-states-montana-law/tree/main) | 20,982 dated versions of 67,578 files from 1972-12-13 to 2026-12-01: constitution 170 files; code 48,230 files; session laws 4,856 files, 2007-2026; administrative code 13,900 files; register 337 files, 2025-2026; court rules 48 files; city codes (2 cities) 37 files | in-force | 2026-12-01 | current |
+| `acts` | [united-states-montana-law](https://github.com/lexifina/united-states-montana-law/tree/main) | 20,982 dated versions of 67,578 files from 1972-12-13 to 2026-12-01: constitution 170 files; code 48,230 files; session laws 4,856 files, 2007-2026; administrative code 13,900 files; register 337 files, 2025-2026; court rules 48 files; city codes (2 cities) 37 files | in-force | 2026-12-01 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-montana-caselaw](https://github.com/lexifina/united-states-montana-caselaw/tree/main) | 28479 published decisions, one file each, dated the day decided: 28137 with their opinion text and 342 with CAP head matter only (CAP holds no opinion text for them); 160 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-montana-caselaw](https://github.com/lexifina/united-states-montana-caselaw/tree/main) | 28479 published decisions, one file each, dated the day decided: 28137 with their opinion text and 342 with CAP head matter only (CAP holds no opinion text for them); 160 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

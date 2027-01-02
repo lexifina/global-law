@@ -5,10 +5,12 @@
   "path": "mongolia/national",
   "jurisdictions": [],
   "corpora": [
-    "mongolia/national/acts"
+    "mongolia/national/acts",
+    "mongolia/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/mongolia/national",
   "repos": [
@@ -16,6 +18,11 @@
       "path": "mongolia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/mongolia-law"
+    },
+    {
+      "path": "mongolia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/mongolia-law-caselaw"
     }
   ]
 }

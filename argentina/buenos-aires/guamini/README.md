@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-guamini-city-law](https://github.com/lexifina/argentina-guamini-city-law/tree/main) | 189 acts, 189 dated versions from 2017-08-23 to 2026-10-10; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-guamini-city-law](https://github.com/lexifina/argentina-guamini-city-law/tree/main) | 189 acts, 189 dated versions from 2017-08-23 to 2026-10-10; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

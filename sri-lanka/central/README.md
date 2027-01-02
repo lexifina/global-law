@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [sri-lanka-central-law](https://github.com/lexifina/sri-lanka-central-law/tree/main) | 5 acts, 5 dated versions from 2014-04-01 to 2018-10-08; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [sri-lanka-central-law](https://github.com/lexifina/sri-lanka-central-law/tree/main) | 5 acts, 5 dated versions from 2014-04-01 to 2018-10-08; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |

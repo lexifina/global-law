@@ -9,8 +9,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `joao-pessoa/acts` | [brazil-joao-pessoa-city-law](https://github.com/lexifina/brazil-joao-pessoa-city-law/tree/main) | 4 acts, 4 dated versions from 2024-05-16 to 2026-06-03; current text only, as the publisher gave it | current-only | 2026-11-06 | current |
-| `santa-rita/acts` | [brazil-santa-rita-city-law](https://github.com/lexifina/brazil-santa-rita-city-law/tree/main) | 36 acts, 36 dated versions from 2023-04-28 to 2024-11-25; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `joao-pessoa/acts` | [brazil-joao-pessoa-city-law](https://github.com/lexifina/brazil-joao-pessoa-city-law/tree/main) | 4 acts, 4 dated versions from 2024-05-16 to 2026-06-03; current text only, as the publisher gave it | current-only | 2026-11-06 | stale |
+| `santa-rita/acts` | [brazil-santa-rita-city-law](https://github.com/lexifina/brazil-santa-rita-city-law/tree/main) | 36 acts, 36 dated versions from 2023-04-28 to 2024-11-25; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |
 
 ## Jurisdictions in this folder
 

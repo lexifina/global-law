@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [marshall-islands-law](https://github.com/lexifina/marshall-islands-law/tree/main) | published-versions | metadata-only | 2026-11-26 | current |
+| `acts` | [marshall-islands-law](https://github.com/lexifina/marshall-islands-law/tree/main) | published-versions | metadata-only | 2026-11-26 | stale |
 
 ## Case law (1)
 

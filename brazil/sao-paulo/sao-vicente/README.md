@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-sao-vicente-city-law](https://github.com/lexifina/brazil-sao-vicente-city-law/tree/main) | 458 acts, 460 dated versions from 1990-04-05 to 2026-10-29 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-sao-vicente-city-law](https://github.com/lexifina/brazil-sao-vicente-city-law/tree/main) | 458 acts, 460 dated versions from 1990-04-05 to 2026-10-29 | in-force | 2026-11-06 | stale |

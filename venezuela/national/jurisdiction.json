@@ -5,7 +5,8 @@
   "path": "venezuela/national",
   "jurisdictions": [],
   "corpora": [
-    "venezuela/national/acts"
+    "venezuela/national/acts",
+    "venezuela/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "venezuela/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/venezuela-law"
+    },
+    {
+      "path": "venezuela/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/venezuela-law-caselaw"
     }
   ]
 }

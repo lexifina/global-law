@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Belize](../) / National
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [belize-law](https://github.com/lexifina/belize-law/tree/main) | Laws of Belize (Revised Edition 2020, Acts 2021-2026 and statutory instruments 2020-2026) | current-only | 2026-10-17 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [belize-law-caselaw](https://github.com/lexifina/belize-law-caselaw/tree/main) | 1,360 judgments of the courts of Belize and of the Caribbean Court of Justice in appeals from Belize, one file and one commit each, dated the day of delivery | in-force | – | unverified |

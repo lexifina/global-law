@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bosnia-canton-10-law](https://github.com/lexifina/bosnia-canton-10-law/tree/main) | 48 acts, 48 dated versions from 1998-07-11 to 2025-10-21; each act as enacted, later changes not applied | as-enacted | 2026-11-11 | current |
+| `acts` | [bosnia-canton-10-law](https://github.com/lexifina/bosnia-canton-10-law/tree/main) | 48 acts, 48 dated versions from 1998-07-11 to 2025-10-21; each act as enacted, later changes not applied | as-enacted | 2026-11-11 | stale |

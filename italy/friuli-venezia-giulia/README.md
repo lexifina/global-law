@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-friuli-venezia-giulia-law](https://github.com/lexifina/italy-friuli-venezia-giulia-law/tree/main) | 1312 acts, 1312 dated versions from 2026-11-02 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
+| `acts` | [italy-friuli-venezia-giulia-law](https://github.com/lexifina/italy-friuli-venezia-giulia-law/tree/main) | 1312 acts, 1312 dated versions from 2026-11-02 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-02 | stale |

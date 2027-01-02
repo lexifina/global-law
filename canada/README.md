@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `federal/acts` | [canada-law](https://github.com/lexifina/canada-law/tree/main) | from 2002-12-31 | in-force | 2026-09-28 | stale |
+| `federal/acts` | [canada-law](https://github.com/lexifina/canada-law/tree/main) | from 2002-12-31 | in-force | 2026-10-29 | stale |
 
 ## Legislation, subdivisions (11)
 
@@ -22,7 +22,7 @@
 | `newfoundland-and-labrador/acts` | [canada-newfoundland-and-labrador-law](https://github.com/lexifina/canada-newfoundland-and-labrador-law/tree/main) | Newfoundland and Labrador: consolidated statutes and regulations, change by change | in-force | 2026-10-29 | stale |
 | `northwest-territories/acts` | [canada-northwest-territories-law](https://github.com/lexifina/canada-northwest-territories-law/tree/main) | from 2004-02-17 | in-force | 2025-09-01 | stale |
 | `nova-scotia/acts` | [canada-nova-scotia-law](https://github.com/lexifina/canada-nova-scotia-law/tree/main) | 3 acts, 3 dated versions from 2026-01-26 to 2026-02-03; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |
-| `ontario/acts` | [canada-ontario-law](https://github.com/lexifina/canada-ontario-law/tree/main) | Ontario statutes on e-Laws: 1125 of the 1288 consolidated public statutes e-Laws lists (current and repealed), 272 of them repealed within the record | in-force | 2026-09-22 | current |
+| `ontario/acts` | [canada-ontario-law](https://github.com/lexifina/canada-ontario-law/tree/main) | Ontario statutes on e-Laws: 1125 of the 1288 consolidated public statutes e-Laws lists (current and repealed), 272 of them repealed within the record | in-force | 2026-09-22 | stale |
 | `prince-edward-island/acts` | [canada-prince-edward-island-law](https://github.com/lexifina/canada-prince-edward-island-law/tree/main) | Prince Edward Island: legal-system facts from Wikidata (metadata only, no law text) | as-enacted | 2026-09-18 | stale |
 | `quebec/acts` | [canada-quebec-law](https://github.com/lexifina/canada-quebec-law/tree/main) | Quebec: catalogue of bills given assent (metadata only, no law text) and legal-system facts | as-enacted | 2026-06-12 | stale |
 | `saskatchewan/acts` | [canada-saskatchewan-law](https://github.com/lexifina/canada-saskatchewan-law/tree/main) | 2 acts, 68 dated versions from 2006-12-06 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |

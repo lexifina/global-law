@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-wyoming-law](https://github.com/lexifina/united-states-wyoming-law/tree/main) | 8,187 dated versions of 30,161 files from 1971-05-03 to 2026-11-30: constitution 317 files; code 20,183 files; session laws 6,025 files, 2001-2026; administrative code 1,786 files; register 1,789 files, 1971-2026; court rules 45 files; city codes (2 cities) 16 files | as-enacted | 2026-11-30 | current |
+| `acts` | [united-states-wyoming-law](https://github.com/lexifina/united-states-wyoming-law/tree/main) | 8,187 dated versions of 30,161 files from 1971-05-03 to 2026-11-30: constitution 317 files; code 20,183 files; session laws 6,025 files, 2001-2026; administrative code 1,786 files; register 1,789 files, 1971-2026; court rules 45 files; city codes (2 cities) 16 files | as-enacted | 2026-11-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-wyoming-caselaw](https://github.com/lexifina/united-states-wyoming-caselaw/tree/main) | 10897 published decisions, one file each, dated the day decided: 10895 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 140 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-wyoming-caselaw](https://github.com/lexifina/united-states-wyoming-caselaw/tree/main) | 10897 published decisions, one file each, dated the day decided: 10895 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 140 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

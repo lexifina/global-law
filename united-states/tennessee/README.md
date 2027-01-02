@@ -9,15 +9,15 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-tennessee-law](https://github.com/lexifina/united-states-tennessee-law/tree/main) | 14,833 dated versions of 48,554 files from 1921-04-09 to 2026-12-01: constitution 171 files; code 35,245 files; session laws 6 files, 2015-2024; administrative code 430 files; register 1 file; court rules 3 files; city codes (208 cities) 12,698 files | in-force | 2026-12-01 | current |
+| `acts` | [united-states-tennessee-law](https://github.com/lexifina/united-states-tennessee-law/tree/main) | 14,833 dated versions of 48,554 files from 1921-04-09 to 2026-12-01: constitution 171 files; code 35,245 files; session laws 6 files, 2015-2024; administrative code 430 files; register 1 file; court rules 3 files; city codes (208 cities) 12,698 files | in-force | 2026-12-01 | stale |
 
 ## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-tennessee-appellate-caselaw](https://github.com/lexifina/united-states-tennessee-appellate-caselaw/tree/main) | 12333 published decisions, one file each, dated the day decided: 12333 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 90 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-tennessee-caselaw](https://github.com/lexifina/united-states-tennessee-caselaw/tree/main) | 25225 published decisions, one file each, dated the day decided: 25104 with their opinion text and 121 with CAP head matter only (CAP holds no opinion text for them); 87 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-tennessee-other-courts-caselaw](https://github.com/lexifina/united-states-tennessee-other-courts-caselaw/tree/main) | 609 published decisions, one file each, dated the day decided: 607 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-tennessee-appellate-caselaw](https://github.com/lexifina/united-states-tennessee-appellate-caselaw/tree/main) | 12333 published decisions, one file each, dated the day decided: 12333 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 90 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-tennessee-caselaw](https://github.com/lexifina/united-states-tennessee-caselaw/tree/main) | 25225 published decisions, one file each, dated the day decided: 25104 with their opinion text and 121 with CAP head matter only (CAP holds no opinion text for them); 87 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-tennessee-other-courts-caselaw](https://github.com/lexifina/united-states-tennessee-other-courts-caselaw/tree/main) | 609 published decisions, one file each, dated the day decided: 607 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

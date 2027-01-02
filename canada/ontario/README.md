@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-ontario-law](https://github.com/lexifina/canada-ontario-law/tree/main) | Ontario statutes on e-Laws: 1125 of the 1288 consolidated public statutes e-Laws lists (current and repealed), 272 of them repealed within the record | in-force | 2026-09-22 | current |
+| `acts` | [canada-ontario-law](https://github.com/lexifina/canada-ontario-law/tree/main) | Ontario statutes on e-Laws: 1125 of the 1288 consolidated public statutes e-Laws lists (current and repealed), 272 of them repealed within the record | in-force | 2026-09-22 | stale |

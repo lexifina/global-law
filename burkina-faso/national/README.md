@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [burkina-faso-law-caselaw](https://github.com/lexifina/burkina-faso-law-caselaw/tree/main) | 364 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [burkina-faso-law-caselaw](https://github.com/lexifina/burkina-faso-law-caselaw/tree/main) | 410 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

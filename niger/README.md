@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [niger-law-caselaw](https://github.com/lexifina/niger-law-caselaw/tree/main) | 460 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [niger-law-caselaw](https://github.com/lexifina/niger-law-caselaw/tree/main) | 1,201 decisions of the courts of Niger and of international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

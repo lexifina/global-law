@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Papua New Guinea](../) / Papua New Guinea
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [papua-new-guinea-law](https://github.com/lexifina/papua-new-guinea-law/tree/main) | 4 acts, 4 dated versions from 2009-10-09 to 2026-06-09; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
+| `acts` | [papua-new-guinea-law](https://github.com/lexifina/papua-new-guinea-law/tree/main) | 4 acts, 4 dated versions from 2009-10-09 to 2026-06-09; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [papua-new-guinea-law-caselaw](https://github.com/lexifina/papua-new-guinea-law-caselaw/tree/main) | 2 decisions of the courts of Papua New Guinea, one file and one commit each, dated the day of decision | in-force | – | unverified |

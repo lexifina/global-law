@@ -2,11 +2,12 @@
   "name": "Jersey",
   "level": "national",
   "code": "JE",
-  "iso_path": "je",
+  "iso_path": "je/national",
   "path": "jersey/national",
   "jurisdictions": [],
   "corpora": [
-    "jersey/national/acts"
+    "jersey/national/acts",
+    "jersey/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "jersey/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/jersey-law"
+    },
+    {
+      "path": "jersey/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/jersey-law-caselaw"
     }
   ]
 }

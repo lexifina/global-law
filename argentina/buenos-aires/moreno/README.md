@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-moreno-city-law](https://github.com/lexifina/argentina-moreno-city-law/tree/main) | 299 acts, 299 dated versions from 2017-04-19 to 2026-10-31; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [argentina-moreno-city-law](https://github.com/lexifina/argentina-moreno-city-law/tree/main) | 299 acts, 299 dated versions from 2017-04-19 to 2026-10-31; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-caceres-city-law](https://github.com/lexifina/brazil-caceres-city-law/tree/main) | 348 acts, 348 dated versions from 1997-11-27 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-caceres-city-law](https://github.com/lexifina/brazil-caceres-city-law/tree/main) | 348 acts, 348 dated versions from 1997-11-27 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Laos](../) / Laos
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [laos-law](https://github.com/lexifina/laos-law/tree/main) | 5 acts, 235 dated versions from 1950-05-17 to 2026-10-20; catalogue entries only, no law text | metadata-only | 2026-10-28 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [laos-law-caselaw](https://github.com/lexifina/laos-law-caselaw/tree/main) | 6 of the 7 judgments the People's Supreme Court published online (2010), read by OCR | in-force | – | unverified |

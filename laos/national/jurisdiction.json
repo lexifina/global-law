@@ -2,13 +2,15 @@
   "name": "Laos",
   "level": "national",
   "code": "LA",
-  "iso_path": "la",
+  "iso_path": "la/national",
   "path": "laos/national",
   "jurisdictions": [],
   "corpora": [
-    "laos/national/acts"
+    "laos/national/acts",
+    "laos/national/caselaw"
   ],
   "histories": [
+    "in-force",
     "metadata-only"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/laos/national",
@@ -17,6 +19,11 @@
       "path": "laos/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/laos-law"
+    },
+    {
+      "path": "laos/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/laos-law-caselaw"
     }
   ]
 }

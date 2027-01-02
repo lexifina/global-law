@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [austria-burgenland-law](https://github.com/lexifina/austria-burgenland-law/tree/main) | Burgenland provincial law (Landesrecht Burgenland konsolidiert): 1,429 acts and ordinances | in-force | 2026-11-05 | current |
+| `acts` | [austria-burgenland-law](https://github.com/lexifina/austria-burgenland-law/tree/main) | Burgenland provincial law (Landesrecht Burgenland konsolidiert): 1,429 acts and ordinances | in-force | 2026-12-01 | current |

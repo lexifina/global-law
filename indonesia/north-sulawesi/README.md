@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-north-sulawesi-law](https://github.com/lexifina/indonesia-north-sulawesi-law/tree/main) | 29 acts, 29 dated versions from 2013-12-23 to 2026-04-23; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [indonesia-north-sulawesi-law](https://github.com/lexifina/indonesia-north-sulawesi-law/tree/main) | 29 acts, 29 dated versions from 2013-12-23 to 2026-04-23; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

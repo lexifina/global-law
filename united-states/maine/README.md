@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-maine-law](https://github.com/lexifina/united-states-maine-law/tree/main) | 13,575 dated versions of 58,853 files from 1978-10-27 to 2026-12-01: constitution 154 files; code 44,819 files; session laws 13,784 files, 1993-2026; administrative code 59 files; court rules 2 files; city codes (1 city) 35 files | current-only | 2026-12-01 | current |
+| `acts` | [united-states-maine-law](https://github.com/lexifina/united-states-maine-law/tree/main) | 13,575 dated versions of 58,853 files from 1978-10-27 to 2026-12-01: constitution 154 files; code 44,819 files; session laws 13,784 files, 1993-2026; administrative code 59 files; court rules 2 files; city codes (1 city) 35 files | current-only | 2026-12-01 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-maine-caselaw](https://github.com/lexifina/united-states-maine-caselaw/tree/main) | 27886 published decisions, one file each, dated the day decided: 27791 with their opinion text and 95 with CAP head matter only (CAP holds no opinion text for them); 141 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-maine-caselaw](https://github.com/lexifina/united-states-maine-caselaw/tree/main) | 27886 published decisions, one file each, dated the day decided: 27791 with their opinion text and 95 with CAP head matter only (CAP holds no opinion text for them); 141 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

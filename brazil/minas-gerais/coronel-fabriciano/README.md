@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-coronel-fabriciano-city-law](https://github.com/lexifina/brazil-coronel-fabriciano-city-law/tree/main) | 38 acts, 38 dated versions from 2008-05-21 to 2023-05-17; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-coronel-fabriciano-city-law](https://github.com/lexifina/brazil-coronel-fabriciano-city-law/tree/main) | 38 acts, 38 dated versions from 2008-05-21 to 2023-05-17; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-chubut-law](https://github.com/lexifina/argentina-chubut-law/tree/main) | 399 acts, 399 dated versions from 2013-12-21 to 2026-10-04; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-chubut-law](https://github.com/lexifina/argentina-chubut-law/tree/main) | 399 acts, 399 dated versions from 2013-12-21 to 2026-10-04; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

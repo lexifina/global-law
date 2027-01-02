@@ -2,14 +2,16 @@
   "name": "Yemen",
   "level": "national",
   "code": "YE",
-  "iso_path": "ye",
+  "iso_path": "ye/national",
   "path": "yemen/national",
   "jurisdictions": [],
   "corpora": [
-    "yemen/national/acts"
+    "yemen/national/acts",
+    "yemen/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/yemen/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "yemen/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/yemen-law"
+    },
+    {
+      "path": "yemen/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/yemen-law-caselaw"
     }
   ]
 }

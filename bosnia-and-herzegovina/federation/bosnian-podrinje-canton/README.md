@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bosnia-bosnian-podrinje-canton-law](https://github.com/lexifina/bosnia-bosnian-podrinje-canton-law/tree/main) | 33 acts, 33 dated versions from 2014-01-25 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | current |
+| `acts` | [bosnia-bosnian-podrinje-canton-law](https://github.com/lexifina/bosnia-bosnian-podrinje-canton-law/tree/main) | 33 acts, 33 dated versions from 2014-01-25 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | stale |

@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [slovakia-law-caselaw](https://github.com/lexifina/slovakia-law-caselaw/tree/main) | 1,949 decisions of the Slovak courts from the Ministry of Justice portal, one file and one commit each, dated the day issued | in-force | – | – |
+| `national/caselaw` | [slovakia-law-caselaw](https://github.com/lexifina/slovakia-law-caselaw/tree/main) | 44,918 decisions of the Slovak courts from the Ministry of Justice portal, one file and one commit each, dated the day issued | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

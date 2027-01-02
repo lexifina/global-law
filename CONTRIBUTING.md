@@ -59,6 +59,15 @@ Official law published only as scans waits in public OCR queues: [OCR-BACKLOG.md
   `REPRODUCE.md`, and passes the corpus check below. If a source gives no in-force date, say what the date stands for
   (`In-force-basis:`).
 
+### Names of new repositories
+
+A new repository is named after its folder here, without the level (`national`, `federal`, `bund`): `<place>-law` for
+legislation, such as `germany-brandenburg-law`, and for an international body its own name, such as `united-nations-law`.
+The decisions of a whole country's courts, or of an international court, go in `<place>-law-caselaw`
+(`norway-law-caselaw`); those of one named court, or of a state's courts, in `<place>-caselaw` (`germany-bgh-caselaw`).
+A city's name includes its state or province where its country has them, and a country's name is never shortened.
+Existing repositories keep their names.
+
 ### Tools and the MCP server
 
 - Tests must pass, and new behaviour needs a test. Tests that read a country's law skip when it is not checked out
@@ -73,6 +82,8 @@ Official law published only as scans waits in public OCR queues: [OCR-BACKLOG.md
   short summary line, then a body that says why.
 - **Run the checks first,** from a clone of this repository: `python -m unittest discover -s tests`, and for a corpus
   `python tools/check_corpus.py <its folder or URL>` (for example `https://github.com/lexifina/andorra-law`).
+  After a change to `manifest.json`, `data/freshness.tsv` or a `jurisdiction.json`, run `python tools/folder_readmes.py`,
+  which rewrites the folder pages from them; `--check` says whether any is out of date.
 - **Answer review.** A pull request left a month without an answer is closed; it can be reopened.
 - **AI-assisted work is welcome** on the same terms: you have checked every line and source yourself, and you say that
   a model helped. A report of a wrong text must be checked against the official page by you, not pasted from a model.

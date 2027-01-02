@@ -34,7 +34,8 @@ def kind_of(path: str) -> str:
     if leaf in REGULATION:
         return 'regulations and guidance'
     if leaf in LEGISLATION:
-        if path.startswith('international/'):  # an international organisation's law, or treaties: no country's
+        # an international organisation's law, a union's (the EU, the Eurasian Economic Union) or treaties: no country's
+        if path.startswith('international/') or path.split('/')[1] == 'union':
             return 'legislation, international'
         whole = path.count('/') >= 2 and path.split('/')[1] in LEVELS_WHOLE
         return 'legislation, whole country' if whole else 'legislation, subdivisions'

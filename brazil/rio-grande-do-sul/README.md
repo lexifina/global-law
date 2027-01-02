@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `uruguaiana/acts` | [brazil-uruguaiana-city-law](https://github.com/lexifina/brazil-uruguaiana-city-law/tree/main) | 204 acts, 204 dated versions from 2017-11-18 to 2024-09-19; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `uruguaiana/acts` | [brazil-uruguaiana-city-law](https://github.com/lexifina/brazil-uruguaiana-city-law/tree/main) | 204 acts, 204 dated versions from 2017-11-18 to 2024-09-19; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

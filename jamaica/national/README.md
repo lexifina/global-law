@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [jamaica-law-caselaw](https://github.com/lexifina/jamaica-law-caselaw/tree/main) | 2,609 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [jamaica-law-caselaw](https://github.com/lexifina/jamaica-law-caselaw/tree/main) | 5,780 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

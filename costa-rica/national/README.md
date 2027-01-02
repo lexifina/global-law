@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [costa-rica-law](https://github.com/lexifina/costa-rica-law/tree/main) | Costa Rica | metadata-only | – | pending-change |
+| `acts` | [costa-rica-law](https://github.com/lexifina/costa-rica-law/tree/main) | Costa Rica: Constitución Política, códigos, Leyes and Tratados (SINALEVI) | in-force | – | unverified |

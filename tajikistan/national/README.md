@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [tajikistan-law](https://github.com/lexifina/tajikistan-law/tree/main) | 19231 acts, 20714 dated versions from 1945-06-26 to 2026-02-16 | in-force | 2026-11-27 | pending-change |
+| `acts` | [tajikistan-law](https://github.com/lexifina/tajikistan-law/tree/main) | 19231 acts, 20714 dated versions from 1945-06-26 to 2026-02-16 | in-force | 2026-11-27 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [tajikistan-caselaw](https://github.com/lexifina/tajikistan-caselaw/tree/main) | 86 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [tajikistan-caselaw](https://github.com/lexifina/tajikistan-caselaw/tree/main) | 87 Constitutional Court decisions and 150 Supreme Court Plenum resolutions, one file and one commit each, dated the day adopted | in-force | – | unverified |

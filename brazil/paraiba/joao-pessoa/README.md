@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-joao-pessoa-city-law](https://github.com/lexifina/brazil-joao-pessoa-city-law/tree/main) | 4 acts, 4 dated versions from 2024-05-16 to 2026-06-03; current text only, as the publisher gave it | current-only | 2026-11-06 | current |
+| `acts` | [brazil-joao-pessoa-city-law](https://github.com/lexifina/brazil-joao-pessoa-city-law/tree/main) | 4 acts, 4 dated versions from 2024-05-16 to 2026-06-03; current text only, as the publisher gave it | current-only | 2026-11-06 | stale |

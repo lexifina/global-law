@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [latvia-law-caselaw](https://github.com/lexifina/latvia-law-caselaw/tree/main) | 5,185 decisions of the Satversmes tiesa, the Augstākā tiesa and the appellate courts, one file and one commit each, dated the day given | in-force | – | – |
+| `caselaw` | [latvia-law-caselaw](https://github.com/lexifina/latvia-law-caselaw/tree/main) | 60,266 decisions of the Satversmes tiesa, the Augstākā tiesa and the appellate courts, one file and one commit each, dated the day given | in-force | – | unverified |

@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-mississippi-law](https://github.com/lexifina/united-states-mississippi-law/tree/main) | 16,260 dated versions of 19,582 files from 1931-05-13 to 2026-11-30: constitution 315 files; code 5,378 files; session laws 13,022 files, 1984-2026; administrative code 809 files; court rules 58 files | current-only | 2026-11-30 | current |
+| `acts` | [united-states-mississippi-law](https://github.com/lexifina/united-states-mississippi-law/tree/main) | 16,260 dated versions of 19,582 files from 1931-05-13 to 2026-11-30: constitution 315 files; code 5,378 files; session laws 13,022 files, 1984-2026; administrative code 809 files; court rules 58 files | current-only | 2026-11-30 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-mississippi-appellate-caselaw](https://github.com/lexifina/united-states-mississippi-appellate-caselaw/tree/main) | 11788 published decisions, one file each, dated the day decided: 11788 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 55 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-mississippi-caselaw](https://github.com/lexifina/united-states-mississippi-caselaw/tree/main) | 48707 published decisions, one file each, dated the day decided: 48477 with their opinion text and 230 with CAP head matter only (CAP holds no opinion text for them); 168 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-mississippi-appellate-caselaw](https://github.com/lexifina/united-states-mississippi-appellate-caselaw/tree/main) | 11788 published decisions, one file each, dated the day decided: 11788 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 55 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-mississippi-caselaw](https://github.com/lexifina/united-states-mississippi-caselaw/tree/main) | 48707 published decisions, one file each, dated the day decided: 48477 with their opinion text and 230 with CAP head matter only (CAP holds no opinion text for them); 168 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

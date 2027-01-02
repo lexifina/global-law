@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-schaffhausen-caselaw](https://github.com/lexifina/switzerland-schaffhausen-caselaw/tree/main) | 1435 published decisions, one file and one commit each, dated the day decided; 1996 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-schaffhausen-caselaw](https://github.com/lexifina/switzerland-schaffhausen-caselaw/tree/main) | 1435 published decisions, one file and one commit each, dated the day decided; 1996 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

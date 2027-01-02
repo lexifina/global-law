@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-ticino-law](https://github.com/lexifina/switzerland-ticino-law/tree/main) | 439 acts, 1630 dated versions from 1988-02-23 to 2026-10-23 | in-force | 2026-10-30 | pending-change |
+| `acts` | [switzerland-ticino-law](https://github.com/lexifina/switzerland-ticino-law/tree/main) | 439 acts, 1630 dated versions from 1988-02-23 to 2026-10-23 | in-force | 2026-10-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-ticino-caselaw](https://github.com/lexifina/switzerland-ticino-caselaw/tree/main) | 61513 published decisions, one file and one commit each, dated the day decided; 330296 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-ticino-caselaw](https://github.com/lexifina/switzerland-ticino-caselaw/tree/main) | 61513 published decisions, one file and one commit each, dated the day decided; 330296 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

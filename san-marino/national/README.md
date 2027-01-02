@@ -3,10 +3,16 @@
 
 [global-law](../../) / [San Marino](../) / National
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [san-marino-law](https://github.com/lexifina/san-marino-law/tree/main) | Testi coordinati of the Republic of San Marino (consolidated texts of the Consiglio Grande e Generale) | current-only | 2026-10-28 | unverified |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [san-marino-law-caselaw](https://github.com/lexifina/san-marino-law-caselaw/tree/main) | 188 decisions of the Collegio Garante della Costituzionalità delle Norme, one file and one commit each, dated the day decided | in-force | – | unverified |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-amazonas-municipal-law](https://github.com/lexifina/brazil-amazonas-municipal-law/tree/main) | 42 acts, 42 dated versions from 2026-05-04 to 2026-10-21; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-amazonas-municipal-law](https://github.com/lexifina/brazil-amazonas-municipal-law/tree/main) | 42 acts, 42 dated versions from 2026-05-04 to 2026-10-21; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

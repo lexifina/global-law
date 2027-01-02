@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [zambia-law-caselaw](https://github.com/lexifina/zambia-law-caselaw/tree/main) | 330 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [zambia-law-caselaw](https://github.com/lexifina/zambia-law-caselaw/tree/main) | 424 decisions of the Supreme Court, Constitutional Court, Court of Appeal, High Court and Subordinate Courts of Zambia as the Judiciary of Zambia publishes them, one file and one commit each, dated the day of delivery | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

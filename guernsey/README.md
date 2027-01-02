@@ -19,13 +19,13 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [guernsey-law](https://github.com/lexifina/guernsey-law/tree/main) | 109 acts, 259 dated versions from 1949-08-22 to 2026-10-30 | in-force | 2026-10-30 | pending-change |
+| `national/acts` | [guernsey-law](https://github.com/lexifina/guernsey-law/tree/main) | 109 acts, 259 dated versions from 1949-08-22 to 2026-10-30 | in-force | 2026-10-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [guernsey-law-caselaw](https://github.com/lexifina/guernsey-law-caselaw/tree/main) | 9 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [guernsey-law-caselaw](https://github.com/lexifina/guernsey-law-caselaw/tree/main) | 179 decisions of the Royal Court and Court of Appeal of Guernsey and of the Privy Council in appeals from Guernsey, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

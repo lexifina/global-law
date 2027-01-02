@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-georgia-law](https://github.com/lexifina/united-states-georgia-law/tree/main) | 13,168 dated versions of 41,806 files from 1920-11-02 to 2026-12-01: constitution 290 files; code 28,403 files; session laws 5,418 files, 2011-2026; administrative code 2,189 files; court rules 38 files; city codes (1 city) 5,468 files | current-only | 2026-12-01 | current |
+| `acts` | [united-states-georgia-law](https://github.com/lexifina/united-states-georgia-law/tree/main) | 13,168 dated versions of 41,806 files from 1920-11-02 to 2026-12-01: constitution 290 files; code 28,403 files; session laws 5,418 files, 2011-2026; administrative code 2,189 files; court rules 38 files; city codes (1 city) 5,468 files | current-only | 2026-12-01 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-georgia-appellate-caselaw](https://github.com/lexifina/united-states-georgia-appellate-caselaw/tree/main) | 101981 published decisions, one file each, dated the day decided: 101967 with their opinion text and 14 with CAP head matter only (CAP holds no opinion text for them); 384 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-georgia-caselaw](https://github.com/lexifina/united-states-georgia-caselaw/tree/main) | 70353 published decisions, one file each, dated the day decided: 69831 with their opinion text and 522 with CAP head matter only (CAP holds no opinion text for them); 137 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-georgia-appellate-caselaw](https://github.com/lexifina/united-states-georgia-appellate-caselaw/tree/main) | 101981 published decisions, one file each, dated the day decided: 101967 with their opinion text and 14 with CAP head matter only (CAP holds no opinion text for them); 384 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-georgia-caselaw](https://github.com/lexifina/united-states-georgia-caselaw/tree/main) | 70353 published decisions, one file each, dated the day decided: 69831 with their opinion text and 522 with CAP head matter only (CAP holds no opinion text for them); 137 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

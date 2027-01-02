@@ -5,7 +5,8 @@
   "path": "eswatini/national",
   "jurisdictions": [],
   "corpora": [
-    "eswatini/national/acts"
+    "eswatini/national/acts",
+    "eswatini/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "eswatini/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/eswatini-law"
+    },
+    {
+      "path": "eswatini/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/eswatini-law-caselaw"
     }
   ]
 }

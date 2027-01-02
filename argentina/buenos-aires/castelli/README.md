@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-castelli-city-law](https://github.com/lexifina/argentina-castelli-city-law/tree/main) | 189 acts, 189 dated versions from 2017-04-19 to 2026-09-23; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-castelli-city-law](https://github.com/lexifina/argentina-castelli-city-law/tree/main) | 189 acts, 189 dated versions from 2017-04-19 to 2026-09-23; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

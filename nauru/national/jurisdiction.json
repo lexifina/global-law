@@ -4,7 +4,8 @@
   "path": "nauru/national",
   "jurisdictions": [],
   "corpora": [
-    "nauru/national/acts"
+    "nauru/national/acts",
+    "nauru/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -15,6 +16,12 @@
       "path": "nauru/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/nauru-law"
+    },
+    {
+      "path": "nauru/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/nauru-law-caselaw"
     }
-  ]
+  ],
+  "iso_path": "nr/national"
 }

@@ -28,10 +28,10 @@ Where a repository has the law's history, each commit is one law taking effect: 
 after that law, the commit is dated by the day the change took force, and its author is the law that made it. So the
 text can be read on any date, and `tools/law.py blame` names the law behind each line. Not every repository has that
 history yet, which `manifest.json` says for each (`history`):
-- 265 corpora (`in-force`, `replayed`) hold every version, each credited to the law that made it;
-- 189 (`as-enacted`) hold each law as passed, not yet merged into the texts it amends;
-- 161 (`current-only`) hold today's text only, dated by its latest version;
-- 95 (`metadata-only`) hold a list of laws without their text.
+- `in-force` and `replayed` corpora hold every version, each credited to the law that made it;
+- `as-enacted` corpora hold each law as passed, not yet merged into the texts it amends;
+- `current-only` corpora hold today's text only, dated by its latest version;
+- `metadata-only` corpora hold a list of laws without their text.
 
 Across the tree, about three commits in four are a law taking effect. The rest are starting texts (the text as first
 found, credited to its publisher), changes the publisher shows without naming a law, and maintenance, each labelled
@@ -74,12 +74,12 @@ and any earlier work its history is built from.
 
 ### Is it a legal database or legal advice?
 
-Not yet a full legal database, and not legal advice. Today it is legislation and regulations, built from official
+Not yet a full legal database, and not legal advice. Today it is legislation, regulations and court decisions, built from official
 publishers, each provision at its own path so that a pinpoint citation leads to its text on any date, with its limits
 stated. It says what the text was, when and by which law, not what the law means for a case. See
 [Can I rely on it?](#can-i-rely-on-it-for-legal-work).
 
-Case law comes next. The aim is the whole of the law in one record: legislation, regulations, case law and the
+The aim is the whole of the law in one record: legislation, regulations, case law and the
 secondary authorities that interpret them, each linked to the provisions it applies.
 
 ## Dates
@@ -91,7 +91,7 @@ Ignore the date git shows; the real dates are in the commit message. Every commi
 tools read only those lines, so a provision read on 1 June 1955 gives the text in force that day.
 
 Git cannot record a date before 1 January 1970, so a law that took effect earlier shows 1 January 1970 on GitHub, one
-second apart from its neighbours to keep them in order. 134 corpora reach back before 1970.
+second apart from its neighbours to keep them in order. Hundreds of corpora reach back before 1970.
 
 GitHub also once showed country folders here as "last changed 57 years ago". That came from this repository's first
 build and stopped on 2 November 2026: a folder's date here is now the day its record last moved.
@@ -158,18 +158,18 @@ Not in general. The Grundgesetz record carries the vote and who introduced each 
 
 ### How much is here?
 
-On 4 November 2026, 710 corpora (bodies of law: a country's national law, a state's, a city's, or one court's or
-agency's) from 208 countries and territories, about 306,000 acts and more than 650,000 commits; `manifest.json` has
-today's figures. They are not all alike, and each says
+At the start of 2027, about 1,190 corpora (bodies of law: a country's national law, a state's, a city's, or one
+court's or agency's) from more than 200 countries and territories, with the European Union, the Eurasian Economic
+Union and other international bodies besides. `manifest.json` lists every one. They are not all alike, and each says
 which kind it is in `manifest.json` (`history`):
 
-| Kind | Corpora | What it holds |
-|---|---:|---|
-| `in-force` | 259 | every version, each dated by the day it took force |
-| `as-enacted` | 189 | each law as passed, not merged into the texts it amends |
-| `current-only` | 161 | today's text only, as the publisher gives it |
-| `metadata-only` | 95 | a list of the laws, without their text |
-| `replayed` | 6 | past versions rebuilt by applying each amending act in turn, where the source publishes only amendments |
+| Kind | What it holds |
+|---|---|
+| `in-force` | every version, each dated by the day it took force |
+| `as-enacted` | each law as passed, not merged into the texts it amends |
+| `current-only` | today's text only, as the publisher gives it |
+| `metadata-only` | a list of the laws, without their text |
+| `replayed` | past versions rebuilt by applying each amending act in turn, where the source publishes only amendments |
 
 `coverage`, `history_from` and `record_to` give each corpus's span. A search that finds nothing means nothing in the
 record, not nothing in the law; the tools say so on every such answer.
@@ -177,11 +177,9 @@ record, not nothing in the law; the tools say so on every such answer.
 ### My country, state or province is missing, or nearly empty.
 
 Some are thin because their publisher is hard to read automatically, some because their turn has not come. For
-example, Austria has only the Federal Constitution and the Data Protection Act so far, India 10 national acts and
-Maharashtra's, and Quebec and Arizona are in the tree with little text. Wisconsin is missing because its publisher
-refuses connections from outside the US. Three repositories (Nauru, Bermuda, Ontario) are being rebuilt from a few
-acts to their whole statute book and are pinned again when done (`not_pinned`). `python3 tools/countries.py` lists
-everything in the tree; to ask for a jurisdiction, open an issue naming its official publisher.
+example, Quebec, North Korea and Tuvalu have only a list of laws so far, without their text. `manifest.json` gives what
+each corpus holds (`coverage`, `record_note`), and `python3 tools/countries.py` lists everything in the tree; to ask
+for a jurisdiction, open an issue naming its official publisher.
 
 ### Is "UK law" one jurisdiction?
 
@@ -194,9 +192,10 @@ rest are not here yet.
 
 ### Is case law included?
 
-Yes, for the courts of the countries listed under "Case law" in the README, with more being added. Each court's
-decisions are a corpus of their own (`<country>/<court>/caselaw`), one file and one commit per decision, dated the day
-it was decided, and each keeps an overlay of the provisions its decisions cite. `case_check` reads that overlay:
+Yes, for the courts listed in `manifest.json` (the paths that end in `/caselaw`), with more being added. Each court's
+decisions are a corpus of their own (such as `germany/bund/bgh/caselaw`), one file and one commit per decision,
+dated the day it was decided, and each keeps an overlay of the provisions its decisions cite. `case_check` reads that
+overlay:
 it lists the decisions that applied a provision and says whether the text they applied is still the law.
 `resolve_citations` and `find_provision` read decisions by their docket number, reporter citation or ECLI. There is no
 "cited by" between decisions yet. Separately, some law corpora record court decisions that change the text itself,
@@ -384,9 +383,10 @@ publish. Show your users the official page each answer cites, and the limits it 
 
 ### Is there a hosted API?
 
-No. The server runs where the clone is, which is why it needs no account, no key and no network, and costs nothing per
-call. To offer it over the network, put it behind your own MCP gateway, one process per user, and keep its limits
-(120 seconds a call, long texts in parts).
+Yes, free: the MCP server at `https://global-law.lexifina.com/mcp` and a REST API beside it
+([MCP.md](MCP.md#hosted-nothing-to-download)). The same server also runs on your own clone, with no account, no key and
+no network. To offer that one over a network, put it behind your own MCP gateway, one process per user, and keep its
+limits (120 seconds a call, long texts in parts).
 
 ### How fast is it?
 

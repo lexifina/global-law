@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [australia-tasmania-law](https://github.com/lexifina/australia-tasmania-law/tree/main) | Tasmanian law: every principal Act and statutory rule in force, version by version | in-force | 2026-11-05 | current |
+| `acts` | [australia-tasmania-law](https://github.com/lexifina/australia-tasmania-law/tree/main) | Tasmanian law: every principal Act and statutory rule in force, version by version | in-force | 2026-11-05 | stale |

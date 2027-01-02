@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Guyana](../) / Guyana: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [guyana-law](https://github.com/lexifina/guyana-law/tree/main) | 38 acts, 51 dated versions from 1996-12-31 to 2022-12-31 | in-force | 2026-11-03 | pending-change |
+| `acts` | [guyana-law](https://github.com/lexifina/guyana-law/tree/main) | 38 acts, 51 dated versions from 1996-12-31 to 2022-12-31 | in-force | 2026-11-03 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [guyana-law-caselaw](https://github.com/lexifina/guyana-law-caselaw/tree/main) | 130 judgments of the Caribbean Court of Justice in appeals from Guyana, one file and one commit each, dated the day of judgment | in-force | – | unverified |

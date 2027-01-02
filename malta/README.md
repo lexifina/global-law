@@ -19,13 +19,13 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [malta-law](https://github.com/lexifina/malta-law/tree/main) | from 1834-06-28 | in-force | 2026-10-06 | pending-change |
+| `national/acts` | [malta-law](https://github.com/lexifina/malta-law/tree/main) | from 1834-06-28 | in-force | 2026-10-06 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [malta-law-caselaw](https://github.com/lexifina/malta-law-caselaw/tree/main) | 877 judgments of the Courts of Malta, one file and one commit each, dated the decision day | in-force | – | – |
+| `national/caselaw` | [malta-law-caselaw](https://github.com/lexifina/malta-law-caselaw/tree/main) | 64,091 judgments of the Courts of Malta, one file and one commit each, dated the decision day | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

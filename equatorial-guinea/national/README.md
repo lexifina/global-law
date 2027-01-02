@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [equatorial-guinea-law](https://github.com/lexifina/equatorial-guinea-law/tree/main) | 2 acts, 2 dated versions from 2012-02-16 to 2022-03-02; each act as enacted, later changes not applied | as-enacted | 2026-10-30 | pending-change |
+| `acts` | [equatorial-guinea-law](https://github.com/lexifina/equatorial-guinea-law/tree/main) | 2 acts, 2 dated versions from 2012-02-16 to 2022-03-02; each act as enacted, later changes not applied | as-enacted | 2026-11-27 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [equatorial-guinea-law-caselaw](https://github.com/lexifina/equatorial-guinea-law-caselaw/tree/main) | 7 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [equatorial-guinea-law-caselaw](https://github.com/lexifina/equatorial-guinea-law-caselaw/tree/main) | 4 published decisions of the courts of Equatorial Guinea and of international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |

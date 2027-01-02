@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-general-la-madrid-city-law](https://github.com/lexifina/argentina-general-la-madrid-city-law/tree/main) | 199 acts, 199 dated versions from 2019-08-22 to 2026-10-24; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-general-la-madrid-city-law](https://github.com/lexifina/argentina-general-la-madrid-city-law/tree/main) | 199 acts, 199 dated versions from 2019-08-22 to 2026-10-24; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

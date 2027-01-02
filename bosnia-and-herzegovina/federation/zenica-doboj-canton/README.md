@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bosnia-zenica-doboj-canton-law](https://github.com/lexifina/bosnia-zenica-doboj-canton-law/tree/main) | 61 acts, 61 dated versions from 2009-05-30 to 2026-06-06; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | current |
+| `acts` | [bosnia-zenica-doboj-canton-law](https://github.com/lexifina/bosnia-zenica-doboj-canton-law/tree/main) | 61 acts, 61 dated versions from 2009-05-30 to 2026-06-06; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | stale |

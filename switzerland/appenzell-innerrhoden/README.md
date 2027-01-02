@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-appenzell-innerrhoden-law](https://github.com/lexifina/switzerland-appenzell-innerrhoden-law/tree/main) | 406 acts of Appenzell Innerrhoden with every dated version the source gives (698 versions), in force from 1937-12-02 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-appenzell-innerrhoden-law](https://github.com/lexifina/switzerland-appenzell-innerrhoden-law/tree/main) | 406 acts of Appenzell Innerrhoden with every dated version the source gives (699 versions), in force from 1937-12-02 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-appenzell-innerrhoden-caselaw](https://github.com/lexifina/switzerland-appenzell-innerrhoden-caselaw/tree/main) | 190 published decisions, one file and one commit each, dated the day decided; 2841 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-appenzell-innerrhoden-caselaw](https://github.com/lexifina/switzerland-appenzell-innerrhoden-caselaw/tree/main) | 190 published decisions, one file and one commit each, dated the day decided; 2841 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

@@ -2,11 +2,12 @@
   "name": "Maldives",
   "level": "national",
   "code": "MV",
-  "iso_path": "mv",
+  "iso_path": "mv/national",
   "path": "maldives/national",
   "jurisdictions": [],
   "corpora": [
-    "maldives/national/acts"
+    "maldives/national/acts",
+    "maldives/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "maldives/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/maldives-law"
+    },
+    {
+      "path": "maldives/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/maldives-law-caselaw"
     }
   ]
 }

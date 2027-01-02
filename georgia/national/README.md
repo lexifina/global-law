@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [georgia-law-caselaw](https://github.com/lexifina/georgia-law-caselaw/tree/main) | 1,433 decisions of the Constitutional Court, the Supreme Court and the courts of appeal of Georgia, one file and one commit each, dated the day made | in-force | – | – |
+| `caselaw` | [georgia-law-caselaw](https://github.com/lexifina/georgia-law-caselaw/tree/main) | 76,559 decisions of the Constitutional Court, the Supreme Court and the courts of appeal of Georgia, one file and one commit each, dated the day made | in-force | – | unverified |

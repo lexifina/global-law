@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-baja-california-sur-law](https://github.com/lexifina/mexico-baja-california-sur-law/tree/main) | 136 acts, 540 dated versions from 1975-01-18 to 2026-10-21 | in-force | 2026-11-05 | current |
+| `acts` | [mexico-baja-california-sur-law](https://github.com/lexifina/mexico-baja-california-sur-law/tree/main) | 136 acts, 540 dated versions from 1975-01-18 to 2026-10-21 | in-force | 2026-11-05 | stale |

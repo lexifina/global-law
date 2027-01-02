@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [seychelles-law-caselaw](https://github.com/lexifina/seychelles-law-caselaw/tree/main) | 29 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [seychelles-law-caselaw](https://github.com/lexifina/seychelles-law-caselaw/tree/main) | 3,131 decisions of the Seychelles Court of Appeal, Supreme Court and Constitutional Court, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

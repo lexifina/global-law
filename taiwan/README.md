@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [taiwan-law](https://github.com/lexifina/taiwan-law/tree/main) | versions for some laws, current text for others | in-force | 2026-10-02 | pending-change |
+| `national/acts` | [taiwan-law](https://github.com/lexifina/taiwan-law/tree/main) | versions for some laws, current text for others | in-force | 2026-10-02 | stale |
 
 ## Case law (1)
 

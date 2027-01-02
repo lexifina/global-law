@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-bahia-municipal-law](https://github.com/lexifina/brazil-bahia-municipal-law/tree/main) | 14 acts, 14 dated versions from 2026-07-06 to 2026-08-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-bahia-municipal-law](https://github.com/lexifina/brazil-bahia-municipal-law/tree/main) | 14 acts, 14 dated versions from 2026-07-06 to 2026-08-14; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

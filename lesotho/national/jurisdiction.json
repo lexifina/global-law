@@ -5,7 +5,8 @@
   "path": "lesotho/national",
   "jurisdictions": [],
   "corpora": [
-    "lesotho/national/acts"
+    "lesotho/national/acts",
+    "lesotho/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "lesotho/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/lesotho-law"
+    },
+    {
+      "path": "lesotho/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/lesotho-law-caselaw"
     }
   ]
 }

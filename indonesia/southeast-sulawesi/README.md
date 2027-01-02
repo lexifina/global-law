@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `regional/acts` | [indonesia-southeast-sulawesi-law](https://github.com/lexifina/indonesia-southeast-sulawesi-law/tree/main) | 1 acts, 1 dated versions from 2026-06-10 to 2026-06-10; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `regional/acts` | [indonesia-southeast-sulawesi-law](https://github.com/lexifina/indonesia-southeast-sulawesi-law/tree/main) | 1 acts, 1 dated versions from 2026-06-10 to 2026-06-10; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

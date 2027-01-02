@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-parana-municipal-law](https://github.com/lexifina/brazil-parana-municipal-law/tree/main) | 88 acts, 88 dated versions from 2025-11-19 to 2026-11-05; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-parana-municipal-law](https://github.com/lexifina/brazil-parana-municipal-law/tree/main) | 88 acts, 88 dated versions from 2025-11-19 to 2026-11-05; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

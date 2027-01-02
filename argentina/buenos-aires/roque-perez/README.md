@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-roque-perez-city-law](https://github.com/lexifina/argentina-roque-perez-city-law/tree/main) | 205 acts, 205 dated versions from 2017-03-04 to 2026-09-09; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-roque-perez-city-law](https://github.com/lexifina/argentina-roque-perez-city-law/tree/main) | 205 acts, 205 dated versions from 2017-03-04 to 2026-09-09; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

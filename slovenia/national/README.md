@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [slovenia-law-caselaw](https://github.com/lexifina/slovenia-law-caselaw/tree/main) | 204,831 decisions of the Vrhovno sodišče, višja sodišča, Višje delovno in socialno sodišče and Upravno sodišče from sodnapraksa.si, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [slovenia-law-caselaw](https://github.com/lexifina/slovenia-law-caselaw/tree/main) | 204,856 decisions of the Vrhovno sodišče, višja sodišča, Višje delovno in socialno sodišče and Upravno sodišče from sodnapraksa.si, one file and one commit each, dated the day decided | in-force | – | unverified |

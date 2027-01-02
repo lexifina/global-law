@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-coronel-dorrego-city-law](https://github.com/lexifina/argentina-coronel-dorrego-city-law/tree/main) | 185 acts, 185 dated versions from 2019-04-07 to 2026-10-09; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-coronel-dorrego-city-law](https://github.com/lexifina/argentina-coronel-dorrego-city-law/tree/main) | 185 acts, 185 dated versions from 2019-04-07 to 2026-10-09; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

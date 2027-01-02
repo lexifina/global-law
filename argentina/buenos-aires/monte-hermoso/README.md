@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-monte-hermoso-city-law](https://github.com/lexifina/argentina-monte-hermoso-city-law/tree/main) | 203 acts, 203 dated versions from 2018-01-17 to 2026-08-19; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-monte-hermoso-city-law](https://github.com/lexifina/argentina-monte-hermoso-city-law/tree/main) | 203 acts, 203 dated versions from 2018-01-17 to 2026-08-19; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

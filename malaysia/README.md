@@ -9,20 +9,20 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [malaysia-law](https://github.com/lexifina/malaysia-law/tree/main) | 3 acts, 11 dated versions from 2013-11-15 to 2025-11-30 | in-force | 2026-11-03 | pending-change |
+| `national/acts` | [malaysia-law](https://github.com/lexifina/malaysia-law/tree/main) | 3 acts, 11 dated versions from 2013-11-15 to 2025-11-30 | in-force | 2026-11-03 | stale |
 
 ## Legislation, subdivisions (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `sabah/acts` | [malaysia-sabah-law](https://github.com/lexifina/malaysia-sabah-law/tree/main) | 37 acts, 37 dated versions from 2010-07-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |
-| `sarawak/acts` | [malaysia-sarawak-law](https://github.com/lexifina/malaysia-sarawak-law/tree/main) | 73 acts, 73 dated versions from 2004-01-01 to 2026-06-30; current text only, as the publisher gave it | current-only | 2026-11-05 | pending-change |
+| `sabah/acts` | [malaysia-sabah-law](https://github.com/lexifina/malaysia-sabah-law/tree/main) | 37 acts, 37 dated versions from 2010-07-01 to 2026-10-01; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |
+| `sarawak/acts` | [malaysia-sarawak-law](https://github.com/lexifina/malaysia-sarawak-law/tree/main) | 73 acts, 73 dated versions from 2004-01-01 to 2026-06-30; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [malaysia-law-caselaw](https://github.com/lexifina/malaysia-law-caselaw/tree/main) | 84 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [malaysia-law-caselaw](https://github.com/lexifina/malaysia-law-caselaw/tree/main) | 10,706 grounds of judgment of the Federal Court, Court of Appeal, High Courts, Sessions Courts and Magistrates' Courts of Malaysia as the Judiciary publishes them on its e-Judgment portal, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

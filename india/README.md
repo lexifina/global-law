@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [india-law](https://github.com/lexifina/india-law/tree/main) | 10 acts, 11 dated versions from 2013-08-30 to 2026-04-01 | in-force | 2026-11-02 | stale |
+| `national/acts` | [india-law](https://github.com/lexifina/india-law/tree/main) | 10 acts, 12 dated versions from 2013-08-30 to 2026-12-12 | in-force | 2026-11-02 | stale |
 
 ## Legislation, subdivisions (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `maharashtra/acts` | [india-maharashtra-law](https://github.com/lexifina/india-maharashtra-law/tree/main) | 50 acts, 50 dated versions from 2012-06-15 to 2024-06-07; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
+| `maharashtra/acts` | [india-maharashtra-law](https://github.com/lexifina/india-maharashtra-law/tree/main) | 50 acts, 50 dated versions from 2012-06-15 to 2024-06-07; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Jurisdictions in this folder
 

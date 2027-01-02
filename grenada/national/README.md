@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Grenada](../) / Grenada
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [grenada-law](https://github.com/lexifina/grenada-law/tree/main) | 7 acts, 7 dated versions from 1897-01-20 to 2000-04-17; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [grenada-law-caselaw](https://github.com/lexifina/grenada-law-caselaw/tree/main) | 707 judgments of the High Court, the Eastern Caribbean Court of Appeal and the Privy Council (appeals from Grenada), one file and one commit each, dated the day of judgment | in-force | – | unverified |

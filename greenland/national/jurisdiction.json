@@ -5,9 +5,11 @@
   "path": "greenland/national",
   "jurisdictions": [],
   "corpora": [
-    "greenland/national/acts"
+    "greenland/national/acts",
+    "greenland/national/caselaw"
   ],
   "histories": [
+    "in-force",
     "replayed"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/greenland/national",
@@ -16,6 +18,11 @@
       "path": "greenland/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/greenland-law"
+    },
+    {
+      "path": "greenland/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/greenland-law-caselaw"
     }
   ]
 }

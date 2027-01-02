@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Indonesia](../) / Indonesia
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-law](https://github.com/lexifina/indonesia-law/tree/main) | 4 acts, 6 dated versions from 1945-08-18 to 2026-01-02 | in-force | 2026-10-30 | pending-change |
+| `acts` | [indonesia-law](https://github.com/lexifina/indonesia-law/tree/main) | 4 acts, 6 dated versions from 1945-08-18 to 2026-01-02 | in-force | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [indonesia-law-caselaw](https://github.com/lexifina/indonesia-law-caselaw/tree/main) | 2,223 decisions of the Mahkamah Konstitusi and 422 of the Mahkamah Agung, one file and one commit each, dated the day each was pronounced | in-force | – | unverified |

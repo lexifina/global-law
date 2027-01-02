@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-jura-caselaw](https://github.com/lexifina/switzerland-jura-caselaw/tree/main) | 1236 published decisions, one file and one commit each, dated the day decided; 12789 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-jura-caselaw](https://github.com/lexifina/switzerland-jura-caselaw/tree/main) | 1236 published decisions, one file and one commit each, dated the day decided; 12789 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

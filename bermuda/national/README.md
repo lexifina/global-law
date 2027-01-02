@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [bermuda-law-caselaw](https://github.com/lexifina/bermuda-law-caselaw/tree/main) | 367 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [bermuda-law-caselaw](https://github.com/lexifina/bermuda-law-caselaw/tree/main) | 1,749 judgments of the Court of Appeal for Bermuda, the Supreme Court of Bermuda and the Privy Council in appeals from Bermuda, one file and one commit each, dated the day of delivery | in-force | – | unverified |

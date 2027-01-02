@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-coronel-rosales-city-law](https://github.com/lexifina/argentina-coronel-rosales-city-law/tree/main) | 200 acts, 204 dated versions from 2019-02-01 to 2026-10-28 | in-force | 2026-11-05 | current |
+| `acts` | [argentina-coronel-rosales-city-law](https://github.com/lexifina/argentina-coronel-rosales-city-law/tree/main) | 200 acts, 204 dated versions from 2019-02-01 to 2026-10-28 | in-force | 2026-11-05 | stale |

@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [kyrgyzstan-law-caselaw](https://github.com/lexifina/kyrgyzstan-law-caselaw/tree/main) | 987 acts of the Constitutional Court (and Constitutional Chamber), one file and one commit each, dated the day of the act | in-force | – | – |
+| `caselaw` | [kyrgyzstan-law-caselaw](https://github.com/lexifina/kyrgyzstan-law-caselaw/tree/main) | 1,364 acts of the Constitutional Court (and Constitutional Chamber), one file and one commit each, dated the day of the act | in-force | – | unverified |

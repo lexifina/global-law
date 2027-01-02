@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [nigeria-lagos-law](https://github.com/lexifina/nigeria-lagos-law/tree/main) | 3 acts, 3 dated versions from 2009-05-18 to 2012-08-02; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [nigeria-lagos-law](https://github.com/lexifina/nigeria-lagos-law/tree/main) | 3 acts, 3 dated versions from 2009-05-18 to 2012-08-02; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

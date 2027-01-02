@@ -5,10 +5,12 @@
   "path": "cook-islands/national",
   "jurisdictions": [],
   "corpora": [
-    "cook-islands/national/acts"
+    "cook-islands/national/acts",
+    "cook-islands/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/cook-islands/national",
   "repos": [
@@ -16,6 +18,11 @@
       "path": "cook-islands/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/cook-islands-law"
+    },
+    {
+      "path": "cook-islands/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/cook-islands-law-caselaw"
     }
   ]
 }

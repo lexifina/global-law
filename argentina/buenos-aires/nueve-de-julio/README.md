@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-nueve-de-julio-city-law](https://github.com/lexifina/argentina-nueve-de-julio-city-law/tree/main) | 210 acts, 210 dated versions from 2017-12-21 to 2026-10-11; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-nueve-de-julio-city-law](https://github.com/lexifina/argentina-nueve-de-julio-city-law/tree/main) | 210 acts, 210 dated versions from 2017-12-21 to 2026-10-11; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

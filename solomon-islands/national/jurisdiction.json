@@ -2,11 +2,12 @@
   "name": "Solomon Islands",
   "level": "national",
   "code": "SB",
-  "iso_path": "sb",
+  "iso_path": "sb/national",
   "path": "solomon-islands/national",
   "jurisdictions": [],
   "corpora": [
-    "solomon-islands/national/acts"
+    "solomon-islands/national/acts",
+    "solomon-islands/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "solomon-islands/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/solomon-islands-law"
+    },
+    {
+      "path": "solomon-islands/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/solomon-islands-law-caselaw"
     }
   ]
 }

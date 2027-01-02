@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [canada-law](https://github.com/lexifina/canada-law/tree/main) | from 2002-12-31 | in-force | 2026-09-28 | stale |
+| `acts` | [canada-law](https://github.com/lexifina/canada-law/tree/main) | from 2002-12-31 | in-force | 2026-10-29 | stale |

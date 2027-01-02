@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Solomon Islands](../) / Solomon Islands
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [solomon-islands-law](https://github.com/lexifina/solomon-islands-law/tree/main) | 3 acts, 48 dated versions from 1978-07-07 to 2026-10-30 | in-force | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [solomon-islands-law-caselaw](https://github.com/lexifina/solomon-islands-law-caselaw/tree/main) | 1 decisions of the courts of the Solomon Islands, one file and one commit each, dated the day of decision | in-force | – | unverified |

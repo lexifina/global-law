@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-sao-joao-de-meriti-city-law](https://github.com/lexifina/brazil-sao-joao-de-meriti-city-law/tree/main) | 303 acts, 303 dated versions from 2011-05-10 to 2026-08-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-sao-joao-de-meriti-city-law](https://github.com/lexifina/brazil-sao-joao-de-meriti-city-law/tree/main) | 303 acts, 303 dated versions from 2011-05-10 to 2026-08-31; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

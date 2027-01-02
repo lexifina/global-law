@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [south-africa-law](https://github.com/lexifina/south-africa-law/tree/main) | 195 acts, 233 dated versions from 1993-07-02 to 2026-06-26 | in-force | 2026-11-04 | pending-change |
+| `national/acts` | [south-africa-law](https://github.com/lexifina/south-africa-law/tree/main) | 2,943 acts (the Constitution and 2,942 Acts of Parliament) dated from 1912 to 2026 | in-force | 2026-12-06 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [south-africa-law-caselaw](https://github.com/lexifina/south-africa-law-caselaw/tree/main) | 935 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [south-africa-law-caselaw](https://github.com/lexifina/south-africa-law-caselaw/tree/main) | 4,535 decisions of the Constitutional Court and the Supreme Court of Appeal, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

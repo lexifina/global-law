@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-north-maluku-law](https://github.com/lexifina/indonesia-north-maluku-law/tree/main) | 13 acts, 13 dated versions from 2010-07-29 to 2023-11-13; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [indonesia-north-maluku-law](https://github.com/lexifina/indonesia-north-maluku-law/tree/main) | 13 acts, 13 dated versions from 2010-07-29 to 2023-11-13; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

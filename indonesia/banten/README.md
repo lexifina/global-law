@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `regional/acts` | [indonesia-banten-law](https://github.com/lexifina/indonesia-banten-law/tree/main) | 75 acts, 75 dated versions from 2000-09-30 to 2024-10-07; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `regional/acts` | [indonesia-banten-law](https://github.com/lexifina/indonesia-banten-law/tree/main) | 75 acts, 75 dated versions from 2000-09-30 to 2024-10-07; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

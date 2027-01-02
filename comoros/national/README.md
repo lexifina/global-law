@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 10 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [comoros-law-caselaw](https://github.com/lexifina/comoros-law-caselaw/tree/main) | 22 published decisions of the courts of Comoros and of international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-avellaneda-city-law](https://github.com/lexifina/argentina-avellaneda-city-law/tree/main) | 140 acts, 140 dated versions from 2018-01-04 to 2026-09-11; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-avellaneda-city-law](https://github.com/lexifina/argentina-avellaneda-city-law/tree/main) | 140 acts, 140 dated versions from 2018-01-04 to 2026-09-11; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

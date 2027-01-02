@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-marche-law](https://github.com/lexifina/italy-marche-law/tree/main) | 1180 acts, 1180 dated versions from 2026-10-30 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-02 | current |
+| `acts` | [italy-marche-law](https://github.com/lexifina/italy-marche-law/tree/main) | 1180 acts, 1180 dated versions from 2026-10-30 to 2026-11-02; current text only, as the publisher gave it | current-only | 2026-11-02 | stale |

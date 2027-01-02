@@ -3,7 +3,7 @@
 
 [global-law](../) / Fiji
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [fiji-law](https://github.com/lexifina/fiji-law/tree/main) | from 1928-02-28 | current-only | 2026-10-28 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [fiji-law-caselaw](https://github.com/lexifina/fiji-law-caselaw/tree/main) | 19,594 decisions of the Supreme Court, Court of Appeal and High Court of Fiji, one file and one commit each, dated the day of decision | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Fiji: national law](national/) (1 repository)
+- [Fiji: national law](national/) (2 repositories)

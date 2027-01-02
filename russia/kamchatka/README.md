@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-kamchatka-law](https://github.com/lexifina/russia-kamchatka-law/tree/main) | 13 acts of Kamchatka Krai with every dated version the source gives (251 versions), in force from 2014-11-14 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-kamchatka-law](https://github.com/lexifina/russia-kamchatka-law/tree/main) | 13 acts of Kamchatka Krai with every dated version the source gives (252 versions), in force from 2014-11-14 to 2026-10-30 | in-force | 2026-10-30 | current |

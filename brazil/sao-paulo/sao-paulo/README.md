@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-sao-paulo-city-law](https://github.com/lexifina/brazil-sao-paulo-city-law/tree/main) | 1756 acts, 1757 dated versions from 2018-01-03 to 2026-10-27 | in-force | 2026-11-05 | current |
+| `acts` | [brazil-sao-paulo-city-law](https://github.com/lexifina/brazil-sao-paulo-city-law/tree/main) | 1756 acts, 1757 dated versions from 2018-01-03 to 2026-10-27 | in-force | 2026-11-05 | stale |

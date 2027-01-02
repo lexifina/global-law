@@ -21,4 +21,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [azerbaijan-law-caselaw](https://github.com/lexifina/azerbaijan-law-caselaw/tree/main) | 644 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [azerbaijan-law-caselaw](https://github.com/lexifina/azerbaijan-law-caselaw/tree/main) | 139,572 decisions of the Constitutional Court, the Supreme Court and the appeal courts of Azerbaijan, one file and one commit each, dated the day made | in-force | – | unverified |

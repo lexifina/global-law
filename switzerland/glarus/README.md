@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-glarus-law](https://github.com/lexifina/switzerland-glarus-law/tree/main) | 448 acts of Glarus with every dated version the source gives (1144 versions), in force from 1807-12-07 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-glarus-law](https://github.com/lexifina/switzerland-glarus-law/tree/main) | 448 acts of Glarus with every dated version the source gives (1145 versions), in force from 1807-12-07 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-glarus-caselaw](https://github.com/lexifina/switzerland-glarus-caselaw/tree/main) | 1421 published decisions, one file and one commit each, dated the day decided; 14202 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-glarus-caselaw](https://github.com/lexifina/switzerland-glarus-caselaw/tree/main) | 1421 published decisions, one file and one commit each, dated the day decided; 14202 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

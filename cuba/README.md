@@ -3,7 +3,7 @@
 
 [global-law](../) / Cuba
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [cuba-law](https://github.com/lexifina/cuba-law/tree/main) | 7 acts, 7 dated versions from 2014-06-17 to 2022-12-01; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [cuba-law-caselaw](https://github.com/lexifina/cuba-law-caselaw/tree/main) | 1,089 sentencias of the Tribunal Supremo Popular and 102 Consejo de Gobierno dictámenes and instrucciones, one file and one commit each, dated the day decided | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Cuba](national/) (1 repository)
+- [Cuba](national/) (2 repositories)

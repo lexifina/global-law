@@ -3,7 +3,7 @@
 
 [global-law](../) / Tunisia
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [tunisia-law](https://github.com/lexifina/tunisia-law/tree/main) | 31 acts, 31 dated versions from 2009-05-18 to 2021-03-01; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [tunisia-law-caselaw](https://github.com/lexifina/tunisia-law-caselaw/tree/main) | 502 published decisions of Tunisia's Cour de cassation, Cours d'appel, Instance provisoire de contrôle de la constitutionnalité des projets de loi and Conseil constitutionnel, one file and one commit each, dated the day of decision | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Tunisia](national/) (1 repository)
+- [Tunisia](national/) (2 repositories)

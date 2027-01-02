@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-carlos-tejedor-city-law](https://github.com/lexifina/argentina-carlos-tejedor-city-law/tree/main) | 197 acts, 197 dated versions from 2018-10-17 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-carlos-tejedor-city-law](https://github.com/lexifina/argentina-carlos-tejedor-city-law/tree/main) | 197 acts, 197 dated versions from 2018-10-17 to 2026-10-26; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

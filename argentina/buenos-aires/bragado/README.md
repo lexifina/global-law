@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-bragado-city-law](https://github.com/lexifina/argentina-bragado-city-law/tree/main) | 204 acts, 204 dated versions from 2018-12-22 to 2026-10-09; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-bragado-city-law](https://github.com/lexifina/argentina-bragado-city-law/tree/main) | 204 acts, 204 dated versions from 2018-12-22 to 2026-10-09; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

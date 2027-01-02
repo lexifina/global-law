@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-new-hampshire-law](https://github.com/lexifina/united-states-new-hampshire-law/tree/main) | 6,151 dated versions of 32,174 files from 1943-05-05 to 2026-12-01: constitution 169 files; code 28,571 files; session laws 2,693 files, 2016-2026; administrative code 741 files | current-only | 2026-12-01 | current |
+| `acts` | [united-states-new-hampshire-law](https://github.com/lexifina/united-states-new-hampshire-law/tree/main) | 6,151 dated versions of 32,174 files from 1943-05-05 to 2026-12-01: constitution 169 files; code 28,571 files; session laws 2,693 files, 2016-2026; administrative code 741 files | current-only | 2026-12-01 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-new-hampshire-caselaw](https://github.com/lexifina/united-states-new-hampshire-caselaw/tree/main) | 18195 published decisions, one file each, dated the day decided: 18177 with their opinion text and 18 with CAP head matter only (CAP holds no opinion text for them); 101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-new-hampshire-other-courts-caselaw](https://github.com/lexifina/united-states-new-hampshire-other-courts-caselaw/tree/main) | 3333 published decisions, one file each, dated the day decided: 3333 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-new-hampshire-caselaw](https://github.com/lexifina/united-states-new-hampshire-caselaw/tree/main) | 18195 published decisions, one file each, dated the day decided: 18177 with their opinion text and 18 with CAP head matter only (CAP holds no opinion text for them); 101 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-new-hampshire-other-courts-caselaw](https://github.com/lexifina/united-states-new-hampshire-other-courts-caselaw/tree/main) | 3333 published decisions, one file each, dated the day decided: 3333 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

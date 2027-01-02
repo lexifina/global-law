@@ -2,11 +2,12 @@
   "name": "Vietnam",
   "level": "national",
   "code": "VN",
-  "iso_path": "vn",
+  "iso_path": "vn/national",
   "path": "vietnam/national",
   "jurisdictions": [],
   "corpora": [
-    "vietnam/national/acts"
+    "vietnam/national/acts",
+    "vietnam/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "vietnam/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/vietnam-law"
+    },
+    {
+      "path": "vietnam/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/vietnam-law-caselaw"
     }
   ]
 }

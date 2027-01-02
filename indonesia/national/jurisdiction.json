@@ -2,11 +2,12 @@
   "name": "Indonesia",
   "level": "national",
   "code": "ID",
-  "iso_path": "id",
+  "iso_path": "id/national",
   "path": "indonesia/national",
   "jurisdictions": [],
   "corpora": [
-    "indonesia/national/acts"
+    "indonesia/national/acts",
+    "indonesia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "indonesia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/indonesia-law"
+    },
+    {
+      "path": "indonesia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/indonesia-law-caselaw"
     }
   ]
 }

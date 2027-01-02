@@ -2,11 +2,12 @@
   "name": "Cayman Islands",
   "level": "national",
   "code": "KY",
-  "iso_path": "ky",
+  "iso_path": "ky/national",
   "path": "cayman-islands/national",
   "jurisdictions": [],
   "corpora": [
-    "cayman-islands/national/acts"
+    "cayman-islands/national/acts",
+    "cayman-islands/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "cayman-islands/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/cayman-islands-law"
+    },
+    {
+      "path": "cayman-islands/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/cayman-islands-law-caselaw"
     }
   ]
 }

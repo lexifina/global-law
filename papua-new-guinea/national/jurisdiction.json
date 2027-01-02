@@ -2,14 +2,16 @@
   "name": "Papua New Guinea",
   "level": "national",
   "code": "PG",
-  "iso_path": "pg",
+  "iso_path": "pg/national",
   "path": "papua-new-guinea/national",
   "jurisdictions": [],
   "corpora": [
-    "papua-new-guinea/national/acts"
+    "papua-new-guinea/national/acts",
+    "papua-new-guinea/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/papua-new-guinea/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "papua-new-guinea/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/papua-new-guinea-law"
+    },
+    {
+      "path": "papua-new-guinea/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/papua-new-guinea-law-caselaw"
     }
   ]
 }

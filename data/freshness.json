@@ -1,7 +1,7 @@
 {
  "note": "Freshness of every corpus here: when it was last checked against its official source, how, and whether global-law holds its newest commit. One row per corpus in data/freshness.tsv; `python tools/freshness.py <corpus or provision path>` reads them. A status is as of `as_of`; a corpus checked longer ago than its threshold has since become stale.",
  "schema": "global-law-freshness/1",
- "as_of": "2026-12-29",
+ "as_of": "2027-01-02",
  "statuses": {
   "current": "checked against the official source within its threshold, and global-law holds the newest commit",
   "pending-change": "the corpus has a newer commit than the one pinned here: a check held it, or the next pass will pin it",
@@ -19,6 +19,9 @@
    "days": 7
   },
   "subnational": {
+   "days": 30
+  },
+  "international": {
    "days": 30
   }
  },
@@ -40,47 +43,61 @@
   "official_source"
  ],
  "totals": {
-  "corpora": 1140,
+  "corpora": 1191,
   "by_status": {
-   "current": 213,
+   "current": 175,
    "pending-change": 0,
-   "stale": 788,
-   "unverified": 136,
-   "source-unavailable": 3
+   "stale": 837,
+   "unverified": 177,
+   "source-unavailable": 2
   },
-  "verified_30d": 233,
-  "verified_7d": 22,
-  "pct_verified_7d": 1.9,
-  "pct_verified_30d": 20.4
+  "verified_30d": 186,
+  "verified_7d": 33,
+  "pct_verified_7d": 2.8,
+  "pct_verified_30d": 15.6
  },
  "by_level": {
   "national": {
-   "corpora": 442,
+   "corpora": 483,
    "by_status": {
-    "current": 1,
+    "current": 9,
     "pending-change": 0,
-    "stale": 308,
-    "unverified": 130,
-    "source-unavailable": 3
+    "stale": 301,
+    "unverified": 171,
+    "source-unavailable": 2
    },
-   "verified_30d": 21,
-   "verified_7d": 1,
-   "pct_verified_7d": 0.2,
-   "pct_verified_30d": 4.8
+   "verified_30d": 20,
+   "verified_7d": 9,
+   "pct_verified_7d": 1.9,
+   "pct_verified_30d": 4.1
   },
   "subnational": {
    "corpora": 698,
    "by_status": {
-    "current": 212,
+    "current": 156,
     "pending-change": 0,
-    "stale": 480,
+    "stale": 536,
     "unverified": 6,
     "source-unavailable": 0
    },
-   "verified_30d": 212,
-   "verified_7d": 21,
-   "pct_verified_7d": 3.0,
-   "pct_verified_30d": 30.4
+   "verified_30d": 156,
+   "verified_7d": 22,
+   "pct_verified_7d": 3.2,
+   "pct_verified_30d": 22.3
+  },
+  "international": {
+   "corpora": 10,
+   "by_status": {
+    "current": 10,
+    "pending-change": 0,
+    "stale": 0,
+    "unverified": 0,
+    "source-unavailable": 0
+   },
+   "verified_30d": 10,
+   "verified_7d": 2,
+   "pct_verified_7d": 20.0,
+   "pct_verified_30d": 100.0
   }
  },
  "per_act": {

@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-neuchatel-caselaw](https://github.com/lexifina/switzerland-neuchatel-caselaw/tree/main) | 12544 published decisions, one file and one commit each, dated the day decided; 45056 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-neuchatel-caselaw](https://github.com/lexifina/switzerland-neuchatel-caselaw/tree/main) | 12544 published decisions, one file and one commit each, dated the day decided; 45056 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

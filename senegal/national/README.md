@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [senegal-law](https://github.com/lexifina/senegal-law/tree/main) | 2 acts, 2 dated versions from 2008-05-07 to 2016-07-19; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | pending-change |
+| `acts` | [senegal-law](https://github.com/lexifina/senegal-law/tree/main) | 2 acts, 2 dated versions from 2008-05-07 to 2016-07-19; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [senegal-caselaw](https://github.com/lexifina/senegal-caselaw/tree/main) | 244 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [senegal-caselaw](https://github.com/lexifina/senegal-caselaw/tree/main) | 424 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

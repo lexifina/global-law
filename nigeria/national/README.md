@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [nigeria-law-caselaw](https://github.com/lexifina/nigeria-law-caselaw/tree/main) | 167 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [nigeria-law-caselaw](https://github.com/lexifina/nigeria-law-caselaw/tree/main) | 4,205 decisions of the Supreme Court of Nigeria, the High Court of the Federal Capital Territory and the National Industrial Court of Nigeria as the courts publish them, one file and one commit each, dated the day of delivery | in-force | – | unverified |

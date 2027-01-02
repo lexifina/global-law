@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-barra-do-pirai-city-law](https://github.com/lexifina/brazil-barra-do-pirai-city-law/tree/main) | 107 acts, 107 dated versions from 2022-03-16 to 2026-09-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-barra-do-pirai-city-law](https://github.com/lexifina/brazil-barra-do-pirai-city-law/tree/main) | 107 acts, 107 dated versions from 2022-03-16 to 2026-09-01; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

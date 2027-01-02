@@ -3,7 +3,7 @@
 
 [global-law](../) / Pakistan
 
-4 repositories under this folder (1 legislation, whole country, 3 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+5 repositories under this folder (1 legislation, whole country, 3 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -15,13 +15,19 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `balochistan/acts` | [pakistan-balochistan-law](https://github.com/lexifina/pakistan-balochistan-law/tree/main) | 258 acts, 258 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
+| `balochistan/acts` | [pakistan-balochistan-law](https://github.com/lexifina/pakistan-balochistan-law/tree/main) | 258 acts, 258 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 | `khyber-pakhtunkhwa/acts` | [pakistan-khyber-pakhtunkhwa-law](https://github.com/lexifina/pakistan-khyber-pakhtunkhwa-law/tree/main) | 284 acts, 291 dated versions from 2025-02-13 to 2026-10-30 | in-force | 2026-10-30 | stale |
 | `sindh/acts` | [pakistan-sindh-law](https://github.com/lexifina/pakistan-sindh-law/tree/main) | 34 acts, 34 dated versions from 2026-07-09 to 2026-10-23; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [pakistan-law-caselaw](https://github.com/lexifina/pakistan-law-caselaw/tree/main) | 23,273 judgments of the Supreme Court, the Federal Shariat Court and the High Courts of Pakistan, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
 - [Balochistan](balochistan/) (1 repository)
 - [Khyber Pakhtunkhwa](khyber-pakhtunkhwa/) (1 repository)
-- [National](national/) (1 repository)
+- [National](national/) (2 repositories)
 - [Sindh](sindh/) (1 repository)

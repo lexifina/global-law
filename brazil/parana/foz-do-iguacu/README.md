@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-foz-do-iguacu-city-law](https://github.com/lexifina/brazil-foz-do-iguacu-city-law/tree/main) | 591 acts, 650 dated versions from 1990-04-06 to 2026-10-19 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-foz-do-iguacu-city-law](https://github.com/lexifina/brazil-foz-do-iguacu-city-law/tree/main) | 591 acts, 650 dated versions from 1990-04-06 to 2026-10-19 | in-force | 2026-11-06 | stale |

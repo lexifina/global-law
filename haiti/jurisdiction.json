@@ -3,7 +3,6 @@
   "level": "country",
   "code": "HT",
   "repo": "https://github.com/lexifina/haiti-law",
-  "build": "none",
   "iso_path": "ht",
   "path": "haiti",
   "jurisdictions": [
@@ -19,6 +18,11 @@
       "path": "haiti/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/haiti-law"
+    },
+    {
+      "path": "haiti/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/haiti-law-caselaw"
     }
   ]
 }

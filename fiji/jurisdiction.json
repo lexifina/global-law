@@ -11,7 +11,8 @@
   ],
   "corpora": [],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/fiji",
   "repos": [
@@ -19,6 +20,11 @@
       "path": "fiji/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/fiji-law"
+    },
+    {
+      "path": "fiji/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/fiji-law-caselaw"
     }
   ]
 }

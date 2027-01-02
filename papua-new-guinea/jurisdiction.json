@@ -12,7 +12,8 @@
   ],
   "corpora": [],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/papua-new-guinea",
   "repos": [
@@ -25,6 +26,11 @@
       "path": "papua-new-guinea/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/papua-new-guinea-law"
+    },
+    {
+      "path": "papua-new-guinea/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/papua-new-guinea-law-caselaw"
     }
   ]
 }

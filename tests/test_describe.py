@@ -64,10 +64,6 @@ class HistoryDerivation(unittest.TestCase):
         self.assertEqual(entry['history'], 'in-force')
 
 
-if __name__ == '__main__':
-    unittest.main()
-
-
 class InheritCodes(unittest.TestCase):
     """A corpus with no code takes its place's: a state's code for its courts, the country's for a national court."""
 
@@ -82,3 +78,34 @@ class InheritCodes(unittest.TestCase):
                    'switzerland': {'code': 'CH'}, 'switzerland/uri': {'level': 'subdivision'}}
         describe.inherit_codes(corpora, folders, lambda p: folders.get(p.split('/')[0], {}).get('code', ''))
         self.assertEqual([c.get('code') for c in corpora], ['US-AL', 'US-AL', 'NL', 'CH-SZ', 'CH-UR', None])
+
+
+class FolderIds(unittest.TestCase):
+    """A folder's id has the form its corpora's ids have; its ISO 3166-2 code is `code`."""
+
+    def test_folder_ids(self):
+        corpora = [{'path': 'argentina/buenos-aires/acts', 'iso_path': 'ar/buenos-aires/acts'},
+                   {'path': 'argentina/chaco/city/acts', 'iso_path': 'ar/chaco/city/acts'},
+                   {'path': 'united-kingdom/uk/legislation', 'iso_path': 'gb/uk/legislation'}]
+        for folder, code, want in (('argentina', 'AR', 'ar'), ('argentina/buenos-aires', 'AR', 'ar/buenos-aires'),
+                                   ('argentina/chaco', 'AR', 'ar/chaco'), ('united-kingdom/uk', 'GB', 'gb/uk'),
+                                   ('spain/national', 'ES', 'es/national'), ('international', 'INT', 'international')):
+            self.assertEqual(describe.folder_id(folder, corpora, code), want)
+
+
+class RemoteHeads(unittest.TestCase):
+    def test_a_slow_answer_is_a_fetch_error(self):
+        """A git call that runs out of time is tried again, then reported as unread; it once ended the run."""
+        def slow(*args, **kwargs):
+            raise describe.subprocess.TimeoutExpired('git', 120)
+        saved = describe.subprocess.run, describe.time.sleep
+        describe.subprocess.run, describe.time.sleep = slow, lambda s: None
+        try:
+            with self.assertRaises(describe.FetchError):
+                describe.remote_heads('lexifina/x')
+        finally:
+            describe.subprocess.run, describe.time.sleep = saved
+
+
+if __name__ == '__main__':
+    unittest.main()

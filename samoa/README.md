@@ -3,7 +3,7 @@
 
 [global-law](../) / Samoa
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [samoa-law](https://github.com/lexifina/samoa-law/tree/main) | 8 acts, 8 dated versions from 2024-12-31 to 2024-12-31; catalogue entries only, no law text | metadata-only | 2026-10-30 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [samoa-law-caselaw](https://github.com/lexifina/samoa-law-caselaw/tree/main) | 20 decisions of the courts of Samoa, one file and one commit each, dated the day of decision | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Samoa](national/) (1 repository)
+- [Samoa](national/) (2 repositories)

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-yamalo-nenets-law](https://github.com/lexifina/russia-yamalo-nenets-law/tree/main) | 12 acts, 164 dated versions from 2015-03-06 to 2026-10-27; catalogue entries only, no law text | metadata-only | 2026-10-30 | current |
+| `acts` | [russia-yamalo-nenets-law](https://github.com/lexifina/russia-yamalo-nenets-law/tree/main) | 12 acts of Yamalo-Nenets Autonomous Okrug with every dated version the source gives (166 versions), in force from 2015-03-06 to 2026-10-30 | in-force | 2026-10-30 | current |

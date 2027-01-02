@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [north-macedonia-law-caselaw](https://github.com/lexifina/north-macedonia-law-caselaw/tree/main) | 7,817 decisions and rulings of the Constitutional Court, one file and one commit each, dated the session day | in-force | – | – |
+| `national/caselaw` | [north-macedonia-law-caselaw](https://github.com/lexifina/north-macedonia-law-caselaw/tree/main) | 7,817 decisions and rulings of the Constitutional Court, one file and one commit each, dated the session day | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

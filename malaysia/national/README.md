@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [malaysia-law](https://github.com/lexifina/malaysia-law/tree/main) | 3 acts, 11 dated versions from 2013-11-15 to 2025-11-30 | in-force | 2026-11-03 | pending-change |
+| `acts` | [malaysia-law](https://github.com/lexifina/malaysia-law/tree/main) | 3 acts, 11 dated versions from 2013-11-15 to 2025-11-30 | in-force | 2026-11-03 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [malaysia-law-caselaw](https://github.com/lexifina/malaysia-law-caselaw/tree/main) | 84 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [malaysia-law-caselaw](https://github.com/lexifina/malaysia-law-caselaw/tree/main) | 10,706 grounds of judgment of the Federal Court, Court of Appeal, High Courts, Sessions Courts and Magistrates' Courts of Malaysia as the Judiciary publishes them on its e-Judgment portal, one file and one commit each, dated the day of decision | in-force | – | unverified |

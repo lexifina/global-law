@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-puan-city-law](https://github.com/lexifina/argentina-puan-city-law/tree/main) | 200 acts, 200 dated versions from 2019-09-07 to 2026-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-puan-city-law](https://github.com/lexifina/argentina-puan-city-law/tree/main) | 200 acts, 200 dated versions from 2019-09-07 to 2026-10-15; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

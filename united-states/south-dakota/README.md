@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-south-dakota-law](https://github.com/lexifina/united-states-south-dakota-law/tree/main) | 10,194 dated versions of 58,212 files from 1836-06-14 to 2026-11-30: constitution 267 files; code 47,822 files; session laws 8,250 files, 1836-2026; administrative code 350 files; register 1,333 files, 2001-2026; court rules 45 files; city codes (2 cities) 145 files | current-only | 2026-11-30 | current |
+| `acts` | [united-states-south-dakota-law](https://github.com/lexifina/united-states-south-dakota-law/tree/main) | 10,194 dated versions of 58,212 files from 1836-06-14 to 2026-11-30: constitution 267 files; code 47,822 files; session laws 8,250 files, 1836-2026; administrative code 350 files; register 1,333 files, 2001-2026; court rules 45 files; city codes (2 cities) 145 files | current-only | 2026-11-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-south-dakota-caselaw](https://github.com/lexifina/united-states-south-dakota-caselaw/tree/main) | 16776 published decisions, one file each, dated the day decided: 16639 with their opinion text and 137 with CAP head matter only (CAP holds no opinion text for them); 109 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-south-dakota-caselaw](https://github.com/lexifina/united-states-south-dakota-caselaw/tree/main) | 16776 published decisions, one file each, dated the day decided: 16639 with their opinion text and 137 with CAP head matter only (CAP holds no opinion text for them); 109 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

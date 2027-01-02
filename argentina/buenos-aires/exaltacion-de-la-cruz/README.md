@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-exaltacion-de-la-cruz-city-law](https://github.com/lexifina/argentina-exaltacion-de-la-cruz-city-law/tree/main) | 195 acts, 195 dated versions from 2018-06-19 to 2026-11-04; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-exaltacion-de-la-cruz-city-law](https://github.com/lexifina/argentina-exaltacion-de-la-cruz-city-law/tree/main) | 195 acts, 195 dated versions from 2018-06-19 to 2026-11-04; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [barbados-law-caselaw](https://github.com/lexifina/barbados-law-caselaw/tree/main) | 509 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [barbados-law-caselaw](https://github.com/lexifina/barbados-law-caselaw/tree/main) | 756 judgments of the courts of Barbados and of the Caribbean Court of Justice in appeals from Barbados, one file and one commit each, dated the day of decision | in-force | – | unverified |

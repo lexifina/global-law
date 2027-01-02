@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-adolfo-alsina-city-law](https://github.com/lexifina/argentina-adolfo-alsina-city-law/tree/main) | 206 acts, 206 dated versions from 2017-01-07 to 2026-10-01; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-adolfo-alsina-city-law](https://github.com/lexifina/argentina-adolfo-alsina-city-law/tree/main) | 206 acts, 206 dated versions from 2017-01-07 to 2026-10-01; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

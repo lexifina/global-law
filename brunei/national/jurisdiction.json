@@ -2,11 +2,12 @@
   "name": "Brunei",
   "level": "national",
   "code": "BN",
-  "iso_path": "bn",
+  "iso_path": "bn/national",
   "path": "brunei/national",
   "jurisdictions": [],
   "corpora": [
-    "brunei/national/acts"
+    "brunei/national/acts",
+    "brunei/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -17,6 +18,11 @@
       "path": "brunei/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/brunei-law"
+    },
+    {
+      "path": "brunei/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/brunei-law-caselaw"
     }
   ]
 }

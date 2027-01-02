@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-ezeiza-city-law](https://github.com/lexifina/argentina-ezeiza-city-law/tree/main) | 49 acts, 49 dated versions from 2017-11-24 to 2024-04-13; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-ezeiza-city-law](https://github.com/lexifina/argentina-ezeiza-city-law/tree/main) | 49 acts, 49 dated versions from 2017-11-24 to 2024-04-13; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

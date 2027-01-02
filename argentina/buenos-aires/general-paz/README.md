@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-general-paz-city-law](https://github.com/lexifina/argentina-general-paz-city-law/tree/main) | 156 acts, 156 dated versions from 2023-12-08 to 2026-10-08; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [argentina-general-paz-city-law](https://github.com/lexifina/argentina-general-paz-city-law/tree/main) | 156 acts, 156 dated versions from 2023-12-08 to 2026-10-08; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |

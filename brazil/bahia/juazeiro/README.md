@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-juazeiro-city-law](https://github.com/lexifina/brazil-juazeiro-city-law/tree/main) | 14 acts, 14 dated versions from 2026-03-23 to 2026-08-12; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [brazil-juazeiro-city-law](https://github.com/lexifina/brazil-juazeiro-city-law/tree/main) | 14 acts, 14 dated versions from 2026-03-23 to 2026-08-12; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

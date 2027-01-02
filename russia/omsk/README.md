@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-omsk-law](https://github.com/lexifina/russia-omsk-law/tree/main) | 13 acts of Omsk Oblast with every dated version the source gives (246 versions), in force from 2014-12-05 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-omsk-law](https://github.com/lexifina/russia-omsk-law/tree/main) | 13 acts of Omsk Oblast with every dated version the source gives (247 versions), in force from 2014-12-05 to 2026-10-30 | in-force | 2026-10-30 | current |

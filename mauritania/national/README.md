@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [mauritania-law-caselaw](https://github.com/lexifina/mauritania-law-caselaw/tree/main) | 67 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [mauritania-law-caselaw](https://github.com/lexifina/mauritania-law-caselaw/tree/main) | 170 decisions of the courts of Mauritania and of international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |

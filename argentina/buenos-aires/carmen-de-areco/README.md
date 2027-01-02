@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-carmen-de-areco-city-law](https://github.com/lexifina/argentina-carmen-de-areco-city-law/tree/main) | 1 acts, 1 dated versions from 2025-04-18 to 2025-04-18; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-carmen-de-areco-city-law](https://github.com/lexifina/argentina-carmen-de-areco-city-law/tree/main) | 1 acts, 1 dated versions from 2025-04-18 to 2025-04-18; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

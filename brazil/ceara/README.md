@@ -9,8 +9,8 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-ceara-law](https://github.com/lexifina/brazil-ceara-law/tree/main) | 345 acts, 349 dated versions from 1960-02-05 to 2026-07-16 | in-force | 2026-11-05 | current |
-| `fortaleza/acts` | [brazil-fortaleza-city-law](https://github.com/lexifina/brazil-fortaleza-city-law/tree/main) | 115 acts, 139 dated versions from 2006-12-15 to 2026-09-17 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-ceara-law](https://github.com/lexifina/brazil-ceara-law/tree/main) | 345 acts, 349 dated versions from 1960-02-05 to 2026-07-16 | in-force | 2026-11-05 | stale |
+| `fortaleza/acts` | [brazil-fortaleza-city-law](https://github.com/lexifina/brazil-fortaleza-city-law/tree/main) | 115 acts, 139 dated versions from 2006-12-15 to 2026-09-17 | in-force | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [kazakhstan-law](https://github.com/lexifina/kazakhstan-law/tree/main) | 7 acts, 7 dated versions from 2026-07-01 to 2026-09-09; current text only, as the publisher gave it | current-only | 2026-10-21 | stale |
+| `national/acts` | [kazakhstan-law](https://github.com/lexifina/kazakhstan-law/tree/main) | 7 acts, 7 dated versions from 2026-07-01 to 2026-09-09; current text only, as the publisher gave it | current-only | 2026-12-01 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [kazakhstan-law-caselaw](https://github.com/lexifina/kazakhstan-law-caselaw/tree/main) | 663 resolutions of the Constitutional Court (formerly Constitutional Council) and normative resolutions of the Supreme Court, one file each, one commit per edition, dated the day adopted or the day an amendment took effect | in-force | – | – |
+| `national/caselaw` | [kazakhstan-law-caselaw](https://github.com/lexifina/kazakhstan-law-caselaw/tree/main) | 663 resolutions of the Constitutional Court (formerly Constitutional Council) and normative resolutions of the Supreme Court, one file each, one commit per edition, dated the day adopted or the day an amendment took effect | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

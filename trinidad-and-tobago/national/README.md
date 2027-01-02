@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [trinidad-and-tobago-law-caselaw](https://github.com/lexifina/trinidad-and-tobago-law-caselaw/tree/main) | 3,164 judgments of the Court of Appeal, the High Court and the Privy Council (appeals from Trinidad and Tobago), one file and one commit each, dated the day delivered | in-force | – | – |
+| `caselaw` | [trinidad-and-tobago-law-caselaw](https://github.com/lexifina/trinidad-and-tobago-law-caselaw/tree/main) | 10,090 judgments of the Court of Appeal, the High Court and the Privy Council (appeals from Trinidad and Tobago), one file and one commit each, dated the day delivered | in-force | – | unverified |

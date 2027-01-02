@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bosnia-brcko-law](https://github.com/lexifina/bosnia-brcko-law/tree/main) | 94 acts, 94 dated versions from 2000-06-08 to 2026-10-28; current text only, as the publisher gave it | current-only | 2026-11-09 | current |
+| `acts` | [bosnia-brcko-law](https://github.com/lexifina/bosnia-brcko-law/tree/main) | 94 acts, 94 dated versions from 2000-06-08 to 2026-10-28; current text only, as the publisher gave it | current-only | 2026-11-09 | stale |

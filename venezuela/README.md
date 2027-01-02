@@ -3,7 +3,7 @@
 
 [global-law](../) / Venezuela
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [venezuela-law](https://github.com/lexifina/venezuela-law/tree/main) | 75 acts, 84 dated versions from 1961-01-23 to 2026-09-15 | in-force | 2026-11-02 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [venezuela-law-caselaw](https://github.com/lexifina/venezuela-law-caselaw/tree/main) | 8,410 decisions of the Tribunal Supremo de Justicia, one file and one commit each, dated the day decided | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Venezuela: national law](national/) (1 repository)
+- [Venezuela: national law](national/) (2 repositories)

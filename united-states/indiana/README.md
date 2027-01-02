@@ -9,15 +9,15 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-indiana-law](https://github.com/lexifina/united-states-indiana-law/tree/main) | 11,838 dated versions of 98,608 files from 1851-11-01 to 2026-11-16: constitution 18 files; code 88,915 files; session laws 1,056 files, 2017-2025; administrative code 355 files; court rules 735 files; city codes (1 city) 7,529 files | in-force | 2026-11-16 | current |
+| `acts` | [united-states-indiana-law](https://github.com/lexifina/united-states-indiana-law/tree/main) | 11,838 dated versions of 98,608 files from 1851-11-01 to 2026-11-16: constitution 18 files; code 88,915 files; session laws 1,056 files, 2017-2025; administrative code 355 files; court rules 735 files; city codes (1 city) 7,529 files | in-force | 2026-11-16 | stale |
 
 ## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-indiana-appellate-caselaw](https://github.com/lexifina/united-states-indiana-appellate-caselaw/tree/main) | 45239 published decisions, one file each, dated the day decided: 44532 with their opinion text and 707 with CAP head matter only (CAP holds no opinion text for them); 312 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-indiana-caselaw](https://github.com/lexifina/united-states-indiana-caselaw/tree/main) | 46686 published decisions, one file each, dated the day decided: 46460 with their opinion text and 226 with CAP head matter only (CAP holds no opinion text for them); 68 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-indiana-other-courts-caselaw](https://github.com/lexifina/united-states-indiana-other-courts-caselaw/tree/main) | 782 published decisions, one file each, dated the day decided: 782 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 29 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-indiana-appellate-caselaw](https://github.com/lexifina/united-states-indiana-appellate-caselaw/tree/main) | 45239 published decisions, one file each, dated the day decided: 44532 with their opinion text and 707 with CAP head matter only (CAP holds no opinion text for them); 312 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-indiana-caselaw](https://github.com/lexifina/united-states-indiana-caselaw/tree/main) | 46686 published decisions, one file each, dated the day decided: 46460 with their opinion text and 226 with CAP head matter only (CAP holds no opinion text for them); 68 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-indiana-other-courts-caselaw](https://github.com/lexifina/united-states-indiana-other-courts-caselaw/tree/main) | 782 published decisions, one file each, dated the day decided: 782 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 29 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

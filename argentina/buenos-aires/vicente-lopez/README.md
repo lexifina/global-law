@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-vicente-lopez-city-law](https://github.com/lexifina/argentina-vicente-lopez-city-law/tree/main) | 158 acts, 160 dated versions from 2017-08-12 to 2023-12-15 | in-force | 2026-11-04 | current |
+| `acts` | [argentina-vicente-lopez-city-law](https://github.com/lexifina/argentina-vicente-lopez-city-law/tree/main) | 158 acts, 160 dated versions from 2017-08-12 to 2023-12-15 | in-force | 2026-11-04 | stale |

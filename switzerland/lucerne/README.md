@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-lucerne-law](https://github.com/lexifina/switzerland-lucerne-law/tree/main) | 588 acts of Lucerne with every dated version the source gives (1636 versions), in force from 1867-11-22 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-lucerne-law](https://github.com/lexifina/switzerland-lucerne-law/tree/main) | 588 acts of Lucerne with every dated version the source gives (1640 versions), in force from 1867-11-22 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-lucerne-caselaw](https://github.com/lexifina/switzerland-lucerne-caselaw/tree/main) | 5186 published decisions, one file and one commit each, dated the day decided; 17342 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-lucerne-caselaw](https://github.com/lexifina/switzerland-lucerne-caselaw/tree/main) | 5186 published decisions, one file and one commit each, dated the day decided; 17342 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

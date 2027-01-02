@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-oklahoma-law](https://github.com/lexifina/united-states-oklahoma-law/tree/main) | 33,602 dated versions of 66,921 files from 1927-02-08 to 2026-12-01: constitution 405 files; code 33,019 files; session laws 22,808 files, 1949-2026; administrative code 509 files; register 2,663 files, 2003-2015; court rules 84 files; city codes (2 cities) 7,433 files | current-only | 2026-12-01 | current |
+| `acts` | [united-states-oklahoma-law](https://github.com/lexifina/united-states-oklahoma-law/tree/main) | 33,602 dated versions of 66,921 files from 1927-02-08 to 2026-12-01: constitution 405 files; code 33,019 files; session laws 22,808 files, 1949-2026; administrative code 509 files; register 2,663 files, 2003-2015; court rules 84 files; city codes (2 cities) 7,433 files | current-only | 2026-12-01 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-oklahoma-appellate-caselaw](https://github.com/lexifina/united-states-oklahoma-appellate-caselaw/tree/main) | 5438 published decisions, one file each, dated the day decided: 5438 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 129 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-oklahoma-caselaw](https://github.com/lexifina/united-states-oklahoma-caselaw/tree/main) | 61278 published decisions, one file each, dated the day decided: 61272 with their opinion text and 6 with CAP head matter only (CAP holds no opinion text for them); 152 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-oklahoma-appellate-caselaw](https://github.com/lexifina/united-states-oklahoma-appellate-caselaw/tree/main) | 5438 published decisions, one file each, dated the day decided: 5438 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 129 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-oklahoma-caselaw](https://github.com/lexifina/united-states-oklahoma-caselaw/tree/main) | 61278 published decisions, one file each, dated the day decided: 61272 with their opinion text and 6 with CAP head matter only (CAP holds no opinion text for them); 152 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

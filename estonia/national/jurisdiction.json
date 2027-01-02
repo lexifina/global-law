@@ -5,7 +5,8 @@
   "path": "estonia/national",
   "jurisdictions": [],
   "corpora": [
-    "estonia/national/acts"
+    "estonia/national/acts",
+    "estonia/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "estonia/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/estonia-law"
+    },
+    {
+      "path": "estonia/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/estonia-law-caselaw"
     }
   ]
 }

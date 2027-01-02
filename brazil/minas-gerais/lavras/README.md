@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-lavras-city-law](https://github.com/lexifina/brazil-lavras-city-law/tree/main) | 63 acts, 63 dated versions from 2018-02-19 to 2026-03-17; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-lavras-city-law](https://github.com/lexifina/brazil-lavras-city-law/tree/main) | 63 acts, 63 dated versions from 2018-02-19 to 2026-03-17; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

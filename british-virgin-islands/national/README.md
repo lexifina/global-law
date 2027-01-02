@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [british-virgin-islands-law-caselaw](https://github.com/lexifina/british-virgin-islands-law-caselaw/tree/main) | 1,276 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [british-virgin-islands-law-caselaw](https://github.com/lexifina/british-virgin-islands-law-caselaw/tree/main) | 1293 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

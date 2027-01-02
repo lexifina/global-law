@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [guinea-law](https://github.com/lexifina/guinea-law/tree/main) | 3 acts, 3 dated versions from 2019-07-26 to 2025-09-26; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | pending-change |
+| `national/acts` | [guinea-law](https://github.com/lexifina/guinea-law/tree/main) | 3 acts, 3 dated versions from 2019-07-26 to 2025-09-26; each act as enacted, later changes not applied | as-enacted | 2026-10-29 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [guinea-law-caselaw](https://github.com/lexifina/guinea-law-caselaw/tree/main) | 61 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [guinea-law-caselaw](https://github.com/lexifina/guinea-law-caselaw/tree/main) | 204 decisions of the courts of Guinea and of international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

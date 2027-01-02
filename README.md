@@ -25,7 +25,7 @@ global-law/
 ├── germany/bund/acts/                  a country's law (submodule: lexifina/germany-law)
 ├── germany/brandenburg/acts/           a state's
 ├── argentina/buenos-aires/salto/acts/  a city's
-├── germany/bgh/caselaw/                a court's decisions
+├── germany/bund/bgh/caselaw/           a court's decisions
 ├── international/united-nations/acts/  an international body's law
 ├── tools/                              law.py, the MCP server, countries.py
 └── …

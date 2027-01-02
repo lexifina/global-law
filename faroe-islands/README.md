@@ -3,7 +3,7 @@
 
 [global-law](../) / Faroe Islands
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Completeness, checked against the official sources (2026-11-12)
 
@@ -21,6 +21,12 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [faroe-islands-law](https://github.com/lexifina/faroe-islands-law/tree/main) | Faroe Islands: Løgtingslógir, Kunngerðir and Løgtingslógarkunngerðir in force (Lógasavnið, logir.fo) | current-only | 2026-10-29 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [faroe-islands-law-caselaw](https://github.com/lexifina/faroe-islands-law-caselaw/tree/main) | 119 decisions published by Retten på Færøerne (Føroya Rættur), one file and one commit each, dated the day of the decision | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [National](national/) (1 repository)
+- [National](national/) (2 repositories)

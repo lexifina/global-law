@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-alberti-city-law](https://github.com/lexifina/argentina-alberti-city-law/tree/main) | 202 acts, 203 dated versions from 2018-12-09 to 2026-07-25 | in-force | 2026-11-02 | current |
+| `acts` | [argentina-alberti-city-law](https://github.com/lexifina/argentina-alberti-city-law/tree/main) | 202 acts, 203 dated versions from 2018-12-09 to 2026-07-25 | in-force | 2026-11-02 | stale |

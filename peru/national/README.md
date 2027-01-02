@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [peru-law](https://github.com/lexifina/peru-law/tree/main) | 63 acts, 378 dated versions from 1993-12-31 to 2026-08-02 | in-force | 2026-11-06 | pending-change |
+| `acts` | [peru-law](https://github.com/lexifina/peru-law/tree/main) | 63 acts, 378 dated versions from 1993-12-31 to 2026-08-02 | in-force | 2026-11-06 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [peru-law-caselaw](https://github.com/lexifina/peru-law-caselaw/tree/main) | 57,151 decisions of the Tribunal Constitucional, one file and one commit each, dated the day published | in-force | – | – |
+| `caselaw` | [peru-law-caselaw](https://github.com/lexifina/peru-law-caselaw/tree/main) | 63,601 decisions of the Tribunal Constitucional, one file and one commit each, dated the day published | in-force | – | unverified |

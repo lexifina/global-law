@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-porto-velho-city-law](https://github.com/lexifina/brazil-porto-velho-city-law/tree/main) | 313 acts, 388 dated versions from 1990-03-27 to 2026-10-26 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-porto-velho-city-law](https://github.com/lexifina/brazil-porto-velho-city-law/tree/main) | 313 acts, 388 dated versions from 1990-03-27 to 2026-10-26 | in-force | 2026-11-06 | stale |

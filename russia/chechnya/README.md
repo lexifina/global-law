@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-chechnya-law](https://github.com/lexifina/russia-chechnya-law/tree/main) | 10 acts of Chechen Republic with every dated version the source gives (236 versions), in force from 2017-03-20 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-chechnya-law](https://github.com/lexifina/russia-chechnya-law/tree/main) | 10 acts of Chechen Republic with every dated version the source gives (238 versions), in force from 2017-03-20 to 2026-10-30 | in-force | 2026-10-30 | current |

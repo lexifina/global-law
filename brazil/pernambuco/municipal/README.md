@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-pernambuco-municipal-law](https://github.com/lexifina/brazil-pernambuco-municipal-law/tree/main) | 49 acts, 49 dated versions from 2025-12-30 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-pernambuco-municipal-law](https://github.com/lexifina/brazil-pernambuco-municipal-law/tree/main) | 49 acts, 49 dated versions from 2025-12-30 to 2026-09-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

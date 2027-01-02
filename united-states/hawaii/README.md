@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-hawaii-law](https://github.com/lexifina/united-states-hawaii-law/tree/main) | 227 dated versions of 394 files from 1959-08-21 to 2026-12-01: constitution 336 files; administrative code 28 files; court rules 30 files | current-only | 2026-12-01 | current |
+| `acts` | [united-states-hawaii-law](https://github.com/lexifina/united-states-hawaii-law/tree/main) | 227 dated versions of 394 files from 1959-08-21 to 2026-12-01: constitution 336 files; administrative code 28 files; court rules 30 files | current-only | 2026-12-01 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-hawaii-appellate-caselaw](https://github.com/lexifina/united-states-hawaii-appellate-caselaw/tree/main) | 7314 published decisions, one file each, dated the day decided: 6879 with their opinion text and 435 with CAP head matter only (CAP holds no opinion text for them); 50 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-hawaii-caselaw](https://github.com/lexifina/united-states-hawaii-caselaw/tree/main) | 11527 published decisions, one file each, dated the day decided: 11515 with their opinion text and 12 with CAP head matter only (CAP holds no opinion text for them); 70 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-hawaii-appellate-caselaw](https://github.com/lexifina/united-states-hawaii-appellate-caselaw/tree/main) | 7314 published decisions, one file each, dated the day decided: 6879 with their opinion text and 435 with CAP head matter only (CAP holds no opinion text for them); 50 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-hawaii-caselaw](https://github.com/lexifina/united-states-hawaii-caselaw/tree/main) | 11527 published decisions, one file each, dated the day decided: 11515 with their opinion text and 12 with CAP head matter only (CAP holds no opinion text for them); 70 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

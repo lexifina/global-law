@@ -9,15 +9,15 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-oregon-law](https://github.com/lexifina/united-states-oregon-law/tree/main) | 16,283 dated versions of 57,739 files from 1971-06-21 to 2026-11-30: constitution 378 files; code 41,659 files; session laws 12,074 files, 1971-2026; administrative code 3,151 files; court rules 99 files; city codes (1 city) 378 files | current-only | 2026-11-30 | current |
+| `acts` | [united-states-oregon-law](https://github.com/lexifina/united-states-oregon-law/tree/main) | 16,283 dated versions of 57,739 files from 1971-06-21 to 2026-11-30: constitution 378 files; code 41,659 files; session laws 12,074 files, 1971-2026; administrative code 3,151 files; court rules 99 files; city codes (1 city) 378 files | current-only | 2026-11-30 | stale |
 
 ## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-oregon-appellate-caselaw](https://github.com/lexifina/united-states-oregon-appellate-caselaw/tree/main) | 33257 published decisions, one file each, dated the day decided: 31355 with their opinion text and 1902 with CAP head matter only (CAP holds no opinion text for them); 174 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-oregon-caselaw](https://github.com/lexifina/united-states-oregon-caselaw/tree/main) | 24879 published decisions, one file each, dated the day decided: 23949 with their opinion text and 930 with CAP head matter only (CAP holds no opinion text for them); 109 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-oregon-other-courts-caselaw](https://github.com/lexifina/united-states-oregon-other-courts-caselaw/tree/main) | 1516 published decisions, one file each, dated the day decided: 1515 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 15 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-oregon-appellate-caselaw](https://github.com/lexifina/united-states-oregon-appellate-caselaw/tree/main) | 33257 published decisions, one file each, dated the day decided: 31355 with their opinion text and 1902 with CAP head matter only (CAP holds no opinion text for them); 174 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-oregon-caselaw](https://github.com/lexifina/united-states-oregon-caselaw/tree/main) | 24879 published decisions, one file each, dated the day decided: 23949 with their opinion text and 930 with CAP head matter only (CAP holds no opinion text for them); 109 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-oregon-other-courts-caselaw](https://github.com/lexifina/united-states-oregon-other-courts-caselaw/tree/main) | 1516 published decisions, one file each, dated the day decided: 1515 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 15 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

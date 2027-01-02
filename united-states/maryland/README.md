@@ -9,15 +9,15 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-maryland-law](https://github.com/lexifina/united-states-maryland-law/tree/main) | 17,929 dated versions of 57,698 files from 1945-10-10 to 2026-12-01: constitution 301 files; code 39,505 files; session laws 14,181 files, 1992-2026; administrative code 3,549 files; register 93 files; city codes (1 city) 69 files | current-only | 2026-12-01 | current |
+| `acts` | [united-states-maryland-law](https://github.com/lexifina/united-states-maryland-law/tree/main) | 17,929 dated versions of 57,698 files from 1945-10-10 to 2026-12-01: constitution 301 files; code 39,505 files; session laws 14,181 files, 1992-2026; administrative code 3,549 files; register 93 files; city codes (1 city) 69 files | current-only | 2026-12-01 | stale |
 
 ## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-maryland-appellate-caselaw](https://github.com/lexifina/united-states-maryland-appellate-caselaw/tree/main) | 10454 published decisions, one file each, dated the day decided: 10453 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 252 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-maryland-caselaw](https://github.com/lexifina/united-states-maryland-caselaw/tree/main) | 33129 published decisions, one file each, dated the day decided: 31356 with their opinion text and 1773 with CAP head matter only (CAP holds no opinion text for them); 245 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-maryland-other-courts-caselaw](https://github.com/lexifina/united-states-maryland-other-courts-caselaw/tree/main) | 2160 published decisions, one file each, dated the day decided: 2123 with their opinion text and 37 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-maryland-appellate-caselaw](https://github.com/lexifina/united-states-maryland-appellate-caselaw/tree/main) | 10454 published decisions, one file each, dated the day decided: 10453 with their opinion text and 1 with CAP head matter only (CAP holds no opinion text for them); 252 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-maryland-caselaw](https://github.com/lexifina/united-states-maryland-caselaw/tree/main) | 33129 published decisions, one file each, dated the day decided: 31356 with their opinion text and 1773 with CAP head matter only (CAP holds no opinion text for them); 245 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-maryland-other-courts-caselaw](https://github.com/lexifina/united-states-maryland-other-courts-caselaw/tree/main) | 2160 published decisions, one file each, dated the day decided: 2123 with their opinion text and 37 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

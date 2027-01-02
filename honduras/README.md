@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [honduras-law](https://github.com/lexifina/honduras-law/tree/main) | 20 acts, 20 dated versions from 2015-03-02 to 2026-09-29; current text only, as the publisher gave it | current-only | 2026-11-06 | pending-change |
+| `national/acts` | [honduras-law](https://github.com/lexifina/honduras-law/tree/main) | 20 acts, 20 dated versions from 2015-03-02 to 2026-09-29; current text only, as the publisher gave it | current-only | 2026-11-06 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [honduras-law-caselaw](https://github.com/lexifina/honduras-law-caselaw/tree/main) | – | – | – | – |
+| `national/caselaw` | [honduras-law-caselaw](https://github.com/lexifina/honduras-law-caselaw/tree/main) | 198 decisions of the Corte Suprema de Justicia de Honduras (certified copies the Poder Judicial published), one file and one commit each, dated the day decided | – | – | unverified |
 
 ## Jurisdictions in this folder
 

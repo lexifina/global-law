@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-west-sulawesi-law](https://github.com/lexifina/indonesia-west-sulawesi-law/tree/main) | 87 acts, 87 dated versions from 2005-11-25 to 2026-03-10; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [indonesia-west-sulawesi-law](https://github.com/lexifina/indonesia-west-sulawesi-law/tree/main) | 87 acts, 87 dated versions from 2005-11-25 to 2026-03-10; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

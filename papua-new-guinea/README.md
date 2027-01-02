@@ -3,21 +3,27 @@
 
 [global-law](../) / Papua New Guinea
 
-2 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+3 repositories under this folder (1 legislation, whole country, 1 legislation, subdivisions, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [papua-new-guinea-law](https://github.com/lexifina/papua-new-guinea-law/tree/main) | 4 acts, 4 dated versions from 2009-10-09 to 2026-06-09; current text only, as the publisher gave it | current-only | 2026-10-30 | pending-change |
+| `national/acts` | [papua-new-guinea-law](https://github.com/lexifina/papua-new-guinea-law/tree/main) | 4 acts, 4 dated versions from 2009-10-09 to 2026-06-09; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
 
 ## Legislation, subdivisions (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `bougainville/acts` | [papua-new-guinea-bougainville-law](https://github.com/lexifina/papua-new-guinea-bougainville-law/tree/main) | 3 acts, 3 dated versions from 2004-11-12 to 2014-12-31; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `bougainville/acts` | [papua-new-guinea-bougainville-law](https://github.com/lexifina/papua-new-guinea-bougainville-law/tree/main) | 3 acts, 3 dated versions from 2004-11-12 to 2014-12-31; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [papua-new-guinea-law-caselaw](https://github.com/lexifina/papua-new-guinea-law-caselaw/tree/main) | 2 decisions of the courts of Papua New Guinea, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
 - [Autonomous Region of Bougainville](bougainville/) (1 repository)
-- [Papua New Guinea](national/) (1 repository)
+- [Papua New Guinea](national/) (2 repositories)

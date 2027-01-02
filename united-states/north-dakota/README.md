@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-north-dakota-law](https://github.com/lexifina/united-states-north-dakota-law/tree/main) | 26,673 dated versions of 56,037 files from 1885-03-04 to 2026-11-30: constitution 214 files; code 30,967 files; session laws 22,082 files, 1885-2026; administrative code 1,863 files; register 185 files, 1979-2026; court rules 710 files; city codes (1 city) 16 files | current-only | 2026-11-30 | current |
+| `acts` | [united-states-north-dakota-law](https://github.com/lexifina/united-states-north-dakota-law/tree/main) | 26,673 dated versions of 56,037 files from 1885-03-04 to 2026-11-30: constitution 214 files; code 30,967 files; session laws 22,082 files, 1885-2026; administrative code 1,863 files; register 185 files, 1979-2026; court rules 710 files; city codes (1 city) 16 files | current-only | 2026-11-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-north-dakota-caselaw](https://github.com/lexifina/united-states-north-dakota-caselaw/tree/main) | 17000 published decisions, one file each, dated the day decided: 17000 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 163 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-north-dakota-caselaw](https://github.com/lexifina/united-states-north-dakota-caselaw/tree/main) | 17000 published decisions, one file each, dated the day decided: 17000 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 163 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

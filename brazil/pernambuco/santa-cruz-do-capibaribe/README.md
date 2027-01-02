@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-santa-cruz-do-capibaribe-city-law](https://github.com/lexifina/brazil-santa-cruz-do-capibaribe-city-law/tree/main) | 41 acts, 46 dated versions from 1990-04-02 to 2024-03-19 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-santa-cruz-do-capibaribe-city-law](https://github.com/lexifina/brazil-santa-cruz-do-capibaribe-city-law/tree/main) | 41 acts, 46 dated versions from 1990-04-02 to 2024-03-19 | in-force | 2026-11-06 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [australia-south-australia-law](https://github.com/lexifina/australia-south-australia-law/tree/main) | South Australian law: the Acts in force, consolidated versions from the legislation website and the open data | in-force | 2026-10-03 | current |
+| `acts` | [australia-south-australia-law](https://github.com/lexifina/australia-south-australia-law/tree/main) | South Australian law: the Acts in force, consolidated versions from the legislation website and the open data | in-force | 2026-10-03 | stale |

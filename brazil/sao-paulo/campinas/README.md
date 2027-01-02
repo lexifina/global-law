@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-campinas-city-law](https://github.com/lexifina/brazil-campinas-city-law/tree/main) | 885 acts, 885 dated versions from 2020-11-27 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-campinas-city-law](https://github.com/lexifina/brazil-campinas-city-law/tree/main) | 885 acts, 885 dated versions from 2020-11-27 to 2026-10-22; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

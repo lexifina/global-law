@@ -3,14 +3,20 @@
 
 [global-law](../) / Thailand
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [thailand-law](https://github.com/lexifina/thailand-law/tree/main) | from 1998-08-19 | in-force | 2026-09-29 | current |
+| `national/acts` | [thailand-law](https://github.com/lexifina/thailand-law/tree/main) | from 1998-08-19 | in-force | 2026-09-29 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [thailand-law-caselaw](https://github.com/lexifina/thailand-law-caselaw/tree/main) | 1,481 decisions and orders of the Constitutional Court of Thailand, one file and one commit each, dated the day of the decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
-- [Thailand: national law](national/) (1 repository)
+- [Thailand: national law](national/) (2 repositories)

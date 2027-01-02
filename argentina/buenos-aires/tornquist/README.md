@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-tornquist-city-law](https://github.com/lexifina/argentina-tornquist-city-law/tree/main) | 207 acts, 207 dated versions from 2017-05-03 to 2026-09-18; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-tornquist-city-law](https://github.com/lexifina/argentina-tornquist-city-law/tree/main) | 207 acts, 207 dated versions from 2017-05-03 to 2026-09-18; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

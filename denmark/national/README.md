@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [denmark-law-caselaw](https://github.com/lexifina/denmark-law-caselaw/tree/main) | 2,443 cases of the Danish courts from Domsdatabasen, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [denmark-law-caselaw](https://github.com/lexifina/denmark-law-caselaw/tree/main) | 6,045 cases of the Danish courts from Domsdatabasen, one file and one commit each, dated the day decided | in-force | – | unverified |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-fortaleza-city-law](https://github.com/lexifina/brazil-fortaleza-city-law/tree/main) | 115 acts, 139 dated versions from 2006-12-15 to 2026-09-17 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-fortaleza-city-law](https://github.com/lexifina/brazil-fortaleza-city-law/tree/main) | 115 acts, 139 dated versions from 2006-12-15 to 2026-09-17 | in-force | 2026-11-06 | stale |

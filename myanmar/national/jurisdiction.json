@@ -2,14 +2,16 @@
   "name": "Myanmar",
   "level": "national",
   "code": "MM",
-  "iso_path": "mm",
+  "iso_path": "mm/national",
   "path": "myanmar/national",
   "jurisdictions": [],
   "corpora": [
-    "myanmar/national/acts"
+    "myanmar/national/acts",
+    "myanmar/national/caselaw"
   ],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/myanmar/national",
   "repos": [
@@ -17,6 +19,11 @@
       "path": "myanmar/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/myanmar-law"
+    },
+    {
+      "path": "myanmar/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/myanmar-law-caselaw"
     }
   ]
 }

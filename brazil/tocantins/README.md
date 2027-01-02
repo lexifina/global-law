@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-tocantins-law](https://github.com/lexifina/brazil-tocantins-law/tree/main) | 1066 acts, 1066 dated versions from 1990-04-09 to 2026-09-01; current text only, as the publisher gave it | current-only | 2026-11-05 | current |
+| `acts` | [brazil-tocantins-law](https://github.com/lexifina/brazil-tocantins-law/tree/main) | 1066 acts, 1066 dated versions from 1990-04-09 to 2026-09-01; current text only, as the publisher gave it | current-only | 2026-11-05 | stale |

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [cambodia-law-caselaw](https://github.com/lexifina/cambodia-law-caselaw/tree/main) | 8,899 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [cambodia-law-caselaw](https://github.com/lexifina/cambodia-law-caselaw/tree/main) | 2,646 decisions, one folder each (English/Khmer/French versions), one commit per version, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

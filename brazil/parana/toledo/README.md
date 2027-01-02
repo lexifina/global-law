@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-toledo-city-law](https://github.com/lexifina/brazil-toledo-city-law/tree/main) | 444 acts, 444 dated versions from 2009-09-16 to 2023-12-20; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-toledo-city-law](https://github.com/lexifina/brazil-toledo-city-law/tree/main) | 444 acts, 444 dated versions from 2009-09-16 to 2023-12-20; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

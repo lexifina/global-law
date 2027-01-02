@@ -22,7 +22,7 @@ confirm that it applies or discusses the provision; only its citation details ar
 judgment. No judgment text is copied and nothing was analysed by program. Judgments are © Crown copyright and published
 under the Open Justice Licence (https://caselaw.nationalarchives.gov.uk/open-justice-licence); read them there.
 
-US judgments (`judgments/us/...`) were found through the court's own published opinion, or law reports and case
+US judgments (`judgments/united-states/...`) were found through the court's own published opinion, or law reports and case
 updates, and each decision's court, date and citation were checked against the opinion or two separate sources. A
 `url` is left out where no stable link to the opinion was found. US court opinions are public records, but only the
 same citation details are kept here.

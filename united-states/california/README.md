@@ -9,15 +9,15 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-california-law](https://github.com/lexifina/united-states-california-law/tree/main) | 68,301 dated versions of 246,626 files from 1879-03-03 to 2026-12-01: constitution 405 files; code 165,193 files; session laws 48,539 files, 1996-2026; administrative code 407 files; register 369 files, 2018-2026; court rules 21 files; city codes (7 cities) 31,692 files | in-force | 2026-12-01 | pending-change |
+| `acts` | [united-states-california-law](https://github.com/lexifina/united-states-california-law/tree/main) | 68,301 dated versions of 246,626 files from 1879-03-03 to 2026-12-01: constitution 405 files; code 165,193 files; session laws 48,539 files, 1996-2026; administrative code 407 files; register 369 files, 2018-2026; court rules 21 files; city codes (7 cities) 31,692 files | in-force | 2026-12-01 | stale |
 
 ## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-california-appellate-caselaw](https://github.com/lexifina/united-states-california-appellate-caselaw/tree/main) | 101047 published decisions, one file each, dated the day decided: 101035 with their opinion text and 12 with CAP head matter only (CAP holds no opinion text for them); 1331 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-california-caselaw](https://github.com/lexifina/united-states-california-caselaw/tree/main) | 42345 published decisions, one file each, dated the day decided: 41814 with their opinion text and 531 with CAP head matter only (CAP holds no opinion text for them); 215 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-california-other-courts-caselaw](https://github.com/lexifina/united-states-california-other-courts-caselaw/tree/main) | 734 published decisions, one file each, dated the day decided: 701 with their opinion text and 33 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-california-appellate-caselaw](https://github.com/lexifina/united-states-california-appellate-caselaw/tree/main) | 101047 published decisions, one file each, dated the day decided: 101035 with their opinion text and 12 with CAP head matter only (CAP holds no opinion text for them); 1331 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-california-caselaw](https://github.com/lexifina/united-states-california-caselaw/tree/main) | 42345 published decisions, one file each, dated the day decided: 41814 with their opinion text and 531 with CAP head matter only (CAP holds no opinion text for them); 215 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-california-other-courts-caselaw](https://github.com/lexifina/united-states-california-other-courts-caselaw/tree/main) | 734 published decisions, one file each, dated the day decided: 701 with their opinion text and 33 with CAP head matter only (CAP holds no opinion text for them); 0 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

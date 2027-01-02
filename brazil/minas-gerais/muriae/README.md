@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-muriae-city-law](https://github.com/lexifina/brazil-muriae-city-law/tree/main) | 954 acts, 954 dated versions from 2022-10-27 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-muriae-city-law](https://github.com/lexifina/brazil-muriae-city-law/tree/main) | 954 acts, 954 dated versions from 2022-10-27 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

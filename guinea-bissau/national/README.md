@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [guinea-bissau-law](https://github.com/lexifina/guinea-bissau-law/tree/main) | 4 acts, 125 dated versions from 1966-04-27 to 2026-10-30; catalogue entries only, no law text | metadata-only | 2026-10-30 | pending-change |
+| `acts` | [guinea-bissau-law](https://github.com/lexifina/guinea-bissau-law/tree/main) | 4 acts, 125 dated versions from 1966-04-27 to 2026-10-30 | in-force | 2026-10-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [guinea-bissau-law-caselaw](https://github.com/lexifina/guinea-bissau-law-caselaw/tree/main) | 1 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [guinea-bissau-law-caselaw](https://github.com/lexifina/guinea-bissau-law-caselaw/tree/main) | 2 published decisions of the courts of Guinea-Bissau and of international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |

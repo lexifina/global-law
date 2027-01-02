@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [austria-bundesverwaltungsgericht-caselaw](https://github.com/lexifina/austria-bundesverwaltungsgericht-caselaw/tree/main) | 280000 decision texts (Entscheidungstexte) of the Bundesverwaltungsgericht from RIS, 2014-01-07 to 2026-01-29, one file and one commit each, dated the day decided. Decisions after 2026-01-29 are not yet in. | in-force | 2026-01-29 | current |
+| `caselaw` | [austria-bundesverwaltungsgericht-caselaw](https://github.com/lexifina/austria-bundesverwaltungsgericht-caselaw/tree/main) | 280000 decision texts (Entscheidungstexte) of the Bundesverwaltungsgericht from RIS, 2014-01-07 to 2026-01-29, one file and one commit each, dated the day decided. Decisions after 2026-01-29 are not yet in. | in-force | 2026-01-29 | stale |

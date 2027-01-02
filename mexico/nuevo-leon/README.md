@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-nuevo-leon-law](https://github.com/lexifina/mexico-nuevo-leon-law/tree/main) | 192 acts, 1344 dated versions from 1917-12-16 to 2026-10-03 | in-force | 2026-11-05 | current |
+| `acts` | [mexico-nuevo-leon-law](https://github.com/lexifina/mexico-nuevo-leon-law/tree/main) | 192 acts, 1344 dated versions from 1917-12-16 to 2026-10-03 | in-force | 2026-11-05 | stale |

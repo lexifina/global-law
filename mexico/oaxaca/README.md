@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-oaxaca-law](https://github.com/lexifina/mexico-oaxaca-law/tree/main) | 63 acts, 760 dated versions from 1922-04-04 to 2026-08-02 | in-force | 2026-11-05 | current |
+| `acts` | [mexico-oaxaca-law](https://github.com/lexifina/mexico-oaxaca-law/tree/main) | 63 acts, 760 dated versions from 1922-04-04 to 2026-08-02 | in-force | 2026-11-05 | stale |

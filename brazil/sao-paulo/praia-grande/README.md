@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-praia-grande-city-law](https://github.com/lexifina/brazil-praia-grande-city-law/tree/main) | 19 acts, 78 dated versions from 1970-02-02 to 2024-06-25 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-praia-grande-city-law](https://github.com/lexifina/brazil-praia-grande-city-law/tree/main) | 19 acts, 78 dated versions from 1970-02-02 to 2024-06-25 | in-force | 2026-11-06 | stale |

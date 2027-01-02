@@ -11,7 +11,8 @@
   ],
   "corpora": [],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/botswana",
   "repos": [
@@ -19,6 +20,11 @@
       "path": "botswana/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/botswana-law"
+    },
+    {
+      "path": "botswana/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/botswana-law-caselaw"
     }
   ]
 }

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-boa-vista-city-law](https://github.com/lexifina/brazil-boa-vista-city-law/tree/main) | 13 acts, 35 dated versions from 1992-07-11 to 2026-08-21 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-boa-vista-city-law](https://github.com/lexifina/brazil-boa-vista-city-law/tree/main) | 13 acts, 35 dated versions from 1992-07-11 to 2026-08-21 | in-force | 2026-11-06 | stale |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-michoacan-law](https://github.com/lexifina/mexico-michoacan-law/tree/main) | 178 acts, 840 dated versions from 1918-02-10 to 2026-08-19 | in-force | 2026-11-05 | current |
+| `acts` | [mexico-michoacan-law](https://github.com/lexifina/mexico-michoacan-law/tree/main) | 178 acts, 840 dated versions from 1918-02-10 to 2026-08-19 | in-force | 2026-11-05 | stale |

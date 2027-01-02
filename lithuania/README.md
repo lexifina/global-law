@@ -19,13 +19,13 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [lithuania-law](https://github.com/lexifina/lithuania-law/tree/main) | 1 acts, 16 dated versions from 1992-11-02 to 2022-05-22 | in-force | 2026-10-29 | current |
+| `national/acts` | [lithuania-law](https://github.com/lexifina/lithuania-law/tree/main) | 1 acts, 16 dated versions from 1992-11-02 to 2022-05-22 | in-force | 2026-10-29 | source-unavailable |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [lithuania-law-caselaw](https://github.com/lexifina/lithuania-law-caselaw/tree/main) | 3,180 decisions of the Konstitucinis Teismas, Lietuvos Aukščiausiasis Teismas and Lietuvos vyriausiasis administracinis teismas, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [lithuania-law-caselaw](https://github.com/lexifina/lithuania-law-caselaw/tree/main) | 3,427 decisions of the Konstitucinis Teismas, Lietuvos Aukščiausiasis Teismas and Lietuvos vyriausiasis administracinis teismas, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

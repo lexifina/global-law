@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-guam-law](https://github.com/lexifina/united-states-guam-law/tree/main) | 1,863 dated versions of 19,723 files from 1967-12-14 to 2026-12-01: code 18,663 files; session laws 751 files, 2018-2026; administrative code 275 files; court rules 18 files; executive orders 16 files | current-only | 2026-12-01 | current |
+| `acts` | [united-states-guam-law](https://github.com/lexifina/united-states-guam-law/tree/main) | 1,863 dated versions of 19,723 files from 1967-12-14 to 2026-12-01: code 18,663 files; session laws 751 files, 2018-2026; administrative code 275 files; court rules 18 files; executive orders 16 files | current-only | 2026-12-01 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-guam-caselaw](https://github.com/lexifina/united-states-guam-caselaw/tree/main) | 278 published decisions, one file each, dated the day decided: 278 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-guam-caselaw](https://github.com/lexifina/united-states-guam-caselaw/tree/main) | 278 published decisions, one file each, dated the day decided: 278 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

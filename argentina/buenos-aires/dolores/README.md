@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-dolores-city-law](https://github.com/lexifina/argentina-dolores-city-law/tree/main) | 175 acts, 175 dated versions from 2017-10-08 to 2025-03-20; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-dolores-city-law](https://github.com/lexifina/argentina-dolores-city-law/tree/main) | 175 acts, 175 dated versions from 2017-10-08 to 2025-03-20; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

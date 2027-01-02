@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [armenia-law-caselaw](https://github.com/lexifina/armenia-law-caselaw/tree/main) | 7,242 decisions of the Court of Cassation and the Constitutional Court of Armenia, one file and one commit each, dated the day adopted | in-force | – | – |
+| `national/caselaw` | [armenia-law-caselaw](https://github.com/lexifina/armenia-law-caselaw/tree/main) | 7,243 decisions of the Court of Cassation and the Constitutional Court of Armenia, one file and one commit each, dated the day adopted | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

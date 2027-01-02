@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Eswatini](../) / Eswatini: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [eswatini-law](https://github.com/lexifina/eswatini-law/tree/main) | 5 acts, 7 dated versions from 2001-10-18 to 2017-08-25 | in-force | 2026-10-30 | pending-change |
+| `acts` | [eswatini-law](https://github.com/lexifina/eswatini-law/tree/main) | 5 acts, 7 dated versions from 2001-10-18 to 2017-08-25 | in-force | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [eswatini-law-caselaw](https://github.com/lexifina/eswatini-law-caselaw/tree/main) | 3,790 judgments of the courts of Eswatini, one file and one commit each, dated the day of judgment | in-force | – | unverified |

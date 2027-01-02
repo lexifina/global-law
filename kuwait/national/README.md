@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [kuwait-law](https://github.com/lexifina/kuwait-law/tree/main) | 1 acts, 1 dated versions from 2015-07-07 to 2015-07-07; current text only, as the publisher gave it | current-only | 2026-10-29 | pending-change |
+| `acts` | [kuwait-law](https://github.com/lexifina/kuwait-law/tree/main) | 1 acts, 1 dated versions from 2015-07-07 to 2015-07-07; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [kuwait-law-caselaw](https://github.com/lexifina/kuwait-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [kuwait-law-caselaw](https://github.com/lexifina/kuwait-law-caselaw/tree/main) | 1,460 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-sicily-law](https://github.com/lexifina/italy-sicily-law/tree/main) | 1 acts, 1 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [italy-sicily-law](https://github.com/lexifina/italy-sicily-law/tree/main) | 1 acts, 1 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

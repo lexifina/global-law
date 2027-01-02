@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-utah-law](https://github.com/lexifina/united-states-utah-law/tree/main) | 8,332 dated versions of 36,221 files from 1986-12-31 to 2026-11-30: constitution 208 files; code 28,391 files; session laws 4,037 files, 2014-2026; administrative code 2,332 files; register 772 files, 2000-2026; court rules 481 files | in-force | 2026-11-30 | current |
+| `acts` | [united-states-utah-law](https://github.com/lexifina/united-states-utah-law/tree/main) | 8,332 dated versions of 36,221 files from 1986-12-31 to 2026-11-30: constitution 208 files; code 28,391 files; session laws 4,037 files, 2014-2026; administrative code 2,332 files; register 772 files, 2000-2026; court rules 481 files | in-force | 2026-11-30 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-utah-appellate-caselaw](https://github.com/lexifina/united-states-utah-appellate-caselaw/tree/main) | 6027 published decisions, one file each, dated the day decided: 6027 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 88 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-utah-caselaw](https://github.com/lexifina/united-states-utah-caselaw/tree/main) | 16816 published decisions, one file each, dated the day decided: 16603 with their opinion text and 213 with CAP head matter only (CAP holds no opinion text for them); 114 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-utah-appellate-caselaw](https://github.com/lexifina/united-states-utah-appellate-caselaw/tree/main) | 6027 published decisions, one file each, dated the day decided: 6027 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 88 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-utah-caselaw](https://github.com/lexifina/united-states-utah-caselaw/tree/main) | 16816 published decisions, one file each, dated the day decided: 16603 with their opinion text and 213 with CAP head matter only (CAP holds no opinion text for them); 114 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

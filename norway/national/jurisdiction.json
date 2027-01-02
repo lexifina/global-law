@@ -5,7 +5,8 @@
   "path": "norway/national",
   "jurisdictions": [],
   "corpora": [
-    "norway/national/acts"
+    "norway/national/acts",
+    "norway/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "norway/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/norway-law"
+    },
+    {
+      "path": "norway/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/norway-law-caselaw"
     }
   ]
 }

@@ -63,6 +63,23 @@ class Schema(unittest.TestCase):
         self.assertEqual(len(paths), len(set(paths)))
         self.assertEqual(paths, sorted(paths), 'describe.py writes the corpora sorted by path')
 
+    def test_every_pinned_corpus_is_listed(self):
+        try:
+            pinned = set(describe.pins())
+        except (OSError, describe.subprocess.CalledProcessError):
+            self.skipTest('not a git checkout')
+        listed = {c['path'] for c in json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))['corpora']}
+        self.assertEqual((sorted(pinned - listed), sorted(listed - pinned)), ([], []), 'run tools/describe.py')
+
+    def test_unions_are_not_countries(self):
+        for folder in ('european-union', 'eurasian-economic-union', 'international'):
+            body = json.loads((ROOT / folder / 'jurisdiction.json').read_text(encoding='utf-8'))
+            self.assertEqual(body['level'], 'supranational', folder)
+        level = {f: json.loads((ROOT / f / 'jurisdiction.json').read_text(encoding='utf-8'))['level']
+                 for f in json.loads((ROOT / 'jurisdiction.json').read_text(encoding='utf-8'))['jurisdictions']}
+        manifest = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
+        self.assertEqual(manifest['countries_listed'], sum(v == 'country' for v in level.values()))
+
     def test_every_key_describe_copies_is_in_the_schema(self):
         allowed = set(SCHEMA['$defs']['corpus']['properties'])
         self.assertEqual(sorted(set(describe.CORPUS_KEYS) - allowed), [])
@@ -99,6 +116,13 @@ class Normalise(unittest.TestCase):
         self.assertEqual((e.get('selection'), 'scope' in e), ('selected-acts', False))
         applies = {'trailer': 'Applies'}
         self.assertEqual(describe.normalise({'path': 'x/national/acts', 'scope': applies})['scope'], applies)
+
+    def test_a_plain_source_becomes_an_object(self):
+        self.assertEqual(describe.normalise({'path': 'x/national/acts', 'source': 'https://a.example/'})['source'],
+                         {'url': 'https://a.example/'})
+
+    def test_another_word_for_legislation_is_legislation(self):
+        self.assertEqual(describe.normalise({'path': 'x/national/acts', 'kind': 'acts'})['kind'], 'legislation')
 
     def test_leftover_keys_go(self):
         self.assertNotIn('has_future_branch', describe.normalise({'path': 'x/national/acts', 'has_future_branch': True}))

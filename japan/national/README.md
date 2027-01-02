@@ -9,7 +9,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [japan-law](https://github.com/lexifina/japan-law/tree/main) | from 1947-05-03 | in-force | 2026-11-02 | stale |
+| `acts` | [japan-law](https://github.com/lexifina/japan-law/tree/main) | from 1947-05-03 | in-force | 2026-12-09 | stale |
 
 ## Case law (1)
 

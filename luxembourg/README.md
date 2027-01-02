@@ -19,13 +19,13 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [luxembourg-law](https://github.com/lexifina/luxembourg-law/tree/main) | from 1868-10-25 | in-force | 2026-08-29 | current |
+| `national/acts` | [luxembourg-law](https://github.com/lexifina/luxembourg-law/tree/main) | from 1868-10-25 | in-force | 2026-08-29 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [luxembourg-law-caselaw](https://github.com/lexifina/luxembourg-law-caselaw/tree/main) | 412 decisions of the Luxembourg courts, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [luxembourg-law-caselaw](https://github.com/lexifina/luxembourg-law-caselaw/tree/main) | 14,811 decisions of the Luxembourg courts, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [germany-bgh-caselaw](https://github.com/lexifina/germany-bgh-caselaw/tree/main) | 113604 published decisions of the Bundesgerichtshof, one file and one commit each, dated the day decided; 527538 citations of federal law linked to germany-law (134291 inside its record). | in-force | 2026-11-11 | current |
+| `caselaw` | [germany-bgh-caselaw](https://github.com/lexifina/germany-bgh-caselaw/tree/main) | 113604 published decisions of the Bundesgerichtshof, one file and one commit each, dated the day decided; 527538 citations of federal law linked to germany-law (134291 inside its record). | in-force | 2026-11-11 | stale |

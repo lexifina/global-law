@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [indonesia-kulon-progo-regency-law](https://github.com/lexifina/indonesia-kulon-progo-regency-law/tree/main) | 95 acts, 95 dated versions from 2002-02-23 to 2026-09-18; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | current |
+| `acts` | [indonesia-kulon-progo-regency-law](https://github.com/lexifina/indonesia-kulon-progo-regency-law/tree/main) | 95 acts, 95 dated versions from 2002-02-23 to 2026-09-18; each act as enacted, later changes not applied | as-enacted | 2026-11-04 | stale |

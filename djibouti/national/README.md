@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [djibouti-law-caselaw](https://github.com/lexifina/djibouti-law-caselaw/tree/main) | 42 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [djibouti-law-caselaw](https://github.com/lexifina/djibouti-law-caselaw/tree/main) | 40 rulings of the Conseil constitutionnel de Djibouti, one file and one commit each, dated the day of the decision | in-force | – | unverified |

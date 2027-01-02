@@ -3,7 +3,7 @@
 
 [global-law](../) / Maldives
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [maldives-law](https://github.com/lexifina/maldives-law/tree/main) | 175 acts, 213 dated versions from 1978-03-11 to 2026-10-01 | in-force | 2026-11-03 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [maldives-law-caselaw](https://github.com/lexifina/maldives-law-caselaw/tree/main) | 5,557 decisions of the High Court of the Maldives, one file and one commit each, dated the day the Court's list gives | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Maldives](national/) (1 repository)
+- [Maldives](national/) (2 repositories)

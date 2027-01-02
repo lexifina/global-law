@@ -9,15 +9,15 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-massachusetts-law](https://github.com/lexifina/united-states-massachusetts-law/tree/main) | 11,720 dated versions of 27,622 files from 1950-05-25 to 2026-12-01: constitution 230 files; code 16,433 files; session laws 9,770 files, 1950-2026; administrative code 57 files; register 1,115 files, 1976-2026; court rules 4 files; city codes (1 city) 13 files | in-force | 2026-12-01 | current |
+| `acts` | [united-states-massachusetts-law](https://github.com/lexifina/united-states-massachusetts-law/tree/main) | 11,720 dated versions of 27,622 files from 1950-05-25 to 2026-12-01: constitution 230 files; code 16,433 files; session laws 9,770 files, 1950-2026; administrative code 57 files; register 1,115 files, 1976-2026; court rules 4 files; city codes (1 city) 13 files | in-force | 2026-12-01 | stale |
 
 ## Case law (3)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-massachusetts-appellate-caselaw](https://github.com/lexifina/united-states-massachusetts-appellate-caselaw/tree/main) | 20584 published decisions, one file each, dated the day decided: 20283 with their opinion text and 301 with CAP head matter only (CAP holds no opinion text for them); 227 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-massachusetts-caselaw](https://github.com/lexifina/united-states-massachusetts-caselaw/tree/main) | 62763 published decisions, one file each, dated the day decided: 61500 with their opinion text and 1263 with CAP head matter only (CAP holds no opinion text for them); 279 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `other-courts/caselaw` | [united-states-massachusetts-other-courts-caselaw](https://github.com/lexifina/united-states-massachusetts-other-courts-caselaw/tree/main) | 9791 published decisions, one file each, dated the day decided: 9789 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 162 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-massachusetts-appellate-caselaw](https://github.com/lexifina/united-states-massachusetts-appellate-caselaw/tree/main) | 20584 published decisions, one file each, dated the day decided: 20283 with their opinion text and 301 with CAP head matter only (CAP holds no opinion text for them); 227 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-massachusetts-caselaw](https://github.com/lexifina/united-states-massachusetts-caselaw/tree/main) | 62763 published decisions, one file each, dated the day decided: 61500 with their opinion text and 1263 with CAP head matter only (CAP holds no opinion text for them); 279 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `other-courts/caselaw` | [united-states-massachusetts-other-courts-caselaw](https://github.com/lexifina/united-states-massachusetts-other-courts-caselaw/tree/main) | 9791 published decisions, one file each, dated the day decided: 9789 with their opinion text and 2 with CAP head matter only (CAP holds no opinion text for them); 162 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [panama-law-caselaw](https://github.com/lexifina/panama-law-caselaw/tree/main) | 11 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [panama-law-caselaw](https://github.com/lexifina/panama-law-caselaw/tree/main) | 795 rulings printed in the Gaceta Oficial (Corte Suprema de Justicia and others), one file and one commit each, dated the day of the ruling | in-force | – | unverified |

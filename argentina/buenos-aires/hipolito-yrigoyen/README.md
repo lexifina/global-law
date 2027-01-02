@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-hipolito-yrigoyen-city-law](https://github.com/lexifina/argentina-hipolito-yrigoyen-city-law/tree/main) | 197 acts, 197 dated versions from 2016-12-08 to 2026-09-09; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-hipolito-yrigoyen-city-law](https://github.com/lexifina/argentina-hipolito-yrigoyen-city-law/tree/main) | 197 acts, 197 dated versions from 2016-12-08 to 2026-09-09; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

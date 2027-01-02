@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-lobos-city-law](https://github.com/lexifina/argentina-lobos-city-law/tree/main) | 199 acts, 199 dated versions from 2017-09-13 to 2026-11-05; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [argentina-lobos-city-law](https://github.com/lexifina/argentina-lobos-city-law/tree/main) | 199 acts, 199 dated versions from 2017-09-13 to 2026-11-05; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [ethiopia-law-caselaw](https://github.com/lexifina/ethiopia-law-caselaw/tree/main) | 1,065 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [ethiopia-law-caselaw](https://github.com/lexifina/ethiopia-law-caselaw/tree/main) | 2,009 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bosnia-republika-srpska-law](https://github.com/lexifina/bosnia-republika-srpska-law/tree/main) | 710 acts, 710 dated versions from 2004-07-25 to 2026-08-29; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | current |
+| `acts` | [bosnia-republika-srpska-law](https://github.com/lexifina/bosnia-republika-srpska-law/tree/main) | 710 acts, 710 dated versions from 2004-07-25 to 2026-08-29; each act as enacted, later changes not applied | as-enacted | 2026-11-10 | stale |

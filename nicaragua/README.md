@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [nicaragua-law-caselaw](https://github.com/lexifina/nicaragua-law-caselaw/tree/main) | 11 decisions, one file and one commit each, dated the day La Gaceta published them | in-force | – | unverified |
+| `national/caselaw` | [nicaragua-law-caselaw](https://github.com/lexifina/nicaragua-law-caselaw/tree/main) | 1,445 sentencias of the Corte Suprema de Justicia, Tribunales de Apelaciones and Tribunal Nacional Laboral de Apelación, one file and one commit each, dated the day of the sentencia | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

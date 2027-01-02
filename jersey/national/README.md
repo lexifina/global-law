@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Jersey](../) / Jersey
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [jersey-law](https://github.com/lexifina/jersey-law/tree/main) | 11 acts, 68 dated versions from 2020-11-25 to 2026-10-02 | in-force | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [jersey-law-caselaw](https://github.com/lexifina/jersey-law-caselaw/tree/main) | 7,750 judgments of the Royal Court and Court of Appeal of Jersey (Jersey Legal Information Board) and of the Privy Council on appeal from Jersey, one file and one commit each, dated the day of judgment | in-force | – | unverified |

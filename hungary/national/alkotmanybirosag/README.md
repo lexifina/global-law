@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [hungary-alkotmanybirosag-caselaw](https://github.com/lexifina/hungary-alkotmanybirosag-caselaw/tree/main) | 12960 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | current |
+| `caselaw` | [hungary-alkotmanybirosag-caselaw](https://github.com/lexifina/hungary-alkotmanybirosag-caselaw/tree/main) | 12960 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | stale |

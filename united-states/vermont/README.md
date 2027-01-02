@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-vermont-law](https://github.com/lexifina/united-states-vermont-law/tree/main) | 5,849 dated versions of 29,110 files from 1961-05-09 to 2026-12-01: constitution 99 files; code 23,227 files; session laws 5,434 files, 2000-2026; administrative code 264 files; court rules 51 files; city codes (1 city) 35 files | in-force | 2026-12-01 | current |
+| `acts` | [united-states-vermont-law](https://github.com/lexifina/united-states-vermont-law/tree/main) | 5,849 dated versions of 29,110 files from 1961-05-09 to 2026-12-01: constitution 99 files; code 23,227 files; session laws 5,434 files, 2000-2026; administrative code 264 files; court rules 51 files; city codes (1 city) 35 files | in-force | 2026-12-01 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-vermont-caselaw](https://github.com/lexifina/united-states-vermont-caselaw/tree/main) | 22671 published decisions, one file each, dated the day decided: 22344 with their opinion text and 327 with CAP head matter only (CAP holds no opinion text for them); 83 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-vermont-caselaw](https://github.com/lexifina/united-states-vermont-caselaw/tree/main) | 22671 published decisions, one file each, dated the day decided: 22344 with their opinion text and 327 with CAP head matter only (CAP holds no opinion text for them); 83 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

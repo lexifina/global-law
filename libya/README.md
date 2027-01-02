@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [libya-law-caselaw](https://github.com/lexifina/libya-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [libya-law-caselaw](https://github.com/lexifina/libya-law-caselaw/tree/main) | 145 decisions of the Supreme Court of Libya, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

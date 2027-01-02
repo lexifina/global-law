@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [bosnia-central-bosnia-canton-law](https://github.com/lexifina/bosnia-central-bosnia-canton-law/tree/main) | 36 acts, 36 dated versions from 2018-03-23 to 2026-07-28; each act as enacted, later changes not applied | as-enacted | 2026-11-09 | current |
+| `acts` | [bosnia-central-bosnia-canton-law](https://github.com/lexifina/bosnia-central-bosnia-canton-law/tree/main) | 36 acts, 36 dated versions from 2018-03-23 to 2026-07-28; each act as enacted, later changes not applied | as-enacted | 2026-11-09 | stale |

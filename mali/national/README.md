@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [mali-law-caselaw](https://github.com/lexifina/mali-law-caselaw/tree/main) | 98 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [mali-law-caselaw](https://github.com/lexifina/mali-law-caselaw/tree/main) | 1,369 decisions of the courts of Mali (Cour constitutionnelle, Cour suprême, Cour d'appel de Bamako, Bamako first-instance courts) and of the CCJA and ECOWAS Court in Malian cases, one file and one commit each, dated the day of decision | in-force | – | unverified |

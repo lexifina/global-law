@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-steinhausen-city-law](https://github.com/lexifina/switzerland-steinhausen-city-law/tree/main) | 51 acts, 58 dated versions from 1971-05-18 to 2026-10-01 | in-force | 2026-11-01 | current |
+| `acts` | [switzerland-steinhausen-city-law](https://github.com/lexifina/switzerland-steinhausen-city-law/tree/main) | 51 acts of Steinhausen (city) with every dated version the source gives (59 versions), in force from 1971-05-18 to 2026-11-01 | in-force | 2026-11-01 | current |

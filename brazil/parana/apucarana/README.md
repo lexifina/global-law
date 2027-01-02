@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-apucarana-city-law](https://github.com/lexifina/brazil-apucarana-city-law/tree/main) | 2 acts, 17 dated versions from 1990-04-05 to 2026-02-10 | in-force | 2026-11-05 | current |
+| `acts` | [brazil-apucarana-city-law](https://github.com/lexifina/brazil-apucarana-city-law/tree/main) | 2 acts, 17 dated versions from 1990-04-05 to 2026-02-10 | in-force | 2026-11-05 | stale |

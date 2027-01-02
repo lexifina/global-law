@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-vilhena-city-law](https://github.com/lexifina/brazil-vilhena-city-law/tree/main) | 879 acts, 879 dated versions from 2022-08-03 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-vilhena-city-law](https://github.com/lexifina/brazil-vilhena-city-law/tree/main) | 879 acts, 879 dated versions from 2022-08-03 to 2026-10-16; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

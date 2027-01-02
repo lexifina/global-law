@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [romania-law](https://github.com/lexifina/romania-law/tree/main) | 539414 acts, 602287 dated versions from 1002-02-02 to 2026-11-06 | in-force | 2026-11-08 | source-unavailable |
+| `acts` | [romania-law](https://github.com/lexifina/romania-law/tree/main) | 539474 acts, 602357 dated versions from 1002-02-02 to 2026-12-10 | in-force | 2026-11-08 | source-unavailable |

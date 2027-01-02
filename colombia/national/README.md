@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [colombia-law-caselaw](https://github.com/lexifina/colombia-law-caselaw/tree/main) | 15,613 sentencias of the Corte Constitucional and 2,940 Consejo de Estado providencias, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [colombia-law-caselaw](https://github.com/lexifina/colombia-law-caselaw/tree/main) | 15,613 sentencias of the Corte Constitucional and 5,562 Consejo de Estado providencias, one file and one commit each, dated the day decided | in-force | – | unverified |

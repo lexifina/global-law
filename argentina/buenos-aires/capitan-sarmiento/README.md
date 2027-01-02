@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-capitan-sarmiento-city-law](https://github.com/lexifina/argentina-capitan-sarmiento-city-law/tree/main) | 172 acts, 172 dated versions from 2017-10-12 to 2026-08-01; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-capitan-sarmiento-city-law](https://github.com/lexifina/argentina-capitan-sarmiento-city-law/tree/main) | 172 acts, 172 dated versions from 2017-10-12 to 2026-08-01; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

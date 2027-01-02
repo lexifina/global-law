@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-nidwalden-caselaw](https://github.com/lexifina/switzerland-nidwalden-caselaw/tree/main) | 1054 published decisions, one file and one commit each, dated the day decided; 18565 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-nidwalden-caselaw](https://github.com/lexifina/switzerland-nidwalden-caselaw/tree/main) | 1054 published decisions, one file and one commit each, dated the day decided; 18565 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

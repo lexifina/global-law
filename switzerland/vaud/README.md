@@ -10,13 +10,13 @@
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [switzerland-vaud-law](https://github.com/lexifina/switzerland-vaud-law/tree/main) | 594 acts, 2088 dated versions from 1831-12-06 to 2026-10-01 | in-force | 2026-10-30 | stale |
-| `lausanne/acts` | [switzerland-lausanne-city-law](https://github.com/lexifina/switzerland-lausanne-city-law/tree/main) | 54 acts, 54 dated versions from 1985-06-26 to 2026-07-01; current text only, as the publisher gave it | current-only | 2026-11-02 | pending-change |
+| `lausanne/acts` | [switzerland-lausanne-city-law](https://github.com/lexifina/switzerland-lausanne-city-law/tree/main) | 54 acts, 54 dated versions from 1985-06-26 to 2026-07-01; current text only, as the publisher gave it | current-only | 2026-11-02 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-vaud-caselaw](https://github.com/lexifina/switzerland-vaud-caselaw/tree/main) | 169221 published decisions, one file and one commit each, dated the day decided; 1898376 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-vaud-caselaw](https://github.com/lexifina/switzerland-vaud-caselaw/tree/main) | 169221 published decisions, one file and one commit each, dated the day decided; 1898376 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

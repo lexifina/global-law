@@ -9,12 +9,12 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-minas-gerais-law](https://github.com/lexifina/brazil-minas-gerais-law/tree/main) | 1282 acts, 1296 dated versions from 1968-11-28 to 2026-09-02 | in-force | 2026-11-06 | current |
-| `coronel-fabriciano/acts` | [brazil-coronel-fabriciano-city-law](https://github.com/lexifina/brazil-coronel-fabriciano-city-law/tree/main) | 38 acts, 38 dated versions from 2008-05-21 to 2023-05-17; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `divinopolis/acts` | [brazil-divinopolis-city-law](https://github.com/lexifina/brazil-divinopolis-city-law/tree/main) | 351 acts, 387 dated versions from 1998-05-26 to 2026-10-28 | in-force | 2026-11-05 | current |
-| `lavras/acts` | [brazil-lavras-city-law](https://github.com/lexifina/brazil-lavras-city-law/tree/main) | 63 acts, 63 dated versions from 2018-02-19 to 2026-03-17; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `municipal/acts` | [brazil-minas-gerais-municipal-law](https://github.com/lexifina/brazil-minas-gerais-municipal-law/tree/main) | 250 acts, 250 dated versions from 2021-04-30 to 2026-10-28; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
-| `muriae/acts` | [brazil-muriae-city-law](https://github.com/lexifina/brazil-muriae-city-law/tree/main) | 954 acts, 954 dated versions from 2022-10-27 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-minas-gerais-law](https://github.com/lexifina/brazil-minas-gerais-law/tree/main) | 1282 acts, 1296 dated versions from 1968-11-28 to 2026-09-02 | in-force | 2026-11-06 | stale |
+| `coronel-fabriciano/acts` | [brazil-coronel-fabriciano-city-law](https://github.com/lexifina/brazil-coronel-fabriciano-city-law/tree/main) | 38 acts, 38 dated versions from 2008-05-21 to 2023-05-17; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `divinopolis/acts` | [brazil-divinopolis-city-law](https://github.com/lexifina/brazil-divinopolis-city-law/tree/main) | 351 acts, 387 dated versions from 1998-05-26 to 2026-10-28 | in-force | 2026-11-05 | stale |
+| `lavras/acts` | [brazil-lavras-city-law](https://github.com/lexifina/brazil-lavras-city-law/tree/main) | 63 acts, 63 dated versions from 2018-02-19 to 2026-03-17; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `municipal/acts` | [brazil-minas-gerais-municipal-law](https://github.com/lexifina/brazil-minas-gerais-municipal-law/tree/main) | 250 acts, 250 dated versions from 2021-04-30 to 2026-10-28; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
+| `muriae/acts` | [brazil-muriae-city-law](https://github.com/lexifina/brazil-muriae-city-law/tree/main) | 954 acts, 954 dated versions from 2022-10-27 to 2026-10-02; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |
 
 ## Jurisdictions in this folder
 

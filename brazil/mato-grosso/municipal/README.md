@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-mato-grosso-municipal-law](https://github.com/lexifina/brazil-mato-grosso-municipal-law/tree/main) | 2 acts, 2 dated versions from 2026-04-20 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-mato-grosso-municipal-law](https://github.com/lexifina/brazil-mato-grosso-municipal-law/tree/main) | 2 acts, 2 dated versions from 2026-04-20 to 2026-06-12; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

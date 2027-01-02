@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-parauapebas-city-law](https://github.com/lexifina/brazil-parauapebas-city-law/tree/main) | 77 acts, 77 dated versions from 2021-11-05 to 2026-10-13; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-parauapebas-city-law](https://github.com/lexifina/brazil-parauapebas-city-law/tree/main) | 77 acts, 77 dated versions from 2021-11-05 to 2026-10-13; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

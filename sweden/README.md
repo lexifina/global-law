@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [sweden-law-caselaw](https://github.com/lexifina/sweden-law-caselaw/tree/main) | 13,687 published decisions of the Swedish courts, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [sweden-law-caselaw](https://github.com/lexifina/sweden-law-caselaw/tree/main) | 13,938 published decisions of the Swedish courts, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

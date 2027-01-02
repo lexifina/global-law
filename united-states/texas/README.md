@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-texas-law](https://github.com/lexifina/united-states-texas-law/tree/main) | 34,014 dated versions of 158,027 files from 1905-04-13 to 2026-11-30: constitution 517 files; code 123,536 files; session laws 21,273 files, 1995-2026; administrative code 361 files; register 275 files, 2025-2026; court rules 18 files; city codes (6 cities) 12,047 files | in-force | 2026-11-30 | current |
+| `acts` | [united-states-texas-law](https://github.com/lexifina/united-states-texas-law/tree/main) | 34,014 dated versions of 158,027 files from 1905-04-13 to 2026-11-30: constitution 517 files; code 123,536 files; session laws 21,273 files, 1995-2026; administrative code 361 files; register 275 files, 2025-2026; court rules 18 files; city codes (6 cities) 12,047 files | in-force | 2026-11-30 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-texas-appellate-caselaw](https://github.com/lexifina/united-states-texas-appellate-caselaw/tree/main) | 148223 published decisions, one file each, dated the day decided: 148223 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1128 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-texas-caselaw](https://github.com/lexifina/united-states-texas-caselaw/tree/main) | 84189 published decisions, one file each, dated the day decided: 84155 with their opinion text and 34 with CAP head matter only (CAP holds no opinion text for them); 172 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-texas-appellate-caselaw](https://github.com/lexifina/united-states-texas-appellate-caselaw/tree/main) | 148223 published decisions, one file each, dated the day decided: 148223 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 1128 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-texas-caselaw](https://github.com/lexifina/united-states-texas-caselaw/tree/main) | 84189 published decisions, one file each, dated the day decided: 84155 with their opinion text and 34 with CAP head matter only (CAP holds no opinion text for them); 172 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-law](https://github.com/lexifina/russia-law/tree/main) | 1 acts, 21 dated versions from 1993-12-12 to 2022-10-05 | in-force | 2026-10-29 | pending-change |
+| `acts` | [russia-law](https://github.com/lexifina/russia-law/tree/main) | 1 acts, 21 dated versions from 1993-12-12 to 2022-10-05 | in-force | 2026-10-29 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [russia-law-caselaw](https://github.com/lexifina/russia-law-caselaw/tree/main) | 0 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [russia-law-caselaw](https://github.com/lexifina/russia-law-caselaw/tree/main) | 2,728 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |

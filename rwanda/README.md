@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [rwanda-law-caselaw](https://github.com/lexifina/rwanda-law-caselaw/tree/main) | 32 decisions of the Supreme Court, Court of Appeal, High Court, Commercial High Court and other courts of Rwanda and of the ICTR, as published on amategeko.gov.rw, one file and one commit each, dated the day of the decision | in-force | – | – |
+| `national/caselaw` | [rwanda-law-caselaw](https://github.com/lexifina/rwanda-law-caselaw/tree/main) | 3,322 decisions of the Supreme Court, Court of Appeal, High Court, Commercial High Court and other courts of Rwanda and of the ICTR, as published on amategeko.gov.rw, one file and one commit each, dated the day of the decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Sudan](../) / Sudan
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [sudan-law](https://github.com/lexifina/sudan-law/tree/main) | 1 acts, 1 dated versions from 2015-03-30 to 2015-03-30; current text only, as the publisher gave it | current-only | 2026-10-28 | pending-change |
+| `acts` | [sudan-law](https://github.com/lexifina/sudan-law/tree/main) | 1 acts, 1 dated versions from 2015-03-30 to 2015-03-30; current text only, as the publisher gave it | current-only | 2026-10-28 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [sudan-law-caselaw](https://github.com/lexifina/sudan-law-caselaw/tree/main) | 1,879 judgments reported in the Sudan Law Journal and Reports (مجلة الأحكام القضائية), one file and one commit each, dated the day of judgment | in-force | – | unverified |

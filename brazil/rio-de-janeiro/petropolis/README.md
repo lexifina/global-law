@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-petropolis-city-law](https://github.com/lexifina/brazil-petropolis-city-law/tree/main) | 319 acts, 332 dated versions from 2012-12-10 to 2024-09-17 | in-force | 2026-11-06 | current |
+| `acts` | [brazil-petropolis-city-law](https://github.com/lexifina/brazil-petropolis-city-law/tree/main) | 319 acts, 332 dated versions from 2012-12-10 to 2024-09-17 | in-force | 2026-11-06 | stale |

@@ -3,14 +3,20 @@
 
 [global-law](../) / Ghana
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [ghana-law](https://github.com/lexifina/ghana-law/tree/main) | 149 acts, 150 dated versions from 1960-08-09 to 2021-03-31 | in-force | 2026-11-06 | pending-change |
+| `national/acts` | [ghana-law](https://github.com/lexifina/ghana-law/tree/main) | 149 acts, 150 dated versions from 1960-08-09 to 2021-03-31 | in-force | 2026-11-06 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [ghana-law-caselaw](https://github.com/lexifina/ghana-law-caselaw/tree/main) | 900 decisions of the courts of Ghana (GhaLII, from Common Crawl copies) and of international courts and human-rights bodies concerning Ghana, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
-- [Ghana: national law](national/) (1 repository)
+- [Ghana: national law](national/) (2 repositories)

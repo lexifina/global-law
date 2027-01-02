@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [chad-law-caselaw](https://github.com/lexifina/chad-law-caselaw/tree/main) | 180 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [chad-law-caselaw](https://github.com/lexifina/chad-law-caselaw/tree/main) | 167 decisions of the courts of Chad and of the CCJA on appeals from them, one file and one commit each, dated the day of decision | in-force | – | unverified |

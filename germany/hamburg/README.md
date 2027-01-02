@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [germany-hamburg-law](https://github.com/lexifina/germany-hamburg-law/tree/main) | 1173 acts of Hamburg, the current text of each as of 2026-11-12 | current-only | 2026-11-12 | current |
+| `acts` | [germany-hamburg-law](https://github.com/lexifina/germany-hamburg-law/tree/main) | 1173 acts of Hamburg, the current text of each as of 2026-11-12 | current-only | 2026-11-12 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [germany-hamburg-caselaw](https://github.com/lexifina/germany-hamburg-caselaw/tree/main) | 11712 of 12399 source-listed decisions (94.5%). Only decisions selected for publication by the portal are in scope. Image-bearing decisions are excluded. The latest included decision is dated 2026-10-28; coverage of the intervening dates is incomplete. | as-enacted | 2026-10-28 | current |
+| `caselaw` | [germany-hamburg-caselaw](https://github.com/lexifina/germany-hamburg-caselaw/tree/main) | 11712 of 12399 source-listed decisions (94.5%). Only decisions selected for publication by the portal are in scope. Image-bearing decisions are excluded. The latest included decision is dated 2026-10-28; coverage of the intervening dates is incomplete. | as-enacted | 2026-10-28 | stale |

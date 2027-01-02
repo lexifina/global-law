@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [cameroon-law-caselaw](https://github.com/lexifina/cameroon-law-caselaw/tree/main) | 707 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [cameroon-law-caselaw](https://github.com/lexifina/cameroon-law-caselaw/tree/main) | 1,214 decisions of the courts of Cameroon and of the international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

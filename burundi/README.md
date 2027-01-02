@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [burundi-law-caselaw](https://github.com/lexifina/burundi-law-caselaw/tree/main) | 306 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [burundi-law-caselaw](https://github.com/lexifina/burundi-law-caselaw/tree/main) | 517 decisions of the courts of Burundi and of the international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

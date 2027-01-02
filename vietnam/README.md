@@ -3,14 +3,20 @@
 
 [global-law](../) / Vietnam
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [vietnam-law](https://github.com/lexifina/vietnam-law/tree/main) | 162 acts, 369 dated versions from 2000-04-01 to 2026-10-01 | in-force | 2026-11-03 | pending-change |
+| `national/acts` | [vietnam-law](https://github.com/lexifina/vietnam-law/tree/main) | 162 acts, 369 dated versions from 2000-04-01 to 2026-10-01 | in-force | 2026-11-03 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [vietnam-law-caselaw](https://github.com/lexifina/vietnam-law-caselaw/tree/main) | 2,340 precedents (án lệ) of the Council of Judges of the Supreme People's Court and precedent-source judgments of Vietnamese courts, as published on anle.toaan.gov.vn, one file and one commit each, dated the day of adoption or judgment | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
-- [Vietnam](national/) (1 repository)
+- [Vietnam](national/) (2 repositories)

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [argentina-salliquelo-city-law](https://github.com/lexifina/argentina-salliquelo-city-law/tree/main) | 66 acts, 66 dated versions from 2024-11-16 to 2026-10-04; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | current |
+| `acts` | [argentina-salliquelo-city-law](https://github.com/lexifina/argentina-salliquelo-city-law/tree/main) | 66 acts, 66 dated versions from 2024-11-16 to 2026-10-04; each act as enacted, later changes not applied | as-enacted | 2026-11-02 | stale |

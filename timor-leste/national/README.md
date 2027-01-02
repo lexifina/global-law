@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [timor-leste-law](https://github.com/lexifina/timor-leste-law/tree/main) | from 2002-05-20 | in-force | 2026-11-26 | current |
+| `acts` | [timor-leste-law](https://github.com/lexifina/timor-leste-law/tree/main) | from 2002-05-20 | in-force | 2026-11-26 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [timor-leste-law-caselaw](https://github.com/lexifina/timor-leste-law-caselaw/tree/main) | 5 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [timor-leste-law-caselaw](https://github.com/lexifina/timor-leste-law-caselaw/tree/main) | 78 decisions of the Tribunal de Recurso and its Câmara de Contas as officially published (Jornal da República, Ministry of Justice collection, tribunais.tl), one file and one commit each, dated the day of the decision | in-force | – | unverified |

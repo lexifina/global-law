@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [switzerland-obwalden-law](https://github.com/lexifina/switzerland-obwalden-law/tree/main) | 379 acts of Obwalden with every dated version the source gives (912 versions), in force from 1953-01-17 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [switzerland-obwalden-law](https://github.com/lexifina/switzerland-obwalden-law/tree/main) | 379 acts of Obwalden with every dated version the source gives (913 versions), in force from 1953-01-17 to 2026-10-30 | in-force | 2026-10-30 | current |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [switzerland-obwalden-caselaw](https://github.com/lexifina/switzerland-obwalden-caselaw/tree/main) | 2206 published decisions, one file and one commit each, dated the day decided; 8765 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | current |
+| `caselaw` | [switzerland-obwalden-caselaw](https://github.com/lexifina/switzerland-obwalden-caselaw/tree/main) | 2206 published decisions, one file and one commit each, dated the day decided; 8765 citations of federal law linked to switzerland-law. | in-force | 2026-11-06 | stale |

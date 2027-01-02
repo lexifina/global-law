@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-tuscany-law](https://github.com/lexifina/italy-tuscany-law/tree/main) | 1332 acts, 1471 dated versions from 2026-10-30 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [italy-tuscany-law](https://github.com/lexifina/italy-tuscany-law/tree/main) | 1332 acts, 1471 dated versions from 2026-10-30 to 2026-10-30 | in-force | 2026-10-30 | stale |

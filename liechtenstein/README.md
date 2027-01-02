@@ -25,7 +25,7 @@ Shares are of what exists, not of what each repository says it holds; estimates 
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [liechtenstein-law-caselaw](https://github.com/lexifina/liechtenstein-law-caselaw/tree/main) | 4,229 decisions of the Staatsgerichtshof, Oberster Gerichtshof, Verwaltungsgerichtshof and Obergericht, one file and one commit each, dated the day decided | in-force | – | – |
+| `national/caselaw` | [liechtenstein-law-caselaw](https://github.com/lexifina/liechtenstein-law-caselaw/tree/main) | 4,247 decisions of the Staatsgerichtshof, Oberster Gerichtshof, Verwaltungsgerichtshof and Obergericht, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

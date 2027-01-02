@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-american-samoa-law](https://github.com/lexifina/united-states-american-samoa-law/tree/main) | 353 dated versions of 430 files from 2022-09-06 to 2026-11-30: constitution 75 files; code 333 files; administrative code 12 files; court rules 10 files | current-only | 2026-11-30 | current |
+| `acts` | [united-states-american-samoa-law](https://github.com/lexifina/united-states-american-samoa-law/tree/main) | 353 dated versions of 430 files from 2022-09-06 to 2026-11-30: constitution 75 files; code 333 files; administrative code 12 files; court rules 10 files | current-only | 2026-11-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-american-samoa-caselaw](https://github.com/lexifina/united-states-american-samoa-caselaw/tree/main) | 2167 published decisions, one file each, dated the day decided: 2167 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 55 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-american-samoa-caselaw](https://github.com/lexifina/united-states-american-samoa-caselaw/tree/main) | 2167 published decisions, one file each, dated the day decided: 2167 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 55 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

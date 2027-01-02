@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-tlaxcala-law](https://github.com/lexifina/mexico-tlaxcala-law/tree/main) | 193 acts, 520 dated versions from 1918-10-03 to 2026-09-02 | in-force | 2026-11-05 | current |
+| `acts` | [mexico-tlaxcala-law](https://github.com/lexifina/mexico-tlaxcala-law/tree/main) | 193 acts, 520 dated versions from 1918-10-03 to 2026-09-02 | in-force | 2026-11-05 | stale |

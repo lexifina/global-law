@@ -3,7 +3,7 @@
 
 [global-law](../) / Cayman Islands
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [cayman-islands-law](https://github.com/lexifina/cayman-islands-law/tree/main) | 10 acts, 24 dated versions from 1995-03-20 to 2026-02-10 | in-force | 2026-10-30 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [cayman-islands-law-caselaw](https://github.com/lexifina/cayman-islands-law-caselaw/tree/main) | 55 judgments of the Cayman Islands Court of Appeal and Grand Court and of the Privy Council on appeal from the Cayman Islands, one file and one commit each, dated the day of judgment | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Cayman Islands](national/) (1 repository)
+- [Cayman Islands](national/) (2 repositories)

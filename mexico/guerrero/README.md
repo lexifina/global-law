@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [mexico-guerrero-law](https://github.com/lexifina/mexico-guerrero-law/tree/main) | 179 acts, 663 dated versions from 1917-11-03 to 2026-10-24 | in-force | 2026-11-05 | current |
+| `acts` | [mexico-guerrero-law](https://github.com/lexifina/mexico-guerrero-law/tree/main) | 179 acts, 663 dated versions from 1917-11-03 to 2026-10-24 | in-force | 2026-11-05 | stale |

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [bhutan-law-caselaw](https://github.com/lexifina/bhutan-law-caselaw/tree/main) | 11 Supreme Court and High Court judgments published by the Judiciary of Bhutan, one file and one commit each, dated the day of the judgment | in-force | – | – |
+| `national/caselaw` | [bhutan-law-caselaw](https://github.com/lexifina/bhutan-law-caselaw/tree/main) | 11 Supreme Court and High Court judgments published by the Judiciary of Bhutan, one file and one commit each, dated the day of the judgment | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

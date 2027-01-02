@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [hungary-law](https://github.com/lexifina/hungary-law/tree/main) | Hungary | – | – | pending-change |
+| `acts` | [hungary-law](https://github.com/lexifina/hungary-law/tree/main) | Hungary | – | – | unverified |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `alkotmanybirosag/caselaw` | [hungary-alkotmanybirosag-caselaw](https://github.com/lexifina/hungary-alkotmanybirosag-caselaw/tree/main) | 12960 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | current |
-| `kuria/caselaw` | [hungary-kuria-caselaw](https://github.com/lexifina/hungary-kuria-caselaw/tree/main) | 52700 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | current |
+| `alkotmanybirosag/caselaw` | [hungary-alkotmanybirosag-caselaw](https://github.com/lexifina/hungary-alkotmanybirosag-caselaw/tree/main) | 12960 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | stale |
+| `kuria/caselaw` | [hungary-kuria-caselaw](https://github.com/lexifina/hungary-kuria-caselaw/tree/main) | 52700 decisions, one file and one commit each, dated the day given. | in-force | 2026-11-26 | stale |
 
 ## Jurisdictions in this folder
 

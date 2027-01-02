@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [gambia-law-caselaw](https://github.com/lexifina/gambia-law-caselaw/tree/main) | 29 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [gambia-law-caselaw](https://github.com/lexifina/gambia-law-caselaw/tree/main) | 148 decisions of the courts of The Gambia and of international courts in Gambian cases, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

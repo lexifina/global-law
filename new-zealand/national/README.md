@@ -15,4 +15,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [new-zealand-law-caselaw](https://github.com/lexifina/new-zealand-law-caselaw/tree/main) | 2,423 judgments of the Supreme Court, Court of Appeal and High Court of New Zealand, one file and one commit each, dated the day of judgment | in-force | – | – |
+| `caselaw` | [new-zealand-law-caselaw](https://github.com/lexifina/new-zealand-law-caselaw/tree/main) | 2,798 judgments of the Supreme Court, Court of Appeal and High Court of New Zealand, one file and one commit each, dated the day of judgment | in-force | – | unverified |

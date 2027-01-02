@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [dominican-republic-law](https://github.com/lexifina/dominican-republic-law/tree/main) | from 2010-01-26 | in-force | 2026-10-28 | pending-change |
+| `acts` | [dominican-republic-law](https://github.com/lexifina/dominican-republic-law/tree/main) | from 2010-01-26 | in-force | 2026-12-03 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [dominican-republic-law-caselaw](https://github.com/lexifina/dominican-republic-law-caselaw/tree/main) | 653 decisions of the Tribunal Constitucional and the Tribunal Superior Electoral, one file and one commit each, dated the day decided | in-force | – | – |
+| `caselaw` | [dominican-republic-law-caselaw](https://github.com/lexifina/dominican-republic-law-caselaw/tree/main) | 1,320 decisions of the Tribunal Constitucional and the Tribunal Superior Electoral, one file and one commit each, dated the day decided | in-force | – | unverified |

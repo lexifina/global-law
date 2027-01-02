@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [central-african-republic-law-caselaw](https://github.com/lexifina/central-african-republic-law-caselaw/tree/main) | 33 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [central-african-republic-law-caselaw](https://github.com/lexifina/central-african-republic-law-caselaw/tree/main) | 110 decisions of the courts of Central African Republic and of international courts in its cases, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

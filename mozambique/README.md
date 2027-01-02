@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [mozambique-law](https://github.com/lexifina/mozambique-law/tree/main) | 3 acts, 6 dated versions from 2005-01-21 to 2024-02-21 | in-force | 2026-11-06 | pending-change |
+| `national/acts` | [mozambique-law](https://github.com/lexifina/mozambique-law/tree/main) | 3 acts, 6 dated versions from 2005-01-21 to 2024-02-21 | in-force | 2026-11-06 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [mozambique-law-caselaw](https://github.com/lexifina/mozambique-law-caselaw/tree/main) | 175 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [mozambique-law-caselaw](https://github.com/lexifina/mozambique-law-caselaw/tree/main) | 737 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

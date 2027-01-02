@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-cabo-de-santo-agostinho-city-law](https://github.com/lexifina/brazil-cabo-de-santo-agostinho-city-law/tree/main) | 32 acts, 61 dated versions from 1990-04-03 to 2026-07-17 | in-force | 2026-11-04 | current |
+| `acts` | [brazil-cabo-de-santo-agostinho-city-law](https://github.com/lexifina/brazil-cabo-de-santo-agostinho-city-law/tree/main) | 32 acts, 61 dated versions from 1990-04-03 to 2026-07-17 | in-force | 2026-11-04 | stale |

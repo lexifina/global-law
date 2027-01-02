@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [italy-piedmont-law](https://github.com/lexifina/italy-piedmont-law/tree/main) | 983 acts, 983 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | current |
+| `acts` | [italy-piedmont-law](https://github.com/lexifina/italy-piedmont-law/tree/main) | 983 acts, 983 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |

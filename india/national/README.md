@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [india-law](https://github.com/lexifina/india-law/tree/main) | 10 acts, 11 dated versions from 2013-08-30 to 2026-04-01 | in-force | 2026-11-02 | stale |
+| `acts` | [india-law](https://github.com/lexifina/india-law/tree/main) | 10 acts, 12 dated versions from 2013-08-30 to 2026-12-12 | in-force | 2026-11-02 | stale |

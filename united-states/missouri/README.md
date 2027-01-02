@@ -9,14 +9,14 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [united-states-missouri-law](https://github.com/lexifina/united-states-missouri-law/tree/main) | 22,652 dated versions of 42,228 files from 1872-01-08 to 2026-12-01: constitution 418 files; code 37,768 files; session laws 1,095 files, 1994-2026; administrative code 992 files; register 23 files; court rules 1 file; city codes (1 city) 1,931 files | in-force | 2026-12-01 | current |
+| `acts` | [united-states-missouri-law](https://github.com/lexifina/united-states-missouri-law/tree/main) | 22,652 dated versions of 42,228 files from 1872-01-08 to 2026-12-01: constitution 418 files; code 37,768 files; session laws 1,095 files, 1994-2026; administrative code 992 files; register 23 files; court rules 1 file; city codes (1 city) 1,931 files | in-force | 2026-12-01 | stale |
 
 ## Case law (2)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `appellate/caselaw` | [united-states-missouri-appellate-caselaw](https://github.com/lexifina/united-states-missouri-appellate-caselaw/tree/main) | 97850 published decisions, one file each, dated the day decided: 97839 with their opinion text and 11 with CAP head matter only (CAP holds no opinion text for them); 490 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
-| `caselaw` | [united-states-missouri-caselaw](https://github.com/lexifina/united-states-missouri-caselaw/tree/main) | 41601 published decisions, one file each, dated the day decided: 41601 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 155 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `appellate/caselaw` | [united-states-missouri-appellate-caselaw](https://github.com/lexifina/united-states-missouri-appellate-caselaw/tree/main) | 97850 published decisions, one file each, dated the day decided: 97839 with their opinion text and 11 with CAP head matter only (CAP holds no opinion text for them); 490 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
+| `caselaw` | [united-states-missouri-caselaw](https://github.com/lexifina/united-states-missouri-caselaw/tree/main) | 41601 published decisions, one file each, dated the day decided: 41601 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 155 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |
 
 ## Jurisdictions in this folder
 

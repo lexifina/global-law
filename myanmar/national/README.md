@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Myanmar](../) / Myanmar
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
 | `acts` | [myanmar-law](https://github.com/lexifina/myanmar-law/tree/main) | 4 acts, 4 dated versions from 2011-01-31 to 2019-03-25; current text only, as the publisher gave it | current-only | 2026-10-30 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [myanmar-law-caselaw](https://github.com/lexifina/myanmar-law-caselaw/tree/main) | 6,503 reported rulings of the courts of Myanmar (Burma Law Reports / Myanmar Law Reports), one file and one commit each, dated the day of the ruling | in-force | – | unverified |

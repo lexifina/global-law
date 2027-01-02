@@ -3,14 +3,20 @@
 
 [global-law](../) / Greenland
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [greenland-law](https://github.com/lexifina/greenland-law/tree/main) | from 1993-01-01 | replayed | 2026-11-25 | current |
+| `national/acts` | [greenland-law](https://github.com/lexifina/greenland-law/tree/main) | from 1993-01-01 | replayed | 2026-11-25 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [greenland-law-caselaw](https://github.com/lexifina/greenland-law-caselaw/tree/main) | 92 cases of Greenland's courts (and appeals from them) from Domsdatabasen, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
-- [Greenland: national law](national/) (1 repository)
+- [Greenland: national law](national/) (2 repositories)

@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [russia-tver-law](https://github.com/lexifina/russia-tver-law/tree/main) | 13 acts of Tver Oblast with every dated version the source gives (273 versions), in force from 2014-10-02 to 2026-10-30 | in-force | 2026-10-30 | current |
+| `acts` | [russia-tver-law](https://github.com/lexifina/russia-tver-law/tree/main) | 13 acts of Tver Oblast with every dated version the source gives (274 versions), in force from 2014-10-02 to 2026-10-30 | in-force | 2026-10-30 | current |

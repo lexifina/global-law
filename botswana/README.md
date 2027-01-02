@@ -3,7 +3,7 @@
 
 [global-law](../) / Botswana
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
@@ -11,6 +11,12 @@
 | --- | --- | --- | --- | --- | --- |
 | `national/acts` | [botswana-law](https://github.com/lexifina/botswana-law/tree/main) | 1 acts, 1 dated versions from 2024-12-04 to 2024-12-04; current text only, as the publisher gave it | current-only | 2026-10-29 | stale |
 
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `national/caselaw` | [botswana-law-caselaw](https://github.com/lexifina/botswana-law-caselaw/tree/main) | 3,730 judgments of the Court of Appeal, High Court, Industrial Court and Land Tribunal of Botswana, one file and one commit each, dated the day of judgment | in-force | – | unverified |
+
 ## Jurisdictions in this folder
 
-- [Botswana: national law](national/) (1 repository)
+- [Botswana: national law](national/) (2 repositories)

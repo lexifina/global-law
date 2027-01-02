@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [united-states-district-of-columbia-appellate-caselaw](https://github.com/lexifina/united-states-district-of-columbia-appellate-caselaw/tree/main) | 2463 published decisions, one file each, dated the day decided: 2463 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 4 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | current |
+| `caselaw` | [united-states-district-of-columbia-appellate-caselaw](https://github.com/lexifina/united-states-district-of-columbia-appellate-caselaw/tree/main) | 2463 published decisions, one file each, dated the day decided: 2463 with their opinion text and 0 with CAP head matter only (CAP holds no opinion text for them); 4 citations of the US Code linked to united-states/federal/usc. | in-force | 2026-11-08 | stale |

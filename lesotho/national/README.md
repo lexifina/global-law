@@ -3,10 +3,16 @@
 
 [global-law](../../) / [Lesotho](../) / Lesotho: national law
 
-1 repository under this folder (1 legislation, whole country). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
+2 repositories under this folder (1 legislation, whole country, 1 case law). Each row links to the repository's current `main`; the folder of the same path is the submodule global-law pins and reads. "Coverage" is what the corpus says of itself; freshness is global-law's monitor.
 
 ## Legislation, whole country (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [lesotho-law](https://github.com/lexifina/lesotho-law/tree/main) | 6 acts, 11 dated versions from 1981-10-01 to 2024-04-02 | in-force | 2026-11-05 | pending-change |
+| `acts` | [lesotho-law](https://github.com/lexifina/lesotho-law/tree/main) | 6 acts, 11 dated versions from 1981-10-01 to 2024-04-02 | in-force | 2026-11-05 | stale |
+
+## Case law (1)
+
+| Corpus | Repository | Coverage | History | Record to | Freshness |
+| --- | --- | --- | --- | --- | --- |
+| `caselaw` | [lesotho-law-caselaw](https://github.com/lexifina/lesotho-law-caselaw/tree/main) | 6,163 judgments of the courts and tribunals of Lesotho, one file and one commit each, dated the day of judgment | in-force | – | unverified |

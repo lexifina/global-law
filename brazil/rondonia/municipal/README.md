@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-rondonia-municipal-law](https://github.com/lexifina/brazil-rondonia-municipal-law/tree/main) | 46 acts, 46 dated versions from 2026-04-09 to 2026-10-28; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-rondonia-municipal-law](https://github.com/lexifina/brazil-rondonia-municipal-law/tree/main) | 46 acts, 46 dated versions from 2026-04-09 to 2026-10-28; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

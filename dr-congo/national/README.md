@@ -9,10 +9,10 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [dr-congo-law](https://github.com/lexifina/dr-congo-law/tree/main) | 4 acts, 6 dated versions from 2002-10-03 to 2024-03-12 | in-force | 2026-10-30 | pending-change |
+| `acts` | [dr-congo-law](https://github.com/lexifina/dr-congo-law/tree/main) | 4 acts, 6 dated versions from 2002-10-03 to 2024-03-12 | in-force | 2026-10-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `caselaw` | [dr-congo-law-caselaw](https://github.com/lexifina/dr-congo-law-caselaw/tree/main) | 81 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `caselaw` | [dr-congo-law-caselaw](https://github.com/lexifina/dr-congo-law-caselaw/tree/main) | 2,194 decisions of the courts of DR Congo and of the CCJA on appeals from them, one file and one commit each, dated the day of decision | in-force | – | unverified |

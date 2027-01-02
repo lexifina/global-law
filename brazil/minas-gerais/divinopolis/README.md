@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-divinopolis-city-law](https://github.com/lexifina/brazil-divinopolis-city-law/tree/main) | 351 acts, 387 dated versions from 1998-05-26 to 2026-10-28 | in-force | 2026-11-05 | current |
+| `acts` | [brazil-divinopolis-city-law](https://github.com/lexifina/brazil-divinopolis-city-law/tree/main) | 351 acts, 387 dated versions from 1998-05-26 to 2026-10-28 | in-force | 2026-11-05 | stale |

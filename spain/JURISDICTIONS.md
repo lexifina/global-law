@@ -22,6 +22,6 @@ The 20 jurisdictions in this folder. Back to [Spain](README.md).
 - [Madrid](madrid/) (1 repository)
 - [Melilla](melilla/) (1 repository)
 - [Region of Murcia](murcia/) (1 repository)
-- [Spain: national law](national/) (1 repository)
+- [Spain: national law](national/) (2 repositories)
 - [Navarre](navarre/) (1 repository)
 - [Valencian Community](valencia/) (1 repository)

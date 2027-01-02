@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [togo-law](https://github.com/lexifina/togo-law/tree/main) | 3 acts, 4 dated versions from 2019-10-30 to 2024-05-06 | in-force | 2026-10-29 | pending-change |
+| `national/acts` | [togo-law](https://github.com/lexifina/togo-law/tree/main) | 3 acts, 4 dated versions from 2019-10-30 to 2024-05-06 | in-force | 2026-10-29 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [togo-law-caselaw](https://github.com/lexifina/togo-law-caselaw/tree/main) | 272 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [togo-law-caselaw](https://github.com/lexifina/togo-law-caselaw/tree/main) | 328 decisions of the courts of Togo (Cour constitutionnelle, Cour suprême, Lomé courts) and of the CCJA and ECOWAS Court in Togolese cases, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

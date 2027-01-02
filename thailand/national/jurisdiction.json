@@ -5,7 +5,8 @@
   "path": "thailand/national",
   "jurisdictions": [],
   "corpora": [
-    "thailand/national/acts"
+    "thailand/national/acts",
+    "thailand/national/caselaw"
   ],
   "histories": [
     "in-force"
@@ -16,6 +17,11 @@
       "path": "thailand/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/thailand-law"
+    },
+    {
+      "path": "thailand/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/thailand-law-caselaw"
     }
   ]
 }

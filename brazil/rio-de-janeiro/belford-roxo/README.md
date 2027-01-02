@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-belford-roxo-city-law](https://github.com/lexifina/brazil-belford-roxo-city-law/tree/main) | 5 acts, 5 dated versions from 2021-08-11 to 2023-07-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | current |
+| `acts` | [brazil-belford-roxo-city-law](https://github.com/lexifina/brazil-belford-roxo-city-law/tree/main) | 5 acts, 5 dated versions from 2021-08-11 to 2023-07-31; each act as enacted, later changes not applied | as-enacted | 2026-11-05 | stale |

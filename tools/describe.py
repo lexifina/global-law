@@ -98,13 +98,19 @@ def first_in_force(repo: str, sha: str, trailers: tuple[str, ...] = ('In-force',
 
 def remote_heads(repo: str) -> set[str]:
     """The branches a corpus repository has on GitHub (git ls-remote --heads); FetchError when it cannot be asked."""
+    error = ''
     for attempt in range(4):
-        r = subprocess.run(['git', 'ls-remote', '--heads', f'https://github.com/{repo}.git'], capture_output=True,
-                           encoding='utf-8', timeout=120, env={**os.environ, 'GIT_TERMINAL_PROMPT': '0'})
-        if r.returncode == 0:
-            return {line.split('refs/heads/', 1)[1] for line in r.stdout.splitlines() if 'refs/heads/' in line}
+        try:
+            r = subprocess.run(['git', 'ls-remote', '--heads', f'https://github.com/{repo}.git'], capture_output=True,
+                               encoding='utf-8', timeout=120, env={**os.environ, 'GIT_TERMINAL_PROMPT': '0'})
+        except subprocess.TimeoutExpired:  # one slow answer is tried again, like any other failure
+            error = 'no answer in 120 s'
+        else:
+            if r.returncode == 0:
+                return {line.split('refs/heads/', 1)[1] for line in r.stdout.splitlines() if 'refs/heads/' in line}
+            error = r.stderr.strip()[:200]
         time.sleep(2 ** attempt)
-    raise FetchError(f'git ls-remote --heads {repo}: {r.stderr.strip()[:200]}')
+    raise FetchError(f'git ls-remote --heads {repo}: {error}')
 
 
 def fetch(repo: str, sha: str, name: str) -> dict:
@@ -308,7 +314,10 @@ def describe(path: str, sha: str, repo: str) -> tuple[dict, dict]:
 
 
 CASELAW_KINDS = {'judgments', 'decisions', 'caselaw', 'case law', 'case-law', 'court', 'courts'}  # as tools/law.py
-LEFTOVER_KEYS = ('has_future_branch',)  # an early build's flag: future_branch / future_branch_unread say it now
+LEGISLATION_KINDS = {'acts', 'act', 'law', 'laws', 'statutes'}  # other words corpora use for legislation
+# has_future_branch: an early build's flag, future_branch / future_branch_unread say it now; provisional: an early upload
+# note that no corpus states any more
+LEFTOVER_KEYS = ('has_future_branch', 'provisional')
 
 
 def normalise(entry: dict) -> dict:
@@ -316,6 +325,7 @@ def normalise(entry: dict) -> dict:
     - `acts` is a count. A corpus.json that names its acts keeps the list itself; copied here it made manifest.json
       2 MB larger (Japan's list alone was 822 KB) for a field every reader only counts.
     - `kind` is always there: judgments for a body of case law, else what the corpus says, else legislation.
+    - `source` is an object; a bare address in a corpus.json is its `url`.
     - `scope` is the object describing a corpus's Applies: trailers; a corpus.json's plain "all-acts" or
       "selected-acts" says which acts the corpus took, and is `selection`.
     - keys an early build wrote that nothing writes or reads any more are dropped."""
@@ -328,7 +338,11 @@ def normalise(entry: dict) -> dict:
         entry['selection'] = entry.pop('scope')
     for key in LEFTOVER_KEYS:
         entry.pop(key, None)
+    if isinstance(entry.get('source'), str):  # a corpus.json that gives its source as a bare address
+        entry['source'] = {'url': entry['source']}
     kind = str(entry.get('kind') or '').strip().lower()
+    if kind in LEGISLATION_KINDS:
+        kind = 'legislation'
     if kind in CASELAW_KINDS or (not kind and entry['path'].endswith('/caselaw')):
         entry['kind'] = 'judgments'
     else:
@@ -372,6 +386,18 @@ def inherit_codes(corpora: list[dict], folders: dict, country_code) -> None:
                 c['code'] = f'{cc}-{iso[1].upper()}'  # a canton's courts (ch/sz/caselaw): CH-SZ, not CH
             elif cc:
                 c['code'] = cc
+
+
+def folder_id(folder: str, corpora: list[dict], code: str) -> str:
+    """A folder's id, in the form its corpora's ids have (ar/buenos-aires, not ar-b: that is its `code`): the id of a
+    corpus filed in it or below it, cut to the folder's depth; else its country's code and the rest of its path."""
+    parts = folder.split('/')
+    if len(parts) > 1:
+        below = [c for c in corpora if c['path'].startswith(f'{folder}/') and c.get('iso_path')
+                 and c['iso_path'].count('/') == c['path'].count('/')]
+        for c in sorted(below, key=lambda c: (c['path'].count('/'), c['path'])):
+            return '/'.join(c['iso_path'].split('/')[:len(parts)])
+    return '/'.join([(code.lower() if code and parts[0] != 'international' else parts[0]), *parts[1:]])
 
 
 def main(argv: list[str]) -> int:
@@ -467,9 +493,9 @@ def main(argv: list[str]) -> int:
     for folder, body in folders.items():
         body.setdefault('name', folder.rsplit('/', 1)[-1].replace('-', ' ').title())
         depth, leaf = folder.count('/'), folder.rsplit('/', 1)[-1]
-        # One level vocabulary: "country" (or the EU's "supranational") only at the top; the folder for a whole
-        # country's law is named by its own word (national, federal, bund, union, uk); anything below that is a
-        # subdivision, whatever its repository called it (a place name, or "country").
+        # One level vocabulary: "country" (or "supranational", for a union of countries and for international/) only
+        # at the top; the folder for a whole country's law is named by its own word (national, federal, bund, union,
+        # uk); anything below that is a subdivision, whatever its repository called it (a place name, or "country").
         if depth == 0:
             body['level'] = body.get('level') if body.get('level') in ('country', 'supranational', 'world') else 'country'
         elif depth == 1 and leaf in LEVELS_WHOLE:
@@ -504,13 +530,16 @@ def main(argv: list[str]) -> int:
         if not c.get('iso_path') and cc:
             c['iso_path'] = '/'.join([cc.lower()] + c['path'].split('/')[1:])
     inherit_codes(corpora, folders, country_code)
+    for folder, body in folders.items():
+        body['iso_path'] = folder_id(folder, corpora, country_code(folder))
     unread = [c['path'] for c in corpora if c.get('described_by') == 'path']
     if unread:  # nothing could be read from these repositories: private without a token, or gone
         print(f'warning: {len(unread)} corpus repositories gave no corpus.json, data/repo.json or jurisdiction.json '
               f'(private without a token, or missing), so they are described by their path only: {unread[:10]}',
               file=sys.stderr)
 
-    # countries are the top-level folders of level "country" (the EU, level "supranational", is not one)
+    # countries are the top-level folders of level "country" (the two unions and international/, level
+    # "supranational", are not)
     listed = [f for f in world['jurisdictions'] if (folders.get(f) or read(f)).get('level', 'country') == 'country']
     holding = sorted({c['path'].split('/')[0] for c in corpora} & set(listed))
     with_text = {c['path'].split('/')[0] for c in corpora if c.get('history') != 'metadata-only'} & set(holding)

@@ -15,7 +15,7 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [dominica-law-caselaw](https://github.com/lexifina/dominica-law-caselaw/tree/main) | 449 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [dominica-law-caselaw](https://github.com/lexifina/dominica-law-caselaw/tree/main) | 471 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 

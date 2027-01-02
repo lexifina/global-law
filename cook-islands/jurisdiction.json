@@ -1,5 +1,5 @@
 {
-  "name": "CK",
+  "name": "Cook Islands",
   "level": "country",
   "code": "CK",
   "iso_path": "ck",
@@ -9,7 +9,8 @@
   ],
   "corpora": [],
   "histories": [
-    "current-only"
+    "current-only",
+    "in-force"
   ],
   "page": "https://github.com/lexifina/global-law/tree/main/cook-islands",
   "repos": [
@@ -17,6 +18,11 @@
       "path": "cook-islands/national/acts",
       "kind": "legislation, whole country",
       "repo": "https://github.com/lexifina/cook-islands-law"
+    },
+    {
+      "path": "cook-islands/national/caselaw",
+      "kind": "case law",
+      "repo": "https://github.com/lexifina/cook-islands-law-caselaw"
     }
   ]
 }

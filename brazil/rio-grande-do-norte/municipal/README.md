@@ -9,4 +9,4 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `acts` | [brazil-rio-grande-do-norte-municipal-law](https://github.com/lexifina/brazil-rio-grande-do-norte-municipal-law/tree/main) | 1 acts, 1 dated versions from 2025-09-24 to 2025-09-24; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | current |
+| `acts` | [brazil-rio-grande-do-norte-municipal-law](https://github.com/lexifina/brazil-rio-grande-do-norte-municipal-law/tree/main) | 1 acts, 1 dated versions from 2025-09-24 to 2025-09-24; each act as enacted, later changes not applied | as-enacted | 2026-11-06 | stale |

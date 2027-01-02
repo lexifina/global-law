@@ -9,13 +9,13 @@
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/acts` | [republic-of-congo-law](https://github.com/lexifina/republic-of-congo-law/tree/main) | 2 acts, 3 dated versions from 2015-11-06 to 2022-01-10 | in-force | 2026-10-30 | pending-change |
+| `national/acts` | [republic-of-congo-law](https://github.com/lexifina/republic-of-congo-law/tree/main) | 2 acts, 3 dated versions from 2015-11-06 to 2022-01-10 | in-force | 2026-10-30 | stale |
 
 ## Case law (1)
 
 | Corpus | Repository | Coverage | History | Record to | Freshness |
 | --- | --- | --- | --- | --- | --- |
-| `national/caselaw` | [republic-of-congo-law-caselaw](https://github.com/lexifina/republic-of-congo-law-caselaw/tree/main) | 170 decisions, one file and one commit each, dated the day decided | in-force | – | unverified |
+| `national/caselaw` | [republic-of-congo-law-caselaw](https://github.com/lexifina/republic-of-congo-law-caselaw/tree/main) | 296 decisions of the courts of Republic of the Congo and of the CCJA on appeals from them, one file and one commit each, dated the day of decision | in-force | – | unverified |
 
 ## Jurisdictions in this folder
 
